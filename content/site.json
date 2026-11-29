@@ -10,6 +10,7 @@
   "say": {
     "tagline": "Your media, right at home.",
     "lead": "Your films, shows, discs, music, books and games, on every screen in your home.",
+    "who": "Free, open-source software that you install on a computer at home. It’s for anyone with a collection of their own who would rather keep it than rent it: no subscription, no account with anyone, and nothing to pay for.",
     "what": "A self-hosted media server that plays DVDs and Blu-rays with their real menus, in any browser.",
     "server": "Self-hosted software that keeps your films, shows, discs, music, books and games on a computer you own, and streams them to every screen in your home. It plays DVDs and Blu-rays with their real menus, in any browser.",
     "serverWhere": "Install it on the computer that holds your media. Every other screen reaches it through a web browser, with no app needed.",
