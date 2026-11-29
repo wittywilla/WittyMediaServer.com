@@ -25,7 +25,7 @@
     "readerShort": "A reader for books, PDFs and comics, with notes and a pen, on your own device.",
     "standalone": "Neither needs a server, and neither connects to one: they’re for files on the computer in front of you.",
     "modules": "Modules add what your server can do, such as DVD menus, streamed games or live TV. Most are projects of their own, signed, and added from Settings → Modules while the server keeps running.",
-    "modulesPages": "A module built for module API 4 carries its own pages, rows for Home, menu entries, settings and colours, as data the server checks before it uses them. Every app that draws the server’s pages draws the module’s too, with nothing of the module built into the app.",
+    "modulesPages": "A module carries its own pages, rows for Home, menu entries, settings and colours, as data the server checks before it uses them. Every app that draws the server’s pages draws the module’s too, with nothing of the module built into the app.",
     "alpha": "Alpha software: it changes quickly and can fail or lose data. Keep backups, including your data folder, before you upgrade.",
     "noMedia": "No media comes with WittyMediaServer.",
     "shotsNote": "Pictures from a test server filled with openly licensed and public-domain media.",
@@ -43,7 +43,7 @@
     "player": "wittywilla/WittyMediaPlayer",
     "reader": "wittywilla/WittyReader",
     "catalog": "wittywilla/WittyModuleCatalog",
-    "website": "wittywilla/wittymediaserver.com"
+    "website": "wittywilla/WittyMediaServer.com"
   },
 
   "catalog": "https://github.com/wittywilla/WittyModuleCatalog/releases/download/catalog/catalog.json",
@@ -66,7 +66,7 @@
   "nav": [
     { "href": "/server/", "label": "Server" },
     { "href": "/client/", "label": "Apps" },
-    { "href": "/remote/", "label": "Remote" },
+    { "href": "/remote/", "label": "Away" },
     { "href": "/modules/", "label": "Modules" },
     { "href": "/try/", "label": "Try it" },
     { "href": "/docs/", "label": "Docs" },

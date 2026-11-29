@@ -73,12 +73,12 @@
     {
       "icon": "network",
       "big": true,
-      "short": "Remote access free, every feature, forever",
-      "title": "Remote access is free. All of it. Forever.",
-      "text": "Watching away from home costs nothing, for every feature, and always will. No subscription to stream your own films to your own phone, no remote add-on, and nothing that works on your Wi-Fi only until you pay. It’s your server. You already paid for the electricity.",
+      "short": "Away from home, free, every feature, forever",
+      "title": "Away from home is free. All of it. Forever.",
+      "text": "Watching away from home costs nothing, for every feature, and always will. No subscription to stream your own films to your own phone, no add-on, no relay you have to rent, and nothing that works on your Wi-Fi only until you pay. It’s your server. You already paid for the electricity.",
       "link": {
         "href": "/docs/remote/",
-        "label": "Setting up remote access"
+        "label": "Using your server away from home"
       }
     }
   ]
