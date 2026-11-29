@@ -706,3 +706,11 @@ dialog.viewer .next { right: 12px; }
 }
 @media print { .topbar, .footer, .drawer, .scrim, .themes-pop, .tabbar, .ticker { display: none !important; } body { background: #fff; color: #000; padding: 0; } body::before { display: none; } }
 .project h3, .project .links, .mod h3 { overflow-wrap: anywhere; }
+
+/* ---------- home: three steps ---------- */
+.three-steps { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--sp-4); grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr)); }
+.three-steps li { position: relative; padding: var(--sp-6); border: 1px solid var(--border); border-radius: var(--r-xl); background: var(--bg-2); }
+.three-steps .n { display: grid; place-items: center; width: 2.25rem; height: 2.25rem; border-radius: 50%; background: var(--accent); color: var(--accent-fg); font-weight: 700; margin-bottom: var(--sp-3); }
+.three-steps h3 { margin: 0 0 var(--sp-2); }
+.three-steps p { margin: 0; color: var(--fg-2); }
+.hero .sub.who { font-size: var(--text-base); color: var(--fg-2); }

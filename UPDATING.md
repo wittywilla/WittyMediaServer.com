@@ -75,7 +75,7 @@ Every build fetches these from GitHub, and GitHub builds every hour, so they nee
 | What's in each server version | The server's `CHANGELOG.md` |
 | Modules: names, icons, descriptions, versions | The signed catalog in WittyModuleCatalog |
 | The logo, favicon, social picture and hero backgrounds (`images/brand`) | WittyMediaServer's genicon: run `scripts/sync-brand.sh` (its `docs/BRAND.md`) |
-| The font, Inter (`fonts/`) | [rsms/inter](https://github.com/rsms/inter) releases, SIL Open Font License: replace the `.woff2` files and `Inter-OFL.txt` together |
+| The font, Inter (`fonts/`) | [rsms/inter](https://github.com/rsms/inter) releases, SIL Open Font License. The site's copies hold only the letters it uses, which makes them about half the size: put the new release's two `.woff2` files in a folder, run `python tools/fonts/subset.py <that folder>` (it needs `pip install fonttools brotli`), and replace `Inter-OFL.txt` with theirs |
 | Screenshots and their credits | Taken by `tools/shots/` (see its README), recorded in `content/licences.json` |
 | Layouts and colours | The server's `pkg/sdui/experiences/` and `themes/`, copied into `content/look.json` by `tools/sync-look.mjs` |
 
