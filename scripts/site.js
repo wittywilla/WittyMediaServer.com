@@ -132,7 +132,7 @@
     // While the sheet is open, Tab goes round its links and the button that closes it.
     trapTab(e, [...$$('a', drawer), menuBtn])
   })
-  matchMedia('(min-width: 1000px)').addEventListener?.('change', (m) => { if (m.matches) setMenu(false) })
+  matchMedia('(min-width: 1140px)').addEventListener?.('change', (m) => { if (m.matches) setMenu(false) })
 
   // ---------- Try it: a screen, a layout and colours, and Home in them ----------
   const tryBox = $('[data-try]')
@@ -163,7 +163,7 @@
         for (const b of $$('.layouts [data-exp]', tryBox)) b.disabled = !any(b.dataset.exp)
         stage.dataset.form = st.form
         const { w, h } = data.size[st.form]
-        const src = `/images/looks/${st.form}/${st.exp}/${st.theme}.webp`
+        const src = `/images/looks/${st.form}/${st.exp}/${st.theme}.webp${data.v || ''}`
         want = src
         screen.classList.add('loading')
         const next = new Image(); next.src = src
@@ -179,7 +179,8 @@
         ownBtn.hidden = st.theme === x.theme
         $('span', ownBtn).textContent = `Use ${x.name}’s own colours: ${names.get(x.theme) || x.theme}`
         // The page itself wears the colours being tried, until another page is opened, unless kept.
-        applyTheme(st.theme)
+        // The first time it's at once: a cross-fade as the page opens reads as a flash.
+        applyTheme(st.theme, !say)
         keepBtn.hidden = st.theme === (store.get(KEY) || siteTheme)
         const u = new URL(location.href)
         u.searchParams.set('look', st.exp); u.searchParams.set('on', st.form)
@@ -379,6 +380,8 @@
             `<svg class="i arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>`
           list?.prepend(el)
         }
+        // The home page leaves its release list out until there's something in it.
+        if (fresh.length) box.hidden = false
         if (note) note.textContent = fresh.length ? `${fresh.length === 1 ? 'One release' : fresh.length + ' releases'} came out on GitHub since this page was made.` : 'Checked GitHub just now. Nothing newer.'
       })
       .catch(() => { if (note) note.textContent = '' })

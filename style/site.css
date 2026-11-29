@@ -8,8 +8,10 @@
 
 /* Inter 4.1 (SIL Open Font License, fonts/Inter-OFL.txt), served from here so every screen
    shows the same letters as the brand pictures whatever fonts it has. */
-@font-face { font-family: "Inter"; font-style: normal; font-weight: 100 900; font-display: swap; src: url("/fonts/InterVariable.woff2") format("woff2"); }
-@font-face { font-family: "Inter"; font-style: italic; font-weight: 100 900; font-display: swap; src: url("/fonts/InterVariable-Italic.woff2") format("woff2"); }
+/* fallback, not swap: when Inter is already cached, as it is from the second page on, text is
+   drawn in it straight away instead of in another font first, so the menu doesn't shift. */
+@font-face { font-family: "Inter"; font-style: normal; font-weight: 100 900; font-display: fallback; src: url("/fonts/InterVariable.woff2") format("woff2"); }
+@font-face { font-family: "Inter"; font-style: italic; font-weight: 100 900; font-display: fallback; src: url("/fonts/InterVariable-Italic.woff2") format("woff2"); }
 
 /* ---------- tokens: the server's, with the few a website adds ---------- */
 :root {
@@ -92,7 +94,7 @@ code, kbd, pre { font-family: var(--font-mono); font-size: .9em; }
   border-bottom: 1px solid var(--border);
 }
 .topbar .wrap { height: 100%; display: flex; align-items: center; gap: var(--sp-3); }
-.brand { display: inline-flex; align-items: center; gap: 10px; color: var(--fg); text-decoration: none; font-weight: 700; font-size: 1.0625rem; letter-spacing: -.02em; white-space: nowrap; font-optical-sizing: none; min-width: 0; }
+.brand { display: inline-flex; align-items: center; gap: 10px; color: var(--fg); text-decoration: none; font-weight: 700; font-size: 1.0625rem; letter-spacing: -.02em; white-space: nowrap; font-optical-sizing: none; flex-shrink: 0; }
 .brand img { width: 34px; height: 34px; border-radius: 10px; }
 .brand b { color: var(--brand-accent, var(--accent-text)); font-weight: inherit; }
 .brand-measure { position: absolute; visibility: hidden; pointer-events: none; white-space: nowrap; }
@@ -127,12 +129,23 @@ svg.i.gh-mark { color: var(--fg); color: light-dark(#000, #fff); }
   .brand img { width: 28px; height: 28px; border-radius: 8px; }
   .topbar .tools { gap: 6px; }
 }
-@media (min-width: 1000px) {
-  .nav { display: flex; align-items: center; gap: 2px; margin-left: var(--sp-4); }
+/* The full menu once the name, eight links (each with its picture) and the tools fit side by
+   side; the tab bar until then. The name's space is fixed here rather than measured by
+   scripts/brand.js, so it's right from the first paint and the menu never shifts as a page
+   opens. 9.6em holds the widest name brand.js may show, with its cursor. */
+@media (min-width: 1140px) {
+  .nav { display: flex; align-items: center; gap: 0; margin-left: var(--sp-2); }
+  .nav a { gap: 6px; padding: 0 9px; font-size: var(--text-sm); }
+  .nav a .i { width: 16px; height: 16px; }
+  .topbar .brand > span:not(.brand-measure) { width: 9.6em; }
   .topbar .gh { display: inline-grid; }
   body { padding-bottom: 0; }
 }
-@media (min-width: 1000px) and (max-width: 1199px) { .nav a .i { display: none; } .nav a { padding: 0 12px; } }
+/* Until there's room for its word, Download is its picture alone, as on a phone. */
+@media (1140px <= width < 1240px) {
+  .topbar .gh-dl span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+  .topbar .gh-dl { width: 40px; padding: 0; }
+}
 
 /* ---------- phones: the app's floating tab bar, and the sheet behind More ---------- */
 .tabbar {
@@ -178,7 +191,7 @@ html:not(.js) .tabbar { grid-template-columns: repeat(4, 1fr); }
 .drawer a[aria-current="page"] { background: var(--accent-soft); box-shadow: inset 0 0 0 1px var(--accent-line); }
 .scrim { position: fixed; inset: 0; z-index: 48; background: var(--overlay, rgb(0 0 0 / .5)); opacity: 0; visibility: hidden; transition: opacity var(--dur-3), visibility 0s linear var(--dur-3); }
 .scrim.open { opacity: 1; visibility: visible; transition: opacity var(--dur-3); }
-@media (min-width: 1000px) { .tabbar, .drawer, .scrim { display: none; } }
+@media (min-width: 1140px) { .tabbar, .drawer, .scrim { display: none; } }
 
 /* ---------- buttons, pills, labels ---------- */
 .btn {
@@ -253,7 +266,9 @@ html:not(.js) .tabbar { grid-template-columns: repeat(4, 1fr); }
   content: ""; position: absolute; z-index: -1; right: -25%; bottom: -30%; width: min(900px, 140vw); aspect-ratio: 1;
   background: radial-gradient(closest-side, rgb(var(--accent-rgb) / .12), transparent 70%); pointer-events: none;
 }
-.hero-grid { display: grid; gap: clamp(28px, 5vw, 56px); align-items: start; }
+/* The headline and the words under it read as one block, so the gap between them is
+   smaller than the one beside the picture. */
+.hero-grid { display: grid; gap: clamp(28px, 5vw, 56px); row-gap: clamp(16px, 2.5vw, 32px); align-items: start; }
 .hero-head, .hero-copy { display: grid; justify-items: start; min-width: 0; }
 .hero-copy .lead { margin-top: 0; }
 /* The headline takes the whole width, so its typed line is measured against the room it really has. */
@@ -277,6 +292,7 @@ html:not(.js) .tabbar { grid-template-columns: repeat(4, 1fr); }
 .hero .version:hover { border-color: var(--border-strong); color: var(--fg); }
 .hero .version .pill { height: 24px; }
 .hero .version .i { flex: none; }
+@media (max-width: 1039px) { .hero-pic { margin-top: clamp(12px, 3vw, 24px); } }
 @media (max-width: 479px) {
   .btn-row > .btn { flex: 1 1 auto; }
   .hero .btn-row, .cta .btn-row, .notfound .btn-row { flex-direction: column; align-items: stretch; width: 100%; }
@@ -332,7 +348,13 @@ html:not(.js) .tabbar { grid-template-columns: repeat(4, 1fr); }
 /* ---------- grids and cards ---------- */
 .grid { display: grid; gap: var(--sp-4); grid-template-columns: 1fr; }
 @media (min-width: 600px) { .grid.two, .grid.three, .grid.four { grid-template-columns: repeat(2, 1fr); } }
-@media (min-width: 960px) { .grid.three { grid-template-columns: repeat(3, 1fr); } .grid.four { grid-template-columns: repeat(4, 1fr); } }
+@media (min-width: 960px) { .grid.three { grid-template-columns: repeat(3, 1fr); } }
+/* While three-across and four-across grids are still two across, an odd card out at the
+   end takes the whole row instead of sitting alone in half of it. */
+@media (min-width: 600px) and (max-width: 959px) { .grid.three > :last-child:nth-child(odd) { grid-column: 1 / -1; } }
+@media (min-width: 600px) and (max-width: 1139px) { .grid.four > :last-child:nth-child(odd) { grid-column: 1 / -1; } }
+/* Four across only once each card has room for a comfortable line of text. */
+@media (min-width: 1140px) { .grid.four { grid-template-columns: repeat(4, 1fr); } }
 @media (min-width: 600px) { .grid.gap-lg { gap: var(--sp-6); } }
 
 .card {
@@ -379,13 +401,13 @@ a.card:hover .go .i, .card.link:hover .go .i { translate: 3px 0; }
 
 /* A shelf: a row that scrolls sideways and peeks at the next card, as the app's rows do. */
 .shelf {
-  display: grid; grid-auto-flow: column; grid-auto-columns: minmax(0, 68%); gap: var(--sp-3);
+  display: grid; grid-auto-flow: column; grid-auto-columns: 62%; gap: var(--sp-3); /* a fixed width each: minmax(0, …) let fourteen cards squeeze into the row instead of scrolling */
   overflow-x: auto; overscroll-behavior-x: contain; scroll-snap-type: x mandatory; scroll-padding-inline: var(--gutter);
   margin-inline: calc(-1 * var(--gutter)); padding: 4px var(--gutter) var(--sp-4); scrollbar-width: thin;
 }
 .shelf > * { scroll-snap-align: start; min-width: 0; }
-@media (min-width: 600px) { .shelf { grid-auto-columns: minmax(0, 36%); } }
-@media (min-width: 1000px) { .shelf { grid-auto-columns: minmax(0, calc((100% - 5 * var(--sp-3)) / 5.4)); } }
+@media (min-width: 600px) { .shelf { grid-auto-columns: 30%; } }
+@media (min-width: 1000px) { .shelf { grid-auto-columns: calc((100% - 5 * var(--sp-3)) / 5.4); } }
 @media (min-width: 1300px) { .shelf { margin-inline: 0; padding-inline: 0; scroll-padding-inline: 0; } }
 
 /* A look: the server on a phone in one experience, its name and what it's like. */
@@ -405,6 +427,9 @@ a.card:hover .go .i, .card.link:hover .go .i { translate: 3px 0; }
 .split .text { display: grid; gap: var(--sp-4); justify-items: start; }
 .split .text h2, .split .text h3 { font-size: clamp(1.5rem, 1.1rem + 1.8vw, 2.375rem); letter-spacing: var(--tracking-display); line-height: 1.12; font-weight: 700; }
 .split .text .eyebrow { margin: 0; }
+/* A block that can't wrap, such as a folder listing, takes the column's width and scrolls,
+   instead of pushing the column (and a phone's page) wider. */
+.split .text > .prose, .split .text > pre, .split .text > .codebox { justify-self: stretch; }
 .split .text p { color: var(--fg-2); font-size: var(--text-lg); }
 ul.ticks { margin: 0; padding: 0; list-style: none; display: grid; gap: 10px; color: var(--fg-2); }
 ul.ticks li { display: flex; gap: 10px; }
@@ -424,6 +449,14 @@ ul.ticks .i { color: var(--ok); margin-top: 4px; }
 .shots { display: grid; gap: var(--sp-5); grid-template-columns: 1fr; }
 @media (min-width: 600px) { .shots { grid-template-columns: repeat(2, 1fr); } }
 @media (min-width: 1000px) { .shots.three { grid-template-columns: repeat(3, 1fr); } }
+/* The gallery mixes computer and phone pictures. On a wide screen phones go four to a row
+   in taller frames, so they're big enough to see and the last one isn't left on its own. */
+@media (min-width: 1000px) {
+  .shots.three.mixed { grid-template-columns: repeat(12, 1fr); }
+  .shots.three.mixed > * { grid-column: span 4; }
+  .shots.three.mixed > .portrait { grid-column: span 3; }
+  .shots.three.mixed > .portrait img { aspect-ratio: 4 / 5; }
+}
 .shot .cap { display: grid; gap: 2px; padding: 14px 16px 16px; }
 .shot .cap .n { font-size: var(--text-2xs); font-weight: 700; letter-spacing: var(--tracking-label); text-transform: uppercase; color: var(--fg-3); }
 .shot .cap strong { font-size: var(--text-base); font-weight: 650; }
@@ -458,6 +491,10 @@ ul.ticks .i { color: var(--ok); margin-top: 4px; }
 }
 .news-cards .card { padding: 0; overflow: hidden; }
 .news-cards .card img { aspect-ratio: 16 / 9; object-fit: cover; object-position: top; width: 100%; border-bottom: 1px solid var(--border); background: var(--bg-3); }
+/* An article with no picture of its own gets the family's orbit and logo, the same size as a
+   picture, so two cards side by side still line up. */
+.news-cards .card .art { position: relative; aspect-ratio: 16 / 9; border-bottom: 1px solid var(--border); background: #13161b url(/images/brand/hero-dark.svg) center / cover no-repeat; }
+.news-cards .card .art img { position: absolute; left: 74%; top: 56%; width: clamp(56px, 16%, 104px); height: auto; aspect-ratio: 1; transform: translate(-50%, -50%); border: 0; background: none; filter: drop-shadow(0 10px 30px rgb(var(--accent-rgb) / .45)); }
 .news-cards .card .body { display: grid; gap: var(--sp-2); padding: var(--sp-5) var(--sp-6) var(--sp-6); }
 .news-cards .card .when { display: flex; gap: 8px; align-items: center; font-size: var(--text-sm); color: var(--fg-3); }
 .live-note { margin-top: var(--sp-4); font-size: var(--text-sm); color: var(--fg-3); min-height: 1.6em; }
@@ -638,7 +675,7 @@ details.more-files .files { margin-top: 8px; }
   padding: var(--sp-4); border-radius: var(--r-xl);
   background: var(--bg-2); border: 1px solid var(--border-strong); box-shadow: var(--e-3);
 }
-@media (min-width: 1000px) { .themes-pop { max-height: calc(100dvh - var(--topbar-h) - 12px); } }
+@media (min-width: 1140px) { .themes-pop { max-height: calc(100dvh - var(--topbar-h) - 12px); } }
 .themes-pop:not([open]) { display: none; }
 .themes-pop h2 { font-size: var(--text-md); margin-bottom: 2px; }
 .themes-pop p { font-size: var(--text-xs); color: var(--fg-3); margin-bottom: var(--sp-3); }

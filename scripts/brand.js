@@ -46,18 +46,31 @@
   }
   const show = (p, n, typing) => { box.innerHTML = html(p, n, typing) }
 
-  // Only names that fit in about the space of the real one, so the menu beside it never jumps.
-  // Measured on an invisible copy, so the real name never flickers.
-  const ghost = box.cloneNode(false)
-  ghost.setAttribute('aria-hidden', 'true')
-  ghost.className = 'brand-measure'
-  box.after(ghost)
-  const measure = (p) => { ghost.innerHTML = html(p, text(p).length, false); return ghost.getBoundingClientRect().width }
-  const home = measure(HOME)
-  const fits = NAMES.filter((p) => measure(p) <= home * 1.12)
-  ghost.remove()
-  box.style.minWidth = `${Math.ceil(home)}px`
-  if (!fits.length) return
+  // Only names about the size of the real one are used, and only those that fit the room they
+  // have, cursor included. Beside the menu that room is fixed by the stylesheet (style/site.css),
+  // so nothing here ever changes the name's size and the menu never moves. On smaller screens
+  // the buttons are held to the right edge, so the room is the space before them.
+  // Measured on an invisible copy, so the real name never flickers, and again once the font has
+  // loaded and whenever the window's size changes, since both change how wide a name is.
+  let fits = []
+  const bar = box.closest('.wrap')
+  const fit = () => {
+    const nav = bar?.querySelector('.nav'), tools = bar?.querySelector('.tools')
+    const room = nav?.offsetWidth || !tools ? box.clientWidth
+      : tools.getBoundingClientRect().left - box.getBoundingClientRect().left - 12
+    const ghost = document.createElement('span')
+    ghost.setAttribute('aria-hidden', 'true')
+    ghost.className = 'brand-measure'
+    box.after(ghost)
+    const measure = (p, caret) => { ghost.innerHTML = html(p, text(p).length, caret); return ghost.getBoundingClientRect().width }
+    const home = measure(HOME, false)
+    fits = NAMES.filter((p) => measure(p, false) <= home * 1.12 && measure(p, true) <= room + 0.5)
+    ghost.remove()
+  }
+  fit()
+  document.fonts?.ready.then(fit)
+  let pending = 0
+  addEventListener('resize', () => { cancelAnimationFrame(pending); pending = requestAnimationFrame(fit) })
 
   // Waits while the tab is hidden, or while someone's pointing at or focused on the name.
   const link = box.closest('a')
@@ -83,12 +96,14 @@
     await sleep(HOLD_HOME_FIRST)
     for (;;) {
       await ready()
+      if (!fits.length) { await sleep(HOLD_HOME); continue }
       let i
       do i = Math.floor(Math.random() * fits.length); while (fits.length > 1 && i === last)
       last = i
-      await morph(HOME, fits[i])
+      const name = fits[i] // the list can change while it's showing, if the window is resized
+      await morph(HOME, name)
       await sleep(HOLD_JOKE)
-      await morph(fits[i], HOME)
+      await morph(name, HOME)
       show(HOME, text(HOME).length, false)
       await sleep(HOLD_HOME)
     }

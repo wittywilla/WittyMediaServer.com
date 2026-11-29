@@ -69,6 +69,7 @@
     { "href": "/client/", "label": "Apps" },
     { "href": "/remote/", "label": "Away" },
     { "href": "/modules/", "label": "Modules" },
+    { "href": "/karaoke/", "label": "Karaoke" },
     { "href": "/try/", "label": "Try it" },
     { "href": "/docs/", "label": "Docs" },
     { "href": "/news/", "label": "News" }
