@@ -25,7 +25,7 @@
     "reader": "Read and annotate books, PDFs and comics on your own device, with no server and nothing uploaded.",
     "readerShort": "A reader for books, PDFs and comics, with notes and a pen, on your own device.",
     "standalone": "Neither needs a server, and neither connects to one: they’re for files on the computer in front of you.",
-    "modules": "Modules add what your server can do, such as DVD menus, streamed games or live TV. Most are projects of their own, signed, and added from Settings → Modules while the server keeps running.",
+    "modules": "Modules add what your server can do, such as DVD menus, streamed games or live TV. Most are projects of their own, signed, and added from Settings → Module store while the server keeps running.",
     "modulesPages": "A module carries its own pages, rows for Home, menu entries, settings and colours, as data the server checks before it uses them. Every app that draws the server’s pages draws the module’s too, with nothing of the module built into the app.",
     "alpha": "Alpha software: it changes quickly and can fail or lose data. Keep backups, including your data folder, before you upgrade.",
     "noMedia": "No media comes with WittyMediaServer.",
