@@ -66,7 +66,7 @@
   "nav": [
     { "href": "/server/", "label": "Server" },
     { "href": "/client/", "label": "Apps" },
-    { "href": "/remote/", "label": "Away from home" },
+    { "href": "/remote/", "label": "Away" },
     { "href": "/modules/", "label": "Modules" },
     { "href": "/try/", "label": "Try it" },
     { "href": "/docs/", "label": "Docs" },
