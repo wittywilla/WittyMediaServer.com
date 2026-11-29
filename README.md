@@ -17,7 +17,7 @@ You need Node.js 20 or newer, and nothing else: there are no packages to install
 
 `npm run build` fails on purpose: it's the web host's build command, and only the `live` branch, which holds the built site, may be published.
 
-**Publishing** happens only from `main`: `.github/workflows/publish.yml` builds it on every push there and every hour, and puts the result on `live`. Work for the next release goes to its own branch, such as `v0.8.0-alpha`, and nothing is published from it. **[UPDATING.md](UPDATING.md)** has the whole routine: writing news, changing words, taking the pictures, and how the publishing is set up.
+**Publishing** happens only from `main`: `.github/workflows/publish.yml` builds it on every push there and every hour, and puts the result on `live`. Work for the next release goes to its own branch, such as `v0.9.0-alpha`, and nothing is published from it. **[UPDATING.md](UPDATING.md)** has the whole routine: writing news, changing words, taking the pictures, and how the publishing is set up.
 
 ## What's here
 
@@ -47,7 +47,7 @@ You need Node.js 20 or newer, and nothing else: there are no packages to install
 - **Small and private.** No outside fonts, scripts or trackers. A strict Content Security Policy allows the page to talk only to itself and, to check for newer releases, GitHub.
 - **Old addresses kept.** Pages are folders with an `index.html`, so every address of the old site still works on any host.
 
-**Working on a Mac?** Start with WittyMediaServer's [MAC-START-HERE.md](https://github.com/wittywilla/WittyMediaServer/blob/v0.8.1-alpha/MAC-START-HERE.md): what to install, what to clone, and every Mac task in order.
+**Working on a Mac?** Start with WittyMediaServer's [MAC-START-HERE.md](https://github.com/wittywilla/WittyMediaServer/blob/v0.9.0-alpha/MAC-START-HERE.md): what to install, what to clone, and every Mac task in order.
 
 ## Licence
 

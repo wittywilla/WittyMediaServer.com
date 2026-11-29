@@ -39,6 +39,11 @@ const WORDS = [
   [/\bDVD's\b/g, 'DVD’s (curly apostrophe)'],
   [/\bclick here\b/gi, 'a link that says where it goes'],
   [/\buser's\b|\bthe user\b/gi, '“you” and “your”'],
+  // One name for reaching a server when you aren't at home (0.9.0).
+  [/\bfrom away\b|\bfrom anywhere\b(?! else)/gi, '“away from home”'],
+  [/\bpeer[- ]to[- ]peer\b/gi, '“a private connection” (the feature is “away from home”)'],
+  [/Remote Access\b/g, '“Remote access”, the Settings page’s title'],
+  [/\bmodule API \d/gi, 'no module API number: a module “needs an update”'],
 ]
 
 export function check({ root, out, d }) {
