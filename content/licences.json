@@ -4178,10 +4178,40 @@
      "source": "https://archive.org/details/AcrossTheOcean_BlazekRuskin"
     },
     {
+     "title": "Chillin' In Tonight's Sky",
+     "by": "Artificial.Music",
+     "licence": "CC-BY-4.0",
+     "source": "https://archive.org/details/SRS02607"
+    },
+    {
      "title": "Classical Sampler",
      "by": "Kevin MacLeod",
      "licence": "CC-BY-3.0",
      "source": "https://archive.org/details/Classical_Sampler-9615"
+    },
+    {
+     "title": "Collide",
+     "by": "Aryll Fae",
+     "licence": "CC-BY-4.0",
+     "source": "https://archive.org/details/SRS08807"
+    },
+    {
+     "title": "Concordant Opposition",
+     "by": "Concordant Opposition Productions",
+     "licence": "CC-BY-SA-3.0",
+     "source": "https://archive.org/details/ConcordantOpposition"
+    },
+    {
+     "title": "Cosmic Lullabies",
+     "by": "Doc and Lena Selyanina",
+     "licence": "CC-BY-3.0",
+     "source": "https://archive.org/details/mt018"
+    },
+    {
+     "title": "Direct To Video",
+     "by": "Chris Zabriskie",
+     "licence": "CC-BY-3.0",
+     "source": "https://archive.org/details/ChrisZabriskieDirectToVideo"
     },
     {
      "title": "Everything at Once",
@@ -4196,40 +4226,10 @@
      "source": "https://archive.org/details/mt007"
     },
     {
-     "title": "Five Structures And A Cold Void",
-     "by": "Miquel Parera and Alozeau",
-     "licence": "CC-BY-SA-3.0",
-     "source": "https://archive.org/details/Five_Structures_And_A_Cold_Void"
-    },
-    {
-     "title": "Jazz Sampler",
-     "by": "Kevin MacLeod",
-     "licence": "CC-BY-3.0",
-     "source": "https://archive.org/details/Jazz_Sampler-9619"
-    },
-    {
-     "title": "Music For Podcasts 5",
-     "by": "Lee Rosevere",
-     "licence": "CC-BY-4.0",
-     "source": "https://archive.org/details/leerosevere_musicforpodcasts_5"
-    },
-    {
-     "title": "Music For Podcasts 6",
-     "by": "Lee Rosevere",
-     "licence": "CC-BY-4.0",
-     "source": "https://archive.org/details/leerosevere_musicforpodcasts_6"
-    },
-    {
      "title": "Music for Spaceports",
      "by": "Photophob",
      "licence": "CC-BY-2.5",
      "source": "https://archive.org/details/EAR014"
-    },
-    {
-     "title": "Nicolas Falcon",
-     "by": "Nicolas Falcon",
-     "licence": "CC-BY-3.0",
-     "source": "https://archive.org/details/NicolasFalcon-NicolasFalconaaahh011"
     },
     {
      "title": "Remote Soil",
@@ -4256,22 +4256,10 @@
      "source": "https://archive.org/details/rfa003"
     },
     {
-     "title": "TEFE049",
-     "by": "Miquel Parera Jaques",
+     "title": "The Future Is Not What It Used To Be",
+     "by": "Hansel",
      "licence": "CC-BY-4.0",
-     "source": "https://archive.org/details/TEFE049"
-    },
-    {
-     "title": "The Four Seasons",
-     "by": "Memphis",
-     "licence": "CC-BY-SA-3.0",
-     "source": "https://archive.org/details/JOAT022"
-    },
-    {
-     "title": "The Jade Furnace I",
-     "by": "K.M. Krebs",
-     "licence": "CC-BY-2.5",
-     "source": "https://archive.org/details/Jade_Furnace_I"
+     "source": "https://archive.org/details/dtrash212"
     },
     {
      "title": "WittyMediaServer’s own interface",
@@ -4280,7 +4268,7 @@
      "source": "https://github.com/wittywilla/WittyMediaServer"
     }
    ],
-   "checked": "2026-11-15"
+   "checked": "2026-11-29"
   },
   "shots/phone-film": {
    "works": [
@@ -4368,52 +4356,22 @@
   "shots/phone-guide": {
    "works": [
     {
-     "title": "ComiColor Cartoons: Happy Days",
-     "by": "Ub Iwerks",
+     "title": "Charade (1963)",
+     "by": "Stanley Donen",
      "licence": "Public domain",
-     "source": "https://commons.wikimedia.org/wiki/File:Happy_Days_(1936).webm"
+     "source": "https://commons.wikimedia.org/wiki/File:Charade_(1963).webm"
     },
     {
-     "title": "ComiColor Cartoons: Summertime",
-     "by": "Ub Iwerks",
-     "licence": "Public domain",
-     "source": "https://commons.wikimedia.org/wiki/File:Summertime_(1935).webm"
+     "title": "Cosmos Laundromat (2015)",
+     "by": "Blender Institute",
+     "licence": "CC-BY-SA-3.0",
+     "source": "https://commons.wikimedia.org/wiki/File:Cosmos_Laundromat_-_First_Cycle_-_Official_Blender_Foundation_release.webm"
     },
     {
-     "title": "ComiColor Cartoons: The Valiant Tailor",
-     "by": "Ub Iwerks",
+     "title": "Fanart: Charade",
+     "by": "Stanley Donen",
      "licence": "Public domain",
-     "source": "https://commons.wikimedia.org/wiki/File:The_Valiant_Tailor_(1934).webm"
-    },
-    {
-     "title": "Fanart: Plan 9 from Outer Space",
-     "by": "Ed Wood",
-     "licence": "Public domain",
-     "source": "https://commons.wikimedia.org/wiki/File:Plan_9_from_Outer_Space_(1959_film).webm"
-    },
-    {
-     "title": "Nosferatu (1922)",
-     "by": "F. W. Murnau",
-     "licence": "Public domain",
-     "source": "https://commons.wikimedia.org/wiki/File:Nosferatu_(1922,_English_titles_1947).webm"
-    },
-    {
-     "title": "Plan 9 from Outer Space (1959)",
-     "by": "Ed Wood",
-     "licence": "Public domain",
-     "source": "https://commons.wikimedia.org/wiki/File:Plan_9_from_Outer_Space_(1959_film).webm"
-    },
-    {
-     "title": "Popeye Color Specials: Aladdin and His Wonderful Lamp",
-     "by": "Dave Fleischer, Fleischer Studios",
-     "licence": "Public domain",
-     "source": "https://commons.wikimedia.org/wiki/File:Aladdin_And_His_Wonderful_Lamp_(1939).webm"
-    },
-    {
-     "title": "Popeye Color Specials: Popeye the Sailor Meets Ali Baba's Forty Thieves",
-     "by": "Dave Fleischer, Fleischer Studios",
-     "licence": "Public domain",
-     "source": "https://commons.wikimedia.org/wiki/File:Popeye_The_Sailor_Meets_Ali_Baba%27s_Forty_Thieves_(1937).webm"
+     "source": "https://commons.wikimedia.org/wiki/File:Charade_(1963).webm"
     },
     {
      "title": "Popeye Color Specials: Popeye the Sailor Meets Sindbad the Sailor",
@@ -4422,10 +4380,10 @@
      "source": "https://commons.wikimedia.org/wiki/File:Popeye_The_Sailor_Meets_Sindbad_The_Sailor_(1936).webm"
     },
     {
-     "title": "Poster: Plan 9 from Outer Space",
-     "by": "Reynolds Pictures, Inc.",
+     "title": "Poster: Charade",
+     "by": "\"Copyright © 1963 by Universal Pictures Co., Inc.\"",
      "licence": "Public domain",
-     "source": "https://commons.wikimedia.org/wiki/File:Plan_9_from_Outer_Space,_poster,_gtfy.07034.jpg"
+     "source": "https://commons.wikimedia.org/wiki/File:Charade_(1963_poster).jpg"
     },
     {
      "title": "WittyMediaServer’s own interface",
@@ -4434,7 +4392,7 @@
      "source": "https://github.com/wittywilla/WittyMediaServer"
     }
    ],
-   "checked": "2026-11-16"
+   "checked": "2026-11-29"
   },
   "shots/phone-home": {
    "works": [
