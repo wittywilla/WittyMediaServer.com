@@ -759,7 +759,8 @@ dialog.viewer .next { right: 12px; }
 .docker-cmd { display: block; margin-top: var(--sp-2); padding: 8px 12px; border-radius: var(--r-sm); background: var(--bg-3); border: 1px solid var(--border); }
 .docker-cmd[hidden] { display: none; }
 .docker-text .steps li { display: block; }
-.docker-code { min-width: 0; display: grid; align-content: start; }
+.docker-code { min-width: 0; display: grid; grid-template-columns: minmax(0, 1fr); align-content: start; }
+.docker-code > .codebox, .docker-text { min-width: 0; }
 .docker-code .codebox pre { font-size: var(--text-xs); max-height: 34rem; }
 .docker-links { font-size: var(--text-sm); }
 @media (min-width: 960px) { .docker-body { grid-template-columns: minmax(0, 1fr) minmax(0, 1.35fr); gap: var(--sp-8); } }
