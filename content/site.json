@@ -18,7 +18,6 @@
     "serverTested": "Linux gets the most testing. The Windows installer has been tested under Wine, not on real Windows. The FreeBSD package has run in virtual machines, not on real hardware. The Mac installer has never been run, and neither have the AppImage, Flatpak and snap.",
     "client": "Apps for TV boxes, phones, tablets and desktops that connect to your WittyMediaServer, for the devices where a browser isn’t the right fit.",
     "clientOptional": "Optional. The server’s whole interface already runs in any web browser.",
-    "clientTested": "Android has been run on emulators only, the Mac app has never been launched, and the iPhone, iPad and Apple TV apps have run in Apple’s simulators only, never on a device, and aren’t released yet.",
     "player": "A desktop player for discs and files, with real DVD and Blu-ray menus. It plays straight from a drive, a disc image or a folder, with no server and no account.",
     "playerShort": "A desktop player for discs and files, with real DVD and Blu-ray menus. Windows only for now.",
     "reader": "Read and annotate books, PDFs and comics on your own device, with no server and nothing uploaded.",
