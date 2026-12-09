@@ -749,9 +749,12 @@ dialog.viewer .next { right: 12px; }
 .docker-card { gap: var(--sp-5); }
 .docker-head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: var(--sp-4); }
 .docker-pick { display: flex; flex-wrap: wrap; align-items: center; gap: var(--sp-3); }
+.docker-picks { display: flex; flex-wrap: wrap; gap: var(--sp-3) var(--sp-6); }
+.docker-picks:empty { display: none; }
 .docker-pick-label { font-size: var(--text-2xs); font-weight: 700; letter-spacing: var(--tracking-label); text-transform: uppercase; color: var(--fg-3); }
-.seg { display: inline-flex; flex-wrap: wrap; gap: 4px; padding: 4px; border-radius: var(--r-full); background: var(--bg-3); border: 1px solid var(--border); }
-.seg .chip { border-color: transparent; min-height: 34px; }
+.docker-seg { display: inline-flex; flex-wrap: wrap; gap: 4px; max-width: 100%; padding: 4px; border-radius: var(--r-lg); background: var(--bg-3); border: 1px solid var(--border); }
+.docker-pick { min-width: 0; max-width: 100%; }
+.docker-seg .chip { border-color: transparent; min-height: 34px; }
 .docker-body { display: grid; gap: var(--sp-6); grid-template-columns: minmax(0, 1fr); }
 .docker-text { display: grid; gap: var(--sp-3); align-content: start; }
 .docker-text p { color: var(--fg-2); }
