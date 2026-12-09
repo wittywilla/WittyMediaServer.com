@@ -43,7 +43,6 @@
   .p2p-layers .tile { display: none; }
 }
 
-.p2p-tried { font-size: var(--text-sm); color: var(--fg-3); border-top: 1px solid var(--border); padding-top: var(--sp-3); margin-top: auto; }
 .p2p-steps { margin: 0; padding-left: 1.4em; display: grid; gap: var(--sp-3); color: var(--fg-2); font-size: var(--text-lg); max-width: 72ch; }
 .p2p-steps strong { color: var(--fg); }
 .p2p-notyet { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--sp-3); }

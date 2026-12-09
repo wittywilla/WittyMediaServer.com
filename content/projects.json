@@ -11,6 +11,8 @@
       "say": "lead", "licence": "AGPL-3.0-or-later" },
     { "name": "WittyMediaClient", "repo": "wittywilla/WittyMediaClient", "kind": "app", "page": "/client/", "icon": "devices",
       "say": "client", "licence": "GPL-3.0-or-later" },
+    { "name": "WittyRelay", "repo": "wittywilla/WittyRelay", "kind": "app", "page": "/download/#relay", "icon": "network",
+      "say": "relay", "licence": "AGPL-3.0-or-later" },
     { "name": "WittyMediaPlayer", "repo": "wittywilla/WittyMediaPlayer", "kind": "app", "page": "/player/", "icon": "disc",
       "say": "playerShort", "licence": "GPL-3.0-or-later" },
     { "name": "WittyReader", "repo": "wittywilla/WittyReader", "kind": "app", "page": "/reader/", "icon": "book",
