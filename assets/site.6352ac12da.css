@@ -1239,6 +1239,29 @@ body::before { display: none; }
 }
 @media print { .topbar, .footer, .drawer, .scrim, .themes-pop, .tabbar, .ticker { display: none !important; } body { background: #fff; color: #000; padding: 0; } body::before { display: none; } }
 .project h3, .project .links, .mod h3 { overflow-wrap: anywhere; }
+.sys.wide { grid-column: 1 / -1; }
+.docker-card { gap: var(--sp-5); }
+.docker-head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: var(--sp-4); }
+.docker-pick { display: flex; flex-wrap: wrap; align-items: center; gap: var(--sp-3); }
+.docker-pick-label { font-size: var(--text-2xs); font-weight: 700; letter-spacing: var(--tracking-label); text-transform: uppercase; color: var(--fg-3); }
+.seg { display: inline-flex; flex-wrap: wrap; gap: 4px; padding: 4px; border-radius: var(--r-full); background: var(--bg-3); border: 1px solid var(--border); }
+.seg .chip { border-color: transparent; min-height: 34px; }
+.docker-body { display: grid; gap: var(--sp-6); grid-template-columns: minmax(0, 1fr); }
+.docker-text { display: grid; gap: var(--sp-3); align-content: start; }
+.docker-text p { color: var(--fg-2); }
+.docker-text code, .docker-cmd { font-family: var(--font-mono); font-size: .9em; overflow-wrap: anywhere; }
+.docker-cmd { display: block; margin-top: var(--sp-2); padding: 8px 12px; border-radius: var(--r-sm); background: var(--bg-3); border: 1px solid var(--border); }
+.docker-cmd[hidden] { display: none; }
+.docker-text .steps li { display: block; }
+.docker-code { min-width: 0; display: grid; align-content: start; }
+.docker-code .codebox pre { font-size: var(--text-xs); max-height: 34rem; }
+.docker-links { font-size: var(--text-sm); }
+@media (min-width: 960px) { .docker-body { grid-template-columns: minmax(0, 1fr) minmax(0, 1.35fr); gap: var(--sp-8); } }
+.relay { display: grid; gap: var(--sp-4); }
+.relay-side { display: grid; gap: var(--sp-4); }
+.relay-side .card { padding: var(--sp-6); gap: var(--sp-4); }
+.relay-side code { font-family: var(--font-mono); font-size: .9em; }
+@media (min-width: 720px) { .relay-side { grid-template-columns: repeat(2, 1fr); } }
 .faq-topics { margin-bottom: var(--sp-10); }
 .faq-topics .chip { text-decoration: none; }
 @media (max-width: 599px) {
@@ -1635,7 +1658,6 @@ background: var(--accent); color: var(--accent-fg, #fff); font-size: var(--text-
 .p2p-layers li { grid-template-columns: auto 1fr; }
 .p2p-layers .tile { display: none; }
 }
-.p2p-tried { font-size: var(--text-sm); color: var(--fg-3); border-top: 1px solid var(--border); padding-top: var(--sp-3); margin-top: auto; }
 .p2p-steps { margin: 0; padding-left: 1.4em; display: grid; gap: var(--sp-3); color: var(--fg-2); font-size: var(--text-lg); max-width: 72ch; }
 .p2p-steps strong { color: var(--fg); }
 .p2p-notyet { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--sp-3); }
