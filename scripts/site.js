@@ -285,6 +285,35 @@
       card.parentElement?.prepend(card)
     }
     for (const el of $$(`[data-for-system="${sysGuess}"]`)) el.hidden = false
+    archGuess(sysGuess).then((arch) => { if (arch) for (const card of $$(`[data-system="${sysGuess}"]`)) preferArch(card, arch) })
+  }
+  // Which processor: every Mac browser's user agent says "Intel" whatever the Mac,
+  // so ask Chromium's client hints first, then the name WebGL gives the graphics
+  // (Apple silicon's are "Apple M…" or "Apple GPU"). A Mac that tells us neither is
+  // most likely Apple silicon, which every Mac since 2020 has.
+  async function archGuess(sys) {
+    try {
+      const h = await navigator.userAgentData?.getHighEntropyValues?.(['architecture', 'bitness'])
+      if (h?.architecture === 'arm') return 'arm64'
+      if (h?.architecture === 'x86') return h.bitness === '32' ? '386' : 'amd64'
+    } catch { /* not offered */ }
+    if (sys !== 'macos') return /aarch64|arm64/i.test(navigator.userAgent) ? 'arm64' : null
+    try {
+      const gl = document.createElement('canvas').getContext('webgl')
+      const ext = gl?.getExtension('WEBGL_debug_renderer_info')
+      const gpu = String(ext ? gl.getParameter(ext.UNMASKED_RENDERER_WEBGL) : gl?.getParameter(gl.RENDERER) || '')
+      if (/apple (m\d|gpu)/i.test(gpu)) return 'arm64'
+      if (/intel|amd|radeon|nvidia/i.test(gpu)) return 'amd64'
+    } catch { /* no WebGL */ }
+    return 'arm64'
+  }
+  // Puts that architecture's file first and marks it as the one to get.
+  function preferArch(card, arch) {
+    const list = $('.files', card)
+    const mine = list && $$(`.file[data-arch="${arch}"]`, list)[0]
+    if (!mine) return
+    for (const f of $$('.file', list)) f.classList.toggle('primary', f === mine)
+    list.prepend(mine)
   }
   // Product tabs on the download page.
   const tabs = $('[data-tabs]')

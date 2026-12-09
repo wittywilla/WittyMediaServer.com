@@ -23,6 +23,7 @@
     "playerShort": "A desktop player for discs and files, with real DVD and Blu-ray menus. Windows only for now.",
     "reader": "Read and annotate books, PDFs and comics on your own device, with no server and nothing uploaded.",
     "readerShort": "A reader for books, PDFs and comics, with notes and a pen, on your own device.",
+    "relay": "A relay you run yourself in Docker, for when an app away from home can’t connect straight to your server. It passes on end-to-end encrypted traffic it can’t read.",
     "standalone": "Neither needs a server, and neither connects to one: they’re for files on the computer in front of you.",
     "modules": "Modules add what your server can do, such as DVD menus, streamed games or live TV. Most are projects of their own, signed, and added from Settings → Modules while the server keeps running.",
     "modulesPages": "A module built for module API 4 carries its own pages, rows for Home, menu entries, settings and colours, as data the server checks before it uses them. Every app that draws the server’s pages draws the module’s too, with nothing of the module built into the app.",
@@ -42,6 +43,7 @@
     "client": "wittywilla/WittyMediaClient",
     "player": "wittywilla/WittyMediaPlayer",
     "reader": "wittywilla/WittyReader",
+    "relay": "wittywilla/WittyRelay",
     "catalog": "wittywilla/WittyModuleCatalog",
     "website": "wittywilla/wittymediaserver.com"
   },
@@ -65,7 +67,7 @@
 
   "nav": [
     { "href": "/server/", "label": "Server" },
-    { "href": "/client/", "label": "Apps" },
+    { "href": "/client/", "label": "Client" },
     { "href": "/remote/", "label": "Remote" },
     { "href": "/modules/", "label": "Modules" },
     { "href": "/karaoke/", "label": "Karaoke" },
