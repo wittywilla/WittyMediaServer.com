@@ -340,20 +340,34 @@
         if (to >= 0) { e.preventDefault(); show(links[to].hash.slice(1), true) }
       })
     })
+    // The address can name a tab, or something inside one, such as #docker: open the tab it's in.
     const start = location.hash.slice(1)
-    show(links.some((a) => a.hash === `#${start}`) ? start : links[0].hash.slice(1))
+    const inside = start && panels.find((p) => p && p.querySelector(`#${CSS.escape(start)}`))
+    show(links.some((a) => a.hash === `#${start}`) ? start : inside ? inside.id : links[0].hash.slice(1))
+    if (inside) document.getElementById(start)?.scrollIntoView()
   }
 
-  // ---------- Docker cards: Compose or docker run, and which graphics ----------
+  // ---------- Docker cards: how and where to run it, and which graphics ----------
+  // The choices can come from the address too: ?run=run&nas=synology&gpu=nvidia.
+  const asked = new URLSearchParams(location.search)
   for (const card of $$('[data-docker]')) {
-    const pick = { mode: 'compose', gpu: 'none' }
-    const show = () => {
-      for (const el of $$('[data-mode], [data-gpu]', card)) {
-        el.hidden = (el.dataset.mode && el.dataset.mode !== pick.mode) || (el.dataset.gpu && el.dataset.gpu !== pick.gpu)
-      }
-      for (const key of ['mode', 'gpu']) for (const b of $$(`[data-${key}-pick]`, card)) b.setAttribute('aria-pressed', String(b.dataset[`${key}Pick`] === pick[key]))
+    const keys = card.dataset.docker.split(' ')
+    const codes = JSON.parse($('[data-docker-code]', card)?.textContent || '{}')
+    const code = $('.docker-code code', card)
+    const pick = {}
+    for (const k of keys) {
+      const values = $$(`[data-pick="${k}"]`, card).map((b) => b.dataset.value)
+      pick[k] = values.includes(asked.get(k)) ? asked.get(k) : values[0]
     }
-    for (const key of ['mode', 'gpu']) for (const b of $$(`[data-${key}-pick]`, card)) b.addEventListener('click', () => { pick[key] = b.dataset[`${key}Pick`]; show() })
+    const show = () => {
+      for (const el of $$(keys.map((k) => `[data-${k}]`).join(','), card)) {
+        el.hidden = keys.some((k) => el.dataset[k] && !el.dataset[k].split(' ').includes(pick[k]))
+      }
+      for (const b of $$('[data-pick]', card)) b.setAttribute('aria-pressed', String(pick[b.dataset.pick] === b.dataset.value))
+      const text = codes[keys.map((k) => pick[k]).join('|')]
+      if (code && text != null) code.textContent = text
+    }
+    for (const b of $$('[data-pick]', card)) b.addEventListener('click', () => { pick[b.dataset.pick] = b.dataset.value; show() })
     for (const el of $$('[data-js]', card)) el.hidden = false
     show()
   }

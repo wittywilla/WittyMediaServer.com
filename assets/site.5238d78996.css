@@ -1243,9 +1243,12 @@ body::before { display: none; }
 .docker-card { gap: var(--sp-5); }
 .docker-head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: var(--sp-4); }
 .docker-pick { display: flex; flex-wrap: wrap; align-items: center; gap: var(--sp-3); }
+.docker-picks { display: flex; flex-wrap: wrap; gap: var(--sp-3) var(--sp-6); }
+.docker-picks:empty { display: none; }
 .docker-pick-label { font-size: var(--text-2xs); font-weight: 700; letter-spacing: var(--tracking-label); text-transform: uppercase; color: var(--fg-3); }
-.seg { display: inline-flex; flex-wrap: wrap; gap: 4px; padding: 4px; border-radius: var(--r-full); background: var(--bg-3); border: 1px solid var(--border); }
-.seg .chip { border-color: transparent; min-height: 34px; }
+.docker-seg { display: inline-flex; flex-wrap: wrap; gap: 4px; max-width: 100%; padding: 4px; border-radius: var(--r-lg); background: var(--bg-3); border: 1px solid var(--border); }
+.docker-pick { min-width: 0; max-width: 100%; }
+.docker-seg .chip { border-color: transparent; min-height: 34px; }
 .docker-body { display: grid; gap: var(--sp-6); grid-template-columns: minmax(0, 1fr); }
 .docker-text { display: grid; gap: var(--sp-3); align-content: start; }
 .docker-text p { color: var(--fg-2); }
@@ -1253,7 +1256,8 @@ body::before { display: none; }
 .docker-cmd { display: block; margin-top: var(--sp-2); padding: 8px 12px; border-radius: var(--r-sm); background: var(--bg-3); border: 1px solid var(--border); }
 .docker-cmd[hidden] { display: none; }
 .docker-text .steps li { display: block; }
-.docker-code { min-width: 0; display: grid; align-content: start; }
+.docker-code { min-width: 0; display: grid; grid-template-columns: minmax(0, 1fr); align-content: start; }
+.docker-code > .codebox, .docker-text { min-width: 0; }
 .docker-code .codebox pre { font-size: var(--text-xs); max-height: 34rem; }
 .docker-links { font-size: var(--text-sm); }
 @media (min-width: 960px) { .docker-body { grid-template-columns: minmax(0, 1fr) minmax(0, 1.35fr); gap: var(--sp-8); } }
