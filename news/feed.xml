@@ -5,8 +5,22 @@
   <link href="https://wittymediaserver.com/news/feed.xml" rel="self"/>
   <link href="https://wittymediaserver.com/news/"/>
   <id>https://wittymediaserver.com/news/</id>
-  <updated>2026-12-08T22:00:20.000Z</updated>
+  <updated>2026-12-09T00:00:00.000Z</updated>
   <author><name>WittyWilla</name></author>
+  <entry>
+    <title>Alpha, beta and stable: three channels for every project</title>
+    <link href="https://wittymediaserver.com/news/alpha-beta-and-stable/"/>
+    <id>https://wittymediaserver.com/news/alpha-beta-and-stable/</id>
+    <updated>2026-12-09T00:00:00.000Z</updated>
+    <summary>After WittyMediaServer 0.9.5-alpha, every project moves to three release channels, and nightly builds are coming very soon. Alpha is the newest work, beta is for testers, stable is what we recommend, and the module store lets each server choose which one it follows.</summary>
+  </entry>
+  <entry>
+    <title>Modules that carry everything they need</title>
+    <link href="https://wittymediaserver.com/news/modules-that-own-everything/"/>
+    <id>https://wittymediaserver.com/news/modules-that-own-everything/</id>
+    <updated>2026-12-09T00:00:00.000Z</updated>
+    <summary>The next big piece of work makes modules truly modular. Each module will carry its own pages, settings and data, the server will offer named places for any module to add to, and anyone will be able to build a module the same way we do. WittyTV goes first.</summary>
+  </entry>
   <entry>
     <title>WittyMediaServer 0.9.4-alpha</title>
     <link href="https://wittymediaserver.com/news/release/WittyMediaServer/v0.9.4-alpha/"/>
