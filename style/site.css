@@ -592,6 +592,9 @@ td { color: var(--fg-2); }
 .file:hover { border-color: var(--accent-line); background: var(--accent-soft); }
 .file .what { font-weight: 650; font-size: var(--text-md); }
 .file .detail { grid-column: 1; font-size: var(--text-xs); color: var(--fg-3); font-family: var(--font-mono); overflow-wrap: anywhere; }
+/* The file's own name, so it's clear what arrives in Downloads. */
+.file .fname { display: inline-block; max-width: 100%; font-style: italic; font-weight: 600; color: var(--fg-2); }
+.file.primary .fname { color: inherit; }
 .file .i { grid-row: 1 / span 2; grid-column: 2; color: var(--accent-text); width: 20px; height: 20px; }
 .file.primary { background: var(--accent); color: var(--accent-fg); }
 .file.primary .detail, .file.primary .i { color: var(--accent-fg); }
