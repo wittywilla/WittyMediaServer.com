@@ -344,6 +344,20 @@
     show(links.some((a) => a.hash === `#${start}`) ? start : links[0].hash.slice(1))
   }
 
+  // ---------- Docker cards: Compose or docker run, and which graphics ----------
+  for (const card of $$('[data-docker]')) {
+    const pick = { mode: 'compose', gpu: 'none' }
+    const show = () => {
+      for (const el of $$('[data-mode], [data-gpu]', card)) {
+        el.hidden = (el.dataset.mode && el.dataset.mode !== pick.mode) || (el.dataset.gpu && el.dataset.gpu !== pick.gpu)
+      }
+      for (const key of ['mode', 'gpu']) for (const b of $$(`[data-${key}-pick]`, card)) b.setAttribute('aria-pressed', String(b.dataset[`${key}Pick`] === pick[key]))
+    }
+    for (const key of ['mode', 'gpu']) for (const b of $$(`[data-${key}-pick]`, card)) b.addEventListener('click', () => { pick[key] = b.dataset[`${key}Pick`]; show() })
+    for (const el of $$('[data-js]', card)) el.hidden = false
+    show()
+  }
+
   // ---------- the picture viewer ----------
   const viewer = $('#viewer')
   if (viewer && viewer.showModal) {
