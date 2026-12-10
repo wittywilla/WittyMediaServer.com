@@ -30,7 +30,7 @@ Here is how it looked, as Ampchor showed it. The artwork in these pictures belon
 
 ![Ampchor's old "On your TV" section: real US TV networks' logos as channel numbers, with their shows on the guide](/images/news/about-ampchor/old-site-on-your-tv.webp)
 
-**Taking money for a year.** The sale wasn't the first time Ampchor took money. Its [Patreon](PATREON LINK NEEDED), started about a year ago, charges members for a "fast track" into Ampchor's private beta. The archived site has that Patreon link at the top of every page, right above the borrowed artwork. So Ampchor has been taking money with other people's work as its shop window for far longer than one sale.
+**Taking money for a year.** The sale wasn't the first time Ampchor took money. Its [Patreon](https://www.patreon.com/cw/Ampchor), started about a year ago, charges members for a "fast track" into Ampchor's private beta. The archived site has that Patreon link at the top of every page, right above the borrowed artwork. So Ampchor has been taking money with other people's work as its shop window for far longer than one sale.
 
 **Fifteen days of sales.** On **13 November 2026** Ampchor [announced](https://www.tiktok.com/@ampchor.com/video/7707816100834086158) and started selling **Ampchor Pro** in a Black Friday sale, with that page as its sales pitch. The artwork stayed up until **28 November**: fifteen days of taking money with other people's films, shows, music and games as the shop window. To us it looked like a cash grab: sell as much as possible while the borrowed artwork did the selling, then take it down.
 
@@ -49,13 +49,15 @@ Ampchor isn't somewhere that's out of reach of those laws, either. The public re
 - A file named `tmdb-key.json` holding Ampchor's key for The Movie Database's API, readable by anyone who opens the folder.
 - An `Info.plist` that turns off macOS App Transport Security for every connection (`NSAllowsArbitraryLoads`), not only the app's own local server.
 
-Reading the files a company gives you is not reverse engineering. Ampchor's [terms](https://ampchor.com/terms) now say "do not reverse-engineer, decompile, disassemble", but they're dated **30 November 2026**. The [earlier terms](LINK NEEDED: ARCHIVED COPY) said nothing about it. The clause was added after we said publicly what's in the app.
+Reading the files a company gives you is not reverse engineering. Ampchor's [terms](https://ampchor.com/terms) now say "do not reverse-engineer, decompile, disassemble", but they're dated **30 November 2026**. The earlier terms said nothing about it. [SCREENSHOT OF THE TERMS BEFORE AND AFTER, TO COME.] The clause was added after we said publicly what's in the app.
 
 **Then they switched us off.** Since then, our copy of Ampchor's *free* app opens to one message: "This copy of Ampchor has been turned off." There's a Quit button and nothing else.
 
 ![Ampchor's free app, opening to "This copy of Ampchor has been turned off." and a Quit button](/images/news/about-ampchor/turned-off.png)
 
  The free version has no account and no sign-up, yet Ampchor can still turn it off from afar. In our view that's the real lesson: if you annoy the company, your "free" app, and your way into your own library, can stop working. Ampchor Pro is sold "for as long as Ampchor exists", on the same terms.
+
+**Criticism disappears.** We've seen comments on Ampchor's social media from people describing security problems they'd had with the app, deleted shortly after they were posted. To us it looks like Ampchor deals with criticism by removing it rather than answering it. If you've had a problem with Ampchor, keep a copy of what you wrote.
 
 **Missing credits.** Ampchor's licence notice ends: "If a component is missing, contact Ampchor and it will be added." Some are missing. Version 1.0.58 for Mac ships these, and none of them is named in that notice or comes with its licence:
 
@@ -69,6 +71,6 @@ The Windows installer, version 1.0.70, lists those npm packages now. It still do
 
 **It's already a website.** Open the app's folder and the first thing in `Resources/standalone` is `server.js`: a Next.js web server, with the web pages it serves in `.next` and `public`. When you open Ampchor, it starts that server on your own computer, and Electron, which is Chromium, a web browser, shows you the page. Every screen in Ampchor's desktop app is a web page.
 
-So there is no technical reason Ampchor can't be opened in a browser on another computer, a TV or a phone. The server is there, and the pages are there. All that's missing is permission to reach them. [WHAT AMPCHOR HAS SAID ABOUT A WEB INTERFACE, WITH A LINK.] In our view these are excuses. What a web interface would actually change is money: **Pro**, at $49.50 in its launch sale, is mostly access "away from home", and a page any browser could reach would let people use the free remote-access tools many already use instead. A web interface isn't missing because it's hard. It's missing because Ampchor charges for the way around it.
+So there is no technical reason Ampchor can't be opened in a browser on another computer, a TV or a phone. The server is there, and the pages are there. All that's missing is permission to reach them. When people have asked for one on Ampchor's TikTok and Reddit, what they've had back is reasons not to build it. In our view those are excuses. What a web interface would actually change is money: **Pro**, at $49.50 in its launch sale, is mostly access "away from home", and a page any browser could reach would let people use the free remote-access tools many already use instead. A web interface isn't missing because it's hard. It's missing because Ampchor charges for the way around it.
 
 **What we'd suggest.** Your media library deserves software you can look inside without being punished for it, and that keeps working whether or not its makers like you. WittyMediaServer is open source under the AGPL: every line is [on GitHub](https://github.com/wittywilla/WittyMediaServer), you can read it, change it and run it however you like, and nobody can switch your copy off.
