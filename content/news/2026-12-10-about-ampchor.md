@@ -46,7 +46,7 @@ Here is how it looked, as Ampchor showed it.
 
 **Fifteen days of sales.** On **13 November 2026** Ampchor [announced](https://www.tiktok.com/@ampchor.com/video/7707816100834086158) and started selling **Ampchor Pro** in a Black Friday sale, with that page as its sales pitch. The artwork stayed up until **28 November**: fifteen days of taking money with other people's films, shows, music and games as the shop window. To us it looked like a cash grab: sell as much as possible while the borrowed artwork did the selling, then take it down.
 
-**Asked, ignored, reported.** We asked Ampchor to take that artwork down [N] times, starting on [DATE], by [EMAIL / SOCIAL / ...]. It said no, then stopped answering. So we told the owners of the artwork what was being used, and where.
+**Asked, ignored, reported.** We asked Ampchor to take that artwork down **11 times**: eight times on its Patreon and TikTok, its main channels and the places it points people to for contact, and three times by email. It said no, then stopped answering. So we told the owners of the artwork what was being used, and where.
 
 **The quiet switch.** On 28 November Ampchor's [current website](https://ampchor.com) replaced the artwork with public-domain and Creative Commons media, without a word about why. Swapping it out after the sale had run for two weeks doesn't change what was sold with it.
 
