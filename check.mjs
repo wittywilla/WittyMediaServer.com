@@ -29,7 +29,7 @@ import { fileURLToPath } from 'node:url'
 const NEVER = ['UGxleA==', 'SmVsbHlmaW4=', 'QW1wQ2hvcg==', 'RW1ieQ=='].map((b) => Buffer.from(b, 'base64').toString())
 
 // The one exception: a news article about one of them may name it, in the
-// article itself and in its title and summary wherever other pages list it.
+// article itself and in its title, summary and button wherever other pages show them.
 // Every other page, and every other name, is still checked.
 const NAMED_IN = { [Buffer.from('QW1wQ2hvcg==', 'base64').toString()]: 'content/news/2026-12-10-about-ampchor.md' }
 const plain = (t) => t.replace(/&#39;|&apos;|[‘’]/g, "'").replace(/&quot;|[“”]/g, '"').replace(/&amp;/g, '&').replace(/\s+/g, ' ')
@@ -79,7 +79,7 @@ export function check({ root, out, d }) {
     const text = fs.readFileSync(path.join(root, md), 'utf8')
     const field = (k) => plain((text.match(new RegExp(`^${k}:\\s*(.*)$`, 'm')) || [, ''])[1].trim())
     const page = path.join(out, 'news', path.basename(md, '.md').replace(/^\d{4}-\d{2}-\d{2}-/, ''), 'index.html')
-    return { name, page, said: [field('title'), field('summary')].filter(Boolean) }
+    return { name, page, said: [field('title'), field('summary'), field('button')].filter(Boolean) }
   })
   for (const f of files.filter((f) => f.endsWith('.html'))) {
     const html = fs.readFileSync(f, 'utf8')
