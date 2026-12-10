@@ -315,6 +315,18 @@
     for (const f of $$('.file', list)) f.classList.toggle('primary', f === mine)
     list.prepend(mine)
   }
+  // Download page: the switch that shows each file's name. Off unless turned on; the
+  // inline script in the head sets the class before the page draws, so it doesn't jump.
+  const namesSwitch = $('[data-file-names]')
+  if (namesSwitch) {
+    const box = $('input', namesSwitch)
+    box.checked = document.documentElement.classList.contains('file-names')
+    box.addEventListener('change', () => {
+      document.documentElement.classList.toggle('file-names', box.checked)
+      store.set('wms-site-file-names', box.checked ? '1' : null)
+    })
+    namesSwitch.hidden = false
+  }
   // Product tabs on the download page.
   const tabs = $('[data-tabs]')
   if (tabs) {

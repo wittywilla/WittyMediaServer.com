@@ -581,6 +581,19 @@ td { color: var(--fg-2); }
 .tabs a:hover, .tabs button:hover { color: var(--fg); }
 .tabs [aria-selected="true"], .tabs [aria-current="true"] { background: var(--fg); color: var(--bg); }
 .tabs :focus-visible { outline: 2px solid var(--focus); outline-offset: 1px; }
+/* Download: the product tabs, with the file-name switch at the other end. */
+.dl-bar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: var(--sp-3) var(--sp-5); margin-bottom: var(--sp-8); }
+.dl-bar .tabs { margin-bottom: 0; }
+.switch { display: inline-flex; align-items: center; gap: 10px; min-height: 40px; font-size: var(--text-sm); font-weight: 600; color: var(--fg-2); cursor: pointer; user-select: none; }
+.switch[hidden] { display: none; }
+.switch input { position: absolute; opacity: 0; width: 1px; height: 1px; }
+.switch .track { position: relative; flex: none; width: 38px; height: 22px; border-radius: var(--r-full); background: var(--bg-3); border: 1px solid var(--border); transition: background var(--dur-2), border-color var(--dur-2); }
+.switch .track::after { content: ''; position: absolute; top: 2px; left: 2px; width: 16px; height: 16px; border-radius: 50%; background: var(--fg-3); transition: transform var(--dur-2), background var(--dur-2); }
+.switch input:checked + .track { background: var(--accent); border-color: transparent; }
+.switch input:checked + .track::after { transform: translateX(16px); background: var(--accent-fg); }
+.switch input:focus-visible + .track { outline: 2px solid var(--focus); outline-offset: 2px; }
+.switch:hover { color: var(--fg); }
+@media (prefers-reduced-motion: reduce) { .switch .track, .switch .track::after { transition: none; } }
 .systems { display: grid; gap: var(--sp-4); grid-template-columns: 1fr; }
 @media (min-width: 720px) { .systems { grid-template-columns: repeat(2, 1fr); } }
 .sys { padding: var(--sp-6); gap: var(--sp-4); }
@@ -592,16 +605,18 @@ td { color: var(--fg-2); }
 .file:hover { border-color: var(--accent-line); background: var(--accent-soft); }
 .file .what { font-weight: 650; font-size: var(--text-md); }
 .file .detail { grid-column: 1; font-size: var(--text-xs); color: var(--fg-3); font-family: var(--font-mono); overflow-wrap: anywhere; }
-/* The file's own name, so it's clear what arrives in Downloads. */
-.file .fname { display: inline-block; max-width: 100%; font-style: italic; font-weight: 600; color: var(--fg-2); }
-.file.primary .fname { color: inherit; }
+/* The file's own name, so it's clear what arrives in Downloads. Off until the switch turns it on. */
+.file .fname { display: none; grid-column: 1; font-size: var(--text-xs); font-family: var(--font-mono); font-style: italic; font-weight: 600; color: var(--fg-2); overflow-wrap: anywhere; }
+.file-names .file .fname { display: block; }
+.file-names .file .i { grid-row: 1 / span 3; }
+.file.primary .fname { color: var(--accent-fg); }
 .file .i { grid-row: 1 / span 2; grid-column: 2; color: var(--accent-text); width: 20px; height: 20px; }
 .file.primary { background: var(--accent); color: var(--accent-fg); }
 .file.primary .detail, .file.primary .i { color: var(--accent-fg); }
 .file.primary .detail { font-weight: 500; }
 .file.primary:hover { background: var(--accent-2); border-color: transparent; }
 .systems .sys:not(.mine) .file.primary { background: var(--accent-soft); border-color: var(--accent-line); color: var(--fg); }
-.systems .sys:not(.mine) .file.primary .detail { color: var(--fg-2); }
+.systems .sys:not(.mine) .file.primary .detail, .systems .sys:not(.mine) .file.primary .fname { color: var(--fg-2); }
 .systems .sys:not(.mine) .file.primary .i { color: var(--accent-text); }
 .systems .sys:not(.mine) .file.primary:hover { background: rgb(var(--accent-rgb) / .22); border-color: var(--accent); }
 details.more-files summary { cursor: pointer; color: var(--fg-2); font-size: var(--text-sm); font-weight: 600; padding: 6px 2px; list-style: none; display: inline-flex; align-items: center; gap: 6px; }
