@@ -581,6 +581,32 @@ td { color: var(--fg-2); }
 .tabs a:hover, .tabs button:hover { color: var(--fg); }
 .tabs [aria-selected="true"], .tabs [aria-current="true"] { background: var(--fg); color: var(--bg); }
 .tabs :focus-visible { outline: 2px solid var(--focus); outline-offset: 1px; }
+/* Download: the release channel, then what this page's channel means. */
+.channel-head { display: grid; gap: var(--sp-4); margin-bottom: var(--sp-8); }
+.channels { display: flex; flex-wrap: wrap; align-items: center; gap: var(--sp-2) var(--sp-4); }
+.channels-label { font-size: var(--text-xs); font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--fg-3); }
+.channel-seg { display: inline-flex; gap: 4px; padding: 4px; border-radius: var(--r-full); background: var(--bg-2); border: 1px solid var(--border); }
+.chan { all: unset; box-sizing: border-box; display: inline-flex; align-items: center; min-height: 36px; padding: 0 18px; border-radius: var(--r-full); font-size: var(--text-sm); font-weight: 650; color: var(--fg-2); cursor: pointer; }
+.chan[aria-current] { background: var(--fg); color: var(--bg); cursor: default; }
+a.chan:hover { color: var(--fg); background: var(--hover); }
+.chan:focus-visible { outline: 2px solid var(--focus); outline-offset: 1px; }
+.chan[aria-disabled="true"] { color: var(--fg-3); opacity: .7; cursor: not-allowed; }
+.chan-wrap { position: relative; display: inline-flex; }
+.chan-tip { position: absolute; z-index: 20; top: calc(100% + 10px); left: 50%; width: max-content; max-width: min(260px, 80vw); padding: 8px 12px; border-radius: var(--r-md); background: var(--fg); color: var(--bg); font-size: var(--text-xs); font-weight: 500; line-height: 1.45; box-shadow: var(--shadow-2, 0 6px 20px rgb(0 0 0 / .25)); transform: translate(-50%, -4px); opacity: 0; visibility: hidden; pointer-events: none; transition: opacity var(--dur-2), transform var(--dur-2), visibility var(--dur-2); }
+.chan-tip::before { content: ''; position: absolute; top: -5px; left: 50%; width: 10px; height: 10px; background: inherit; transform: translateX(-50%) rotate(45deg); border-radius: 2px; }
+.chan-wrap:last-child .chan-tip { left: auto; right: 0; transform: translateY(-4px); }
+.chan-wrap:last-child .chan-tip::before { left: auto; right: 22px; transform: rotate(45deg); }
+.chan-wrap:hover .chan-tip, .chan:focus-visible + .chan-tip, .chan-wrap.open .chan-tip { opacity: 1; visibility: visible; transform: translate(-50%, 0); }
+.chan-wrap:last-child:hover .chan-tip, .chan-wrap:last-child .chan:focus-visible + .chan-tip, .chan-wrap.open:last-child .chan-tip { transform: none; }
+/* On a narrow screen the note sits under the whole bar, starting at its left edge. */
+@media (max-width: 479px) {
+  .channel-seg { position: relative; }
+  .chan-wrap { position: static; }
+  .chan-tip, .chan-wrap:last-child .chan-tip { left: 0; right: auto; max-width: calc(100vw - 2 * var(--sp-4)); transform: translateY(-4px); }
+  .chan-wrap:hover .chan-tip, .chan:focus-visible + .chan-tip, .chan-wrap.open .chan-tip, .chan-wrap:last-child:hover .chan-tip, .chan-wrap:last-child .chan:focus-visible + .chan-tip, .chan-wrap.open:last-child .chan-tip { transform: none; }
+  .chan-tip::before { display: none; }
+}
+@media (prefers-reduced-motion: reduce) { .chan-tip { transition: none; } }
 /* Download: the product tabs, with the file-name switch at the other end. */
 .dl-bar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: var(--sp-3) var(--sp-5); margin-bottom: var(--sp-8); }
 .dl-bar .tabs { margin-bottom: 0; }
