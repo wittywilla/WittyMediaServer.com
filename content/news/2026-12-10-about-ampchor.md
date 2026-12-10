@@ -40,6 +40,8 @@ Here is how it looked, as Ampchor showed it. The artwork in these pictures belon
 
 **Asking for disc copies.** In a [video Ampchor posted](https://archive.org/details/original-sound-23a-9e) (archived copy), its developer asked viewers to send in ISO copies of their DVDs and Blu-ray discs. A disc image of a commercial film is a full copy of that film, and handing one to a stranger is something copyright law in most countries doesn't allow. A company that wants to be trusted with your media library shouldn't be asking for them.
 
+Ampchor isn't somewhere that's out of reach of those laws, either. The public record for its domain, ampchor.com, gives the owner's address as **Oregon, in the United States**. US copyright law gives only the people who own a film the right to copy it and hand out copies ([17 U.S.C. § 106](https://www.law.cornell.edu/uscode/text/17/106)), and a DVD or Blu-ray image sent to a stranger is exactly that kind of copy. In our view, asking the public to send them in is asking people to break that law, and to break it for Ampchor.
+
 **Looking inside an app isn't reverse engineering.** A Mac app is a folder. Right-click it, choose **Show Package Contents**, and you can see every file it puts on your computer: no tools, no decompiling, nothing taken apart. That's all we did. Inside Ampchor 1.0.58 for Mac you'll find:
 
 - A copy of **Electron**, with a complete **Next.js** website and its web server in `Resources/standalone`. More on that below.
