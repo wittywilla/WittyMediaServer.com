@@ -148,7 +148,7 @@ async function build() {
   const pages = [
     P.home(), P.server(), P.client(), P.player(), P.reader(), P.projects(),
     P.modulesPage(), ...d.modules.map(P.modulePage),
-    P.newsPage(), ...d.news.map(P.articlePage), ...d.releases.map(P.releasePage),
+    P.newsPage(), P.newsArticlesPage(), P.newsReleasesPage(), ...d.news.map(P.articlePage), ...d.releases.map(P.releasePage),
     P.download(), P.gallery(), P.tryPage(), P.karaokePage(), P.notFound(),
     ...sections.flatMap((mod) => mod.pages ? mod.pages(d) : []),
   ]
