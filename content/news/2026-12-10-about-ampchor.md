@@ -1,46 +1,81 @@
 ---
 title: About Ampchor, and what's inside it
-summary: Ampchor is a paid media app that sold itself with other people's films and shows, ignored requests to stop, and then switched off our copy of its free app after we described the files it ships. Here's what happened, what anyone can see in the app, and why we think you should be careful.
+summary: Ampchor is a paid media app that sold itself with 42 films, series, albums and games it doesn't own, ignored requests to stop, and then switched off our copy of its free app after we described the files it ships. Here's what happened, what anyone can see in the app, and why we think you should be careful.
 date: 2026-12-10
+pinned: true
 draft: true
 ---
 
 People keep asking us about **Ampchor**, a closed-source media app for Mac, Windows, Linux and phones, so here is what happened between us and them, and what anyone can check for themselves. Where something is our opinion, we say so. Where it's something we saw ourselves, as it happened, we say that too. Everything else links to where you can see it.
 
-**Selling with other people's work.** Ampchor's [old website](https://archive.ph/MgaLz), with a Pro upgrade and a Patreon at the top of every page, showed its app full of other people's work. Ampchor owns none of it. Counting only what's plainly commercial, that's more than 40 titles:
+**Selling with other people's work.** Ampchor's slogan is "Your media, your rules." Its own marketing was built on other people's media, under nobody's rules. Its [old website](https://archive.ph/MgaLz), with a Pro upgrade and a Patreon at the top of every page, showed the app full of films, series, albums, games and books that Ampchor doesn't own. We count **42 commercial works from more than 25 studios, networks, record labels and publishers**, among them Disney, Warner Bros., Netflix, HBO, Universal, Sony, Lionsgate and Nintendo. On top of that come three TV networks' logos and a stranger's video. Ampchor has never said it had permission to use any of them, and we don't believe it did.
 
-- **The first thing you saw** was the poster of a major studio's animated feature, beside the key art of a streaming drama series.
-- **"What media does Ampchor support?"** answered with a video game's box art, a pop star's album cover and music video, two classic rock albums, a best-selling novelist's audiobook, pages from a superhero comic and a film still.
-- **Screenshots of the app** showed a row of studio film posters, among them two films from one of the biggest fantasy series ever made, and a recent science-fiction film. They also showed a 2010 drama's page, complete with its official synopsis and rating, and genre tiles cut from stills of a superhero film, two animated films and an anime film.
-- **AmpTV, its live-TV feature,** was shown with a guide of about 15 well-known series and films, listed by name with real episode titles. It also showed a frame from a streaming series, with its subtitles, and a frame from a fantasy series on a phone.
-- **"On your TV"** used the logos of three real US TV networks as channel numbers, with their shows and a handful of studio films on the guide, over a still from a drama series.
-- **Short videos** were shown with a stranger's clip, made for another app, with its creator's handle still on it.
-
-The archived page shows all of it. Ampchor has never said it had permission to use any of it, and we don't believe it did.
-
-Here is how it looked, as Ampchor showed it.
+Below, picture by picture, is everything we could identify. Each work is named with the studio, network, label or publisher best known for it. The rights may sit with others too, but they don't sit with Ampchor. We've left out two things that look openly licensed, a century-old novel's cover and an open movie project, so the list is only work Ampchor had no right to use.
 
 *A note on these pictures: we own no rights in any of the artwork, logos or video in them. They belong to their owners. We include them because this is news reporting and criticism, and the pictures are the evidence: they show what Ampchor used to sell its app. That is fair use under US copyright law, which names news reporting and criticism as fair uses ([17 U.S.C. § 107](https://www.law.cornell.edu/uscode/text/17/107)).*
 
 ![Ampchor's old home page: a studio's animated film poster, a drama series' key art and a TV guide made from real networks' logos and shows](/images/news/about-ampchor/old-site-home.webp)
 
-*Ampchor's old home page, with Pro and Patreon at the top: an animated studio film's poster in the middle, a drama series' key art, a stranger's short video, and a TV guide made from three real networks' logos and shows.*
+*Ampchor's old home page, the first thing anyone saw, with Pro and Patreon at the top.*
+
+- *The Lion King* (1994), the poster in the middle, Disney logo and all: **Walt Disney Pictures**.
+- *The Handmaid's Tale*, its key art: **Hulu**, made by **MGM Television**.
+- *Beetlejuice*, the animated series: **Nelvana** and **The Geffen Film Company**, for **Warner Bros.**
+- *The Walking Dead*: **AMC**.
+- *Pose*: **FX**.
+- The logos of the **Fox**, **AMC** and **FX** networks, used as Ampchor's own channel numbers.
+- A cooking video from **TikTok**, with TikTok's mark and its creator's handle still on it.
 
 ![Ampchor's old "What media does Ampchor support?" section, every kind of media shown with commercial artwork](/images/news/about-ampchor/old-site-media.webp)
 
-*"What media does Ampchor support?": every kind of media shown with commercial artwork, a game's box art, album covers, a music video, an audiobook and a comic among them.*
+*"What media does Ampchor support?" Every answer is someone else's work.*
+
+- *Super Mario All-Stars*, its box art: **Nintendo**.
+- Rihanna's *Anti*, the album cover: **Westbury Road** and **Roc Nation**.
+- Fleetwood Mac's *Fleetwood Mac* (1975), the deluxe edition's cover: **Reprise Records**.
+- Britney Spears' "...Baby One More Time", a still from the music video: **Jive Records**.
+- Stephen King's *Fairy Tale*, the audiobook's cover: **Simon & Schuster Audio**.
+- An *X-Men* comic, its pages: **Marvel Comics**.
 
 ![Ampchor's old "Where can I use Ampchor?" section: screenshots of the app full of studio film posters and album covers](/images/news/about-ampchor/old-site-devices.webp)
 
-*"Where can I use Ampchor?": the desktop app full of studio film posters, the phone app with classic rock albums, and the TV app on a 2010 drama's page.*
+*"Where can I use Ampchor?" On a computer, a phone and a TV, the app is shown with other people's films and music.*
+
+- On the computer, the poster of *Dune: Part Two*: **Legendary Pictures** and **Warner Bros.**
+- In the row of films beneath it: *Halloweentown II* (**Disney Channel**), two *Harry Potter* films (**Warner Bros.**), *Casino* (**Universal Pictures**), *102 Dalmatians* (**Walt Disney Pictures**), *The Hunger Games: Mockingjay* (**Lionsgate**), *A Kid in King Arthur's Court* (**Walt Disney Pictures**), *The Notebook* (**New Line Cinema**) and *Gremlins 2: The New Batch* (**Warner Bros.**).
+- On the phone, Fleetwood Mac again (**Reprise Records**) and The Rolling Stones' *England's Newest Hit Makers* (**London Records**, now **ABKCO**).
+- On the TV, the page of *Black Swan* (2010), with its official synopsis and rating: **Fox Searchlight Pictures**. Below it are four genre tiles cut from stills of other studios' films.
 
 ![Ampchor's old AmpTV page: a guide of well-known series and films, and a frame from a streaming series with its subtitles](/images/news/about-ampchor/old-site-amptv.webp)
 
-*AmpTV: a guide of well-known series and films by name, with real episode titles, and a frame from a streaming series, subtitles and all.*
+*AmpTV, Ampchor's live-TV feature, sold with a guide of other people's series, real episode titles and all.*
+
+- *The Boys*, a frame from the series with its subtitles on: **Amazon Prime Video**, made by **Sony Pictures Television**.
+- *Game of Thrones*, on the guide and playing on the phone: **HBO**.
+- *The Handmaid's Tale*: **Hulu**.
+- *Orange Is the New Black*: **Netflix**, made by **Lionsgate Television**.
+- *Witches of East End*: **Lifetime**.
+- *10 Things I Hate About You*: **Touchstone Pictures**.
+- *What We Do in the Shadows*: **FX**.
+- *The Purge: Election Year*: **Universal Pictures**.
+- *Talk to Me*: **A24**.
+- *Charmed*: **Spelling Television**, for **The WB**.
+- *Gilmore Girls*: **Warner Bros. Television**.
+- *Russian Doll*, *Squid Game* and *Bridgerton*: **Netflix**, *Bridgerton* made by **Shondaland**.
+- *John Wick: Chapter 3 – Parabellum*: **Lionsgate**.
 
 ![Ampchor's old "On your TV" section: real US TV networks' logos as channel numbers, with their shows on the guide](/images/news/about-ampchor/old-site-on-your-tv.webp)
 
-*"On your TV": real networks' logos as channel numbers, their shows on the guide, and a still from a drama series behind it.*
+*"On your TV": three real networks, renumbered as Ampchor's channels.*
+
+- The **Fox**, **AMC** and **FX** logos, with *Beetlejuice*, *The Walking Dead* and *Pose* on now.
+- *House*: **Universal Television**, for **Fox**.
+- *Stan & Ollie*: **Entertainment One** and **BBC Films**.
+- *The Sandlot*: **20th Century Fox**.
+- *The Da Vinci Code*: **Columbia Pictures**.
+- *The Covenant*: **Screen Gems**.
+
+None of these works shows anything Ampchor made. They show what other people made, used as the reason to download Ampchor and pay for it.
 
 **Taking money for a year.** The sale wasn't the first time Ampchor took money. Its [Patreon](https://www.patreon.com/cw/Ampchor), started about a year ago, charges members for a "fast track" into Ampchor's private beta. The archived site has that Patreon link at the top of every page, right above the borrowed artwork. So Ampchor has been taking money with other people's work as its shop window for far longer than one sale.
 
