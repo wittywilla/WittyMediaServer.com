@@ -28,6 +28,12 @@ import { fileURLToPath } from 'node:url'
 // they aren't written out in this repository either.
 const NEVER = ['UGxleA==', 'SmVsbHlmaW4=', 'QW1wQ2hvcg==', 'RW1ieQ=='].map((b) => Buffer.from(b, 'base64').toString())
 
+// The one exception: a news article about one of them may name it, in the
+// article itself and in its title and summary wherever other pages list it.
+// Every other page, and every other name, is still checked.
+const NAMED_IN = { [Buffer.from('QW1wQ2hvcg==', 'base64').toString()]: 'content/news/2026-12-10-about-ampchor.md' }
+const plain = (t) => t.replace(/&#39;|&apos;|[‘’]/g, "'").replace(/&quot;|[“”]/g, '"').replace(/&amp;/g, '&').replace(/\s+/g, ' ')
+
 // How we spell things. Checked in what we write (content/ and lib/), not in
 // release notes fetched from GitHub, which say what they said.
 const WORDS = [
@@ -51,7 +57,7 @@ export function check({ root, out, d }) {
   const ours = [...walk(path.join(root, 'content')), ...walk(path.join(root, 'lib'))].filter((f) => /\.(md|json|mjs)$/.test(f))
   for (const f of ours) {
     const text = fs.readFileSync(f, 'utf8')
-    for (const name of NEVER) if (new RegExp(`\\b${name}\\b`, 'i').test(text)) err(`${rel(f)} names another media server`)
+    for (const name of NEVER) if (NAMED_IN[name] !== rel(f) && new RegExp(`\\b${name}\\b`, 'i').test(text)) err(`${rel(f)} names another media server`)
     for (const [re, want] of WORDS) {
       re.lastIndex = 0
       const m = re.exec(text)
@@ -68,11 +74,25 @@ export function check({ root, out, d }) {
   const files = walk(out)
   const have = new Set(files.map((f) => '/' + path.relative(out, f).replace(/\\/g, '/')))
   const exists = (p) => have.has(p) || have.has(p.replace(/\/?$/, '/index.html'))
+  // Each named article's own page, and its title and summary as other pages show them.
+  const named = Object.entries(NAMED_IN).filter(([, md]) => fs.existsSync(path.join(root, md))).map(([name, md]) => {
+    const text = fs.readFileSync(path.join(root, md), 'utf8')
+    const field = (k) => plain((text.match(new RegExp(`^${k}:\\s*(.*)$`, 'm')) || [, ''])[1].trim())
+    const page = path.join(out, 'news', path.basename(md, '.md').replace(/^\d{4}-\d{2}-\d{2}-/, ''), 'index.html')
+    return { name, page, said: [field('title'), field('summary')].filter(Boolean) }
+  })
   for (const f of files.filter((f) => f.endsWith('.html'))) {
     const html = fs.readFileSync(f, 'utf8')
     const where = rel(f)
     const text = html.replace(/<script[\s\S]*?<\/script>/g, '').replace(/<[^>]+>/g, ' ')
-    for (const name of NEVER) if (new RegExp(`\\b${name}\\b`, 'i').test(text)) err(`${where} shows the name of another media server`)
+    for (const name of NEVER) {
+      let seen = plain(text)
+      for (const n of named.filter((n) => n.name === name)) {
+        if (n.page === f) seen = ''
+        for (const s of n.said) seen = seen.split(s).join(' ')
+      }
+      if (new RegExp(`\\b${name}\\b`, 'i').test(seen)) err(`${where} shows the name of another media server`)
+    }
     for (const m of html.matchAll(/\s(?:href|src)="(\/[^"#?]*)/g)) {
       const p = m[1]
       if (!exists(p)) err(`${where} links to ${p}, which isn't in the site`)

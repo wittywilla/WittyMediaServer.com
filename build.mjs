@@ -81,6 +81,13 @@ async function build() {
   // Inter, the site's font, served from the site itself (the security policy allows fonts from 'self' only).
   for (const f of fs.readdirSync(path.join(root, 'fonts'))) write(path.join(OUT, 'fonts', f), fs.readFileSync(path.join(root, 'fonts', f)))
 
+  // Pictures a news article reports on, in images/news/<article>/, shown as they were found:
+  // evidence, not part of the site's own look, so content/licences.json doesn't cover them.
+  const newsPictures = path.join(root, 'images', 'news')
+  if (fs.existsSync(newsPictures)) for (const dir of fs.readdirSync(newsPictures)) {
+    for (const f of fs.readdirSync(path.join(newsPictures, dir))) write(path.join(OUT, 'images', 'news', dir, f), fs.readFileSync(path.join(newsPictures, dir, f)))
+  }
+
   // Only openly licensed and public-domain media is ever shown: see content/licences.json.
   const licence = licenceProblems(root, d.shots, d.looks)
   for (const s of d.shots) {
