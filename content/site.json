@@ -36,6 +36,12 @@
     "platforms": ["Windows", "macOS", "Linux", "FreeBSD", "Docker"]
   },
 
+  "channel": "alpha",
+  "channels": [
+    { "id": "alpha", "name": "Alpha", "url": "https://alpha.wittymediaserver.com/download/", "live": false },
+    { "id": "beta", "name": "Beta", "url": "https://beta.wittymediaserver.com/download/", "live": false },
+    { "id": "stable", "name": "Stable", "url": "https://wittymediaserver.com/download/", "live": false }
+  ],
   "repos": {
     "server": "wittywilla/WittyMediaServer",
     "client": "wittywilla/WittyMediaClient",

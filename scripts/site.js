@@ -331,6 +331,22 @@
     })
   }
   for (const l of namesSwitches) l.hidden = false
+  // Download page: a release channel that isn't out yet. Hovering or focusing it shows why;
+  // a tap or click shows it too (there's no hover on a touch screen), until a tap elsewhere,
+  // Escape, or a few seconds pass.
+  for (const b of $$('[data-chan-soon]')) {
+    const wrap = b.parentElement
+    let timer
+    const close = () => { wrap.classList.remove('open'); clearTimeout(timer) }
+    b.addEventListener('click', () => {
+      for (const w of $$('.chan-wrap.open')) if (w !== wrap) w.classList.remove('open')
+      wrap.classList.add('open')
+      clearTimeout(timer)
+      timer = setTimeout(close, 4000)
+    })
+    b.addEventListener('keydown', (e) => { if (e.key === 'Escape') close() })
+    document.addEventListener('click', (e) => { if (!wrap.contains(e.target)) close() })
+  }
   // Product tabs on the download page.
   const tabs = $('[data-tabs]')
   if (tabs) {
