@@ -666,6 +666,15 @@ details.more-files .files { margin-top: 8px; }
 .project .links span { color: var(--fg-3); display: inline-flex; align-items: center; min-height: 28px; }
 
 /* ---------- call to action: the app's billboard, without a picture ---------- */
+/* Home: the No DRM promise, set apart from the cards above it. */
+.no-drm { display: grid; gap: var(--sp-5); margin-top: var(--sp-8); padding: var(--sp-8); border-radius: var(--r-2xl); background: linear-gradient(135deg, var(--accent-soft), transparent 70%), var(--bg-2); border: 1px solid var(--accent-line); }
+.no-drm h3 { font-size: clamp(1.6rem, 3.2vw, 2.4rem); line-height: 1.05; letter-spacing: -.03em; }
+.no-drm p { max-width: 760px; color: var(--fg-2); font-size: var(--text-md); line-height: 1.65; }
+.no-drm p.muted { font-size: var(--text-sm); color: var(--fg-3); }
+.no-drm .eyebrow { color: var(--accent-text); }
+.no-drm-mark { display: grid; place-items: center; width: 64px; height: 64px; border-radius: var(--r-xl); background: var(--accent); color: var(--accent-fg); }
+.no-drm-mark .i { width: 32px; height: 32px; }
+@media (min-width: 720px) { .no-drm { grid-template-columns: auto 1fr; gap: var(--sp-8); padding: var(--sp-10); } }
 .cta {
   position: relative; overflow: hidden; isolation: isolate; padding: clamp(32px, 6vw, 72px); border-radius: var(--r-2xl);
   border: 1px solid var(--accent-line); background: linear-gradient(135deg, rgb(var(--accent-rgb) / .22), transparent 65%), var(--bg-2);
