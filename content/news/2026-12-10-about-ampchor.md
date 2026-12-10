@@ -3,6 +3,7 @@ title: About Ampchor, and what's inside it
 summary: Ampchor is a paid media app that sold itself with 42 films, series, albums and games it doesn't own, ignored requests to stop, and then switched off our copy of its free app after we described the files it ships. Here's what happened, what anyone can see in the app, and why we think you should be careful.
 date: 2026-12-10
 pinned: true
+button: Why you shouldn't trust AmpChor
 ---
 
 People keep asking us about **Ampchor**, a closed-source media app for Mac, Windows, Linux and phones, so here is what happened between us and them, and what anyone can check for themselves. Where something is our opinion, we say so. Where it's something we saw ourselves, as it happened, we say that too. Everything else links to where you can see it.

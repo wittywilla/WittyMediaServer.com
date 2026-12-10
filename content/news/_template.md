@@ -18,6 +18,7 @@ Then change the lines at the top:
 - **image**: a picture from content/shots.json, such as home, dvd-menu or wittytv-guide, or delete the line.
 - **draft**: delete this line when it's ready. A draft isn't published.
 - **pinned**: add `pinned: true` to keep an article first on the home page and in the news, even after newer ones. Delete it to let the article move down again.
+- **button**: with `pinned`, a button on the home page beside Download that opens the article, such as `button: Read why`.
 
 Write the article here, below the second line of dashes. **Bold**, *italic*, [links](https://example.com),
 lists and `code` all work. Plain and short, as in the server's own pages.
