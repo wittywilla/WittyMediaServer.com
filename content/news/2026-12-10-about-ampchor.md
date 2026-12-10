@@ -3,7 +3,6 @@ title: About Ampchor, and what's inside it
 summary: Ampchor is a paid media app that sold itself with 42 films, series, albums and games it doesn't own, ignored requests to stop, and then switched off our copy of its free app after we described the files it ships. Here's what happened, what anyone can see in the app, and why we think you should be careful.
 date: 2026-12-10
 pinned: true
-draft: true
 ---
 
 People keep asking us about **Ampchor**, a closed-source media app for Mac, Windows, Linux and phones, so here is what happened between us and them, and what anyone can check for themselves. Where something is our opinion, we say so. Where it's something we saw ourselves, as it happened, we say that too. Everything else links to where you can see it.
@@ -96,7 +95,7 @@ Ampchor isn't somewhere that's out of reach of those laws, either. The public re
 - A file named `tmdb-key.json` holding Ampchor's key for The Movie Database's API, readable by anyone who opens the folder.
 - An `Info.plist` that turns off macOS App Transport Security for every connection (`NSAllowsArbitraryLoads`), not only the app's own local server.
 
-Reading the files a company gives you is not reverse engineering. Ampchor's [terms](https://ampchor.com/terms) now say "do not reverse-engineer, decompile, disassemble", but they're dated **30 November 2026**. The earlier terms said nothing about it. [SCREENSHOT OF THE TERMS BEFORE AND AFTER, TO COME.] The clause was added after we said publicly what's in the app.
+Reading the files a company gives you is not reverse engineering. Ampchor's [terms](https://ampchor.com/terms) now say "do not reverse-engineer, decompile, disassemble", but they're dated **30 November 2026**. We read the earlier terms ourselves, and they said nothing about it. The clause was added after we said publicly what's in the app.
 
 **Then they switched us off.** Since then, our copy of Ampchor's *free* app opens to one message: "This copy of Ampchor has been turned off." There's a Quit button and nothing else.
 
