@@ -5,7 +5,7 @@ date: 2026-12-10
 draft: true
 ---
 
-People keep asking us about **Ampchor**, a closed-source media app for Mac, Windows, Linux and phones, so here is what happened between us and them, and what anyone can check for themselves. Where something is our opinion, we say so. Everything else links to where you can see it.
+People keep asking us about **Ampchor**, a closed-source media app for Mac, Windows, Linux and phones, so here is what happened between us and them, and what anyone can check for themselves. Where something is our opinion, we say so. Where it's something we saw ourselves, as it happened, we say that too. Everything else links to where you can see it.
 
 **Selling with other people's work.** Ampchor's [old website](https://archive.ph/MgaLz), with a Pro upgrade and a Patreon at the top of every page, showed its app full of other people's work. Ampchor owns none of it. Counting only what's plainly commercial, that's more than 40 titles:
 
@@ -18,17 +18,29 @@ People keep asking us about **Ampchor**, a closed-source media app for Mac, Wind
 
 The archived page shows all of it. Ampchor has never said it had permission to use any of it, and we don't believe it did.
 
-Here is how it looked, as Ampchor showed it. The artwork in these pictures belongs to its owners, and we show it only as evidence of how Ampchor used it.
+Here is how it looked, as Ampchor showed it.
+
+*A note on these pictures: we own no rights in any of the artwork, logos or video in them. They belong to their owners. We include them because this is news reporting and criticism, and the pictures are the evidence: they show what Ampchor used to sell its app. That is fair use under US copyright law, which names news reporting and criticism as fair uses ([17 U.S.C. § 107](https://www.law.cornell.edu/uscode/text/17/107)).*
 
 ![Ampchor's old home page: a studio's animated film poster, a drama series' key art and a TV guide made from real networks' logos and shows](/images/news/about-ampchor/old-site-home.webp)
 
+*Ampchor's old home page, with Pro and Patreon at the top: an animated studio film's poster in the middle, a drama series' key art, a stranger's short video, and a TV guide made from three real networks' logos and shows.*
+
 ![Ampchor's old "What media does Ampchor support?" section, every kind of media shown with commercial artwork](/images/news/about-ampchor/old-site-media.webp)
+
+*"What media does Ampchor support?": every kind of media shown with commercial artwork, a game's box art, album covers, a music video, an audiobook and a comic among them.*
 
 ![Ampchor's old "Where can I use Ampchor?" section: screenshots of the app full of studio film posters and album covers](/images/news/about-ampchor/old-site-devices.webp)
 
+*"Where can I use Ampchor?": the desktop app full of studio film posters, the phone app with classic rock albums, and the TV app on a 2010 drama's page.*
+
 ![Ampchor's old AmpTV page: a guide of well-known series and films, and a frame from a streaming series with its subtitles](/images/news/about-ampchor/old-site-amptv.webp)
 
+*AmpTV: a guide of well-known series and films by name, with real episode titles, and a frame from a streaming series, subtitles and all.*
+
 ![Ampchor's old "On your TV" section: real US TV networks' logos as channel numbers, with their shows on the guide](/images/news/about-ampchor/old-site-on-your-tv.webp)
+
+*"On your TV": real networks' logos as channel numbers, their shows on the guide, and a still from a drama series behind it.*
 
 **Taking money for a year.** The sale wasn't the first time Ampchor took money. Its [Patreon](https://www.patreon.com/cw/Ampchor), started about a year ago, charges members for a "fast track" into Ampchor's private beta. The archived site has that Patreon link at the top of every page, right above the borrowed artwork. So Ampchor has been taking money with other people's work as its shop window for far longer than one sale.
 
@@ -53,11 +65,13 @@ Reading the files a company gives you is not reverse engineering. Ampchor's [ter
 
 **Then they switched us off.** Since then, our copy of Ampchor's *free* app opens to one message: "This copy of Ampchor has been turned off." There's a Quit button and nothing else.
 
-![Ampchor's free app, opening to "This copy of Ampchor has been turned off." and a Quit button](/images/news/about-ampchor/turned-off.png)
+![Ampchor's free app, opening to "This copy of Ampchor has been turned off." and a Quit button](/images/news/about-ampchor/turned-off.webp)
+
+*Our copy of Ampchor's free app, as it opens now.*
 
  The free version has no account and no sign-up, yet Ampchor can still turn it off from afar. In our view that's the real lesson: if you annoy the company, your "free" app, and your way into your own library, can stop working. Ampchor Pro is sold "for as long as Ampchor exists", on the same terms.
 
-**Criticism disappears.** We've seen comments on Ampchor's social media from people describing security problems they'd had with the app, deleted shortly after they were posted. To us it looks like Ampchor deals with criticism by removing it rather than answering it. If you've had a problem with Ampchor, keep a copy of what you wrote.
+**Criticism disappears.** We saw this ourselves, as it happened: comments on Ampchor's social media from people describing security problems they'd had with the app, deleted shortly after they were posted. To us it looks like Ampchor deals with criticism by removing it rather than answering it. If you've had a problem with Ampchor, keep a copy of what you wrote.
 
 **Missing credits.** Ampchor's licence notice ends: "If a component is missing, contact Ampchor and it will be added." Some are missing. Version 1.0.58 for Mac ships these, and none of them is named in that notice or comes with its licence:
 
@@ -71,6 +85,6 @@ The Windows installer, version 1.0.70, lists those npm packages now. It still do
 
 **It's already a website.** Open the app's folder and the first thing in `Resources/standalone` is `server.js`: a Next.js web server, with the web pages it serves in `.next` and `public`. When you open Ampchor, it starts that server on your own computer, and Electron, which is Chromium, a web browser, shows you the page. Every screen in Ampchor's desktop app is a web page.
 
-So there is no technical reason Ampchor can't be opened in a browser on another computer, a TV or a phone. The server is there, and the pages are there. All that's missing is permission to reach them. When people have asked for one on Ampchor's TikTok and Reddit, what they've had back is reasons not to build it. In our view those are excuses. What a web interface would actually change is money: **Pro**, at $49.50 in its launch sale, is mostly access "away from home", and a page any browser could reach would let people use the free remote-access tools many already use instead. A web interface isn't missing because it's hard. It's missing because Ampchor charges for the way around it.
+So there is no technical reason Ampchor can't be opened in a browser on another computer, a TV or a phone. The server is there, and the pages are there. All that's missing is permission to reach them. We've watched people ask for one on Ampchor's TikTok and Reddit, and what they've had back is reasons not to build it. In our view those are excuses. What a web interface would actually change is money: **Pro**, at $49.50 in its launch sale, is mostly access "away from home", and a page any browser could reach would let people use the free remote-access tools many already use instead. A web interface isn't missing because it's hard. It's missing because Ampchor charges for the way around it.
 
 **What we'd suggest.** Your media library deserves software you can look inside without being punished for it, and that keeps working whether or not its makers like you. WittyMediaServer is open source under the AGPL: every line is [on GitHub](https://github.com/wittywilla/WittyMediaServer), you can read it, change it and run it however you like, and nobody can switch your copy off.
