@@ -1,5 +1,5 @@
 {
-  "$comment": "The home page's 'no catch' strip and section. 'short' scrolls under the top bar; 'title' and 'text' are the section's cards; 'big' makes a card run the full width. Petty is fine. Naming another project isn't: say what this one does, and let people compare. The build refuses to publish other media servers' names.",
+  "$comment": "The home page's 'no catch' strip and section. 'short' scrolls under the top bar; 'title' and 'text' are the section's cards; 'big' makes a card run the full width. Petty is fine. Naming another project isn't: say what this one does, and let people compare. The build refuses to publish other media servers' names. 'compare' links a promise to the part of a news article that shows the opposite, without naming anyone here.",
   "eyebrow": "The small print",
   "title": "No catch. We checked. Twice.",
   "intro": "Some media projects hide the catch in the small print, on the pricing page, in paragraph four of a cheerful blog post, or somewhere in a long social media thread. We put ours on the home page. There isn’t one.",
@@ -9,7 +9,11 @@
       "big": true,
       "short": "There will never be a WittyMediaServer Pro",
       "title": "There will never be a WittyMediaServer Pro",
-      "text": "No Pro. No Plus. No Premium, Ultimate or Founders’ Edition. Nobody here is quietly switching features off in the free version so a paid one looks better. If the server can do it, you can do it, today and every day after."
+      "text": "No Pro. No Plus. No Premium, Ultimate or Founders’ Edition. Nobody here is quietly switching features off in the free version so a paid one looks better. If the server can do it, you can do it, today and every day after.",
+      "compare": {
+        "href": "/news/about-ampchor/#then-they-switched-us-off",
+        "label": "Compare: a “free” app that can be switched off"
+      }
     },
     {
       "icon": "check",
@@ -20,19 +24,31 @@
       "link": {
         "href": "https://github.com/wittywilla/WittyMediaServer/commits/master",
         "label": "Every change, from the first commit"
+      },
+      "compare": {
+        "href": "/news/about-ampchor/#an-in-house-emulator-that-wasn-t",
+        "label": "Compare: an “in-house” emulator that wasn’t"
       }
     },
     {
       "icon": "lock",
       "short": "Nothing behind a paywall. Shocking, we know",
       "title": "Nothing behind a paywall",
-      "text": "Every feature is in the download, for everyone. No “unlock this for a small monthly fee”, no greyed-out buttons, and no subscription lurking behind a “coming soon”. Your media, your server, your features. Wild concept."
+      "text": "Every feature is in the download, for everyone. No “unlock this for a small monthly fee”, no greyed-out buttons, and no subscription lurking behind a “coming soon”. Your media, your server, your features. Wild concept.",
+      "compare": {
+        "href": "/news/about-ampchor/#it-s-already-a-website",
+        "label": "Compare: a web page held back for a paid tier"
+      }
     },
     {
       "icon": "download",
       "short": "No waitlist. No “exclusive” beta. No velvet rope",
       "title": "No waitlist, no velvet rope",
-      "text": "It’s an alpha, and anyone can download it right now. No invite codes, no sign-up form, no queue, and no being made to feel special for the privilege of testing someone’s software for free."
+      "text": "It’s an alpha, and anyone can download it right now. No invite codes, no sign-up form, no queue, and no being made to feel special for the privilege of testing someone’s software for free.",
+      "compare": {
+        "href": "/news/about-ampchor/#taking-money-for-a-year",
+        "label": "Compare: paying to skip a beta waitlist"
+      }
     },
     {
       "icon": "users",
@@ -42,6 +58,10 @@
       "link": {
         "href": "https://github.com/wittywilla/WittyMediaServer",
         "label": "Read every line"
+      },
+      "compare": {
+        "href": "/news/about-ampchor/#looking-inside-an-app-isn-t-reverse-engineering",
+        "label": "Compare: an app you’re not allowed to look inside"
       }
     },
     {
@@ -52,6 +72,10 @@
       "link": {
         "href": "https://github.com/wittywilla/WittyMediaServer/blob/master/THIRD_PARTY_LICENSES.md",
         "label": "Every third-party licence"
+      },
+      "compare": {
+        "href": "/news/about-ampchor/#missing-credits",
+        "label": "Compare: the credits someone left out"
       }
     },
     {
@@ -62,13 +86,21 @@
       "link": {
         "href": "/credits/",
         "label": "Every picture’s credits"
+      },
+      "compare": {
+        "href": "/news/about-ampchor/#selling-with-other-people-s-work",
+        "label": "Compare: 42 borrowed works selling an app"
       }
     },
     {
       "icon": "sparkle",
       "short": "No borrowed logos, no imaginary friends in Hollywood",
       "title": "No borrowed fame",
-      "text": "No studio logos, no streaming-service artwork, and no winking hints at partnerships with media giants who’ve never heard of us. We aren’t “trusted by” anyone we haven’t met. We spend our evenings writing code, not threads. Just a media server, made by people who use one."
+      "text": "No studio logos, no streaming-service artwork, and no winking hints at partnerships with media giants who’ve never heard of us. We aren’t “trusted by” anyone we haven’t met. We spend our evenings writing code, not threads. Just a media server, made by people who use one.",
+      "compare": {
+        "href": "/news/about-ampchor/#selling-with-other-people-s-work",
+        "label": "Compare: three networks’ logos as channel numbers"
+      }
     },
     {
       "icon": "network",
@@ -79,6 +111,10 @@
       "link": {
         "href": "/docs/remote/",
         "label": "Setting up remote access"
+      },
+      "compare": {
+        "href": "/news/about-ampchor/#it-s-already-a-website",
+        "label": "Compare: remote access as the paid upgrade"
       }
     }
   ]

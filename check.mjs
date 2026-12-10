@@ -57,7 +57,12 @@ export function check({ root, out, d }) {
   const ours = [...walk(path.join(root, 'content')), ...walk(path.join(root, 'lib'))].filter((f) => /\.(md|json|mjs)$/.test(f))
   for (const f of ours) {
     const text = fs.readFileSync(f, 'utf8')
-    for (const name of NEVER) if (NAMED_IN[name] !== rel(f) && new RegExp(`\\b${name}\\b`, 'i').test(text)) err(`${rel(f)} names another media server`)
+    for (const name of NEVER) {
+      // A link to the named article's page is fine anywhere: its address isn't the name said aloud.
+      const md = NAMED_IN[name]
+      const seen = md ? text.split(`/news/${path.basename(md, '.md').replace(/^\d{4}-\d{2}-\d{2}-/, '')}/`).join(' ') : text
+      if (md !== rel(f) && new RegExp(`\\b${name}\\b`, 'i').test(seen)) err(`${rel(f)} names another media server`)
+    }
     for (const [re, want] of WORDS) {
       re.lastIndex = 0
       const m = re.exec(text)
