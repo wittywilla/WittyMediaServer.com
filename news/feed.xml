@@ -5,8 +5,15 @@
   <link href="https://wittymediaserver.com/news/feed.xml" rel="self"/>
   <link href="https://wittymediaserver.com/news/"/>
   <id>https://wittymediaserver.com/news/</id>
-  <updated>2026-12-09T00:00:00.000Z</updated>
+  <updated>2026-12-10T00:00:00.000Z</updated>
   <author><name>WittyWilla</name></author>
+  <entry>
+    <title>About Ampchor, and what&#39;s inside it</title>
+    <link href="https://wittymediaserver.com/news/about-ampchor/"/>
+    <id>https://wittymediaserver.com/news/about-ampchor/</id>
+    <updated>2026-12-10T00:00:00.000Z</updated>
+    <summary>Ampchor is a paid media app that sold itself with 42 films, series, albums and games it doesn&#39;t own, ignored requests to stop, and then switched off our copy of its free app after we described the files it ships. Here&#39;s what happened, what anyone can see in the app, and why we think you should be careful.</summary>
+  </entry>
   <entry>
     <title>Alpha, beta and stable: three channels for every project</title>
     <link href="https://wittymediaserver.com/news/alpha-beta-and-stable/"/>
