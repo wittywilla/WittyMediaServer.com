@@ -1,121 +1,106 @@
 {
-  "$comment": "The home page's 'no catch' strip and section. 'short' scrolls under the top bar; 'title' and 'text' are the section's cards; 'big' makes a card run the full width. Petty is fine. Naming another project isn't: say what this one does, and let people compare. The build refuses to publish other media servers' names. 'compare' links a promise to the part of a news article that shows the opposite, without naming anyone here.",
+  "$comment": "The home page's 'no catch' strip and section. 'short' scrolls under the top bar; 'title' and 'line' make the section's compact list; 'text' is the promise in full, which the article at compare.href quotes under a heading that is the promise's title, so each promise's \"See who doesn’t\" link opens its own section there. Petty is fine. Naming another project isn't: say what this one does, and let people compare. The build refuses to publish other media servers' names.",
   "eyebrow": "The small print",
   "title": "No catch. We checked. Twice.",
   "intro": "Some media projects hide the catch in the small print, on the pricing page, in paragraph four of a cheerful blog post, or somewhere in a long social media thread. We put ours on the home page. There isn’t one.",
   "promises": [
     {
       "icon": "heart",
-      "big": true,
       "short": "There will never be a WittyMediaServer Pro",
       "title": "There will never be a WittyMediaServer Pro",
-      "text": "No Pro. No Plus. No Premium, Ultimate or Founders’ Edition. Nobody here is quietly switching features off in the free version so a paid one looks better. If the server can do it, you can do it, today and every day after.",
-      "compare": {
-        "href": "/news/about-ampchor/#then-they-switched-us-off",
-        "label": "Compare: a “free” app that can be switched off"
+      "line": "No Plus, no Premium, no Founders’ Edition. If the server can do it, so can you.",
+      "text": "No Pro. No Plus. No Premium, Ultimate or Founders’ Edition. Nobody here is quietly switching features off in the free version so a paid one looks better. If the server can do it, you can do it, today and every day after."
+    },
+    {
+      "icon": "server",
+      "short": "No DRM. No kill switch. Not even ours",
+      "title": "No DRM. No kill switch.",
+      "line": "Nobody, including us, can switch your server off.",
+      "text": "WittyMediaServer has no activation, no licence check and no account with us. No one, including us, can switch off your server, lock you out of it, or limit what it does because they don’t like how you use it. The one thing that ever reaches a server from outside is a signed security notice: a module’s publisher can withdraw a version with a security flaw, so it stops running until you update it. That’s in the open-source code too, and it never decides what you may watch or do.",
+      "link": {
+        "href": "https://github.com/wittywilla/WittyMediaServer/blob/master/LICENSE",
+        "label": "The licence that guarantees it"
       }
     },
     {
       "icon": "check",
-      "big": true,
       "short": "Our own work. The commit history has receipts",
       "title": "Our own work, with receipts",
+      "line": "When you can build it better, you don’t borrow anyone’s homework.",
       "text": "Every line of WittyMediaServer’s own code was written for WittyMediaServer, and its whole history is public: every change, with its date, its author and what came before it. When you know how to build something better, you don’t need to borrow anyone’s homework. And when anyone wonders, the answer is a link, not a social media post.",
       "link": {
         "href": "https://github.com/wittywilla/WittyMediaServer/commits/master",
         "label": "Every change, from the first commit"
-      },
-      "compare": {
-        "href": "/news/about-ampchor/#an-in-house-emulator-that-wasn-t",
-        "label": "Compare: an “in-house” emulator that wasn’t"
       }
     },
     {
       "icon": "lock",
       "short": "Nothing behind a paywall. Shocking, we know",
       "title": "Nothing behind a paywall",
-      "text": "Every feature is in the download, for everyone. No “unlock this for a small monthly fee”, no greyed-out buttons, and no subscription lurking behind a “coming soon”. Your media, your server, your features. Wild concept.",
-      "compare": {
-        "href": "/news/about-ampchor/#it-s-already-a-website",
-        "label": "Compare: a web page held back for a paid tier"
-      }
+      "line": "Your media, your server, your features. Wild concept.",
+      "text": "Every feature is in the download, for everyone. No “unlock this for a small monthly fee”, no greyed-out buttons, and no subscription lurking behind a “coming soon”. Your media, your server, your features. Wild concept."
     },
     {
       "icon": "download",
       "short": "No waitlist. No “exclusive” beta. No velvet rope",
       "title": "No waitlist, no velvet rope",
-      "text": "It’s an alpha, and anyone can download it right now. No invite codes, no sign-up form, no queue, and no being made to feel special for the privilege of testing someone’s software for free.",
-      "compare": {
-        "href": "/news/about-ampchor/#taking-money-for-a-year",
-        "label": "Compare: paying to skip a beta waitlist"
-      }
+      "line": "No invite codes, no queue, and no velvet rope to queue behind.",
+      "text": "It’s an alpha, and anyone can download it right now. No invite codes, no sign-up form, no queue, and no being made to feel special for the privilege of testing someone’s software for free."
     },
     {
       "icon": "users",
       "short": "Open source since the first commit, not since it got awkward",
       "title": "Open since the first commit",
+      "line": "Not “source available”. Not “open once we’ve worked out how to charge for it”.",
       "text": "Open source from the very first commit. Not “open source soon”. Not “source available”. Not “open once we’ve worked out how to charge for it”. It started under permissive licences (MIT, then Apache-2.0), and for 0.8.0-alpha it moved to copyleft, so it stays open for good: the server and its modules under AGPL-3.0-or-later, and the apps under GPL-3.0-or-later. All of it, from the first line.",
       "link": {
         "href": "https://github.com/wittywilla/WittyMediaServer",
         "label": "Read every line"
-      },
-      "compare": {
-        "href": "/news/about-ampchor/#looking-inside-an-app-isn-t-reverse-engineering",
-        "label": "Compare: an app you’re not allowed to look inside"
       }
     },
     {
       "icon": "list",
       "short": "Every tool it’s built with, named and credited",
       "title": "Built in the open, tools included",
+      "line": "Standing on giants’ shoulders is fine. Pretending they’re yours isn’t.",
       "text": "Every library and tool it’s made with is listed, with its licence and the people who wrote it. Standing on the shoulders of giants is fine. Pretending the shoulders are yours isn’t.",
       "link": {
         "href": "https://github.com/wittywilla/WittyMediaServer/blob/master/THIRD_PARTY_LICENSES.md",
         "label": "Every third-party licence"
-      },
-      "compare": {
-        "href": "/news/about-ampchor/#missing-credits",
-        "label": "Compare: the credits someone left out"
       }
     },
     {
       "icon": "shield",
       "short": "Licences and credits, actually done. It isn’t hard",
       "title": "Licences and credits, actually done",
+      "line": "A media server can look great without borrowing anyone’s film posters. Who knew.",
       "text": "Every screenshot shows only openly licensed or public-domain media, and every work in it is credited with its licence. It turns out a media server can look great without borrowing anyone’s film posters. Who knew.",
       "link": {
         "href": "/credits/",
         "label": "Every picture’s credits"
-      },
-      "compare": {
-        "href": "/news/about-ampchor/#selling-with-other-people-s-work",
-        "label": "Compare: 42 borrowed works selling an app"
       }
     },
     {
       "icon": "sparkle",
       "short": "No borrowed logos, no imaginary friends in Hollywood",
       "title": "No borrowed fame",
-      "text": "No studio logos, no streaming-service artwork, and no winking hints at partnerships with media giants who’ve never heard of us. We aren’t “trusted by” anyone we haven’t met. We spend our evenings writing code, not threads. Just a media server, made by people who use one.",
-      "compare": {
-        "href": "/news/about-ampchor/#selling-with-other-people-s-work",
-        "label": "Compare: three networks’ logos as channel numbers"
-      }
+      "line": "No studio logos, and no imaginary friends in Hollywood.",
+      "text": "No studio logos, no streaming-service artwork, and no winking hints at partnerships with media giants who’ve never heard of us. We aren’t “trusted by” anyone we haven’t met. We spend our evenings writing code, not threads. Just a media server, made by people who use one."
     },
     {
       "icon": "network",
-      "big": true,
       "short": "Remote access free, every feature, forever",
       "title": "Remote access is free. All of it. Forever.",
+      "line": "It’s your server. You already paid for the electricity.",
       "text": "Watching away from home costs nothing, for every feature, and always will. No subscription to stream your own films to your own phone, no remote add-on, and nothing that works on your Wi-Fi only until you pay. It’s your server. You already paid for the electricity.",
       "link": {
         "href": "/docs/remote/",
         "label": "Setting up remote access"
-      },
-      "compare": {
-        "href": "/news/about-ampchor/#it-s-already-a-website",
-        "label": "Compare: remote access as the paid upgrade"
       }
     }
-  ]
+  ],
+  "compare": {
+    "href": "/news/about-ampchor/",
+    "label": "See who doesn’t"
+  }
 }
