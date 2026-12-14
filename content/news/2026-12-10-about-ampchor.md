@@ -178,9 +178,22 @@ The first file in the app's `Resources/standalone` folder is `server.js`: a Next
 
 So the app could, technically, be opened in a browser on another device. The server and the pages are already there. Ampchor doesn't offer that. We've watched people ask for a web interface on Ampchor's TikTok and Reddit, and seen it give reasons not to build one. A web interface reachable from anywhere would offer much of what Pro sells, which is access from away from home.
 
+## An open-source announcement, and features that already existed {#nothing-new}
+
+**The announcement.** This is our own account, as it happened. Ampchor blocked us. Then, of our building an open-source alternative to its app, it said: "it's giving mental illness". It then posted a video announcing that it would become open source, and in it referred to WittyMediaServer without naming it. WittyMediaServer has been open source since its first commit. We kept a copy of that video, and we'll link it here once it's on the Internet Archive. Until Ampchor publishes its code, the licence notice in the versions we looked at still says "Ampchor itself is proprietary".
+
+**None of it is new.** Most of what Ampchor sells has been done before, often years before, in free and open-source projects:
+
+- **TV channels made from your own media**, which is what AmpTV does: [Broadcaster](https://github.com/BuiltByTed/Broadcaster) (2021) builds 24/7 channels from a local library, with a retro TV-style web page to watch them in. [dizqueTV](https://github.com/vexorian/dizquetv) (2020), [ErsatzTV](https://github.com/ErsatzTV/ErsatzTV) (2021) and [Tunarr](https://github.com/chrisbenincasa/tunarr) (2024) do the same.
+- **DVD and Blu-ray playback:** [VLC](https://www.videolan.org/vlc/) has played DVDs, menus included, for many years, and Blu-ray discs through VideoLAN's own [libbluray](https://code.videolan.org/videolan/libbluray). How both kinds of disc are laid out is documented in the open.
+- **Games:** [RetroArch](https://github.com/libretro/RetroArch) and its libretro cores have run console games since 2010. Ampchor's own emulators come from libretro, as its licence notice says.
+- **A media server for the whole house:** [Jellyfin](https://jellyfin.org), [Plex](https://www.plex.tv), [Emby](https://emby.media) and [Kodi](https://kodi.tv), which began as Xbox Media Center in the early 2000s.
+
+**Where we stand.** We aren't unique either. WittyMediaServer's design and features draw heavily on Jellyfin, Plex, Emby and Kodi, and we say so. Its DVD and Blu-ray players are our own code, written from the discs' published structure, with [the source](https://github.com/wittywilla/WittyBluray) there to read. Building on what came before is how this kind of software gets made. It just isn't something to sell as new.
+
 ## Ampchor's side {#ampchors-side}
 
-Ampchor answered our requests about the artwork by saying no, then stopped replying. It hasn't commented on the rest. If it wants to respond to anything here, we'll add its reply.
+Ampchor answered our requests about the artwork by saying no, then stopped replying, and later blocked us. Apart from the remark quoted above, it hasn't responded to any of this. If it wants to, we'll add its reply.
 
 ## A note from us {#a-note-from-us}
 

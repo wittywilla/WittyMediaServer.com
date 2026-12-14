@@ -31,7 +31,8 @@ const NEVER = ['UGxleA==', 'SmVsbHlmaW4=', 'QW1wQ2hvcg==', 'RW1ieQ=='].map((b) =
 // The one exception: a news article about one of them may name it, in the
 // article itself and in its title, summary and button wherever other pages show them.
 // Every other page, and every other name, is still checked.
-const NAMED_IN = { [Buffer.from('QW1wQ2hvcg==', 'base64').toString()]: 'content/news/2026-12-10-about-ampchor.md' }
+// The Ampchor article may name all of them: it sets out what came before Ampchor.
+const NAMED_IN = Object.fromEntries(NEVER.map((name) => [name, 'content/news/2026-12-10-about-ampchor.md']))
 const plain = (t) => t.replace(/&#39;|&apos;|[‘’]/g, "'").replace(/&quot;|[“”]/g, '"').replace(/&amp;/g, '&').replace(/\s+/g, ' ')
 
 // How we spell things. Checked in what we write (content/ and lib/), not in
