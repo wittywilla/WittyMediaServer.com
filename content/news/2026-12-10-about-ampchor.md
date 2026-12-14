@@ -6,7 +6,7 @@ pinned: true
 button: Why you shouldn't trust AmpChor
 ---
 
-**Ampchor** is a closed-source media app for Mac, Windows, Linux and phones, run by **Ampchor LLC**, a limited liability company [registered with the Oregon Secretary of State](https://egov.sos.state.or.us/br/pkg_web_name_srch_inq.do_name_srch?p_name=&p_regist_nbr=259583798&p_srch=PHASE1&p_print=FALSE&p_entity_status=ACTINA) on June 30, 2026, with its principal place of business in Portland, Oregon. The [public record](https://lookup.icann.org/en/lookup?name=ampchor.com) for its domain, ampchor.com, gives an owner's address in Oregon too. It's free to use at home, and sells a paid tier, **Ampchor Pro**.
+**Ampchor** is a closed-source media app for Mac, Windows, Linux and phones, run by **Ampchor LLC**, a limited liability company [registered with the Oregon Secretary of State](https://egov.sos.state.or.us/br/pkg_web_name_srch_inq.do_name_srch?p_name=&p_regist_nbr=259583798&p_srch=PHASE1&p_print=FALSE&p_entity_status=ACTINA) on June 30, 2026, with its principal place of business in Portland, Oregon. Its domain, ampchor.com, was [registered](https://lookup.icann.org/en/lookup?name=ampchor.com) the same day, June 30, 2026, to an owner in Oregon. It's free to use at home, and sells a paid tier, **Ampchor Pro**.
 
 From its own website, its own app and its own terms, we found the following:
 
