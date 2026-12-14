@@ -44,6 +44,12 @@
     'Ampflop could never.',
     'Ampslop wishes.',
     'Open source. Take notes, Ampflop.',
+    'No Pro tier. Sorry, Ampslop.',
+    'Source included. Hi, Ampflop.',
+    'No fingerprinting, Ampslop.',
+    'Readable code. Try it, Ampflop.',
+    'Not a closed box, Ampslop.',
+    'No fingerprints. Looking at you.',
   ]
   // The first line stays first; the rest come in a fresh order each visit.
   for (let i = LINES.length - 1; i > 1; i--) { const j = 1 + Math.floor(Math.random() * i); [LINES[i], LINES[j]] = [LINES[j], LINES[i]] }
