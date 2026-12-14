@@ -613,6 +613,7 @@
     'Not rented. Owned.',
     'Open source. Not a chore.',
     'No kill switch included.',
+    'No DRM. Some can’t say the same.',
     'Nothing phoning home. Unlike some.',
     'Your server, your rules.',
     'Turned up to eleven amps.',
