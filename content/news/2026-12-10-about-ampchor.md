@@ -152,7 +152,7 @@ After we described its files in public, our copy of Ampchor's free app stopped w
 
 *Our copy of Ampchor's free app, as it opens now.*
 
-The free version has no account and no sign-up, yet it can be turned off remotely. In our view that means anyone who uses it can lose access to it, and to the library they've set up in it, at Ampchor's discretion. The terms say Pro lasts "for as long as Ampchor exists".
+The free version has no account and no sign-up, yet it can be turned off remotely. In our view that means anyone who uses it can lose access to it, and to the library they've set up in it, at Ampchor's discretion. The terms say Pro lasts "for as long as Ampchor exists". What we don't recall is the rule that says building a competing platform, or hurting an owner's feelings with facts about the mess they're in over how they handle user feedback, security problems and blatant copyright infringement, is a reason to single out a critic and silence them.
 
 **Deleted comments.** We also saw, as it happened, comments on Ampchor's social media from people describing security problems they'd had with the app, deleted shortly after they were posted. If you've had a problem with Ampchor, keep a copy of what you wrote.
 
