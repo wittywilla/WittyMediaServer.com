@@ -6,7 +6,7 @@ pinned: true
 button: Why you shouldn't trust AmpChor
 ---
 
-**Ampchor** is a closed-source media app for Mac, Windows, Linux and phones, run from a domain whose [public record](https://lookup.icann.org/en/lookup?name=ampchor.com) gives an owner's address in Oregon, in the United States. It's free to use at home, and sells a paid tier, **Ampchor Pro**.
+**Ampchor** is a closed-source media app for Mac, Windows, Linux and phones, run by **Ampchor LLC**, a limited liability company [registered with the Oregon Secretary of State](https://egov.sos.state.or.us/br/pkg_web_name_srch_inq.do_name_srch?p_name=&p_regist_nbr=259583798&p_srch=PHASE1&p_print=FALSE&p_entity_status=ACTINA) on June 30, 2026, with its principal place of business in Portland, Oregon. The [public record](https://lookup.icann.org/en/lookup?name=ampchor.com) for its domain, ampchor.com, gives an owner's address in Oregon too. It's free to use at home, and sells a paid tier, **Ampchor Pro**.
 
 From its own website, its own app and its own terms, we found the following:
 
@@ -26,7 +26,7 @@ Everything here comes from things anyone can check:
 - **Ampchor's old website**, as [archived](https://archive.ph/MgaLz), and screenshots we took of it before it changed.
 - **Ampchor's [current website](https://ampchor.com)** and its [terms](https://ampchor.com/terms), dated November 30, 2026.
 - **The apps themselves:** Ampchor 1.0.58 for Mac, and the Windows installer for 1.0.70. We read the files they install, without running anything or taking anything apart.
-- **The [public record](https://lookup.icann.org/en/lookup?name=ampchor.com) for the domain ampchor.com**, and Ampchor's own posts on TikTok and Patreon.
+- **Ampchor LLC's [entry in Oregon's business registry](https://egov.sos.state.or.us/br/pkg_web_name_srch_inq.do_name_srch?p_name=&p_regist_nbr=259583798&p_srch=PHASE1&p_print=FALSE&p_entity_status=ACTINA)**, the [public record](https://lookup.icann.org/en/lookup?name=ampchor.com) for the domain ampchor.com, and Ampchor's own posts on TikTok and Patreon.
 
 Where something rests on what we saw ourselves, as it happened, we say so. Where something is our opinion, we say that too.
 
@@ -125,7 +125,7 @@ Ampchor's old website was a waitlist for a "private beta", with "Join the waitli
 
 In a [video Ampchor posted](https://archive.org/details/original-sound-23a-9e) (archived copy), its developer asked viewers to send in ISO copies of their DVDs and Blu-ray discs.
 
-A disc image of a commercial film is a complete copy of that film. The [public record](https://lookup.icann.org/en/lookup?name=ampchor.com) for ampchor.com gives the owner's address as **Oregon, in the United States**. US copyright law gives only a film's owner the right to copy it and hand out copies ([17 U.S.C. § 106](https://www.law.cornell.edu/uscode/text/17/106)). In our view, asking the public to send in disc images is asking them to make and hand over exactly those copies.
+A disc image of a commercial film is a complete copy of that film. Ampchor is run by **Ampchor LLC**, [registered in Oregon](https://egov.sos.state.or.us/br/pkg_web_name_srch_inq.do_name_srch?p_name=&p_regist_nbr=259583798&p_srch=PHASE1&p_print=FALSE&p_entity_status=ACTINA), in the United States. US copyright law gives only a film's owner the right to copy it and hand out copies ([17 U.S.C. § 106](https://www.law.cornell.edu/uscode/text/17/106)). In our view, asking the public to send in disc images is asking them to make and hand over exactly those copies.
 
 ## Closed source, and a ban on looking inside added after the fact {#open-since-the-first-commit}
 
