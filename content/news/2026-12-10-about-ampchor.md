@@ -10,12 +10,18 @@ button: Why you shouldn't trust AmpChor
 
 From its own website, its own app and its own terms, we found the following:
 
-- **Its website was built on other people's work.** Until November 28, 2026, Ampchor's website showed its app with at least **42 commercial works** from more than 25 studios, networks, record labels and publishers, and three TV networks' logos. Ampchor has never said it had permission to use any of them.
-- **It sold Pro with that website.** A Black Friday sale ran from November 13 to November 28. Ampchor was asked 11 times to take the artwork down before it did.
-- **It asked the public for copies of discs.** In a video, its developer asked viewers to send in ISO copies of DVDs and Blu-ray discs.
-- **Its app doesn't credit everything it ships.** The Mac and Windows apps contain open-source components that its licence notice leaves out.
-- **Its terms changed after its files were described.** A ban on reverse engineering appeared on November 30.
-- **Its free app can be switched off remotely.** After we described its files in public, our copy of the free app stopped working.
+- **[Its website was built on other people's work.](#licences-and-credits-actually-done)** Until November 28, 2026, Ampchor's website showed its app with at least **42 commercial works** from more than 25 studios, networks, record labels and publishers. Ampchor has never said it had permission to use any of them.
+- **[It showed real TV networks as its own channels.](#no-borrowed-fame)** The logos of Fox, AMC and FX, renumbered as Ampchor channels.
+- **[It sold Pro with that website.](#the-sale)** A Black Friday sale ran from November 13 to November 28. Ampchor was [asked 11 times](#the-requests) to take the artwork down before it did.
+- **[It charged for a place in its beta.](#no-waitlist-no-velvet-rope)** A paid Patreon "fast track" past the waitlist.
+- **[It asked the public for copies of discs.](#asking-for-disc-copies)** In a video, its developer asked viewers to send in ISO copies of DVDs and Blu-ray discs.
+- **[Its terms changed after its files were described.](#open-since-the-first-commit)** A ban on reverse engineering appeared on November 30.
+- **[Its app has basic security problems.](#security-problems)** A hardware fingerprint it didn't clearly disclose, encryption protection switched off for every connection, a private API key in a file anyone can read, and administrator rights on Windows.
+- **[Its free app can be switched off remotely.](#no-drm-no-kill-switch)** After we described its files in public, our copy of the free app stopped working.
+- **[Its app doesn't credit everything it ships.](#built-in-the-open-tools-included)** The Mac and Windows apps contain open-source components that its licence notice leaves out.
+- **[Its "in-house" emulator is someone else's.](#our-own-work-with-receipts)** Play!, and then LRPS2, from libretro.
+- **[It sells remote access to an app that's already a website.](#remote-access-is-free-all-of-it-forever)** The web server and pages are already there, kept from your other devices.
+- **[It announced it would go open source, and none of it is new.](#nothing-new)** Every major feature existed, free, years before.
 
 The sections below set out each finding and the evidence for it.
 
@@ -139,10 +145,48 @@ Ampchor's code isn't published. Its own licence notice says "Ampchor itself is p
 
 - A copy of **Electron**, with a complete **Next.js** website and its web server, in `Resources/standalone`.
 - Ampchor's own licence notice, `Resources/THIRD_PARTY_LICENSES.md`.
-- A file named `tmdb-key.json`, holding Ampchor's key for The Movie Database's API, readable by anyone who opens the folder.
-- An `Info.plist` that turns off macOS App Transport Security for every connection (`NSAllowsArbitraryLoads`), not only for the app's own local server.
+- A file named `tmdb-key.json`, holding Ampchor's key for The Movie Database's API, readable by anyone who opens the folder. More [below](#security-api-key).
+- An `Info.plist` that turns off macOS App Transport Security for every connection (`NSAllowsArbitraryLoads`), not only for the app's own local server. More [below](#security-switched-off).
 
 Ampchor's [terms](https://ampchor.com/terms) now say "do not reverse-engineer, decompile, disassemble". They're dated **November 30, 2026**. We read the earlier terms ourselves, and they said nothing about reverse engineering. The clause appeared after we described in public what's in the app. Reading the files an app installs isn't reverse engineering.
+
+## Security problems in the app itself {#security-problems}
+
+An app like Ampchor sits on your computer, runs a web server there, reads your whole media library and talks to the internet. How carefully it's built, and how honest it is about what it does, matters. Everything below is in Ampchor 1.0.58 for Mac as installed, or the 1.0.70 Windows installer, or Ampchor's own [privacy policy](https://ampchor.com/privacy). Anyone can check it on their own copy.
+
+### It fingerprints your computer, and didn't clearly tell you {#security-fingerprint}
+
+Ampchor reads your computer's own hardware identity. On a Mac, it reads the hardware UUID that macOS keeps for the machine (`IOPlatformUUID`). On Windows, it runs `reg query` for the `MachineGuid` that Windows gives the PC. On Linux, it reads `/etc/machine-id`. All three feed a function in the app called `getMachineFp`: a machine fingerprint.
+
+Ampchor's privacy policy spells out what that fingerprint is for. "Whatever you chose about reports", every copy of Ampchor "checks in with our service when it starts and about every 6 hours after that". It sends "a scrambled id of the computer it runs on", made "from the id your operating system gives the computer", so that "the same computer always gives the same scramble even after Ampchor is installed again". Ampchor's servers keep codes made from your home network too. A person at Ampchor can then link devices together, and "decides whether to watch for the devices coming back, or to turn them off". If the app reports that its developer tools were opened, "that copy is turned off automatically".
+
+**None of this was clearly disclosed.** The app's first run asks about one thing: anonymous bug reports. It doesn't ask about a hardware fingerprint, a check-in every six hours, or a switch Ampchor can throw, and saying no to reports doesn't stop any of it. The only description is in a web page you'd have to go looking for, and the version we read is dated **December 12, 2026**, two days after this article first went up and after Ampchor had already used that switch on us.
+
+In our view, that's a serious privacy failure. An identifier tied to your hardware, which survives reinstalling the app, is exactly the kind of thing people are owed a clear notice and a real choice about. In the EU, reading information like that from someone's device generally needs their consent unless it's strictly necessary for the service they asked for ([ePrivacy Directive, Article 5(3)](https://eur-lex.europa.eu/eli/dir/2002/58/oj)). A free media player with no account doesn't need to fingerprint your computer to play your films. It needs it to keep the power to turn your copy off.
+
+### Security switched off for every connection {#security-switched-off}
+
+macOS has a protection called [App Transport Security](https://developer.apple.com/documentation/bundleresources/information-property-list/nsapptransportsecurity/nsallowsarbitraryloads): apps must use secure, encrypted connections unless they opt out. Ampchor opts out of everything. Its `Info.plist` sets `NSAllowsArbitraryLoads` to true, which switches the protection off for **every connection the app makes**, to any server, anywhere.
+
+It didn't need to. The same file already has its own exceptions for the app's local server (`localhost` and `127.0.0.1`), and even those accept encryption as old as TLS 1.0. The blanket switch goes far beyond them. With it, macOS doesn't stop the app from loading or sending data over plain, unencrypted connections, which anyone on the same network can read or change.
+
+You can see it on your own Mac with one command:
+
+`plutil -extract NSAppTransportSecurity xml1 -o - /Applications/Ampchor.app/Contents/Info.plist`
+
+### A private key anyone can read {#security-api-key}
+
+`tmdb-key.json` is a 50-byte file holding a single thing: Ampchor's 32-character key for The Movie Database's API, in plain text, readable by every user on the computer. It's in the Mac app, and the same file ships in the Windows installer. Anyone with a copy of the app has Ampchor's key, and can use it as if they were Ampchor. We haven't printed it here. Keys like this are meant to stay on a company's own servers. Shipping one inside the app, in a file named after it, is about as basic as security mistakes get.
+
+### Administrator rights, firewall changes and system tools on Windows {#security-windows}
+
+The Windows app ships `elevate.exe`, a helper whose job is to run a program with administrator rights, and it has modes that relaunch Ampchor that way: one to apply Windows Firewall changes (`--ampchor-apply-firewall`) and one to move files (`--ampchor-move-elevated`). It also keeps a list of the system programs it's set up to run, among them **PowerShell**, the command prompt, `netsh` (network and firewall settings), `reg` (the registry), `wmic`, `tasklist`, `netstat` and `wevtutil` (the Windows event logs).
+
+A media player that can raise itself to administrator, change your firewall and drive PowerShell needs to be held to a very high standard. This is the same app that leaves its API key in a readable file, and that you can't inspect, because its code is closed and its terms now forbid looking.
+
+### Security reports that disappear {#security-reports}
+
+We saw this ourselves, as it happened: comments on Ampchor's social media from people describing security problems they'd had with the app, deleted shortly after they were posted. A company that takes security seriously answers reports like those, and fixes what they describe. Deleting them leaves everyone else using the app without the warning.
 
 ## A kill switch in the free app {#no-drm-no-kill-switch}
 
@@ -152,11 +196,11 @@ After we described its files in public, our copy of Ampchor's free app stopped w
 
 *Our copy of Ampchor's free app, as it opens now.*
 
-The free version has no account and no sign-up, yet it can be turned off remotely. In our view that means anyone who uses it can lose access to it, and to the library they've set up in it, at Ampchor's discretion. The terms say Pro lasts "for as long as Ampchor exists".
+The free version has no account and no sign-up, yet it can be turned off remotely. How: the [hardware fingerprint and six-hourly check-in](#security-fingerprint) described above. In our view that means anyone who uses it can lose access to it, and to the library they've set up in it, at Ampchor's discretion. The terms say Pro lasts "for as long as Ampchor exists".
 
 We're not aware of any rule that makes building a competing app grounds for being switched off. Nor is telling a company uncomfortable truths: about how it treats user feedback, how it handles security problems, and how it used other people's copyrighted work to sell itself. None of that is a reason to single out a critic and silence them. Doing it doesn't make the problems go away. It only shows how Ampchor deals with being criticised.
 
-**Deleted comments.** We also saw, as it happened, comments on Ampchor's social media from people describing security problems they'd had with the app, deleted shortly after they were posted. If you've had a problem with Ampchor, keep a copy of what you wrote.
+**Deleted comments.** People who reported security problems with Ampchor on its social media saw their comments deleted. More on that under [security reports that disappear](#security-reports).
 
 ## Tools used but not credited {#built-in-the-open-tools-included}
 
