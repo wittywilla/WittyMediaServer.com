@@ -211,4 +211,14 @@ Ampchor answered our requests to take down the copyrighted artwork by saying no,
 
 ## A note from us {#a-note-from-us}
 
-We said at the start that we make a media server too. WittyMediaServer is open source under the AGPL: [every line is on GitHub](https://github.com/wittywilla/WittyMediaServer), and no copy of it can be switched off. Whatever you use, choose software you're allowed to look inside, and that keeps working whether or not its makers like you.
+We said at the start that we make a media server too. WittyMediaServer is open source under the AGPL: [every line is on GitHub](https://github.com/wittywilla/WittyMediaServer), and no copy of it can be switched off.
+
+**If you want to spend money on a media server, spend it on people who've earned it.** [Donate to Jellyfin](https://opencollective.com/jellyfin), or buy [Plex Pass](https://www.plex.tv/plex-pass/) or [Emby Premiere](https://emby.media/premiere.html). Those teams have spent years building the things Ampchor now sells as new, and they've done it without calling the people who criticise them mentally ill. Any one of them is a far better place for your money than Ampchor.
+
+**A word about AI, because it matters here.** In earlier builds of Ampchor we saw, for ourselves, the marks AI coding agents leave behind in a project. Ampchor has never told its users that, and it has never admitted it when asked. It presents the app, and an emulator it didn't write, as its own work, and charges for it.
+
+We'd rather be straight with you: **WittyMediaServer is built with heavy use of AI tools.** We say so here and in the open, because a lot of people distrust software made that way, and they have every right to know before they trust it with their library. Our problem with Ampchor was never the tools. It's a company that uses them, hides it, and sells the result as its own craft.
+
+**If we ever take donations,** they won't buy features, and they won't unlock access. Nothing in WittyMediaServer will ever sit behind them. We'll only take them from people who understand exactly what they're supporting: software that is free, open source, and made with heavy use of AI tools.
+
+Whatever you choose, choose software you're allowed to look inside, made by people who are honest about how it's made, and that keeps working whether or not its makers like you.
