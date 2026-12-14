@@ -13,7 +13,7 @@ From its own website, its own app and its own terms, we found the following:
 - **[Its website was built on other people's work.](#licences-and-credits-actually-done)** Until November 28, 2026, Ampchor's website showed its app with at least **42 commercial works** from more than 25 studios, networks, record labels and publishers. Ampchor has never said it had permission to use any of them.
 - **[It showed real TV networks as its own channels.](#no-borrowed-fame)** The logos of Fox, AMC and FX, renumbered as Ampchor channels.
 - **[It sold Pro with that website.](#the-sale)** A Black Friday sale ran from November 13 to November 28. Ampchor was [asked 11 times](#the-requests) to take the artwork down before it did.
-- **[It charged for a place in its beta.](#no-waitlist-no-velvet-rope)** A paid Patreon "fast track" past the waitlist.
+- **[It charged for a place in its beta, and promised a free Pro for 10,000 subscribers.](#no-waitlist-no-velvet-rope)** A paid Patreon "fast track" past the waitlist, and $5 a month towards a goal of 10,000 members.
 - **[It asked the public for copies of discs.](#asking-for-disc-copies)** In a video, its developer asked viewers to send in ISO copies of DVDs and Blu-ray discs.
 - **[Its terms changed after its files were described.](#open-since-the-first-commit)** A ban on reverse engineering appeared on November 30.
 - **[Its app has basic security problems.](#security-problems)** A hardware fingerprint it didn't clearly disclose, encryption protection switched off for every connection, a private API key in a file anyone can read, and administrator rights on Windows.
@@ -128,6 +128,12 @@ The same website showed AmpTV, Ampchor's live-TV feature, on a television. Three
 ## A paid fast track past the beta waitlist {#no-waitlist-no-velvet-rope}
 
 Ampchor's old website was a waitlist for a "private beta", with "Join the waitlist" twice on its home page. Ampchor's [Patreon](https://www.patreon.com/cw/Ampchor) charges members for a "fast track" into that beta. The Patreon link sat at the top of every page of the website described above, so Ampchor was taking money while that artwork was up, before the Black Friday sale began. Ampchor LLC was [registered](https://egov.sos.state.or.us/br/pkg_web_name_srch_inq.do_name_srch?p_name=&p_regist_nbr=259583798&p_srch=PHASE1&p_print=FALSE&p_entity_status=ACTINA) on June 30, 2026, so by the time the artwork came down on November 28, the company was less than five months old.
+
+**"Make Ampchor Pro free for everyone."** That's how Ampchor sells its [Patreon](https://www.patreon.com/cw/Ampchor), which went live on September 30, 2026. The page asks people to "Help us grow the Patreon and make Ampchor Pro free for everyone, and keep Ampchor alive!" Its $5-a-month Founding Member tier promises: "Every Founding Member brings us closer to 10,000, when Ampchor Pro becomes free for everyone."
+
+Do the sums. 10,000 members at $5 a month is **$50,000 a month, $600,000 a year**, for as long as they keep paying. Ampchor Pro sells for $99, once, from a company whose website promises "no subscriptions". And nothing stands between Pro and being free except Ampchor's own decision. It could make Pro free tomorrow without a single new member.
+
+In our view, that pitch is misleading. It takes something Ampchor controls outright, offers to give it away once enough people pay, and uses that promise to turn one-off buyers into monthly subscribers. A target of 10,000 paying members isn't a path to a free app. It's a recurring income, dressed up as generosity, for software that, as this article shows, was sold with other people's work.
 
 ## A request for copies of discs {#asking-for-disc-copies}
 
