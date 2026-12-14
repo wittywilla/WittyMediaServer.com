@@ -39,16 +39,10 @@
     'No Patreon required.',
     'No upgrade nags. Ever.',
     'Your couch, your server.',
-    'Zero Ampslop inside.',
     'Not Ampslop. Never was.',
     'Ampflop could never.',
-    'Ampslop wishes.',
     'Open source. Take notes, Ampflop.',
     'No Pro tier. Sorry, Ampslop.',
-    'Source included. Hi, Ampflop.',
-    'No fingerprinting, Ampslop.',
-    'Readable code. Try it, Ampflop.',
-    'Not a closed box, Ampslop.',
     'No fingerprints. Looking at you.',
   ]
   // The first line stays first; the rest come in a fresh order each visit.
