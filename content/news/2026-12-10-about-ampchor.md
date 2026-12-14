@@ -119,7 +119,7 @@ The same website showed AmpTV, Ampchor's live-TV feature, on a television. Three
 
 ## A paid fast track past the beta waitlist {#no-waitlist-no-velvet-rope}
 
-Ampchor's old website was a waitlist for a "private beta", with "Join the waitlist" twice on its home page. Ampchor's [Patreon](https://www.patreon.com/cw/Ampchor), started about a year ago, charges members for a "fast track" into that beta. The Patreon link sat at the top of every page of the website described above, so Ampchor was taking money while that artwork was up, well before the Black Friday sale.
+Ampchor's old website was a waitlist for a "private beta", with "Join the waitlist" twice on its home page. Ampchor's [Patreon](https://www.patreon.com/cw/Ampchor) charges members for a "fast track" into that beta. The Patreon link sat at the top of every page of the website described above, so Ampchor was taking money while that artwork was up, before the Black Friday sale began. Ampchor LLC was registered on June 30, 2026, so by the time the artwork came down on November 28, the company was less than five months old.
 
 ## A request for copies of discs {#asking-for-disc-copies}
 
