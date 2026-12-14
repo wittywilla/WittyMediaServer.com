@@ -6,7 +6,7 @@ pinned: true
 button: Why you shouldn't trust AmpChor
 ---
 
-**Ampchor** is a closed-source media app for Mac, Windows, Linux and phones, run by **Ampchor LLC**, a limited liability company [registered with the Oregon Secretary of State](https://egov.sos.state.or.us/br/pkg_web_name_srch_inq.do_name_srch?p_name=&p_regist_nbr=259583798&p_srch=PHASE1&p_print=FALSE&p_entity_status=ACTINA) on June 30, 2026, with its principal place of business in Portland, Oregon. Its domain, ampchor.com, was [registered](https://lookup.icann.org/en/lookup?name=ampchor.com) the same day, June 30, 2026, to an owner in Oregon. It's free to use at home, and sells a paid tier, **Ampchor Pro**.
+**Ampchor** is a closed-source media app for Mac, Windows, Linux and phones, run by [**Ampchor LLC**](https://egov.sos.state.or.us/br/pkg_web_name_srch_inq.do_name_srch?p_name=&p_regist_nbr=259583798&p_srch=PHASE1&p_print=FALSE&p_entity_status=ACTINA), a limited liability company [registered with the Oregon Secretary of State](https://egov.sos.state.or.us/br/pkg_web_name_srch_inq.do_name_srch?p_name=&p_regist_nbr=259583798&p_srch=PHASE1&p_print=FALSE&p_entity_status=ACTINA) on June 30, 2026, with its [principal place of business](https://egov.sos.state.or.us/br/pkg_web_name_srch_inq.do_name_srch?p_name=&p_regist_nbr=259583798&p_srch=PHASE1&p_print=FALSE&p_entity_status=ACTINA) in Portland, Oregon. Its domain, ampchor.com, was [registered](https://lookup.icann.org/en/lookup?name=ampchor.com) the same day, June 30, 2026, to an owner in Oregon. It's free to use at home, and sells a paid tier, **Ampchor Pro**.
 
 From its own website, its own app and its own terms, we found the following:
 
@@ -119,13 +119,13 @@ The same website showed AmpTV, Ampchor's live-TV feature, on a television. Three
 
 ## A paid fast track past the beta waitlist {#no-waitlist-no-velvet-rope}
 
-Ampchor's old website was a waitlist for a "private beta", with "Join the waitlist" twice on its home page. Ampchor's [Patreon](https://www.patreon.com/cw/Ampchor) charges members for a "fast track" into that beta. The Patreon link sat at the top of every page of the website described above, so Ampchor was taking money while that artwork was up, before the Black Friday sale began. Ampchor LLC was registered on June 30, 2026, so by the time the artwork came down on November 28, the company was less than five months old.
+Ampchor's old website was a waitlist for a "private beta", with "Join the waitlist" twice on its home page. Ampchor's [Patreon](https://www.patreon.com/cw/Ampchor) charges members for a "fast track" into that beta. The Patreon link sat at the top of every page of the website described above, so Ampchor was taking money while that artwork was up, before the Black Friday sale began. Ampchor LLC was [registered](https://egov.sos.state.or.us/br/pkg_web_name_srch_inq.do_name_srch?p_name=&p_regist_nbr=259583798&p_srch=PHASE1&p_print=FALSE&p_entity_status=ACTINA) on June 30, 2026, so by the time the artwork came down on November 28, the company was less than five months old.
 
 ## A request for copies of discs {#asking-for-disc-copies}
 
 In a [video Ampchor posted](https://archive.org/details/original-sound-23a-9e) (archived copy), its developer asked viewers to send in ISO copies of their DVDs and Blu-ray discs.
 
-A disc image of a commercial film is a complete copy of that film. Ampchor is run by **Ampchor LLC**, [registered in Oregon](https://egov.sos.state.or.us/br/pkg_web_name_srch_inq.do_name_srch?p_name=&p_regist_nbr=259583798&p_srch=PHASE1&p_print=FALSE&p_entity_status=ACTINA), in the United States. US copyright law gives only a film's owner the right to copy it and hand out copies ([17 U.S.C. § 106](https://www.law.cornell.edu/uscode/text/17/106)). In our view, asking the public to send in disc images is asking them to make and hand over exactly those copies.
+A disc image of a commercial film is a complete copy of that film. Ampchor is run by [**Ampchor LLC**](https://egov.sos.state.or.us/br/pkg_web_name_srch_inq.do_name_srch?p_name=&p_regist_nbr=259583798&p_srch=PHASE1&p_print=FALSE&p_entity_status=ACTINA), [registered in Oregon](https://egov.sos.state.or.us/br/pkg_web_name_srch_inq.do_name_srch?p_name=&p_regist_nbr=259583798&p_srch=PHASE1&p_print=FALSE&p_entity_status=ACTINA), in the United States. US copyright law gives only a film's owner the right to copy it and hand out copies ([17 U.S.C. § 106](https://www.law.cornell.edu/uscode/text/17/106)). In our view, asking the public to send in disc images is asking them to make and hand over exactly those copies.
 
 ## Closed source, and a ban on looking inside added after the fact {#open-since-the-first-commit}
 
