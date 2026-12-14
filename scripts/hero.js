@@ -39,6 +39,12 @@
     'No Patreon required.',
     'No upgrade nags. Ever.',
     'Your couch, your server.',
+    'Zero Ampslop inside.',
+    'Not Ampslop. Never was.',
+    'Ampflop could never.',
+    'Less Ampchore, more movie.',
+    'Ampslop wishes.',
+    'Open source. Take notes, Ampflop.',
   ]
   // The first line stays first; the rest come in a fresh order each visit.
   for (let i = LINES.length - 1; i > 1; i--) { const j = 1 + Math.floor(Math.random() * i); [LINES[i], LINES[j]] = [LINES[j], LINES[i]] }
