@@ -42,7 +42,6 @@
     'Zero Ampslop inside.',
     'Not Ampslop. Never was.',
     'Ampflop could never.',
-    'Less Ampchore, more movie.',
     'Ampslop wishes.',
     'Open source. Take notes, Ampflop.',
   ]
