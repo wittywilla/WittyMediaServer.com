@@ -184,6 +184,14 @@ The Windows app ships `elevate.exe`, a helper whose job is to run a program with
 
 A media player that can raise itself to administrator, change your firewall and drive PowerShell needs to be held to a very high standard. This is the same app that leaves its API key in a readable file, and that you can't inspect, because its code is closed and its terms now forbid looking.
 
+### A home server that phones home {#security-phones-home}
+
+Stop and think about what all of this adds up to. Do you really want a media server, software whose whole point is to keep your library at home, checking in with someone else's servers every six hours, under a fingerprint of your computer? What privacy can you expect from software that answers to remote signals telling it whether it may run?
+
+Now ask what happens if Ampchor itself is ever compromised. Every copy of the app takes instructions from Ampchor's servers, and updates itself from `updates.ampchor.com`. Those updates are signed, and that helps, but only for as long as Ampchor keeps its signing keys and its servers safe. Whoever controls them controls the off switch on every copy at once, and the channel that puts new code onto every computer running Ampchor. On Windows, that's an app that can already raise itself to administrator, change the firewall and run PowerShell.
+
+Those are risks with any software that phones home. With Ampchor they come from a company less than six months old, which shipped its API key in a readable file, switched off its users' connection security, and deleted public reports of security problems instead of answering them. Judge for yourself how well it's likely to guard the keys to every copy of its app.
+
 ### Security reports that disappear {#security-reports}
 
 We saw this ourselves, as it happened: comments on Ampchor's social media from people describing security problems they'd had with the app, deleted shortly after they were posted. A company that takes security seriously answers reports like those, and fixes what they describe. Deleting them leaves everyone else using the app without the warning.
