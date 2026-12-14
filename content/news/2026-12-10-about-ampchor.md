@@ -6,15 +6,15 @@ pinned: true
 button: Why you shouldn't trust AmpChor
 ---
 
-**Ampchor** is a closed-source media app for Mac, Windows, Linux and phones, run from a domain [registered](https://lookup.icann.org/en/lookup?name=ampchor.com) on 30 June 2026 with an owner's address in Oregon, in the United States. It's free to use at home, and sells a paid tier, **Ampchor Pro**.
+**Ampchor** is a closed-source media app for Mac, Windows, Linux and phones, run by [**Ampchor LLC**](https://egov.sos.state.or.us/br/pkg_web_name_srch_inq.do_name_srch?p_name=&p_regist_nbr=259583798&p_srch=PHASE1&p_print=FALSE&p_entity_status=ACTINA), a limited liability company [registered with the Oregon Secretary of State](https://egov.sos.state.or.us/br/pkg_web_name_srch_inq.do_name_srch?p_name=&p_regist_nbr=259583798&p_srch=PHASE1&p_print=FALSE&p_entity_status=ACTINA) on June 30, 2026, with its [principal place of business](https://egov.sos.state.or.us/br/pkg_web_name_srch_inq.do_name_srch?p_name=&p_regist_nbr=259583798&p_srch=PHASE1&p_print=FALSE&p_entity_status=ACTINA) in Portland, Oregon. Its domain, ampchor.com, was [registered](https://lookup.icann.org/en/lookup?name=ampchor.com) the same day, June 30, 2026, to an owner in Oregon. It's free to use at home, and sells a paid tier, **Ampchor Pro**.
 
 From its own website, its own app and its own terms, we found the following:
 
-- **Its website was built on other people's work.** Until 28 November 2026, Ampchor's website showed its app with at least **42 commercial works** from more than 25 studios, networks, record labels and publishers, and three TV networks' logos. Ampchor has never said it had permission to use any of them.
-- **It sold Pro with that website.** A Black Friday sale ran from 13 November to 28 November. Ampchor was asked 11 times to take the artwork down before it did.
+- **Its website was built on other people's work.** Until November 28, 2026, Ampchor's website showed its app with at least **42 commercial works** from more than 25 studios, networks, record labels and publishers, and three TV networks' logos. Ampchor has never said it had permission to use any of them.
+- **It sold Pro with that website.** A Black Friday sale ran from November 13 to November 28. Ampchor was asked 11 times to take the artwork down before it did.
 - **It asked the public for copies of discs.** In a video, its developer asked viewers to send in ISO copies of DVDs and Blu-ray discs.
 - **Its app doesn't credit everything it ships.** The Mac and Windows apps contain open-source components that its licence notice leaves out.
-- **Its terms changed after its files were described.** A ban on reverse engineering appeared on 30 November.
+- **Its terms changed after its files were described.** A ban on reverse engineering appeared on November 30.
 - **Its free app can be switched off remotely.** After we described its files in public, our copy of the free app stopped working.
 
 The sections below set out each finding and the evidence for it.
@@ -24,9 +24,9 @@ The sections below set out each finding and the evidence for it.
 Everything here comes from things anyone can check:
 
 - **Ampchor's old website**, as [archived](https://archive.ph/MgaLz), and screenshots we took of it before it changed.
-- **Ampchor's [current website](https://ampchor.com)** and its [terms](https://ampchor.com/terms), dated 30 November 2026.
+- **Ampchor's [current website](https://ampchor.com)** and its [terms](https://ampchor.com/terms), dated November 30, 2026.
 - **The apps themselves:** Ampchor 1.0.58 for Mac, and the Windows installer for 1.0.70. We read the files they install, without running anything or taking anything apart.
-- **The [public record](https://lookup.icann.org/en/lookup?name=ampchor.com) for the domain ampchor.com**, and Ampchor's own posts on TikTok and Patreon.
+- **Ampchor LLC's [entry in Oregon's business registry](https://egov.sos.state.or.us/br/pkg_web_name_srch_inq.do_name_srch?p_name=&p_regist_nbr=259583798&p_srch=PHASE1&p_print=FALSE&p_entity_status=ACTINA)**, the [public record](https://lookup.icann.org/en/lookup?name=ampchor.com) for the domain ampchor.com, and Ampchor's own posts on TikTok and Patreon.
 
 Where something rests on what we saw ourselves, as it happened, we say so. Where something is our opinion, we say that too.
 
@@ -34,7 +34,7 @@ Where something rests on what we saw ourselves, as it happened, we say so. Where
 
 ## Licences and credits: 42 copyrighted works used to promote the app {#licences-and-credits-actually-done}
 
-Ampchor's slogan is "Your media, your rules." Until 28 November its website showed the app full of films, series, albums, games and books that Ampchor doesn't own, with a Pro upgrade and a Patreon link at the top of every page. We count **42 commercial works from more than 25 studios, networks, record labels and publishers**, among them Disney, Warner Bros., Netflix, HBO, Universal, Sony, Lionsgate and Nintendo. Ampchor has never said it had permission to use any of them, and nothing on the site credits them.
+Ampchor's slogan is "Your media, your rules." Until November 28 its website showed the app full of films, series, albums, games and books that Ampchor doesn't own, with a Pro upgrade and a Patreon link at the top of every page. We count **42 commercial works from more than 25 studios, networks, record labels and publishers**, among them Disney, Warner Bros., Netflix, HBO, Universal, Sony, Lionsgate and Nintendo. Ampchor has never said it had permission to use any of them, and nothing on the site credits them.
 
 Below, picture by picture, is everything we could identify. Each work is named with the studio, network, label or publisher best known for it. The rights may sit with others too. We've left out two things that look openly licensed: a century-old novel's cover, and an open movie project.
 
@@ -92,7 +92,7 @@ Below, picture by picture, is everything we could identify. Each work is named w
 
 ### The sale
 
-On **13 November 2026** Ampchor [announced](https://www.tiktok.com/@ampchor.com/video/7707816100834086158) a Black Friday sale of **Ampchor Pro**, at $49.50 instead of $99. The website above was its sales page. The artwork stayed up until **28 November**, so it was there for the first fifteen days of the sale.
+On **November 13, 2026** Ampchor [announced](https://www.tiktok.com/@ampchor.com/video/7707816100834086158) a Black Friday sale of **Ampchor Pro**, at $49.50 instead of $99. The website above was its sales page. The artwork stayed up until **November 28**, so it was there for the first fifteen days of the sale.
 
 ### The requests
 
@@ -100,7 +100,7 @@ This is our own account, as it happened. We asked Ampchor to take the artwork do
 
 ### The change
 
-On **28 November** Ampchor's website replaced the artwork with public-domain and Creative Commons media. It gave no reason, and it hasn't said anything about the artwork it used before.
+On **November 28** Ampchor's website replaced the artwork with public-domain and Creative Commons media. It gave no reason, and it hasn't said anything about the artwork it used before.
 
 ## Borrowed fame: real TV networks shown as Ampchor channels {#no-borrowed-fame}
 
@@ -119,13 +119,13 @@ The same website showed AmpTV, Ampchor's live-TV feature, on a television. Three
 
 ## A paid fast track past the beta waitlist {#no-waitlist-no-velvet-rope}
 
-Ampchor's old website was a waitlist for a "private beta", with "Join the waitlist" twice on its home page. Ampchor's [Patreon](https://www.patreon.com/cw/Ampchor), started about a year ago, charges members for a "fast track" into that beta. The Patreon link sat at the top of every page of the website described above, so Ampchor was taking money while that artwork was up, well before the Black Friday sale.
+Ampchor's old website was a waitlist for a "private beta", with "Join the waitlist" twice on its home page. Ampchor's [Patreon](https://www.patreon.com/cw/Ampchor) charges members for a "fast track" into that beta. The Patreon link sat at the top of every page of the website described above, so Ampchor was taking money while that artwork was up, before the Black Friday sale began. Ampchor LLC was [registered](https://egov.sos.state.or.us/br/pkg_web_name_srch_inq.do_name_srch?p_name=&p_regist_nbr=259583798&p_srch=PHASE1&p_print=FALSE&p_entity_status=ACTINA) on June 30, 2026, so by the time the artwork came down on November 28, the company was less than five months old.
 
 ## A request for copies of discs {#asking-for-disc-copies}
 
 In a [video Ampchor posted](https://archive.org/details/original-sound-23a-9e) (archived copy), its developer asked viewers to send in ISO copies of their DVDs and Blu-ray discs.
 
-A disc image of a commercial film is a complete copy of that film. The [public record](https://lookup.icann.org/en/lookup?name=ampchor.com) for ampchor.com gives the owner's address as **Oregon, in the United States**. US copyright law gives only a film's owner the right to copy it and hand out copies ([17 U.S.C. § 106](https://www.law.cornell.edu/uscode/text/17/106)). In our view, asking the public to send in disc images is asking them to make and hand over exactly those copies.
+A disc image of a commercial film is a complete copy of that film. Ampchor is run by [**Ampchor LLC**](https://egov.sos.state.or.us/br/pkg_web_name_srch_inq.do_name_srch?p_name=&p_regist_nbr=259583798&p_srch=PHASE1&p_print=FALSE&p_entity_status=ACTINA), [registered in Oregon](https://egov.sos.state.or.us/br/pkg_web_name_srch_inq.do_name_srch?p_name=&p_regist_nbr=259583798&p_srch=PHASE1&p_print=FALSE&p_entity_status=ACTINA), in the United States. US copyright law gives only a film's owner the right to copy it and hand out copies ([17 U.S.C. § 106](https://www.law.cornell.edu/uscode/text/17/106)). In our view, asking the public to send in disc images is asking them to make and hand over exactly those copies.
 
 ## Closed source, and a ban on looking inside added after the fact {#open-since-the-first-commit}
 
@@ -136,7 +136,7 @@ Ampchor's code isn't published. Its own licence notice says "Ampchor itself is p
 - A file named `tmdb-key.json`, holding Ampchor's key for The Movie Database's API, readable by anyone who opens the folder.
 - An `Info.plist` that turns off macOS App Transport Security for every connection (`NSAllowsArbitraryLoads`), not only for the app's own local server.
 
-Ampchor's [terms](https://ampchor.com/terms) now say "do not reverse-engineer, decompile, disassemble". They're dated **30 November 2026**. We read the earlier terms ourselves, and they said nothing about reverse engineering. The clause appeared after we described in public what's in the app. Reading the files an app installs isn't reverse engineering.
+Ampchor's [terms](https://ampchor.com/terms) now say "do not reverse-engineer, decompile, disassemble". They're dated **November 30, 2026**. We read the earlier terms ourselves, and they said nothing about reverse engineering. The clause appeared after we described in public what's in the app. Reading the files an app installs isn't reverse engineering.
 
 ## A kill switch in the free app {#no-drm-no-kill-switch}
 
@@ -162,7 +162,7 @@ The Windows installer for 1.0.70 lists those npm packages now. It still doesn't 
 
 ## An "in-house" emulator that is someone else's work {#our-own-work-with-receipts}
 
-Ampchor presented its PlayStation 2 emulator as its own. That emulator was **Play!**, written by Jean-Philip Desjardins since 2006 and already available as a libretro core. Ampchor's licence notice says so: "Built from Ampchor's fork of Play!", from "the version libretro's buildbot ships". Ampchor made a few changes. Since 6 November, Play! is "retired", and Ampchor ships libretro's LRPS2, from the PCSX2 team, with "three commits on top".
+Ampchor presented its PlayStation 2 emulator as its own. That emulator was **Play!**, written by Jean-Philip Desjardins since 2006 and already available as a libretro core. Ampchor's licence notice says so: "Built from Ampchor's fork of Play!", from "the version libretro's buildbot ships". Ampchor made a few changes. Since November 6, Play! is "retired", and Ampchor ships libretro's LRPS2, from the PCSX2 team, with "three commits on top".
 
 ## Pro, sold as "lifetime" for as long as Ampchor exists {#there-will-never-be-a-wittymediaserver-pro}
 
