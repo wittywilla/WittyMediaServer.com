@@ -182,7 +182,13 @@ The free app works at home. Pro is what adds "your movies, shows, AmpTV and game
 
 The first file in the app's `Resources/standalone` folder is `server.js`: a Next.js web server, with the pages it serves in `.next` and `public`. When Ampchor opens, it starts that server on your computer, and Electron, which is built on the Chromium web browser, shows its pages. Every screen of Ampchor's desktop app is a web page.
 
-So the app could, technically, be opened in a browser on another device. The server and the pages are already there. Ampchor doesn't offer that. We've watched people ask for a web interface on Ampchor's TikTok and Reddit, and seen it give reasons not to build one. A web interface reachable from anywhere would offer much of what Pro sells, which is access from away from home.
+Read that again. Ampchor already *is* a website. It runs a web server on your computer and shows you its pages in a browser it ships with. The only thing standing between that website and the browser on your phone, your TV or your laptop is a decision Ampchor made.
+
+**There is no excuse.** The server is written. The pages are written. They're running every time you open the app. Letting another device reach a web server that's already running is about as small a change as software gets. This isn't a feature that's hard to build. It's a feature that's already built and deliberately kept behind a locked door.
+
+We've watched people ask Ampchor for a web interface on its TikTok and Reddit, again and again. What came back each time was a reason not to. Not one of those reasons survives a look inside the app's own folder, because the web interface they're asking for is the one they're already using.
+
+So why lock it to one window on one computer? Look at what Pro sells: watching "away from home", "share with friends and family", "unlimited devices". A web page any browser could reach would give much of that away. In our view that's the real reason, and the only one left standing: remote access is held back on purpose, so Ampchor can sell it back to you. That isn't a missing feature. It's a paywall built around one the app already has.
 
 ## An open-source announcement, and features that already existed {#nothing-new}
 
