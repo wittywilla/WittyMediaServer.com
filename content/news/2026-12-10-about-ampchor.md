@@ -96,7 +96,7 @@ On **November 13, 2026** Ampchor [announced](https://www.tiktok.com/@ampchor.com
 
 ### The requests
 
-This is our own account, as it happened. We asked Ampchor to take the artwork down **11 times**: eight times on its Patreon and TikTok, the channels it points people to for contact, and three times by email. It said no, then stopped answering. We then contacted the owners of the artwork, by email and by phone, along with government agencies that deal with copyright, and told them what was being used, and where.
+This is our own account, as it happened. We asked Ampchor to take the artwork down **11 times**: eight times on its Patreon and TikTok, the channels it points people to for contact, and three times by email. We asked because we were concerned that advertising and selling a product with other people's work, without their permission, broke copyright and intellectual property law, and suggested an official relationship with those studios, networks and labels when there was none. It said no, then stopped answering. We then contacted the owners of the artwork, by email and by phone, along with government agencies that deal with copyright, and told them what was being used, and where.
 
 ### The change
 
