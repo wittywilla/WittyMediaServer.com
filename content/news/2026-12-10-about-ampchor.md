@@ -196,7 +196,11 @@ After we described its files in public, our copy of Ampchor's free app stopped w
 
 *Our copy of Ampchor's free app, as it opens now.*
 
-The free version has no account and no sign-up, yet it can be turned off remotely. How: the [hardware fingerprint and six-hourly check-in](#security-fingerprint) described above. In our view that means anyone who uses it can lose access to it, and to the library they've set up in it, at Ampchor's discretion. The terms say Pro lasts "for as long as Ampchor exists".
+The free version has no account and no sign-up, yet it can be turned off remotely. How: the [hardware fingerprint and six-hourly check-in](#security-fingerprint) described above.
+
+**Not for any reason Ampchor gives.** Ampchor's [privacy policy](https://ampchor.com/privacy) lists what the check is for: stopping "misuse of Ampchor, such as publishing a copy of the app or sharing a license or a download code". It turns a copy off automatically only "if our app reports that developer tools were opened or a debugger was attached". We did none of those things. On our copy, no developer tools were ever opened and no debugger was ever attached. We didn't publish the app, and we had no license or download code to share. All we did was look at the files it installs, and then write about them in public.
+
+So in our view, the flag the policy describes makes no sense for our copy. Ampchor must have picked out our copy some other way, using information from outside anything its own policy describes, and switched it off anyway. A company that writes careful rules about when it will turn your software off, then turns off a critic's copy outside them, is telling you how much those rules are worth. In our view that means anyone who uses it can lose access to it, and to the library they've set up in it, at Ampchor's discretion. The terms say Pro lasts "for as long as Ampchor exists".
 
 We're not aware of any rule that makes building a competing app grounds for being switched off. Nor is telling a company uncomfortable truths: about how it treats user feedback, how it handles security problems, and how it used other people's copyrighted work to sell itself. None of that is a reason to single out a critic and silence them. Doing it doesn't make the problems go away. It only shows how Ampchor deals with being criticised.
 
