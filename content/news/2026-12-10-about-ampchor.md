@@ -176,7 +176,7 @@ You can see it on your own Mac with one command:
 
 ### A private key anyone can read {#security-api-key}
 
-`tmdb-key.json` is a 50-byte file holding a single thing: Ampchor's 32-character key for The Movie Database's API, in plain text, readable by every user on the computer. It's in the Mac app, and the same file ships in the Windows installer. Anyone with a copy of the app has Ampchor's key, and can use it as if they were Ampchor. We haven't printed it here. Keys like this are meant to stay on a company's own servers. Shipping one inside the app, in a file named after it, is about as basic as security mistakes get.
+`tmdb-key.json` is a 50-byte file holding a single thing: Ampchor's 32-character key for The Movie Database's API, in plain text, readable by every user on the computer. It's in the Mac app, and the same file ships in the Windows installer. Anyone with a copy of the app has Ampchor's key, and can use it as if they were Ampchor. We haven't printed it here. Keys like this are meant to stay on a company's own servers, behind its own service, where nobody else can read them. Shipping one inside the app, as plain text in a file literally named after it, is a horrendous practice. It's among the first things anyone writing software for the public learns not to do, and in our view it shows how inexperienced the people building Ampchor are.
 
 ### Administrator rights, firewall changes and system tools on Windows {#security-windows}
 
