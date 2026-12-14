@@ -96,11 +96,13 @@ On **November 13, 2026** Ampchor [announced](https://www.tiktok.com/@ampchor.com
 
 ### The requests
 
-This is our own account, as it happened. We asked Ampchor to take the artwork down **11 times**: eight times on its Patreon and TikTok, the channels it points people to for contact, and three times by email. It said no, then stopped answering. We then told the owners of the artwork what was being used, and where.
+This is our own account, as it happened. We asked Ampchor to take the artwork down **11 times**: eight times on its Patreon and TikTok, the channels it points people to for contact, and three times by email. It said no, then stopped answering. We then contacted the owners of the artwork, by email and by phone, along with government agencies that deal with copyright, and told them what was being used, and where.
 
 ### The change
 
-On **November 28** Ampchor's website replaced the artwork with public-domain and Creative Commons media. It gave no reason, and it hasn't said anything about the artwork it used before.
+On **November 28** Ampchor's website replaced the artwork with public-domain and Creative Commons media, all at once. It didn't tell us, and it made no public statement: no reason given, and nothing said about the artwork it had used before.
+
+**Why it changed is our speculation, not something we can show.** Ampchor had refused 11 requests and then gone quiet, so we don't think it changed its mind on its own. We think it's more than likely that the many emails and phone calls to the owners of that artwork, and to the agencies that handle copyright, led to formal demands, and that those demands are what caused such a sudden, complete change to how Ampchor shows off its product.
 
 ## Borrowed fame: real TV networks shown as Ampchor channels {#no-borrowed-fame}
 
@@ -193,7 +195,7 @@ So the app could, technically, be opened in a browser on another device. The ser
 
 ## Ampchor's side {#ampchors-side}
 
-Ampchor answered our requests about the artwork by saying no, then stopped replying, and later blocked us. Apart from the remark quoted above, it hasn't responded to any of this. If it wants to, we'll add its reply.
+Ampchor answered our requests to take down the copyrighted artwork by saying no, then stopped replying, and later blocked us. When the artwork did come down, it said nothing to us and made no public statement. Apart from the remark quoted above, it hasn't responded to any of this. If it wants to, we'll add its reply.
 
 ## A note from us {#a-note-from-us}
 
