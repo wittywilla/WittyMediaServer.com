@@ -115,7 +115,7 @@
         "headline": ["Trick or stream.", "No ghosts in the machine.", "Spooky season, self-hosted."], "names": [["Spooky", "Media", "Server"], ["Crypt", "Media", "Server"]] },
       { "id": "veterans-day", "title": "Veterans Day", "date": { "fixed": "11-11" }, "before": 3, "after": 0,
         "headline": ["Thank you, veterans."] },
-      { "id": "thanksgiving", "title": "Thanksgiving", "date": { "nth": [11, 4, 4] }, "before": 14, "after": 3,
+      { "id": "thanksgiving", "title": "Thanksgiving", "date": { "nth": [11, 4, 4] }, "before": 14, "after": 3, "hat": "turkey",
         "headline": ["Thankful for no subscriptions.", "Leftovers and a long movie."], "names": [["Turkey", "Day", "Server"]] },
       { "id": "hanukkah", "title": "Hanukkah", "date": { "hebrew": ["Kislev", 25] }, "days": 8, "before": 10, "after": 0,
         "headline": ["Happy Hanukkah.", "Eight nights, eight movies."], "names": [["Eight", "Nights", "Server"]] },
