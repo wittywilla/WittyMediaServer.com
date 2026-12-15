@@ -6,21 +6,29 @@ date: 2026-12-15
 
 **WittyMediaServer 0.9.5-alpha** will be the last release of today's code: a server written in Go, a desktop app built on Electron, and separate Swift and Kotlin apps for Apple and Android devices. After it comes **0.10.0-alpha**, one big release that rebuilds all of it in **Rust**: the server, every module, the tools for making modules, and every app.
 
-It's the biggest change the project has made. This article explains what's in it, why we're doing it now, and what it should do for you.
+It's the biggest change the project has made. This article explains what's in it, how it fits the goals for 0.10.0-alpha, and what it should do for you.
 
-## Why now
+## The goals, and why Rust now
 
-0.10.0-alpha was already going to rebuild nearly everything. It's the release that makes [modules carry everything they need](/news/modules-that-own-everything/): every module moves out of the server into a project of its own, on a new module system, with tools anyone can use to make one. The apps are being rebuilt to draw what modules describe. With all of that being written again anyway, it makes sense to write it once, in the language we want to keep, instead of rebuilding it now and rewriting it later.
+0.10.0-alpha is the release that makes [modules carry everything they need](/news/modules-that-own-everything/). It has three aims, in this order:
+
+1. **A platform for modules from anyone.** A module system that's robust, safe for other people's code, and the same for every module, with an SDK good enough that someone outside the project can make a module without asking us anything.
+2. **Every module out of the server.** The server keeps only what every module shares, and nothing that belongs to one module.
+3. **Modules as their own apps.** Any module can be packaged as an app of its own, because the server is just one host for modules.
+
+Reaching those means writing nearly everything again anyway: the module system, every module as it moves out, and the apps, which are rebuilt to draw what modules describe. So rather than rebuild it all now and rewrite it in another language later, we're writing it once, in **Rust**, the language we want to keep. Rust isn't the goal on its own. It's the best way we know to build a platform that's safe for other people's code, light enough for modest hardware, and the same on every device.
+
+**What's changed since the modules article.** That article planned to move modules out one at a time, keeping today's apps working along the way. The plan has grown: everything now lands together, in one release. A server built on the new module system can't run today's modules, and the apps are rebuilt alongside it, so the server, the modules and the apps all switch at once. WittyTV is still first: once WittyPlay and a template module have proved the new way works, WittyTV is the main line of work, and the smaller modules move alongside it.
 
 ## What's in 0.10.0-alpha
 
-- **A new server, in Rust.** Written fresh to the new design, not translated line by line from the Go server. It serves the same kinds of library, playback and streaming you use today, the apps' API, and the web app.
+- **A new server, in Rust.** Written fresh to the new design, not translated line by line from the Go server. It does the job the server does today, with your libraries, playback, streaming and the transcoder, and serves the apps and the web app. Encrypted media is still refused: those guards stay in the server, and get stronger, not weaker.
 - **Every module, in Rust, outside the server.** Each module is rewritten as it moves into its own project. The server keeps only what every module shares: accounts, libraries, playback, the transcoder, the guards and the module store. It holds nothing that only one module uses.
 - **A rebuilt, open module system.** Module API 7: one way in for every module, ours or anyone's, with documented places to add to, features modules can share, permissions you agree to when you install a module, and a supervisor that keeps an eye on each one.
-- **A module SDK.** A command-line tool, `witty`, that makes, checks, tests, builds, signs and publishes a module, and **Studio**, a simple app that does the same with buttons. Both are Rust.
+- **A module SDK.** A command-line tool, `witty`, that makes, checks, tests, builds, signs and publishes a module, and **Studio**, a simple app that does the same with buttons. Both are Rust, and Studio is built with the same toolkit as the new WittyMediaClient, not Electron.
 - **An SDK for server-driven pages.** Modules describe their pages, menus and settings, and every app draws them. The SDK checks those descriptions, including accessibility and TV remote rules, and previews them on a phone, tablet, TV and desktop.
 - **Modules that can be their own apps.** The server becomes one host for modules among others, so a module can also be packaged as an app of its own. WittyPlay and WittyTV go first, as desktop apps.
-- **WittyMediaClient, rebuilt as one native app.** One Rust app for Windows, macOS, Linux, Android, Android TV, iPhone, iPad and Apple TV. It replaces the Electron desktop app and the separate Swift and Kotlin apps.
+- **WittyMediaClient, rebuilt as one native app.** One Rust app for Windows, macOS, Linux, FreeBSD, KDE Plasma Bigscreen, Android, Android TV, iPhone, iPad and Apple TV. It replaces the Electron desktop app and the separate Swift and Kotlin apps.
 - **The web app stays.** You'll still be able to open your server in any browser, with nothing to install.
 
 ## The benefits
@@ -37,7 +45,8 @@ Alongside the rewrite, the module system is rebuilt around **least privilege**:
 
 - **Permissions you agree to.** A module says what it needs, such as your library, the network or the tuner, and you see and agree to that list when you install it.
 - **Narrow keys.** Each module gets its own key with only the access it asked for. A module never sees anyone's sign-in.
-- **A supervisor.** Each module runs in its own process, watched by the server: health checks, restarts, protection against a module that keeps crashing, and limits on what it can use.
+- **A sandbox from the operating system.** Each module runs in its own process, fenced in by the operating system's own sandbox on Linux, macOS and Windows, built from the permissions you agreed to. A module without the network permission can't open a connection at all, and one that has it can reach only the sites it named.
+- **A supervisor.** The server watches every module's processes: health checks, restarts, protection against a module that keeps crashing, and limits on the memory and processor time each one can use.
 - **Pages kept apart.** A module's custom pages run separated from the app, and most modules won't need custom pages at all: they describe their pages, and the app draws them.
 
 Rust doesn't make a sandbox on its own, but it lets the server be the strict, careful gatekeeper that a sandbox needs.
@@ -75,7 +84,7 @@ Rust's compiler is strict. Code that might use a value that isn't there, forget 
 
 ### Making modules is easier, and modules can stand alone
 
-With the SDK, making a module is the same for everyone: `witty new` starts one from a template, `witty dev` runs it with changes showing as you make them, `witty check` and `witty test` say what's wrong in plain words, and `witty publish` sends it to the store. Studio does the same for people who'd rather click. Modules follow one documented contract that doesn't depend on Rust, so other languages stay possible later. And because the server is just one host of that contract, a module can become an **app of its own**, for people who want just that one thing.
+With the SDK, making a module is the same for everyone: `witty new` starts one from a template, `witty dev` runs it with changes showing as you make them, `witty check` and `witty test` say what's wrong in plain words, and `witty publish` sends it to the store. Studio does the same for people who'd rather click. A developer site, built from the same schemas, will document every place a module can add to and every page component, and anyone will be able to publish modules to the store with their own developer key, under written review rules. Modules follow one documented contract that doesn't depend on Rust, so other languages stay possible later. And because the server is just one host of that contract, a module can become an **app of its own**, for people who want just that one thing.
 
 ## What it means for you
 
@@ -86,6 +95,6 @@ With the SDK, making a module is the same for everyone: `witty new` starts one f
 
 ## When
 
-This is a long piece of work, and there's **no date** for 0.10.0-alpha. It ships when it's ready: when every module is out of the server and on the new system, every app is rebuilt, and someone outside the project has made a working module from the SDK's documents alone.
+This is a long piece of work, and there's **no date** for 0.10.0-alpha. It ships when it's ready: when nothing of any module is left in the server, every one of our modules is on the new system and in the store, WittyPlay and WittyTV build as apps of their own, every app draws module pages the same way, and someone outside the project has made a working module from the SDK's documents alone.
 
 You won't have to wait for it to see it, though. After 0.9.5-alpha, every project moves to [alpha, beta and stable channels](/news/alpha-beta-and-stable/). Once the `alpha` branch exists, it's where 0.10.0-alpha is built, and it builds **every night**. A nightly is the newest and least tried build there is, so it's for following along and telling us what you find, not for the server your household relies on.
