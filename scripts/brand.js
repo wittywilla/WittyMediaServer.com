@@ -11,24 +11,13 @@
   if (!box || !window.matchMedia || matchMedia('(prefers-reduced-motion: reduce)').matches) return
 
   // [before, highlighted, after]: the highlighted part takes the accent, as "Media" does.
+  // The joke names are in content/quips.json; holidays that are on (scripts/_seasons.js)
+  // take every other turn, one holiday after another.
   const HOME = ['Witty', 'Media', 'Server']
-  const NAMES = [
-    ['Dave’s', 'Media', 'Server'],
-    ['Grandma’s', 'Media', 'Server'],
-    ['Priya’s', 'Media', 'Server'],
-    ['Mum’s', 'Media', 'Server'],
-    ['Alex’s', 'Media', 'Server'],
-    ['TheBasement', 'Media', 'Server'],
-    ['Dorm', 'Room', 'Cinema'],
-    ['Movie', 'Night', 'HQ'],
-    ['The', 'Family', 'Vault'],
-    ['Sam’s', 'Secret', 'Stash'],
-    ['Couch', 'Cinema', ''],
-    ['Binge', 'Station', ''],
-    ['TheShed', 'Media', 'Server'],
-    ['Nan’s', 'DVD', 'Shelf'],
-    ['Not', 'Another', 'Subscription'],
-  ]
+  const NAMES = window.WMS_QUIPS?.names || []
+  const SEASONAL = []
+  const lists = (window.WMS_SEASONS || []).map((s) => s.names)
+  for (let i = 0; lists.some((l) => i < l.length); i++) for (const l of lists) if (i < l.length) SEASONAL.push(l[i])
   const HOLD_HOME_FIRST = 9000   // before the first change
   const HOLD_HOME = 16000        // the real name, between jokes
   const HOLD_JOKE = 2800         // a joke name
@@ -52,7 +41,7 @@
   // the buttons are held to the right edge, so the room is the space before them.
   // Measured on an invisible copy, so the real name never flickers, and again once the font has
   // loaded and whenever the window's size changes, since both change how wide a name is.
-  let fits = []
+  let fits = [], fitsSeasonal = []
   const bar = box.closest('.wrap')
   const fit = () => {
     const nav = bar?.querySelector('.nav'), tools = bar?.querySelector('.tools')
@@ -64,7 +53,9 @@
     box.after(ghost)
     const measure = (p, caret) => { ghost.innerHTML = html(p, text(p).length, caret); return ghost.getBoundingClientRect().width }
     const home = measure(HOME, false)
-    fits = NAMES.filter((p) => measure(p, false) <= home * 1.12 && measure(p, true) <= room + 0.5)
+    const ok = (p) => measure(p, false) <= home * 1.12 && measure(p, true) <= room + 0.5
+    fits = NAMES.filter(ok)
+    fitsSeasonal = SEASONAL.filter(ok)
     ghost.remove()
   }
   fit()
@@ -91,16 +82,21 @@
     for (let n = keep; n <= b.length; n++) { show(to, n, true); await sleep(TYPE + (Math.random() * 40 - 20)) }
   }
 
-  let last = -1
+  let last = -1, turn = 0, next = 0
+  const pick = () => {
+    // Every other joke is a holiday's, while one is on.
+    if (fitsSeasonal.length && (turn++ % 2 === 0 || !fits.length)) return fitsSeasonal[next++ % fitsSeasonal.length]
+    let i
+    do i = Math.floor(Math.random() * fits.length); while (fits.length > 1 && i === last)
+    last = i
+    return fits[i]
+  }
   const loop = async () => {
     await sleep(HOLD_HOME_FIRST)
     for (;;) {
       await ready()
-      if (!fits.length) { await sleep(HOLD_HOME); continue }
-      let i
-      do i = Math.floor(Math.random() * fits.length); while (fits.length > 1 && i === last)
-      last = i
-      const name = fits[i] // the list can change while it's showing, if the window is resized
+      if (!fits.length && !fitsSeasonal.length) { await sleep(HOLD_HOME); continue }
+      const name = pick() // the lists can change while it's showing, if the window is resized
       await morph(HOME, name)
       await sleep(HOLD_JOKE)
       await morph(name, HOME)

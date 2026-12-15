@@ -23,6 +23,7 @@
 import fs from 'node:fs'
 import path from 'node:path'
 import { fileURLToPath } from 'node:url'
+import { checkQuips } from './lib/quips.mjs'
 
 // Names that never appear on the site: other media servers. Stored encoded so
 // they aren't written out in this repository either.
@@ -125,7 +126,7 @@ function walk(dir) {
 
 if (process.argv[1] && fileURLToPath(import.meta.url) === path.resolve(process.argv[1])) {
   const root = path.dirname(fileURLToPath(import.meta.url))
-  const problems = check({ root, out: path.join(root, 'site') })
+  const problems = [...checkQuips(root), ...check({ root, out: path.join(root, 'site') })]
   for (const p of problems) console.log(`${p.level === 'error' ? '✗' : '!'} ${p.message}`)
   const errors = problems.filter((p) => p.level === 'error').length
   console.log(problems.length ? `${errors} problems, ${problems.length - errors} warnings.` : 'All good.')

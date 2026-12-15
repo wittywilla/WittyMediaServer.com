@@ -8,46 +8,25 @@
 (() => {
   'use strict'
   const box = document.querySelector('.hero h1 .hero-type')
-  if (!box || !window.matchMedia || matchMedia('(prefers-reduced-motion: reduce)').matches) return
+  const Q = window.WMS_QUIPS
+  if (!box || !Q) return
 
-  const LINES = [
-    'Right at home.',
-    'Right away, anywhere.',
-    'Yours to keep.',
-    'No Pro tier. No anchor fees.',
-    'From the shelf to the sofa.',
-    'Actually built in-house.',
-    'Menus and all.',
-    'Source included. No chores.',
-    'No account. No fees.',
-    'Cut the anchor. Keep the media.',
-    'On every screen in the house.',
-    'Unanchored. Unchained.',
-    'Not rented. Owned.',
-    'Open source. Not a chore.',
-    'No kill switch included.',
-    'No DRM. Some can’t say the same.',
-    'Nothing phoning home. Unlike some.',
-    'Your server, your rules.',
-    'Turned up to eleven amps.',
-    'Zero subscriptions.',
-    'All amped up, no strings.',
-    'Popcorn not included.',
-    'Weigh anchor. Sail free.',
-    'Disc menus? Of course.',
-    'Our own work. Receipts included.',
-    'Free. Like, actually free.',
-    'No Patreon required.',
-    'No upgrade nags. Ever.',
-    'Your couch, your server.',
-    'Not Ampslop. Never was.',
-    'Ampflop could never.',
-    'Open source. Take notes, Ampflop.',
-    'No Pro tier. Sorry, Ampslop.',
-    'No fingerprints. Looking at you.',
-  ]
-  // The first line stays first; the rest come in a fresh order each visit.
-  for (let i = LINES.length - 1; i > 1; i--) { const j = 1 + Math.floor(Math.random() * i); [LINES[i], LINES[j]] = [LINES[j], LINES[i]] }
+  // The lines are in content/quips.json. The first stays first; the rest come in a fresh
+  // order each visit. Holidays that are on (scripts/_seasons.js) take every other turn,
+  // one holiday after another, the nearest first, so each of them gets seen.
+  const shuffle = (a) => { for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]] } return a }
+  const base = [Q.headline.first, ...shuffle([...Q.headline.lines])]
+  const lists = (window.WMS_SEASONS || []).map((s) => shuffle([...s.headline]))
+  const seasonal = []
+  for (let i = 0; lists.some((l) => i < l.length); i++) for (const l of lists) if (i < l.length) seasonal.push(l[i])
+  const LINES = seasonal.length ? base.flatMap((line, i) => [seasonal[i % seasonal.length], line]) : base
+
+  // Nothing moves for anyone who asks for reduced motion: a holiday's line just stands in.
+  if (!window.matchMedia || matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    if (seasonal.length) box.textContent = seasonal[0]
+    return
+  }
+
   const HOLD_FIRST = 4000 // before the first change
   const HOLD = 4500       // each line, once typed
   const TYPE = 48, ERASE = 26 // ms a character: about twice the top bar's pace
