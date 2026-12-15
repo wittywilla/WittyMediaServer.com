@@ -39,7 +39,7 @@ import * as P from './lib/pages.mjs'
 import { esc, hash, write, isoDate } from './lib/util.mjs'
 import { releaseSummary } from './lib/layout.mjs'
 import { check } from './check.mjs'
-import { quips, checkQuips } from './lib/quips.mjs'
+import { quips, checkQuips, logoVersions } from './lib/quips.mjs'
 import { licenceProblems } from './lib/licences.mjs'
 
 const root = path.dirname(fileURLToPath(import.meta.url))
@@ -136,8 +136,9 @@ async function build() {
   const scripts = ['site.js', ...fs.readdirSync(path.join(root, 'scripts')).filter((f) => f.endsWith('.js') && f !== 'site.js').sort()]
   // content/quips.json goes first, with each holiday's dates worked out (lib/quips.mjs).
   const js = [`window.WMS_QUIPS = ${JSON.stringify(quips(root))}`, ...scripts.map((f) => fs.readFileSync(path.join(root, 'scripts', f), 'utf8'))].join('\n;\n')
-  // Hats the logo wears on holidays (content/quips.json says which, and when).
-  for (const f of fs.readdirSync(path.join(root, 'images', 'hats'))) write(path.join(OUT, 'images', 'hats', f), fs.readFileSync(path.join(root, 'images', 'hats', f)))
+  // What the logo wears on holidays, and its holiday colours (content/quips.json says which, and when).
+  for (const f of fs.readdirSync(path.join(root, 'images', 'decor'))) write(path.join(OUT, 'images', 'decor', f), fs.readFileSync(path.join(root, 'images', 'decor', f)))
+  for (const [id, svg] of Object.entries(logoVersions(root))) write(path.join(OUT, 'images', 'decor', `logo-${id}.svg`), svg)
   ctx.assets.css = `/assets/site.${hash(cssMin)}.css`
   ctx.assets.js = `/assets/site.${hash(js)}.js`
   write(path.join(OUT, ctx.assets.css), cssMin)

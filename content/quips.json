@@ -58,70 +58,134 @@
       ["Not", "Another", "Subscription"]
     ]
   },
+  "logos": {
+    "_about": "Colour versions of the logo, made from images/brand/icon.svg at build time by swapping its colours. Its colours are: #20242d and #13151a (background), #16191f (inside), #9e85ff and #7955ff (the ring and its glow), #e0a030 (the dot).",
+    "red-gold": {
+      "#20242d": "#a01818",
+      "#13151a": "#650909",
+      "#16191f": "#7a0e0e",
+      "#9e85ff": "#ffe08a",
+      "#7955ff": "#f2b632",
+      "#e0a030": "#fff2c0"
+    },
+    "pink": {
+      "#9e85ff": "#ff9cc2",
+      "#7955ff": "#ff3b6b",
+      "#e0a030": "#ffd1e0"
+    },
+    "holi": {
+      "#9e85ff": "#ff4fa3",
+      "#7955ff": "#2fb8ff",
+      "#e0a030": "#ffe14d"
+    },
+    "green": {
+      "#9e85ff": "#6fe39a",
+      "#7955ff": "#1c9e4b",
+      "#e0a030": "#f5c542"
+    },
+    "night-gold": {
+      "#20242d": "#123049",
+      "#13151a": "#07192a",
+      "#16191f": "#0c2338",
+      "#9e85ff": "#ffe08a",
+      "#7955ff": "#d9a23a",
+      "#e0a030": "#fff3c4"
+    },
+    "stars-stripes": {
+      "#9e85ff": "#ff5a5a",
+      "#7955ff": "#2b59d9",
+      "#e0a030": "#ffffff"
+    },
+    "gold": {
+      "#9e85ff": "#ffd36b",
+      "#7955ff": "#ff8a1f",
+      "#e0a030": "#fff3b0"
+    },
+    "pumpkin": {
+      "#9e85ff": "#ffb04a",
+      "#7955ff": "#ff6a00",
+      "#e0a030": "#8cff5a"
+    },
+    "blue-silver": {
+      "#9e85ff": "#d6e6ff",
+      "#7955ff": "#3b7bff",
+      "#e0a030": "#ffd34d"
+    },
+    "festive": {
+      "#9e85ff": "#ff6b6b",
+      "#7955ff": "#c81e1e",
+      "#e0a030": "#3ccf6a"
+    },
+    "kwanzaa": {
+      "#9e85ff": "#e03a3a",
+      "#7955ff": "#1c9e4b",
+      "#e0a030": "#ffd34d"
+    }
+  },
   "seasons": {
-    "_about": "Holidays. While one is on (from `before` days ahead of its date to `after` days past its last day), its lines join both rotations, every other line, and its hat (images/hats/<hat>.svg) sits on the logo on every page. Several can be on at once. `date` is one of: {\"fixed\": \"MM-DD\"}, {\"nth\": [month, weekday 0=Sun, n or -1 for last]}, {\"easter\": 0}, {\"hebrew\": [\"Month\", day]}, {\"islamic\": [month, day]}, {\"chinese\": [month, day]}, {\"moon\": \"new\" | \"full\", \"onOrAfter\": \"MM-DD\", \"shift\": days, \"eveningBefore\": hour in India}. `days` is how long it lasts (default 1). Serious days have a headline line and no name or hat.",
+    "_about": "Holidays. While one is on (from `before` days ahead of its date to `after` days past its last day), its lines join both rotations, every other line, and its decorations (`decor`: images/decor/<image>.svg, each with a `place`: corner for a tilted hat, top for a headband or anything centred on top, badge for the bottom right, charm for the top right) and its logo colours (`logo`, one of `logos`) show on the logo on every page. Several can be on at once. `date` is one of: {\"fixed\": \"MM-DD\"}, {\"nth\": [month, weekday 0=Sun, n or -1 for last]}, {\"easter\": 0}, {\"hebrew\": [\"Month\", day]}, {\"islamic\": [month, day]}, {\"chinese\": [month, day]}, {\"moon\": \"new\" | \"full\", \"onOrAfter\": \"MM-DD\", \"shift\": days, \"eveningBefore\": hour in India}. `days` is how long it lasts (default 1). Serious days have a headline line and nothing else.",
     "list": [
-      { "id": "new-years-eve", "title": "New Year’s Eve", "date": { "fixed": "12-31" }, "before": 4, "after": 0, "hat": "party",
+      { "id": "new-years-eve", "title": "New Year’s Eve", "date": { "fixed": "12-31" }, "before": 4, "after": 0, "decor": [{ "image": "party", "place": "corner" }],
         "headline": ["Counting down. Queue loaded."], "names": [["Ball", "Drop", "Server"]] },
-      { "id": "new-years-day", "title": "New Year’s Day", "date": { "fixed": "01-01" }, "before": 1, "after": 1, "hat": "party",
+      { "id": "new-years-day", "title": "New Year’s Day", "date": { "fixed": "01-01" }, "before": 1, "after": 1, "decor": [{ "image": "party", "place": "corner" }],
         "headline": ["New year. Same server.", "Resolution: watch more."], "names": [["New", "Year", "Server"]] },
       { "id": "mlk-day", "title": "Martin Luther King Jr. Day", "date": { "nth": [1, 1, 3] }, "before": 3, "after": 0,
         "headline": ["Honouring Dr. King today."] },
-      { "id": "lunar-new-year", "title": "Lunar New Year", "date": { "chinese": [1, 1] }, "before": 14, "after": 4,
+      { "id": "lunar-new-year", "title": "Lunar New Year", "date": { "chinese": [1, 1] }, "before": 14, "after": 4, "decor": [{ "image": "red-lantern", "place": "charm" }], "logo": "red-gold",
         "headline": ["Happy Lunar New Year.", "Reunion dinner, then a movie."], "names": [["Lucky", "Red", "Server"]] },
-      { "id": "valentines-day", "title": "Valentine’s Day", "date": { "fixed": "02-14" }, "before": 14, "after": 0, "hat": "hearts",
+      { "id": "valentines-day", "title": "Valentine’s Day", "date": { "fixed": "02-14" }, "before": 14, "after": 0, "decor": [{ "image": "hearts", "place": "top" }], "logo": "pink",
         "headline": ["Movie night for two.", "Yours, and your Valentine’s."], "names": [["Date", "Night", "Server"]] },
       { "id": "presidents-day", "title": "Presidents’ Day", "date": { "nth": [2, 1, 3] }, "before": 3, "after": 0,
         "headline": ["Long weekend, long playlist."], "names": [["Oval", "Office", "TV"]] },
-      { "id": "holi", "title": "Holi", "date": { "moon": "full", "onOrAfter": "02-26", "shift": 1 }, "before": 10, "after": 1,
+      { "id": "holi", "title": "Holi", "date": { "moon": "full", "onOrAfter": "02-26", "shift": 1 }, "before": 10, "after": 1, "logo": "holi",
         "headline": ["Happy Holi. Bring the colour."], "names": [["Holi", "Colour", "Server"]] },
-      { "id": "leap-day", "title": "Leap Day", "date": { "fixed": "02-29" }, "before": 3, "after": 0,
+      { "id": "leap-day", "title": "Leap Day", "date": { "fixed": "02-29" }, "before": 3, "after": 0, "decor": [{ "image": "frog", "place": "badge" }],
         "headline": ["One extra day to watch.", "Leap day. Bonus episode.", "Free day. Like the software."], "names": [["Leap", "Day", "Server"], ["Bonus", "Day", "Cinema"]] },
-      { "id": "st-patricks-day", "title": "St Patrick’s Day", "date": { "fixed": "03-17" }, "before": 10, "after": 0, "hat": "leprechaun",
+      { "id": "st-patricks-day", "title": "St Patrick’s Day", "date": { "fixed": "03-17" }, "before": 10, "after": 0, "decor": [{ "image": "leprechaun", "place": "corner" }], "logo": "green",
         "headline": ["No luck needed. It’s yours."], "names": [["Lucky", "Media", "Server"]] },
-      { "id": "ramadan", "title": "Ramadan", "date": { "islamic": [9, 1] }, "days": 29, "before": 3, "after": 0,
+      { "id": "ramadan", "title": "Ramadan", "date": { "islamic": [9, 1] }, "days": 29, "before": 3, "after": 0, "decor": [{ "image": "lantern", "place": "charm" }], "logo": "night-gold",
         "headline": ["Ramadan Mubarak.", "Something for after iftar."], "names": [["Iftar", "Movie", "Night"]] },
-      { "id": "eid-al-fitr", "title": "Eid al-Fitr", "date": { "islamic": [10, 1] }, "days": 3, "before": 1, "after": 0,
+      { "id": "eid-al-fitr", "title": "Eid al-Fitr", "date": { "islamic": [10, 1] }, "days": 3, "before": 1, "after": 0, "decor": [{ "image": "crescent", "place": "charm" }], "logo": "night-gold",
         "headline": ["Eid Mubarak!"], "names": [["Eid", "Movie", "Night"]] },
       { "id": "passover", "title": "Passover", "date": { "hebrew": ["Nisan", 15] }, "days": 8, "before": 10, "after": 0,
         "headline": ["Chag Pesach sameach.", "Why is this night different?"], "names": [["Seder", "Movie", "Night"]] },
-      { "id": "easter", "title": "Easter", "date": { "easter": 0 }, "before": 14, "after": 1, "hat": "bunny-ears",
+      { "id": "easter", "title": "Easter", "date": { "easter": 0 }, "before": 14, "after": 1, "decor": [{ "image": "bunny-ears", "place": "top" }],
         "headline": ["Happy Easter.", "Hidden extras. No hunt needed."], "names": [["Easter", "Egg", "Server"]] },
-      { "id": "vesak", "title": "Vesak", "date": { "moon": "full", "onOrAfter": "05-01", "shift": 0 }, "before": 3, "after": 0,
+      { "id": "vesak", "title": "Vesak", "date": { "moon": "full", "onOrAfter": "05-01", "shift": 0 }, "before": 3, "after": 0, "decor": [{ "image": "lotus", "place": "badge" }],
         "headline": ["A peaceful Vesak to all."] },
       { "id": "mothers-day", "title": "Mother’s Day", "date": { "nth": [5, 0, 2] }, "before": 10, "after": 0,
         "headline": ["Mum picks the movie today."], "names": [["Mum’s", "Movie", "Night"]] },
       { "id": "memorial-day", "title": "Memorial Day", "date": { "nth": [5, 1, -1] }, "before": 3, "after": 0,
         "headline": ["Remembering those who served."] },
-      { "id": "eid-al-adha", "title": "Eid al-Adha", "date": { "islamic": [12, 10] }, "days": 4, "before": 3, "after": 0,
+      { "id": "eid-al-adha", "title": "Eid al-Adha", "date": { "islamic": [12, 10] }, "days": 4, "before": 3, "after": 0, "decor": [{ "image": "crescent", "place": "charm" }], "logo": "night-gold",
         "headline": ["Eid al-Adha Mubarak."], "names": [["Eid", "Family", "Vault"]] },
       { "id": "fathers-day", "title": "Father’s Day", "date": { "nth": [6, 0, 3] }, "before": 10, "after": 0,
         "headline": ["Dad picks the movie today."], "names": [["Dad’s", "Media", "Server"]] },
       { "id": "juneteenth", "title": "Juneteenth", "date": { "fixed": "06-19" }, "before": 3, "after": 0,
         "headline": ["Celebrating Juneteenth."] },
-      { "id": "independence-day", "title": "Independence Day", "date": { "fixed": "07-04" }, "before": 14, "after": 1, "hat": "uncle-sam",
+      { "id": "independence-day", "title": "Independence Day", "date": { "fixed": "07-04" }, "before": 14, "after": 1, "decor": [{ "image": "uncle-sam", "place": "corner" }], "logo": "stars-stripes",
         "headline": ["Independence, self-hosted.", "Declare independence from subs."], "names": [["Indie", "Media", "Server"]] },
       { "id": "labor-day", "title": "Labor Day", "date": { "nth": [9, 1, 1] }, "before": 5, "after": 0,
         "headline": ["Your server works. You don’t."], "names": [["Day", "Off", "Server"]] },
-      { "id": "rosh-hashanah", "title": "Rosh Hashanah", "date": { "hebrew": ["Tishri", 1] }, "days": 2, "before": 7, "after": 0,
+      { "id": "rosh-hashanah", "title": "Rosh Hashanah", "date": { "hebrew": ["Tishri", 1] }, "days": 2, "before": 7, "after": 0, "decor": [{ "image": "apple-honey", "place": "badge" }],
         "headline": ["Shanah tovah.", "Sweet new year."], "names": [["Sweet", "New", "Year"]] },
       { "id": "yom-kippur", "title": "Yom Kippur", "date": { "hebrew": ["Tishri", 10] }, "before": 1, "after": 0,
         "headline": ["An easy fast to all."] },
       { "id": "indigenous-peoples-day", "title": "Indigenous Peoples’ Day", "date": { "nth": [10, 1, 2] }, "before": 3, "after": 0,
         "headline": ["Honouring Indigenous Peoples."] },
-      { "id": "diwali", "title": "Diwali", "date": { "moon": "new", "onOrAfter": "10-16", "shift": 0, "eveningBefore": 18 }, "days": 3, "before": 14, "after": 2,
+      { "id": "diwali", "title": "Diwali", "date": { "moon": "new", "onOrAfter": "10-16", "shift": 0, "eveningBefore": 18 }, "days": 3, "before": 14, "after": 2, "decor": [{ "image": "diya", "place": "badge" }], "logo": "gold",
         "headline": ["Happy Diwali. Lights on.", "Festival of lights. And screens."], "names": [["Diwali", "Movie", "Night"]] },
-      { "id": "halloween", "title": "Halloween", "date": { "fixed": "10-31" }, "before": 30, "after": 0, "hat": "witch",
+      { "id": "halloween", "title": "Halloween", "date": { "fixed": "10-31" }, "before": 30, "after": 0, "decor": [{ "image": "witch", "place": "corner" }], "logo": "pumpkin",
         "headline": ["Trick or stream.", "No ghosts in the machine.", "Spooky season, self-hosted."], "names": [["Spooky", "Media", "Server"], ["Crypt", "Media", "Server"]] },
       { "id": "veterans-day", "title": "Veterans Day", "date": { "fixed": "11-11" }, "before": 3, "after": 0,
         "headline": ["Thank you, veterans."] },
-      { "id": "thanksgiving", "title": "Thanksgiving", "date": { "nth": [11, 4, 4] }, "before": 14, "after": 3, "hat": "turkey",
+      { "id": "thanksgiving", "title": "Thanksgiving", "date": { "nth": [11, 4, 4] }, "before": 14, "after": 3, "decor": [{ "image": "turkey", "place": "top" }],
         "headline": ["Thankful for no subscriptions.", "Leftovers and a long movie."], "names": [["Turkey", "Day", "Server"]] },
-      { "id": "hanukkah", "title": "Hanukkah", "date": { "hebrew": ["Kislev", 25] }, "days": 8, "before": 10, "after": 0,
+      { "id": "hanukkah", "title": "Hanukkah", "date": { "hebrew": ["Kislev", 25] }, "days": 8, "before": 10, "after": 0, "decor": [{ "image": "menorah", "place": "top" }], "logo": "blue-silver",
         "headline": ["Happy Hanukkah.", "Eight nights, eight movies."], "names": [["Eight", "Nights", "Server"]] },
-      { "id": "christmas", "title": "Christmas", "date": { "fixed": "12-25" }, "before": 30, "after": 1, "hat": "santa",
+      { "id": "christmas", "title": "Christmas", "date": { "fixed": "12-25" }, "before": 30, "after": 1, "decor": [{ "image": "santa", "place": "corner" }], "logo": "festive",
         "headline": ["Merry Christmas.", "Home for the holidays.", "No subscription under the tree.", "All I want is no Ampslop."], "names": [["Santa’s", "Media", "Server"], ["North", "Pole", "Server"]] },
-      { "id": "kwanzaa", "title": "Kwanzaa", "date": { "fixed": "12-26" }, "days": 7, "before": 3, "after": 0,
+      { "id": "kwanzaa", "title": "Kwanzaa", "date": { "fixed": "12-26" }, "days": 7, "before": 3, "after": 0, "decor": [{ "image": "kinara", "place": "top" }], "logo": "kwanzaa",
         "headline": ["Happy Kwanzaa.", "Seven days, seven principles."], "names": [["Kwanzaa", "Movie", "Night"]] }
     ]
   }

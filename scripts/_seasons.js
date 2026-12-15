@@ -3,7 +3,8 @@
 // Which holidays are on today, from content/quips.json (the build puts it in
 // window.WMS_QUIPS, with each holiday's dates worked out: see lib/quips.mjs).
 // The headline (scripts/hero.js) and the top-bar name (scripts/brand.js) mix
-// their lines in, and the nearest holiday with a hat puts it on the logo.
+// their lines in, and the nearest holiday that has them dresses the logo up: its own colours,
+// and hats, headbands, badges or charms.
 // Add ?quip-date=2026-12-20 to any page to see the site as it is on that day.
 (() => {
   'use strict'
@@ -25,14 +26,18 @@
   on.sort((a, b) => away(a.day) - away(b.day))
   window.WMS_SEASONS = on
 
-  const hat = on.find((s) => s.hat)
+  // The nearest holiday that dresses the logo up does: its colours, and each decoration in its place.
+  const dressed = on.find((s) => s.decor.length || s.logo)
   const logo = document.querySelector('.topbar .brand img')
-  if (!hat || !logo) return
-  const img = document.createElement('img')
-  img.className = `logo-hat hat-${hat.hat}`
-  img.src = `/images/hats/${hat.hat}.svg`
-  img.alt = ''
-  img.setAttribute('aria-hidden', 'true')
-  logo.after(img)
-  logo.closest('.brand')?.classList.add('has-hat')
+  if (!dressed || !logo) return
+  if (dressed.logo) logo.src = `/images/decor/logo-${dressed.logo}.svg`
+  for (const d of dressed.decor) {
+    const img = document.createElement('img')
+    img.className = `logo-decor place-${d.place}`
+    img.src = `/images/decor/${d.image}.svg`
+    img.alt = ''
+    img.setAttribute('aria-hidden', 'true')
+    logo.after(img)
+  }
+  logo.closest('.brand')?.classList.add('dressed')
 })()
