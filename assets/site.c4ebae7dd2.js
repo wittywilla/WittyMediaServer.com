@@ -1,3 +1,5 @@
+window.WMS_QUIPS = {"headline":{"first":"Right at home.","lines":["Right away, anywhere.","Yours to keep.","No Pro tier. No anchor fees.","From the shelf to the sofa.","Actually built in-house.","Menus and all.","Source included. No chores.","No account. No fees.","Cut the anchor. Keep the media.","On every screen in the house.","Unanchored. Unchained.","Not rented. Owned.","Open source. Not a chore.","No kill switch included.","No DRM. Some can’t say the same.","Nothing phoning home. Unlike some.","Your server, your rules.","Turned up to eleven amps.","Zero subscriptions.","All amped up, no strings.","Popcorn not included.","Weigh anchor. Sail free.","Disc menus? Of course.","Our own work. Receipts included.","Free. Like, actually free.","No Patreon required.","No upgrade nags. Ever.","Your couch, your server.","Not Ampslop. Never was.","Ampflop could never.","Open source. Take notes, Ampflop.","No Pro tier. Sorry, Ampslop."]},"names":[["Dave’s","Media","Server"],["Grandma’s","Media","Server"],["Priya’s","Media","Server"],["Mum’s","Media","Server"],["Alex’s","Media","Server"],["TheBasement","Media","Server"],["Dorm","Room","Cinema"],["Movie","Night","HQ"],["The","Family","Vault"],["Sam’s","Secret","Stash"],["Couch","Cinema",""],["Binge","Station",""],["TheShed","Media","Server"],["Nan’s","DVD","Shelf"],["Not","Another","Subscription"]],"seasons":[{"id":"new-years-eve","title":"New Year’s Eve","decor":[{"image":"party","place":"corner"}],"logo":null,"headline":["Counting down. Queue loaded."],"names":[["Ball","Drop","Server"]],"on":[["2025-12-27","2025-12-31","2025-12-31"],["2026-12-27","2026-12-31","2026-12-31"],["2027-12-27","2027-12-31","2027-12-31"],["2028-12-27","2028-12-31","2028-12-31"],["2029-12-27","2029-12-31","2029-12-31"],["2030-12-27","2030-12-31","2030-12-31"],["2031-12-27","2031-12-31","2031-12-31"],["2032-12-27","2032-12-31","2032-12-31"],["2033-12-27","2033-12-31","2033-12-31"],["2034-12-27","2034-12-31","2034-12-31"],["2035-12-27","2035-12-31","2035-12-31"],["2036-12-27","2036-12-31","2036-12-31"]]},{"id":"new-years-day","title":"New Year’s Day","decor":[{"image":"party","place":"corner"}],"logo":null,"headline":["New year. Same server.","Resolution: watch more."],"names":[["New","Year","Server"]],"on":[["2024-12-31","2025-01-02","2025-01-01"],["2025-12-31","2026-01-02","2026-01-01"],["2026-12-31","2027-01-02","2027-01-01"],["2027-12-31","2028-01-02","2028-01-01"],["2028-12-31","2029-01-02","2029-01-01"],["2029-12-31","2030-01-02","2030-01-01"],["2030-12-31","2031-01-02","2031-01-01"],["2031-12-31","2032-01-02","2032-01-01"],["2032-12-31","2033-01-02","2033-01-01"],["2033-12-31","2034-01-02","2034-01-01"],["2034-12-31","2035-01-02","2035-01-01"],["2035-12-31","2036-01-02","2036-01-01"]]},{"id":"mlk-day","title":"Martin Luther King Jr. Day","decor":[],"logo":null,"headline":["Honouring Dr. King today."],"names":[],"on":[["2025-01-17","2025-01-20","2025-01-20"],["2026-01-16","2026-01-19","2026-01-19"],["2027-01-15","2027-01-18","2027-01-18"],["2028-01-14","2028-01-17","2028-01-17"],["2029-01-12","2029-01-15","2029-01-15"],["2030-01-18","2030-01-21","2030-01-21"],["2031-01-17","2031-01-20","2031-01-20"],["2032-01-16","2032-01-19","2032-01-19"],["2033-01-14","2033-01-17","2033-01-17"],["2034-01-13","2034-01-16","2034-01-16"],["2035-01-12","2035-01-15","2035-01-15"],["2036-01-18","2036-01-21","2036-01-21"]]},{"id":"lunar-new-year","title":"Lunar New Year","decor":[{"image":"red-lantern","place":"charm"}],"logo":"red-gold","headline":["Happy Lunar New Year.","Reunion dinner, then a movie."],"names":[["Lucky","Red","Server"]],"on":[["2025-01-15","2025-02-02","2025-01-29"],["2026-02-03","2026-02-21","2026-02-17"],["2027-01-24","2027-02-11","2027-02-07"],["2028-01-12","2028-01-30","2028-01-26"],["2029-01-30","2029-02-17","2029-02-13"],["2030-01-19","2030-02-06","2030-02-02"],["2031-01-09","2031-01-27","2031-01-23"],["2032-01-28","2032-02-15","2032-02-11"],["2033-01-17","2033-02-04","2033-01-31"],["2034-02-05","2034-02-23","2034-02-19"],["2035-01-25","2035-02-12","2035-02-08"],["2036-01-14","2036-02-01","2036-01-28"]]},{"id":"valentines-day","title":"Valentine’s Day","decor":[{"image":"hearts","place":"top"}],"logo":"pink","headline":["Movie night for two.","Yours, and your Valentine’s."],"names":[["Date","Night","Server"]],"on":[["2025-01-31","2025-02-14","2025-02-14"],["2026-01-31","2026-02-14","2026-02-14"],["2027-01-31","2027-02-14","2027-02-14"],["2028-01-31","2028-02-14","2028-02-14"],["2029-01-31","2029-02-14","2029-02-14"],["2030-01-31","2030-02-14","2030-02-14"],["2031-01-31","2031-02-14","2031-02-14"],["2032-01-31","2032-02-14","2032-02-14"],["2033-01-31","2033-02-14","2033-02-14"],["2034-01-31","2034-02-14","2034-02-14"],["2035-01-31","2035-02-14","2035-02-14"],["2036-01-31","2036-02-14","2036-02-14"]]},{"id":"presidents-day","title":"Presidents’ Day","decor":[],"logo":null,"headline":["Long weekend, long playlist."],"names":[["Oval","Office","TV"]],"on":[["2025-02-14","2025-02-17","2025-02-17"],["2026-02-13","2026-02-16","2026-02-16"],["2027-02-12","2027-02-15","2027-02-15"],["2028-02-18","2028-02-21","2028-02-21"],["2029-02-16","2029-02-19","2029-02-19"],["2030-02-15","2030-02-18","2030-02-18"],["2031-02-14","2031-02-17","2031-02-17"],["2032-02-13","2032-02-16","2032-02-16"],["2033-02-18","2033-02-21","2033-02-21"],["2034-02-17","2034-02-20","2034-02-20"],["2035-02-16","2035-02-19","2035-02-19"],["2036-02-15","2036-02-18","2036-02-18"]]},{"id":"holi","title":"Holi","decor":[],"logo":"holi","headline":["Happy Holi. Bring the colour."],"names":[["Holi","Colour","Server"]],"on":[["2025-03-05","2025-03-16","2025-03-15"],["2026-02-22","2026-03-05","2026-03-04"],["2027-03-13","2027-03-24","2027-03-23"],["2028-03-02","2028-03-13","2028-03-12"],["2029-02-19","2029-03-02","2029-03-01"],["2030-03-10","2030-03-21","2030-03-20"],["2031-02-28","2031-03-11","2031-03-10"],["2032-02-17","2032-02-28","2032-02-27"],["2033-03-07","2033-03-18","2033-03-17"],["2034-02-24","2034-03-07","2034-03-06"],["2035-03-15","2035-03-26","2035-03-25"],["2036-03-03","2036-03-14","2036-03-13"]]},{"id":"leap-day","title":"Leap Day","decor":[{"image":"frog","place":"badge"}],"logo":null,"headline":["One extra day to watch.","Leap day. Bonus episode.","Free day. Like the software."],"names":[["Leap","Day","Server"],["Bonus","Day","Cinema"]],"on":[["2028-02-26","2028-02-29","2028-02-29"],["2032-02-26","2032-02-29","2032-02-29"],["2036-02-26","2036-02-29","2036-02-29"]]},{"id":"st-patricks-day","title":"St Patrick’s Day","decor":[{"image":"leprechaun","place":"corner"}],"logo":"green","headline":["No luck needed. It’s yours."],"names":[["Lucky","Media","Server"]],"on":[["2025-03-07","2025-03-17","2025-03-17"],["2026-03-07","2026-03-17","2026-03-17"],["2027-03-07","2027-03-17","2027-03-17"],["2028-03-07","2028-03-17","2028-03-17"],["2029-03-07","2029-03-17","2029-03-17"],["2030-03-07","2030-03-17","2030-03-17"],["2031-03-07","2031-03-17","2031-03-17"],["2032-03-07","2032-03-17","2032-03-17"],["2033-03-07","2033-03-17","2033-03-17"],["2034-03-07","2034-03-17","2034-03-17"],["2035-03-07","2035-03-17","2035-03-17"],["2036-03-07","2036-03-17","2036-03-17"]]},{"id":"ramadan","title":"Ramadan","decor":[{"image":"lantern","place":"charm"}],"logo":"night-gold","headline":["Ramadan Mubarak.","Something for after iftar."],"names":[["Iftar","Movie","Night"]],"on":[["2025-02-26","2025-03-29","2025-03-01"],["2026-02-15","2026-03-18","2026-02-18"],["2027-02-05","2027-03-08","2027-02-08"],["2028-01-25","2028-02-25","2028-01-28"],["2029-01-13","2029-02-13","2029-01-16"],["2030-01-02","2030-02-02","2030-01-05"],["2030-12-23","2031-01-23","2030-12-26"],["2031-12-13","2032-01-13","2031-12-16"],["2032-12-01","2033-01-01","2032-12-04"],["2033-11-20","2033-12-21","2033-11-23"],["2034-11-09","2034-12-10","2034-11-12"],["2035-10-29","2035-11-29","2035-11-01"],["2036-10-18","2036-11-18","2036-10-21"]]},{"id":"eid-al-fitr","title":"Eid al-Fitr","decor":[{"image":"crescent","place":"charm"}],"logo":"night-gold","headline":["Eid Mubarak!"],"names":[["Eid","Movie","Night"]],"on":[["2025-03-29","2025-04-01","2025-03-30"],["2026-03-19","2026-03-22","2026-03-20"],["2027-03-08","2027-03-11","2027-03-09"],["2028-02-25","2028-02-28","2028-02-26"],["2029-02-13","2029-02-16","2029-02-14"],["2030-02-03","2030-02-06","2030-02-04"],["2031-01-23","2031-01-26","2031-01-24"],["2032-01-13","2032-01-16","2032-01-14"],["2033-01-02","2033-01-05","2033-01-03"],["2033-12-22","2033-12-25","2033-12-23"],["2034-12-11","2034-12-14","2034-12-12"],["2035-11-30","2035-12-03","2035-12-01"],["2036-11-18","2036-11-21","2036-11-19"]]},{"id":"passover","title":"Passover","decor":[],"logo":null,"headline":["Chag Pesach sameach.","Why is this night different?"],"names":[["Seder","Movie","Night"]],"on":[["2025-04-03","2025-04-20","2025-04-13"],["2026-03-23","2026-04-09","2026-04-02"],["2027-04-12","2027-04-29","2027-04-22"],["2028-04-01","2028-04-18","2028-04-11"],["2029-03-21","2029-04-07","2029-03-31"],["2030-04-08","2030-04-25","2030-04-18"],["2031-03-29","2031-04-15","2031-04-08"],["2032-03-17","2032-04-03","2032-03-27"],["2033-04-04","2033-04-21","2033-04-14"],["2034-03-25","2034-04-11","2034-04-04"],["2035-04-14","2035-05-01","2035-04-24"],["2036-04-02","2036-04-19","2036-04-12"]]},{"id":"easter","title":"Easter","decor":[{"image":"bunny-ears","place":"top"}],"logo":null,"headline":["Happy Easter.","Hidden extras. No hunt needed."],"names":[["Easter","Egg","Server"]],"on":[["2025-04-06","2025-04-21","2025-04-20"],["2026-03-22","2026-04-06","2026-04-05"],["2027-03-14","2027-03-29","2027-03-28"],["2028-04-02","2028-04-17","2028-04-16"],["2029-03-18","2029-04-02","2029-04-01"],["2030-04-07","2030-04-22","2030-04-21"],["2031-03-30","2031-04-14","2031-04-13"],["2032-03-14","2032-03-29","2032-03-28"],["2033-04-03","2033-04-18","2033-04-17"],["2034-03-26","2034-04-10","2034-04-09"],["2035-03-11","2035-03-26","2035-03-25"],["2036-03-30","2036-04-14","2036-04-13"]]},{"id":"vesak","title":"Vesak","decor":[{"image":"lotus","place":"badge"}],"logo":null,"headline":["A peaceful Vesak to all."],"names":[],"on":[["2025-05-09","2025-05-12","2025-05-12"],["2026-04-28","2026-05-01","2026-05-01"],["2027-05-17","2027-05-20","2027-05-20"],["2028-05-06","2028-05-09","2028-05-09"],["2029-05-25","2029-05-28","2029-05-28"],["2030-05-14","2030-05-17","2030-05-17"],["2031-05-04","2031-05-07","2031-05-07"],["2032-05-22","2032-05-25","2032-05-25"],["2033-05-11","2033-05-14","2033-05-14"],["2034-04-30","2034-05-03","2034-05-03"],["2035-05-19","2035-05-22","2035-05-22"],["2036-05-07","2036-05-10","2036-05-10"]]},{"id":"mothers-day","title":"Mother’s Day","decor":[],"logo":null,"headline":["Mum picks the movie today."],"names":[["Mum’s","Movie","Night"]],"on":[["2025-05-01","2025-05-11","2025-05-11"],["2026-04-30","2026-05-10","2026-05-10"],["2027-04-29","2027-05-09","2027-05-09"],["2028-05-04","2028-05-14","2028-05-14"],["2029-05-03","2029-05-13","2029-05-13"],["2030-05-02","2030-05-12","2030-05-12"],["2031-05-01","2031-05-11","2031-05-11"],["2032-04-29","2032-05-09","2032-05-09"],["2033-04-28","2033-05-08","2033-05-08"],["2034-05-04","2034-05-14","2034-05-14"],["2035-05-03","2035-05-13","2035-05-13"],["2036-05-01","2036-05-11","2036-05-11"]]},{"id":"memorial-day","title":"Memorial Day","decor":[],"logo":null,"headline":["Remembering those who served."],"names":[],"on":[["2025-05-23","2025-05-26","2025-05-26"],["2026-05-22","2026-05-25","2026-05-25"],["2027-05-28","2027-05-31","2027-05-31"],["2028-05-26","2028-05-29","2028-05-29"],["2029-05-25","2029-05-28","2029-05-28"],["2030-05-24","2030-05-27","2030-05-27"],["2031-05-23","2031-05-26","2031-05-26"],["2032-05-28","2032-05-31","2032-05-31"],["2033-05-27","2033-05-30","2033-05-30"],["2034-05-26","2034-05-29","2034-05-29"],["2035-05-25","2035-05-28","2035-05-28"],["2036-05-23","2036-05-26","2036-05-26"]]},{"id":"eid-al-adha","title":"Eid al-Adha","decor":[{"image":"crescent","place":"charm"}],"logo":"night-gold","headline":["Eid al-Adha Mubarak."],"names":[["Eid","Family","Vault"]],"on":[["2025-06-03","2025-06-09","2025-06-06"],["2026-05-24","2026-05-30","2026-05-27"],["2027-05-13","2027-05-19","2027-05-16"],["2028-05-02","2028-05-08","2028-05-05"],["2029-04-21","2029-04-27","2029-04-24"],["2030-04-10","2030-04-16","2030-04-13"],["2031-03-30","2031-04-05","2031-04-02"],["2032-03-19","2032-03-25","2032-03-22"],["2033-03-09","2033-03-15","2033-03-12"],["2034-02-26","2034-03-04","2034-03-01"],["2035-02-16","2035-02-22","2035-02-19"],["2036-02-05","2036-02-11","2036-02-08"]]},{"id":"fathers-day","title":"Father’s Day","decor":[],"logo":null,"headline":["Dad picks the movie today."],"names":[["Dad’s","Media","Server"]],"on":[["2025-06-05","2025-06-15","2025-06-15"],["2026-06-11","2026-06-21","2026-06-21"],["2027-06-10","2027-06-20","2027-06-20"],["2028-06-08","2028-06-18","2028-06-18"],["2029-06-07","2029-06-17","2029-06-17"],["2030-06-06","2030-06-16","2030-06-16"],["2031-06-05","2031-06-15","2031-06-15"],["2032-06-10","2032-06-20","2032-06-20"],["2033-06-09","2033-06-19","2033-06-19"],["2034-06-08","2034-06-18","2034-06-18"],["2035-06-07","2035-06-17","2035-06-17"],["2036-06-05","2036-06-15","2036-06-15"]]},{"id":"juneteenth","title":"Juneteenth","decor":[],"logo":null,"headline":["Celebrating Juneteenth."],"names":[],"on":[["2025-06-16","2025-06-19","2025-06-19"],["2026-06-16","2026-06-19","2026-06-19"],["2027-06-16","2027-06-19","2027-06-19"],["2028-06-16","2028-06-19","2028-06-19"],["2029-06-16","2029-06-19","2029-06-19"],["2030-06-16","2030-06-19","2030-06-19"],["2031-06-16","2031-06-19","2031-06-19"],["2032-06-16","2032-06-19","2032-06-19"],["2033-06-16","2033-06-19","2033-06-19"],["2034-06-16","2034-06-19","2034-06-19"],["2035-06-16","2035-06-19","2035-06-19"],["2036-06-16","2036-06-19","2036-06-19"]]},{"id":"independence-day","title":"Independence Day","decor":[{"image":"uncle-sam","place":"corner"}],"logo":"stars-stripes","headline":["Independence, self-hosted.","Declare independence from subs."],"names":[["Indie","Media","Server"]],"on":[["2025-06-20","2025-07-05","2025-07-04"],["2026-06-20","2026-07-05","2026-07-04"],["2027-06-20","2027-07-05","2027-07-04"],["2028-06-20","2028-07-05","2028-07-04"],["2029-06-20","2029-07-05","2029-07-04"],["2030-06-20","2030-07-05","2030-07-04"],["2031-06-20","2031-07-05","2031-07-04"],["2032-06-20","2032-07-05","2032-07-04"],["2033-06-20","2033-07-05","2033-07-04"],["2034-06-20","2034-07-05","2034-07-04"],["2035-06-20","2035-07-05","2035-07-04"],["2036-06-20","2036-07-05","2036-07-04"]]},{"id":"labor-day","title":"Labor Day","decor":[],"logo":null,"headline":["Your server works. You don’t."],"names":[["Day","Off","Server"]],"on":[["2025-08-27","2025-09-01","2025-09-01"],["2026-09-02","2026-09-07","2026-09-07"],["2027-09-01","2027-09-06","2027-09-06"],["2028-08-30","2028-09-04","2028-09-04"],["2029-08-29","2029-09-03","2029-09-03"],["2030-08-28","2030-09-02","2030-09-02"],["2031-08-27","2031-09-01","2031-09-01"],["2032-09-01","2032-09-06","2032-09-06"],["2033-08-31","2033-09-05","2033-09-05"],["2034-08-30","2034-09-04","2034-09-04"],["2035-08-29","2035-09-03","2035-09-03"],["2036-08-27","2036-09-01","2036-09-01"]]},{"id":"rosh-hashanah","title":"Rosh Hashanah","decor":[{"image":"apple-honey","place":"badge"}],"logo":null,"headline":["Shanah tovah.","Sweet new year."],"names":[["Sweet","New","Year"]],"on":[["2025-09-16","2025-09-24","2025-09-23"],["2026-09-05","2026-09-13","2026-09-12"],["2027-09-25","2027-10-03","2027-10-02"],["2028-09-14","2028-09-22","2028-09-21"],["2029-09-03","2029-09-11","2029-09-10"],["2030-09-21","2030-09-29","2030-09-28"],["2031-09-11","2031-09-19","2031-09-18"],["2032-08-30","2032-09-07","2032-09-06"],["2033-09-17","2033-09-25","2033-09-24"],["2034-09-07","2034-09-15","2034-09-14"],["2035-09-27","2035-10-05","2035-10-04"],["2036-09-15","2036-09-23","2036-09-22"]]},{"id":"yom-kippur","title":"Yom Kippur","decor":[],"logo":null,"headline":["An easy fast to all."],"names":[],"on":[["2025-10-01","2025-10-02","2025-10-02"],["2026-09-20","2026-09-21","2026-09-21"],["2027-10-10","2027-10-11","2027-10-11"],["2028-09-29","2028-09-30","2028-09-30"],["2029-09-18","2029-09-19","2029-09-19"],["2030-10-06","2030-10-07","2030-10-07"],["2031-09-26","2031-09-27","2031-09-27"],["2032-09-14","2032-09-15","2032-09-15"],["2033-10-02","2033-10-03","2033-10-03"],["2034-09-22","2034-09-23","2034-09-23"],["2035-10-12","2035-10-13","2035-10-13"],["2036-09-30","2036-10-01","2036-10-01"]]},{"id":"indigenous-peoples-day","title":"Indigenous Peoples’ Day","decor":[],"logo":null,"headline":["Honouring Indigenous Peoples."],"names":[],"on":[["2025-10-10","2025-10-13","2025-10-13"],["2026-10-09","2026-10-12","2026-10-12"],["2027-10-08","2027-10-11","2027-10-11"],["2028-10-06","2028-10-09","2028-10-09"],["2029-10-05","2029-10-08","2029-10-08"],["2030-10-11","2030-10-14","2030-10-14"],["2031-10-10","2031-10-13","2031-10-13"],["2032-10-08","2032-10-11","2032-10-11"],["2033-10-07","2033-10-10","2033-10-10"],["2034-10-06","2034-10-09","2034-10-09"],["2035-10-05","2035-10-08","2035-10-08"],["2036-10-10","2036-10-13","2036-10-13"]]},{"id":"diwali","title":"Diwali","decor":[{"image":"diya","place":"badge"}],"logo":"gold","headline":["Happy Diwali. Lights on.","Festival of lights. And screens."],"names":[["Diwali","Movie","Night"]],"on":[["2025-10-06","2025-10-24","2025-10-20"],["2026-10-25","2026-11-12","2026-11-08"],["2027-10-15","2027-11-02","2027-10-29"],["2028-10-03","2028-10-21","2028-10-17"],["2029-10-22","2029-11-09","2029-11-05"],["2030-10-12","2030-10-30","2030-10-26"],["2031-10-01","2031-10-19","2031-10-15"],["2032-10-19","2032-11-06","2032-11-02"],["2033-10-08","2033-10-26","2033-10-22"],["2034-10-27","2034-11-14","2034-11-10"],["2035-10-16","2035-11-03","2035-10-30"],["2036-10-04","2036-10-22","2036-10-18"]]},{"id":"halloween","title":"Halloween","decor":[{"image":"witch","place":"corner"}],"logo":"pumpkin","headline":["Trick or stream.","No ghosts in the machine.","Spooky season, self-hosted."],"names":[["Spooky","Media","Server"],["Crypt","Media","Server"]],"on":[["2025-10-01","2025-10-31","2025-10-31"],["2026-10-01","2026-10-31","2026-10-31"],["2027-10-01","2027-10-31","2027-10-31"],["2028-10-01","2028-10-31","2028-10-31"],["2029-10-01","2029-10-31","2029-10-31"],["2030-10-01","2030-10-31","2030-10-31"],["2031-10-01","2031-10-31","2031-10-31"],["2032-10-01","2032-10-31","2032-10-31"],["2033-10-01","2033-10-31","2033-10-31"],["2034-10-01","2034-10-31","2034-10-31"],["2035-10-01","2035-10-31","2035-10-31"],["2036-10-01","2036-10-31","2036-10-31"]]},{"id":"veterans-day","title":"Veterans Day","decor":[],"logo":null,"headline":["Thank you, veterans."],"names":[],"on":[["2025-11-08","2025-11-11","2025-11-11"],["2026-11-08","2026-11-11","2026-11-11"],["2027-11-08","2027-11-11","2027-11-11"],["2028-11-08","2028-11-11","2028-11-11"],["2029-11-08","2029-11-11","2029-11-11"],["2030-11-08","2030-11-11","2030-11-11"],["2031-11-08","2031-11-11","2031-11-11"],["2032-11-08","2032-11-11","2032-11-11"],["2033-11-08","2033-11-11","2033-11-11"],["2034-11-08","2034-11-11","2034-11-11"],["2035-11-08","2035-11-11","2035-11-11"],["2036-11-08","2036-11-11","2036-11-11"]]},{"id":"thanksgiving","title":"Thanksgiving","decor":[{"image":"turkey","place":"top"}],"logo":null,"headline":["Thankful for no subscriptions.","Leftovers and a long movie."],"names":[["Turkey","Day","Server"]],"on":[["2025-11-13","2025-11-30","2025-11-27"],["2026-11-12","2026-11-29","2026-11-26"],["2027-11-11","2027-11-28","2027-11-25"],["2028-11-09","2028-11-26","2028-11-23"],["2029-11-08","2029-11-25","2029-11-22"],["2030-11-14","2030-12-01","2030-11-28"],["2031-11-13","2031-11-30","2031-11-27"],["2032-11-11","2032-11-28","2032-11-25"],["2033-11-10","2033-11-27","2033-11-24"],["2034-11-09","2034-11-26","2034-11-23"],["2035-11-08","2035-11-25","2035-11-22"],["2036-11-13","2036-11-30","2036-11-27"]]},{"id":"hanukkah","title":"Hanukkah","decor":[{"image":"menorah","place":"top"}],"logo":"blue-silver","headline":["Happy Hanukkah.","Eight nights, eight movies."],"names":[["Eight","Nights","Server"]],"on":[["2025-12-05","2025-12-22","2025-12-15"],["2026-11-25","2026-12-12","2026-12-05"],["2027-12-15","2028-01-01","2027-12-25"],["2028-12-03","2028-12-20","2028-12-13"],["2029-11-22","2029-12-09","2029-12-02"],["2030-12-11","2030-12-28","2030-12-21"],["2031-11-30","2031-12-17","2031-12-10"],["2032-11-18","2032-12-05","2032-11-28"],["2033-12-07","2033-12-24","2033-12-17"],["2034-11-27","2034-12-14","2034-12-07"],["2035-12-16","2036-01-02","2035-12-26"],["2036-12-04","2036-12-21","2036-12-14"]]},{"id":"christmas","title":"Christmas","decor":[{"image":"santa","place":"corner"}],"logo":"festive","headline":["Merry Christmas.","Home for the holidays.","No subscription under the tree.","All I want is no Ampslop."],"names":[["Santa’s","Media","Server"],["North","Pole","Server"]],"on":[["2025-11-25","2025-12-26","2025-12-25"],["2026-11-25","2026-12-26","2026-12-25"],["2027-11-25","2027-12-26","2027-12-25"],["2028-11-25","2028-12-26","2028-12-25"],["2029-11-25","2029-12-26","2029-12-25"],["2030-11-25","2030-12-26","2030-12-25"],["2031-11-25","2031-12-26","2031-12-25"],["2032-11-25","2032-12-26","2032-12-25"],["2033-11-25","2033-12-26","2033-12-25"],["2034-11-25","2034-12-26","2034-12-25"],["2035-11-25","2035-12-26","2035-12-25"],["2036-11-25","2036-12-26","2036-12-25"]]},{"id":"kwanzaa","title":"Kwanzaa","decor":[{"image":"kinara","place":"top"}],"logo":"kwanzaa","headline":["Happy Kwanzaa.","Seven days, seven principles."],"names":[["Kwanzaa","Movie","Night"]],"on":[["2025-12-23","2026-01-01","2025-12-26"],["2026-12-23","2027-01-01","2026-12-26"],["2027-12-23","2028-01-01","2027-12-26"],["2028-12-23","2029-01-01","2028-12-26"],["2029-12-23","2030-01-01","2029-12-26"],["2030-12-23","2031-01-01","2030-12-26"],["2031-12-23","2032-01-01","2031-12-26"],["2032-12-23","2033-01-01","2032-12-26"],["2033-12-23","2034-01-01","2033-12-26"],["2034-12-23","2035-01-01","2034-12-26"],["2035-12-23","2036-01-01","2035-12-26"],["2036-12-23","2037-01-01","2036-12-26"]]}]}
+;
 // SPDX-License-Identifier: AGPL-3.0-or-later
 // Copyright (C) 2026 WittyWilla and contributors
 // wittymediaserver.com: the few things that need a script. Every page works
@@ -489,6 +491,66 @@
 ;
 // SPDX-License-Identifier: AGPL-3.0-or-later
 // Copyright (C) 2026 WittyWilla and contributors
+// Which holidays are on today, from content/quips.json (the build puts it in
+// window.WMS_QUIPS, with each holiday's dates worked out: see lib/quips.mjs).
+// The headline (scripts/hero.js) and the top-bar name (scripts/brand.js) mix
+// their lines in, and holidays that have them dress the logo up: their own colours, and hats,
+// headbands, badges or charms, taking turns with a slow fade when several are on.
+// Add ?quip-date=2026-12-20 to any page to see the site as it is on that day.
+(() => {
+  'use strict'
+  const Q = window.WMS_QUIPS
+  window.WMS_SEASONS = []
+  if (!Q) return
+  const pad = (n) => String(n).padStart(2, '0')
+  const asked = new URLSearchParams(location.search).get('quip-date') || ''
+  const now = new Date()
+  const today = /^\d{4}-\d{2}-\d{2}$/.test(asked) ? asked : `${now.getFullYear()}-${pad(now.getMonth() + 1)}-${pad(now.getDate())}`
+  const away = (day) => Math.abs(Date.parse(day) - Date.parse(today))
+
+  // Several can be on at once; the one whose day is nearest comes first.
+  const on = []
+  for (const s of Q.seasons) {
+    const w = s.on.find(([from, to]) => from <= today && today <= to)
+    if (w) on.push({ ...s, day: w[2] })
+  }
+  on.sort((a, b) => away(a.day) - away(b.day))
+  window.WMS_SEASONS = on
+
+  // Holidays that dress the logo up do: their own colours, and each decoration in its place.
+  // When more than one is on, they take turns, nearest first, fading slowly from one to the next.
+  const dressed = on.filter((s) => s.decor.length || s.logo)
+  const logo = document.querySelector('.topbar .brand img')
+  const brand = logo?.closest('.brand')
+  if (!dressed.length || !brand) return
+  brand.classList.add('dressed')
+  const looks = dressed.map((s) => {
+    const parts = []
+    const add = (src, cls) => {
+      const img = document.createElement('img')
+      img.className = `logo-look ${cls}`
+      img.src = src
+      img.alt = ''
+      img.setAttribute('aria-hidden', 'true')
+      brand.insertBefore(img, logo.nextSibling)
+      parts.push(img)
+    }
+    // Added in reverse, so decorations sit above the colours.
+    for (const d of [...s.decor].reverse()) add(`/images/decor/${d.image}.svg`, `logo-decor place-${d.place}`)
+    if (s.logo) add(`/images/decor/logo-${s.logo}.svg`, 'logo-colours')
+    return parts
+  })
+  let showing = 0
+  const show = (i) => looks.forEach((parts, j) => parts.forEach((p) => p.classList.toggle('on', i === j)))
+  show(0)
+  // Nothing changes for anyone who asks for reduced motion: the nearest holiday stays.
+  if (looks.length < 2 || !window.matchMedia || matchMedia('(prefers-reduced-motion: reduce)').matches) return
+  setInterval(() => { if (!document.hidden) show(showing = (showing + 1) % looks.length) }, 8000)
+})()
+
+;
+// SPDX-License-Identifier: AGPL-3.0-or-later
+// Copyright (C) 2026 WittyWilla and contributors
 // The name in the top bar, now and then, types itself into the kind of name
 // people give their own servers ("Dave’sMediaServer"), then back again.
 // WittyMediaServer stays up far longer than any joke name. Nothing moves for
@@ -500,24 +562,13 @@
   if (!box || !window.matchMedia || matchMedia('(prefers-reduced-motion: reduce)').matches) return
 
   // [before, highlighted, after]: the highlighted part takes the accent, as "Media" does.
+  // The joke names are in content/quips.json; holidays that are on (scripts/_seasons.js)
+  // take every other turn, one holiday after another.
   const HOME = ['Witty', 'Media', 'Server']
-  const NAMES = [
-    ['Dave’s', 'Media', 'Server'],
-    ['Grandma’s', 'Media', 'Server'],
-    ['Priya’s', 'Media', 'Server'],
-    ['Mum’s', 'Media', 'Server'],
-    ['Alex’s', 'Media', 'Server'],
-    ['TheBasement', 'Media', 'Server'],
-    ['Dorm', 'Room', 'Cinema'],
-    ['Movie', 'Night', 'HQ'],
-    ['The', 'Family', 'Vault'],
-    ['Sam’s', 'Secret', 'Stash'],
-    ['Couch', 'Cinema', ''],
-    ['Binge', 'Station', ''],
-    ['TheShed', 'Media', 'Server'],
-    ['Nan’s', 'DVD', 'Shelf'],
-    ['Not', 'Another', 'Subscription'],
-  ]
+  const NAMES = window.WMS_QUIPS?.names || []
+  const SEASONAL = []
+  const lists = (window.WMS_SEASONS || []).map((s) => s.names)
+  for (let i = 0; lists.some((l) => i < l.length); i++) for (const l of lists) if (i < l.length) SEASONAL.push(l[i])
   const HOLD_HOME_FIRST = 9000   // before the first change
   const HOLD_HOME = 16000        // the real name, between jokes
   const HOLD_JOKE = 2800         // a joke name
@@ -541,7 +592,7 @@
   // the buttons are held to the right edge, so the room is the space before them.
   // Measured on an invisible copy, so the real name never flickers, and again once the font has
   // loaded and whenever the window's size changes, since both change how wide a name is.
-  let fits = []
+  let fits = [], fitsSeasonal = []
   const bar = box.closest('.wrap')
   const fit = () => {
     const nav = bar?.querySelector('.nav'), tools = bar?.querySelector('.tools')
@@ -553,7 +604,9 @@
     box.after(ghost)
     const measure = (p, caret) => { ghost.innerHTML = html(p, text(p).length, caret); return ghost.getBoundingClientRect().width }
     const home = measure(HOME, false)
-    fits = NAMES.filter((p) => measure(p, false) <= home * 1.12 && measure(p, true) <= room + 0.5)
+    const ok = (p) => measure(p, false) <= home * 1.12 && measure(p, true) <= room + 0.5
+    fits = NAMES.filter(ok)
+    fitsSeasonal = SEASONAL.filter(ok)
     ghost.remove()
   }
   fit()
@@ -580,16 +633,21 @@
     for (let n = keep; n <= b.length; n++) { show(to, n, true); await sleep(TYPE + (Math.random() * 40 - 20)) }
   }
 
-  let last = -1
+  let last = -1, turn = 0, next = 0
+  const pick = () => {
+    // Every other joke is a holiday's, while one is on.
+    if (fitsSeasonal.length && (turn++ % 2 === 0 || !fits.length)) return fitsSeasonal[next++ % fitsSeasonal.length]
+    let i
+    do i = Math.floor(Math.random() * fits.length); while (fits.length > 1 && i === last)
+    last = i
+    return fits[i]
+  }
   const loop = async () => {
     await sleep(HOLD_HOME_FIRST)
     for (;;) {
       await ready()
-      if (!fits.length) { await sleep(HOLD_HOME); continue }
-      let i
-      do i = Math.floor(Math.random() * fits.length); while (fits.length > 1 && i === last)
-      last = i
-      const name = fits[i] // the list can change while it's showing, if the window is resized
+      if (!fits.length && !fitsSeasonal.length) { await sleep(HOLD_HOME); continue }
+      const name = pick() // the lists can change while it's showing, if the window is resized
       await morph(HOME, name)
       await sleep(HOLD_JOKE)
       await morph(name, HOME)
@@ -611,46 +669,25 @@
 (() => {
   'use strict'
   const box = document.querySelector('.hero h1 .hero-type')
-  if (!box || !window.matchMedia || matchMedia('(prefers-reduced-motion: reduce)').matches) return
+  const Q = window.WMS_QUIPS
+  if (!box || !Q) return
 
-  const LINES = [
-    'Right at home.',
-    'Right away, anywhere.',
-    'Yours to keep.',
-    'No Pro tier. No anchor fees.',
-    'From the shelf to the sofa.',
-    'Actually built in-house.',
-    'Menus and all.',
-    'Source included. No chores.',
-    'No account. No fees.',
-    'Cut the anchor. Keep the media.',
-    'On every screen in the house.',
-    'Unanchored. Unchained.',
-    'Not rented. Owned.',
-    'Open source. Not a chore.',
-    'No kill switch included.',
-    'No DRM. Some can’t say the same.',
-    'Nothing phoning home. Unlike some.',
-    'Your server, your rules.',
-    'Turned up to eleven amps.',
-    'Zero subscriptions.',
-    'All amped up, no strings.',
-    'Popcorn not included.',
-    'Weigh anchor. Sail free.',
-    'Disc menus? Of course.',
-    'Our own work. Receipts included.',
-    'Free. Like, actually free.',
-    'No Patreon required.',
-    'No upgrade nags. Ever.',
-    'Your couch, your server.',
-    'Not Ampslop. Never was.',
-    'Ampflop could never.',
-    'Open source. Take notes, Ampflop.',
-    'No Pro tier. Sorry, Ampslop.',
-    'No fingerprints. Looking at you.',
-  ]
-  // The first line stays first; the rest come in a fresh order each visit.
-  for (let i = LINES.length - 1; i > 1; i--) { const j = 1 + Math.floor(Math.random() * i); [LINES[i], LINES[j]] = [LINES[j], LINES[i]] }
+  // The lines are in content/quips.json. The first stays first; the rest come in a fresh
+  // order each visit. Holidays that are on (scripts/_seasons.js) take every other turn,
+  // one holiday after another, the nearest first, so each of them gets seen.
+  const shuffle = (a) => { for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]] } return a }
+  const base = [Q.headline.first, ...shuffle([...Q.headline.lines])]
+  const lists = (window.WMS_SEASONS || []).map((s) => shuffle([...s.headline]))
+  const seasonal = []
+  for (let i = 0; lists.some((l) => i < l.length); i++) for (const l of lists) if (i < l.length) seasonal.push(l[i])
+  const LINES = seasonal.length ? base.flatMap((line, i) => [seasonal[i % seasonal.length], line]) : base
+
+  // Nothing moves for anyone who asks for reduced motion: a holiday's line just stands in.
+  if (!window.matchMedia || matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    if (seasonal.length) box.textContent = seasonal[0]
+    return
+  }
+
   const HOLD_FIRST = 4000 // before the first change
   const HOLD = 4500       // each line, once typed
   const TYPE = 48, ERASE = 26 // ms a character: about twice the top bar's pace
@@ -700,4 +737,43 @@
     }
   }
   run()
+})()
+
+;
+// SPDX-License-Identifier: AGPL-3.0-or-later
+// Copyright (C) 2026 WittyWilla and contributors
+// When someone's device asks for reduced motion, the site's animations stay still
+// (scripts/hero.js, scripts/brand.js, scripts/_seasons.js). A note says so once, and
+// how to see them, until it's dismissed. It's text only: nothing here moves either.
+(() => {
+  'use strict'
+  if (!window.matchMedia) return
+  const KEY = 'wms-site-motion-note'
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)')
+  let seen = false
+  try { seen = localStorage.getItem(KEY) === 'seen' } catch { /* storage blocked: show it each visit */ }
+
+  let note = null
+  const hide = () => { note?.remove(); note = null }
+  const show = () => {
+    if (note || seen || !reduce.matches) return
+    note = document.createElement('div')
+    note.className = 'motion-note'
+    note.setAttribute('role', 'status')
+    const text = document.createElement('p')
+    text.textContent = 'Your device asks for reduced motion, so this site’s animations are switched off: the headline and the name at the top stay still, and holiday logos don’t take turns. Everything else works as usual. To see them, turn off Reduce motion in your device’s accessibility settings.'
+    const ok = document.createElement('button')
+    ok.type = 'button'
+    ok.className = 'btn small primary'
+    ok.textContent = 'Got it'
+    ok.addEventListener('click', () => {
+      seen = true
+      try { localStorage.setItem(KEY, 'seen') } catch { /* nothing to keep it in */ }
+      hide()
+    })
+    note.append(text, ok)
+    document.body.append(note)
+  }
+  show()
+  reduce.addEventListener?.('change', () => (reduce.matches ? show() : hide()))
 })()
