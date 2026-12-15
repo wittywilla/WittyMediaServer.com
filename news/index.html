@@ -5,13 +5,13 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-rkz7DBUIJjp7n6Du7CWSXwE6DREcPQm5iiNqm4+bnC0='; style-src 'self'; img-src 'self' data:; connect-src 'self' https://api.github.com https://raw.githubusercontent.com; font-src 'self'; base-uri 'self'; form-action 'none'; object-src 'none'; manifest-src 'self'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
-<title>News and releases · WittyMediaServer</title>
-<meta name="description" content="News about WittyMediaServer, and every release of the server and its apps.">
+<title>News · WittyMediaServer</title>
+<meta name="description" content="Announcements, plans and release notes for WittyMediaServer and its apps.">
 <link rel="canonical" href="https://wittymediaserver.com/news/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="WittyMediaServer">
-<meta property="og:title" content="News and releases">
-<meta property="og:description" content="News about WittyMediaServer, and every release of the server and its apps.">
+<meta property="og:title" content="News">
+<meta property="og:description" content="Announcements, plans and release notes for WittyMediaServer and its apps.">
 <meta property="og:url" content="https://wittymediaserver.com/news/">
 <meta property="og:image" content="https://wittymediaserver.com/images/brand/social.png">
 <meta name="twitter:card" content="summary_large_image">
@@ -23,7 +23,7 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=7208149007">
 <link rel="manifest" href="/site.webmanifest">
 <link rel="alternate" type="application/atom+xml" title="WittyMediaServer news" href="/news/feed.xml">
-<link rel="stylesheet" href="/assets/site.96849b524a.css">
+<link rel="stylesheet" href="/assets/site.8cff282830.css">
 <script>(function(){var t,d=document.documentElement;try{t=localStorage.getItem('wms-site-theme')}catch(e){}if(!t)t=matchMedia('(prefers-color-scheme: light)').matches?'light':'default';d.dataset.theme=t;d.classList.add('js');try{if(localStorage.getItem('wms-site-file-names')==='1')d.classList.add('file-names')}catch(e){}var m=document.querySelector('meta[name=theme-color]'),b=getComputedStyle(d).getPropertyValue('--bg').trim();if(m&&b)m.content=b})()</script>
 <script src="/assets/site.c4ebae7dd2.js" defer></script>
 </head>
@@ -64,229 +64,121 @@
 </div>
 <main id="main">
 
-<header class="page-head">
+<header class="news-mast">
   <div class="wrap">
-    
-    <p class="eyebrow">Project updates</p>
-    <h1>News and releases</h1>
-    <p class="lead">Articles about what changed, and every release of the server and its apps, from GitHub.</p>
-    
-    <div class="btn-row"><a class="btn ghost" href="/news/feed.xml"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 11a8 8 0 0 1 8 8M5 5a14 14 0 0 1 14 14"/><circle cx="6" cy="18" r="1.3"/></svg>News feed</a></div>
+    <div class="news-mast-top">
+      <div class="stack tight">
+        <p class="eyebrow">WittyMediaServer</p>
+        <h1>News</h1>
+        <p class="lead">Announcements, plans and release notes for WittyMediaServer and its apps.</p>
+      </div>
+      <p class="news-updated">Updated <time datetime="2026-12-10">10 December 2026</time></p>
+    </div>
+    <nav class="news-nav" aria-label="News sections">
+      <div class="news-nav-links"><a href="/news/" aria-current="page">Front page</a><a href="/news/articles/">News</a><a href="/news/releases/">Release notes</a></div>
+      <a class="news-feed" href="/news/feed.xml"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 11a8 8 0 0 1 8 8M5 5a14 14 0 0 1 14 14"/><circle cx="6" cy="18" r="1.3"/></svg><span class="feed-word">Feed</span></a>
+    </nav>
   </div>
 </header>
-<section class="section">
-  <div class="wrap">
-    <h2 class="sr-only">Latest articles</h2><div class="grid two gap-lg news-cards"><article class="card link">
-  <div class="art" aria-hidden="true"><img src="/images/brand/icon.svg?v=9cf5c423a5" alt="" width="96" height="96" loading="lazy" decoding="async"></div>
-  <div class="body">
-    <div class="when"><time datetime="2026-12-10">10 December 2026</time></div>
-    <h3><a class="cover" href="/news/about-ampchor/">What we found when we looked at Ampchor</a></h3>
-    <p>Ampchor, a closed-source media app, promoted its paid tier with at least 42 copyrighted films, series, albums and games it doesn&#39;t own, and kept them up through a two-week sale after 11 requests to take them down. Its app leaves components out of its licence notice, and after we described its files, our copy of the free app was switched off. Here is the evidence.</p>
-    <span class="go">Read it<svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+<section class="section news-front">
+  <div class="wrap news-grid">
+    <div class="news-main">
+      <h2 class="sr-only">Top story</h2><article class="story lead">
+  <div class="story-art plain" aria-hidden="true"><img src="/images/brand/icon.svg?v=9cf5c423a5" alt="" width="96" height="96" loading="lazy" decoding="async"></div>
+  <div class="story-body">
+    <p class="kicker">Project news</p>
+    <h3><a href="/news/about-ampchor/">What we found when we looked at Ampchor</a></h3>
+    <p class="dek">Ampchor, a closed-source media app, promoted its paid tier with at least 42 copyrighted films, series, albums and games it doesn&#39;t own, and kept them up through a two-week sale after 11 requests to take them down. Its app leaves components out of its licence notice, and after we described its files, our copy of the free app was switched off. Here is the evidence.</p>
+    <p class="story-meta"><time datetime="2026-12-10">10 December 2026</time></p>
   </div>
-</article><article class="card link">
-  <img src="/images/shots/module-store.webp" alt="" width="1440" height="900" loading="lazy" decoding="async">
-  <div class="body">
-    <div class="when"><time datetime="2026-12-09">9 December 2026</time></div>
-    <h3><a class="cover" href="/news/alpha-beta-and-stable/">Alpha, beta and stable: three channels for every project</a></h3>
-    <p>After WittyMediaServer 0.9.5-alpha, every project moves to three release channels, and nightly builds are coming very soon. Alpha is the newest work, beta is for testers, stable is what we recommend, and the module store lets each server choose which one it follows.</p>
-    <span class="go">Read it<svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+</article>
+      <h2 class="sr-only">More top stories</h2><div class="news-seconds"><article class="story">
+  <div class="story-art"><img src="/images/shots/module-store.webp" alt="" width="1440" height="900" loading="lazy" decoding="async"></div>
+  <div class="story-body">
+    <p class="kicker">Project news</p>
+    <h3><a href="/news/alpha-beta-and-stable/">Alpha, beta and stable: three channels for every project</a></h3>
+    <p class="dek">After WittyMediaServer 0.9.5-alpha, every project moves to three release channels, and nightly builds are coming very soon. Alpha is the newest work, beta is for testers, stable is what we recommend, and the module store lets each server choose which one it follows.</p>
+    <p class="story-meta"><time datetime="2026-12-09">9 December 2026</time></p>
+  </div>
+</article><article class="story">
+  <div class="story-art"><img src="/images/shots/wittytv-guide.webp" alt="" width="1440" height="900" loading="lazy" decoding="async"></div>
+  <div class="story-body">
+    <p class="kicker">Project news</p>
+    <h3><a href="/news/modules-that-own-everything/">Modules that carry everything they need</a></h3>
+    <p class="dek">The next big piece of work makes modules truly modular. Each module will carry its own pages, settings and data, the server will offer named places for any module to add to, and anyone will be able to build a module the same way we do. WittyTV goes first.</p>
+    <p class="story-meta"><time datetime="2026-12-09">9 December 2026</time></p>
   </div>
 </article></div>
-    <div class="mt-12" data-live-releases="wittywilla/WittyMediaServer wittywilla/WittyMediaClient wittywilla/WittyMediaPlayer wittywilla/WittyReader" data-known="wittywilla/WittyMediaServer@v0.9.4-alpha wittywilla/WittyMediaServer@v0.9.3-alpha wittywilla/WittyMediaServer@v0.9.2-alpha wittywilla/WittyMediaServer@v0.9.1-alpha wittywilla/WittyMediaServer@v0.9.0-alpha wittywilla/WittyMediaClient@v0.7.0 wittywilla/WittyMediaServer@withdrawals wittywilla/WittyMediaServer@v0.8.7-alpha wittywilla/WittyMediaServer@v0.8.6-alpha wittywilla/WittyMediaClient@v0.6.4 wittywilla/WittyMediaServer@v0.8.5-alpha wittywilla/WittyMediaClient@v0.6.3 wittywilla/WittyMediaClient@v0.6.2 wittywilla/WittyMediaServer@v0.8.4-alpha wittywilla/WittyMediaClient@v0.6.1 wittywilla/WittyMediaServer@v0.8.3-alpha wittywilla/WittyMediaServer@v0.8.2-alpha wittywilla/WittyMediaClient@v0.6.0 wittywilla/WittyMediaServer@v0.8.1-alpha wittywilla/WittyMediaClient@v0.5.2 wittywilla/WittyMediaServer@v0.8.0-alpha wittywilla/WittyMediaPlayer@v0.1.3 wittywilla/WittyMediaClient@v0.5.1 wittywilla/WittyReader@v0.2.0" data-built="2026-12-15T15:25:24.253Z" data-list=".feed">
-      <h2 class="sr-only">Everything, newest first</h2>
-      <div class="toolbar" data-filter-list="#news-feed" data-empty="#news-none" data-param="show" hidden>
-        <div class="filters" role="group" aria-label="Show">
-          <button type="button" class="chip" data-value="all" aria-pressed="true">Everything</button>
-          <button type="button" class="chip" data-value="article" aria-pressed="false">Articles</button>
-          <button type="button" class="chip" data-value="wittymediaserver" aria-pressed="false">WittyMediaServer</button><button type="button" class="chip" data-value="wittymediaclient" aria-pressed="false">WittyMediaClient</button><button type="button" class="chip" data-value="wittymediaplayer" aria-pressed="false">WittyMediaPlayer</button><button type="button" class="chip" data-value="wittyreader" aria-pressed="false">WittyReader</button>
-        </div>
+      <div class="news-block">
+        <h2 class="news-rule">More news</h2>
+        <div class="news-list"><article class="story row">
+  <div class="story-art plain" aria-hidden="true"><img src="/images/brand/icon.svg?v=9cf5c423a5" alt="" width="96" height="96" loading="lazy" decoding="async"></div>
+  <div class="story-body">
+    <p class="kicker">Project news</p>
+    <h3><a href="/news/your-server-from-anywhere/">Your server from anywhere, with nothing set up on the router</a></h3>
+    <p class="dek">WittyMediaServer 0.8.0-alpha brings peer-to-peer connections. The apps reach your server from anywhere, with no port forwarding, no rented server and no account, encrypted to your server&#39;s key and open only to devices you approved.</p>
+    <p class="story-meta"><time datetime="2026-11-11">11 November 2026</time></p>
+  </div>
+</article><article class="story row">
+  <div class="story-art"><img src="/images/shots/dvd-menu.webp" alt="" width="1440" height="900" loading="lazy" decoding="async"></div>
+  <div class="story-body">
+    <p class="kicker">Project news</p>
+    <h3><a href="/news/firefox-disc-playback/">Better disc playback in Firefox</a></h3>
+    <p class="dek">DVD and Blu-ray pictures and menu buttons line up again in Firefox, including in the mini player.</p>
+    <p class="story-meta"><time datetime="2026-11-02">2 November 2026</time></p>
+  </div>
+</article><article class="story row">
+  <div class="story-art"><img src="/images/shots/module-store.webp" alt="" width="1440" height="900" loading="lazy" decoding="async"></div>
+  <div class="story-body">
+    <p class="kicker">Project news</p>
+    <h3><a href="/news/modules-and-the-store/">Modules of their own, with a signed store</a></h3>
+    <p class="dek">Every module moves out of the server into a project of its own, with a store to find them in. Real installers, help inside the app, and what to know before you update.</p>
+    <p class="story-meta"><time datetime="2026-11-02">2 November 2026</time></p>
+  </div>
+</article><article class="story row">
+  <div class="story-art"><img src="/images/shots/home.webp" alt="" width="1440" height="900" loading="lazy" decoding="async"></div>
+  <div class="story-body">
+    <p class="kicker">Project news</p>
+    <h3><a href="/news/windows-installer-update/">Windows installer upgrades work again</a></h3>
+    <p class="dek">A fix for error 2613 when installing over an earlier version, and every Windows installer now tested that way before it&#39;s published.</p>
+    <p class="story-meta"><time datetime="2026-11-02">2 November 2026</time></p>
+  </div>
+</article><article class="story row">
+  <div class="story-art plain" aria-hidden="true"><img src="/images/brand/icon.svg?v=9cf5c423a5" alt="" width="96" height="96" loading="lazy" decoding="async"></div>
+  <div class="story-body">
+    <p class="kicker">Project news</p>
+    <h3><a href="/news/wittymediaclient-first-release/">WittyMediaClient’s first release of its own</a></h3>
+    <p class="dek">The apps for TVs, phones and computers now have their own project, starting with desktop installers for every system and an Android app for testing.</p>
+    <p class="story-meta"><time datetime="2026-11-02">2 November 2026</time></p>
+  </div>
+</article><article class="story row">
+  <div class="story-art plain" aria-hidden="true"><img src="/images/brand/icon.svg?v=9cf5c423a5" alt="" width="96" height="96" loading="lazy" decoding="async"></div>
+  <div class="story-body">
+    <p class="kicker">Project news</p>
+    <h3><a href="/news/wittyreader-first-release/">WittyReader, for books on your own device</a></h3>
+    <p class="dek">Read and annotate books, PDFs and comics with no server and nothing uploaded. Its first release has installers for Windows, macOS and Linux.</p>
+    <p class="story-meta"><time datetime="2026-11-02">2 November 2026</time></p>
+  </div>
+</article></div>
       </div>
-      <div class="feed" id="news-feed">
-        <article class="entry" data-tags="article">
-  <div class="when"><time datetime="2026-12-10">10 Dec 2026</time><span class="pill muted">Article</span></div>
-  <div><h3><a href="/news/about-ampchor/">What we found when we looked at Ampchor</a></h3><p>Ampchor, a closed-source media app, promoted its paid tier with at least 42 copyrighted films, series, albums and games it doesn&#39;t own, and kept them up through a two-week sale after 11 requests to take them down. Its app leaves components out of its licence notice, and after we described its files, our copy of the free app was switched off. Here is the evidence.</p></div>
-  <svg class="i arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-</article>
-        <article class="entry" data-tags="article">
-  <div class="when"><time datetime="2026-12-09">9 Dec 2026</time><span class="pill muted">Article</span></div>
-  <div><h3><a href="/news/modules-that-own-everything/">Modules that carry everything they need</a></h3><p>The next big piece of work makes modules truly modular. Each module will carry its own pages, settings and data, the server will offer named places for any module to add to, and anyone will be able to build a module the same way we do. WittyTV goes first.</p></div>
-  <svg class="i arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-</article>
-        <article class="entry" data-tags="article">
-  <div class="when"><time datetime="2026-12-09">9 Dec 2026</time><span class="pill muted">Article</span></div>
-  <div><h3><a href="/news/alpha-beta-and-stable/">Alpha, beta and stable: three channels for every project</a></h3><p>After WittyMediaServer 0.9.5-alpha, every project moves to three release channels, and nightly builds are coming very soon. Alpha is the newest work, beta is for testers, stable is what we recommend, and the module store lets each server choose which one it follows.</p></div>
-  <svg class="i arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-</article>
-        <article class="entry" data-tags="release wittymediaserver">
-  <div class="when"><time datetime="2026-12-08">8 Dec 2026</time><span class="pill mono">0.9.4-alpha</span></div>
-  <div><h3><a href="/news/release/WittyMediaServer/v0.9.4-alpha/">WittyMediaServer 0.9.4-alpha</a></h3><p>Downloads for WittyMediaServer, with its notes on GitHub.</p></div>
-  <svg class="i arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-</article>
-        <article class="entry" data-tags="release wittymediaserver">
-  <div class="when"><time datetime="2026-12-07">7 Dec 2026</time><span class="pill mono">0.9.3-alpha</span></div>
-  <div><h3><a href="/news/release/WittyMediaServer/v0.9.3-alpha/">WittyMediaServer 0.9.3-alpha</a></h3><p>Downloads for WittyMediaServer, with its notes on GitHub.</p></div>
-  <svg class="i arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-</article>
-        <article class="entry" data-tags="release wittymediaserver">
-  <div class="when"><time datetime="2026-12-04">4 Dec 2026</time><span class="pill mono">0.9.2-alpha</span></div>
-  <div><h3><a href="/news/release/WittyMediaServer/v0.9.2-alpha/">WittyMediaServer 0.9.2-alpha</a></h3><p>Downloads for WittyMediaServer, with its notes on GitHub.</p></div>
-  <svg class="i arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-</article>
-        <article class="entry" data-tags="release wittymediaserver">
-  <div class="when"><time datetime="2026-11-30">30 Nov 2026</time><span class="pill mono">0.9.1-alpha</span></div>
-  <div><h3><a href="/news/release/WittyMediaServer/v0.9.1-alpha/">WittyMediaServer 0.9.1-alpha</a></h3><p>Downloads for WittyMediaServer, with its notes on GitHub.</p></div>
-  <svg class="i arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-</article>
-        <article class="entry" data-tags="release wittymediaserver">
-  <div class="when"><time datetime="2026-11-30">30 Nov 2026</time><span class="pill mono">0.9.0-alpha</span></div>
-  <div><h3><a href="/news/release/WittyMediaServer/v0.9.0-alpha/">WittyMediaServer 0.9.0-alpha</a></h3><p>Downloads for WittyMediaServer, with its notes on GitHub.</p></div>
-  <svg class="i arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-</article>
-        <article class="entry" data-tags="release wittymediaclient">
-  <div class="when"><time datetime="2026-11-30">30 Nov 2026</time><span class="pill mono muted">0.7.0</span></div>
-  <div><h3><a href="/news/release/WittyMediaClient/v0.7.0/">WittyMediaClient 0.7.0</a></h3><p>Downloads for WittyMediaClient, with its notes on GitHub.</p></div>
-  <svg class="i arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-</article>
-        <article class="entry" data-tags="release wittymediaserver">
-  <div class="when"><time datetime="2026-11-30">30 Nov 2026</time><span class="pill mono">withdrawals</span></div>
-  <div><h3><a href="/news/release/WittyMediaServer/withdrawals/">WittyMediaServer withdrawals</a></h3><p>Not a version of WittyMediaServer. This holds the signed list of versions that have security fixes available; servers read it and stop offering those versions. 0.8.0-alpha to 0.8.6-alpha are listed: update to 0.8.7-alpha or later.</p></div>
-  <svg class="i arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-</article>
-        <article class="entry" data-tags="release wittymediaserver">
-  <div class="when"><time datetime="2026-11-30">30 Nov 2026</time><span class="pill mono">0.8.7-alpha</span></div>
-  <div><h3><a href="/news/release/WittyMediaServer/v0.8.7-alpha/">WittyMediaServer 0.8.7-alpha</a></h3><p>Downloads for WittyMediaServer, with its notes on GitHub.</p></div>
-  <svg class="i arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-</article>
-        <article class="entry" data-tags="release wittymediaserver">
-  <div class="when"><time datetime="2026-11-25">25 Nov 2026</time><span class="pill mono">0.8.6-alpha</span></div>
-  <div><h3><a href="/news/release/WittyMediaServer/v0.8.6-alpha/">WittyMediaServer 0.8.6-alpha</a></h3><p>WittyTV: no sound before the picture at tune-in. A channel&#39;s sound now starts with its first picture, and</p></div>
-  <svg class="i arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-</article>
-        <article class="entry" data-tags="release wittymediaclient">
-  <div class="when"><time datetime="2026-11-25">25 Nov 2026</time><span class="pill mono muted">0.6.4</span></div>
-  <div><h3><a href="/news/release/WittyMediaClient/v0.6.4/">WittyMediaClient 0.6.4</a></h3><p>Downloads for WittyMediaClient, with its notes on GitHub.</p></div>
-  <svg class="i arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-</article>
-        <article class="entry" data-tags="release wittymediaserver">
-  <div class="when"><time datetime="2026-11-25">25 Nov 2026</time><span class="pill mono">0.8.5-alpha</span></div>
-  <div><h3><a href="/news/release/WittyMediaServer/v0.8.5-alpha/">WittyMediaServer 0.8.5-alpha</a></h3><p>Smoother playback on a NAS or other small server. It converts video ahead at the speed you&#39;re actually watching,</p></div>
-  <svg class="i arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-</article>
-        <article class="entry" data-tags="release wittymediaclient">
-  <div class="when"><time datetime="2026-11-25">25 Nov 2026</time><span class="pill mono muted">0.6.3</span></div>
-  <div><h3><a href="/news/release/WittyMediaClient/v0.6.3/">WittyMediaClient 0.6.3</a></h3><p>Downloads for WittyMediaClient, with its notes on GitHub.</p></div>
-  <svg class="i arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-</article>
-        <article class="entry" data-tags="release wittymediaclient">
-  <div class="when"><time datetime="2026-11-24">24 Nov 2026</time><span class="pill mono muted">0.6.2</span></div>
-  <div><h3><a href="/news/release/WittyMediaClient/v0.6.2/">WittyMediaClient 0.6.2</a></h3><p>Released 2026-11-24.</p></div>
-  <svg class="i arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-</article>
-        <article class="entry" data-tags="release wittymediaserver">
-  <div class="when"><time datetime="2026-11-24">24 Nov 2026</time><span class="pill mono">0.8.4-alpha</span></div>
-  <div><h3><a href="/news/release/WittyMediaServer/v0.8.4-alpha/">WittyMediaServer 0.8.4-alpha</a></h3><p>What the server says follows your language. Backup parts, Remote Access status, the peer-to-peer list, one-click</p></div>
-  <svg class="i arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-</article>
-        <article class="entry" data-tags="release wittymediaclient">
-  <div class="when"><time datetime="2026-11-24">24 Nov 2026</time><span class="pill mono muted">0.6.1</span></div>
-  <div><h3><a href="/news/release/WittyMediaClient/v0.6.1/">WittyMediaClient 0.6.1</a></h3><p>Downloads for WittyMediaClient, with its notes on GitHub.</p></div>
-  <svg class="i arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-</article>
-        <article class="entry" data-tags="release wittymediaserver">
-  <div class="when"><time datetime="2026-11-24">24 Nov 2026</time><span class="pill mono">0.8.3-alpha</span></div>
-  <div><h3><a href="/news/release/WittyMediaServer/v0.8.3-alpha/">WittyMediaServer 0.8.3-alpha</a></h3><p>The film waits while you choose a scene on a phone, a tablet or a TV, and plays on when the scenes close. On a</p></div>
-  <svg class="i arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-</article>
-        <article class="entry" data-tags="release wittymediaserver">
-  <div class="when"><time datetime="2026-11-23">23 Nov 2026</time><span class="pill mono">0.8.2-alpha</span></div>
-  <div><h3><a href="/news/release/WittyMediaServer/v0.8.2-alpha/">WittyMediaServer 0.8.2-alpha</a></h3><p>Peer-to-peer: a device you take off the list is signed out (#589). Removing a device from the peer-to-peer list</p></div>
-  <svg class="i arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-</article>
-        <article class="entry" data-tags="release wittymediaclient">
-  <div class="when"><time datetime="2026-11-23">23 Nov 2026</time><span class="pill mono muted">0.6.0</span></div>
-  <div><h3><a href="/news/release/WittyMediaClient/v0.6.0/">WittyMediaClient 0.6.0</a></h3><p>Released 2026-11-23.</p></div>
-  <svg class="i arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-</article>
-        <article class="entry" data-tags="release wittymediaserver">
-  <div class="when"><time datetime="2026-11-23">23 Nov 2026</time><span class="pill mono">0.8.1-alpha</span></div>
-  <div><h3><a href="/news/release/WittyMediaServer/v0.8.1-alpha/">WittyMediaServer 0.8.1-alpha</a></h3><p>Live TV&#39;s channel banner shows for 3 seconds (#556). Choosing a channel shows its name and what&#39;s on for three seconds instead of seven, then gets out of the way.</p></div>
-  <svg class="i arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-</article>
-        <article class="entry" data-tags="release wittymediaclient">
-  <div class="when"><time datetime="2026-11-17">17 Nov 2026</time><span class="pill mono muted">0.5.2</span></div>
-  <div><h3><a href="/news/release/WittyMediaClient/v0.5.2/">WittyMediaClient 0.5.2</a></h3><p>Downloads for WittyMediaClient, with its notes on GitHub.</p></div>
-  <svg class="i arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-</article>
-        <article class="entry" data-tags="release wittymediaserver">
-  <div class="when"><time datetime="2026-11-16">16 Nov 2026</time><span class="pill mono">0.8.0-alpha</span></div>
-  <div><h3><a href="/news/release/WittyMediaServer/v0.8.0-alpha/">WittyMediaServer 0.8.0-alpha</a></h3><p>Design 2. The old design is gone, with no fallback. Fourteen looks (experiences: Lumen, Rail, Stage, Aero, Classic, Classic Cable, Classic Satellite, Compact, Paper, Marquee, Crossbar, Big picture, Dashboard, Retro),…</p></div>
-  <svg class="i arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-</article>
-        <article class="entry" data-tags="release wittymediaplayer">
-  <div class="when"><time datetime="2026-11-16">16 Nov 2026</time><span class="pill mono muted">0.1.3</span></div>
-  <div><h3><a href="/news/release/WittyMediaPlayer/v0.1.3/">WittyMediaPlayer 0.1.3</a></h3><p>Downloads for WittyMediaPlayer, with its notes on GitHub.</p></div>
-  <svg class="i arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-</article>
-        <article class="entry" data-tags="release wittymediaclient">
-  <div class="when"><time datetime="2026-11-16">16 Nov 2026</time><span class="pill mono muted">0.5.1</span></div>
-  <div><h3><a href="/news/release/WittyMediaClient/v0.5.1/">WittyMediaClient 0.5.1</a></h3><p>Downloads for WittyMediaClient, with its notes on GitHub.</p></div>
-  <svg class="i arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-</article>
-        <article class="entry" data-tags="release wittyreader">
-  <div class="when"><time datetime="2026-11-16">16 Nov 2026</time><span class="pill mono muted">0.2.0</span></div>
-  <div><h3><a href="/news/release/WittyReader/v0.2.0/">WittyReader 0.2.0</a></h3><p>Downloads for WittyReader, with its notes on GitHub.</p></div>
-  <svg class="i arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-</article>
-        <article class="entry" data-tags="article">
-  <div class="when"><time datetime="2026-11-11">11 Nov 2026</time><span class="pill muted">Article</span></div>
-  <div><h3><a href="/news/your-server-from-anywhere/">Your server from anywhere, with nothing set up on the router</a></h3><p>WittyMediaServer 0.8.0-alpha brings peer-to-peer connections. The apps reach your server from anywhere, with no port forwarding, no rented server and no account, encrypted to your server&#39;s key and open only to devices you approved.</p></div>
-  <svg class="i arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-</article>
-        <article class="entry" data-tags="article">
-  <div class="when"><time datetime="2026-11-02">2 Nov 2026</time><span class="pill muted">Article</span></div>
-  <div><h3><a href="/news/wittyreader-first-release/">WittyReader, for books on your own device</a></h3><p>Read and annotate books, PDFs and comics with no server and nothing uploaded. Its first release has installers for Windows, macOS and Linux.</p></div>
-  <svg class="i arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-</article>
-        <article class="entry" data-tags="article">
-  <div class="when"><time datetime="2026-11-02">2 Nov 2026</time><span class="pill muted">Article</span></div>
-  <div><h3><a href="/news/wittymediaclient-first-release/">WittyMediaClient’s first release of its own</a></h3><p>The apps for TVs, phones and computers now have their own project, starting with desktop installers for every system and an Android app for testing.</p></div>
-  <svg class="i arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-</article>
-        <article class="entry" data-tags="article">
-  <div class="when"><time datetime="2026-11-02">2 Nov 2026</time><span class="pill muted">Article</span></div>
-  <div><h3><a href="/news/windows-installer-update/">Windows installer upgrades work again</a></h3><p>A fix for error 2613 when installing over an earlier version, and every Windows installer now tested that way before it&#39;s published.</p></div>
-  <svg class="i arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-</article>
-        <article class="entry" data-tags="article">
-  <div class="when"><time datetime="2026-11-02">2 Nov 2026</time><span class="pill muted">Article</span></div>
-  <div><h3><a href="/news/modules-and-the-store/">Modules of their own, with a signed store</a></h3><p>Every module moves out of the server into a project of its own, with a store to find them in. Real installers, help inside the app, and what to know before you update.</p></div>
-  <svg class="i arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-</article>
-        <article class="entry" data-tags="article">
-  <div class="when"><time datetime="2026-11-02">2 Nov 2026</time><span class="pill muted">Article</span></div>
-  <div><h3><a href="/news/firefox-disc-playback/">Better disc playback in Firefox</a></h3><p>DVD and Blu-ray pictures and menu buttons line up again in Firefox, including in the mini player.</p></div>
-  <svg class="i arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-</article>
-        <article class="entry" data-tags="article">
-  <div class="when"><time datetime="2026-11-01">1 Nov 2026</time><span class="pill muted">Article</span></div>
-  <div><h3><a href="/news/games-live-tv-and-an-audit/">Games, live TV and a full audit</a></h3><p>Console games streamed from your server, channels made from your library, live TV, photos, remote access, and the fixes from a full code and design audit.</p></div>
-  <svg class="i arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-</article>
-        <article class="entry" data-tags="article">
-  <div class="when"><time datetime="2026-10-30">30 Oct 2026</time><span class="pill muted">Article</span></div>
-  <div><h3><a href="/news/music-books-and-updates/">Music, books, podcasts and one-click updates</a></h3><p>Libraries for music, audiobooks, books, comics, podcasts and anime, profiles for children, and updates that install themselves.</p></div>
-  <svg class="i arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-</article>
-        <article class="entry" data-tags="article">
-  <div class="when"><time datetime="2026-10-29">29 Oct 2026</time><span class="pill muted">Article</span></div>
-  <div><h3><a href="/news/dvd-menus-and-tv-shows/">DVD menus that work, and TV shows</a></h3><p>The first release on GitHub, with a DVD engine of its own, a library for TV shows, themes and downloads for ten kinds of computer.</p></div>
-  <svg class="i arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-</article>
-      </div>
-      <p class="empty mt-4" id="news-none" hidden>Nothing here yet.</p>
-      <p class="live-note" aria-live="polite"></p>
+      <a class="news-all" href="/news/articles/">Every article<svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
     </div>
+    <aside class="news-side">
+      <div class="news-block">
+        <h2 class="news-rule">Latest versions</h2>
+        <ul class="side-list versions">
+          <li><a href="/news/release/WittyMediaServer/v0.9.4-alpha/"><span class="side-name">WittyMediaServer</span><span class="pill mono">0.9.4-alpha</span><time datetime="2026-12-08">8 Dec 2026</time></a></li><li><a href="/news/release/WittyMediaClient/v0.7.0/"><span class="side-name">WittyMediaClient</span><span class="pill mono">0.7.0</span><time datetime="2026-11-30">30 Nov 2026</time></a></li><li><a href="/news/release/WittyReader/v0.2.0/"><span class="side-name">WittyReader</span><span class="pill mono">0.2.0</span><time datetime="2026-11-16">16 Nov 2026</time></a></li><li><a href="/news/release/WittyMediaPlayer/v0.1.3/"><span class="side-name">WittyMediaPlayer</span><span class="pill mono">0.1.3</span><time datetime="2026-11-16">16 Nov 2026</time></a></li>
+        </ul>
+        <a class="news-all small" href="/download/">Downloads<svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </div>
+      <div class="news-block">
+        <h2 class="news-rule">Recent releases</h2>
+        <ul class="side-list releases">
+          <li><a href="/news/release/WittyMediaServer/v0.9.4-alpha/"><time datetime="2026-12-08">8 Dec 2026</time><span class="side-name">WittyMediaServer 0.9.4-alpha</span></a></li><li><a href="/news/release/WittyMediaServer/v0.9.3-alpha/"><time datetime="2026-12-07">7 Dec 2026</time><span class="side-name">WittyMediaServer 0.9.3-alpha</span></a></li><li><a href="/news/release/WittyMediaServer/v0.9.2-alpha/"><time datetime="2026-12-04">4 Dec 2026</time><span class="side-name">WittyMediaServer 0.9.2-alpha</span></a></li><li><a href="/news/release/WittyMediaServer/v0.9.1-alpha/"><time datetime="2026-11-30">30 Nov 2026</time><span class="side-name">WittyMediaServer 0.9.1-alpha</span></a></li><li><a href="/news/release/WittyMediaServer/v0.9.0-alpha/"><time datetime="2026-11-30">30 Nov 2026</time><span class="side-name">WittyMediaServer 0.9.0-alpha</span></a></li><li><a href="/news/release/WittyMediaClient/v0.7.0/"><time datetime="2026-11-30">30 Nov 2026</time><span class="side-name">WittyMediaClient 0.7.0</span></a></li><li><a href="/news/release/WittyMediaServer/withdrawals/"><time datetime="2026-11-30">30 Nov 2026</time><span class="side-name">WittyMediaServer withdrawals</span><span class="side-dek">Not a version of WittyMediaServer. This holds the signed list of versions that have security fixes available; servers read it and stop offering those versions. 0.8.0-alpha to 0.8.6-alpha are listed: update to 0.8.7-alpha or later.</span></a></li><li><a href="/news/release/WittyMediaServer/v0.8.7-alpha/"><time datetime="2026-11-30">30 Nov 2026</time><span class="side-name">WittyMediaServer 0.8.7-alpha</span></a></li>
+        </ul>
+        <a class="news-all small" href="/news/releases/">All release notes<svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </div>
+    </aside>
   </div>
 </section>
 </main>
