@@ -39,6 +39,7 @@ import * as P from './lib/pages.mjs'
 import { esc, hash, write, isoDate } from './lib/util.mjs'
 import { releaseSummary } from './lib/layout.mjs'
 import { check } from './check.mjs'
+import { quips, checkQuips } from './lib/quips.mjs'
 import { licenceProblems } from './lib/licences.mjs'
 
 const root = path.dirname(fileURLToPath(import.meta.url))
@@ -133,7 +134,10 @@ async function build() {
   const cssMin = css.replace(/\/\*[\s\S]*?\*\//g, '').replace(/\n\s*\n+/g, '\n').replace(/^\s+/gm, '')
   // site.js first, then any other script in scripts/, each kept in its own scope.
   const scripts = ['site.js', ...fs.readdirSync(path.join(root, 'scripts')).filter((f) => f.endsWith('.js') && f !== 'site.js').sort()]
-  const js = scripts.map((f) => fs.readFileSync(path.join(root, 'scripts', f), 'utf8')).join('\n;\n')
+  // content/quips.json goes first, with each holiday's dates worked out (lib/quips.mjs).
+  const js = [`window.WMS_QUIPS = ${JSON.stringify(quips(root))}`, ...scripts.map((f) => fs.readFileSync(path.join(root, 'scripts', f), 'utf8'))].join('\n;\n')
+  // Hats the logo wears on holidays (content/quips.json says which, and when).
+  for (const f of fs.readdirSync(path.join(root, 'images', 'hats'))) write(path.join(OUT, 'images', 'hats', f), fs.readFileSync(path.join(root, 'images', 'hats', f)))
   ctx.assets.css = `/assets/site.${hash(cssMin)}.css`
   ctx.assets.js = `/assets/site.${hash(js)}.js`
   write(path.join(OUT, ctx.assets.css), cssMin)
@@ -172,7 +176,7 @@ async function build() {
   gh.save()
 
   // ---- checks ----
-  const problems = [...licence.problems, ...check({ root, out: OUT, d })]
+  const problems = [...licence.problems, ...checkQuips(root), ...check({ root, out: OUT, d })]
   for (const p of problems) log(`  ${p.level === 'error' ? '✗' : '!'} ${p.message}`)
 
   // ---- the ZIP to upload ----

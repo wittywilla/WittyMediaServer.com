@@ -96,6 +96,9 @@ code, kbd, pre { font-family: var(--font-mono); font-size: .9em; }
 .topbar .wrap { height: 100%; display: flex; align-items: center; gap: var(--sp-3); }
 .brand { display: inline-flex; align-items: center; gap: 10px; color: var(--fg); text-decoration: none; font-weight: 700; font-size: 1.0625rem; letter-spacing: -.02em; white-space: nowrap; font-optical-sizing: none; flex-shrink: 0; }
 .brand img { width: 34px; height: 34px; border-radius: 10px; }
+.brand.has-hat { position: relative; }
+/* A holiday's hat on the logo (scripts/_seasons.js): perched on its top right corner. */
+.brand .logo-hat { position: absolute; border-radius: 0; left: 13px; top: -15px; width: 30px; height: 25px; transform: rotate(18deg); pointer-events: none; filter: drop-shadow(0 1px 1px rgb(0 0 0 / .35)); }
 .brand b { color: var(--brand-accent, var(--accent-text)); font-weight: inherit; }
 .brand-measure { position: absolute; visibility: hidden; pointer-events: none; white-space: nowrap; }
 .nav { display: none; }
@@ -127,6 +130,7 @@ svg.i.gh-mark { color: var(--fg); color: light-dark(#000, #fff); }
 @media (max-width: 379px) {
   .brand { font-size: .9375rem; gap: 8px; }
   .brand img { width: 28px; height: 28px; border-radius: 8px; }
+  .brand .logo-hat { left: 10px; top: -13px; width: 25px; height: 21px; }
   .topbar .tools { gap: 6px; }
 }
 /* The full menu once the name, eight links (each with its picture) and the tools fit side by
