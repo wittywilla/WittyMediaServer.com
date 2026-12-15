@@ -139,7 +139,6 @@ async function build() {
   // What the logo wears on holidays, and its holiday colours (content/quips.json says which, and when).
   for (const f of fs.readdirSync(path.join(root, 'images', 'decor'))) write(path.join(OUT, 'images', 'decor', f), fs.readFileSync(path.join(root, 'images', 'decor', f)))
   for (const [id, svg] of Object.entries(logoVersions(root))) write(path.join(OUT, 'images', 'decor', `logo-${id}.svg`), svg)
-  const js = scripts.map((f) => fs.readFileSync(path.join(root, 'scripts', f), 'utf8')).join('\n;\n')
   ctx.assets.css = `/assets/site.${hash(cssMin)}.css`
   ctx.assets.js = `/assets/site.${hash(js)}.js`
   write(path.join(OUT, ctx.assets.css), cssMin)
@@ -161,7 +160,6 @@ async function build() {
   const pages = [
     P.home(), P.server(), P.client(), P.player(), P.reader(), P.projects(),
     P.modulesPage(), ...d.modules.map(P.modulePage),
-    P.newsPage(), ...d.news.map(P.articlePage), ...d.releases.map(P.releasePage),
     P.newsPage(), P.newsArticlesPage(), P.newsReleasesPage(), ...d.news.map(P.articlePage), ...d.releases.map(P.releasePage),
     P.download(), P.gallery(), P.tryPage(), P.karaokePage(), P.notFound(),
     ...sections.flatMap((mod) => mod.pages ? mod.pages(d) : []),
@@ -180,7 +178,6 @@ async function build() {
 
   // ---- checks ----
   const problems = [...licence.problems, ...checkQuips(root), ...check({ root, out: OUT, d })]
-  const problems = [...licence.problems, ...check({ root, out: OUT, d })]
   for (const p of problems) log(`  ${p.level === 'error' ? '✗' : '!'} ${p.message}`)
 
   // ---- the ZIP to upload ----
