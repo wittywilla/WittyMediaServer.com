@@ -99,6 +99,11 @@ code, kbd, pre { font-family: var(--font-mono); font-size: .9em; }
 /* A holiday's decorations on the logo (scripts/_seasons.js, content/quips.json), sized from the logo. */
 .brand { --logo: 34px; }
 .brand.dressed { position: relative; }
+.brand .logo-look { transition: opacity 1.6s ease; }
+.brand .logo-look:not(.on) { opacity: 0; }
+@media (prefers-reduced-motion: reduce) { .brand .logo-look { transition: none; } }
+/* A holiday's colour version of the logo, laid exactly over the logo. */
+.brand .logo-colours { position: absolute; left: 0; top: 0; width: var(--logo); height: var(--logo); pointer-events: none; }
 .brand .logo-decor { position: absolute; border-radius: 0; pointer-events: none; filter: drop-shadow(0 1px 1px rgb(0 0 0 / .35)); }
 /* corner: a hat, tilted on the top right corner. */
 .brand .logo-decor.place-corner { left: calc(var(--logo) * .38); top: calc(var(--logo) * -.44); width: calc(var(--logo) * .88); height: calc(var(--logo) * .74); transform: rotate(18deg); }
