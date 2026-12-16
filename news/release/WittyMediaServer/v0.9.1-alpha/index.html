@@ -6,12 +6,12 @@
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-rkz7DBUIJjp7n6Du7CWSXwE6DREcPQm5iiNqm4+bnC0='; style-src 'self'; img-src 'self' data:; connect-src 'self' https://api.github.com https://raw.githubusercontent.com; font-src 'self'; base-uri 'self'; form-action 'none'; object-src 'none'; manifest-src 'self'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>WittyMediaServer 0.9.1-alpha · WittyMediaServer</title>
-<meta name="description" content="Downloads for WittyMediaServer, with its notes on GitHub.">
+<meta name="description" content="Post-update setup can always be finished. On the Modules step after updating to 0.9, Remove said it had worked">
 <link rel="canonical" href="https://wittymediaserver.com/news/release/WittyMediaServer/v0.9.1-alpha/">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="WittyMediaServer">
 <meta property="og:title" content="WittyMediaServer 0.9.1-alpha">
-<meta property="og:description" content="Downloads for WittyMediaServer, with its notes on GitHub.">
+<meta property="og:description" content="Post-update setup can always be finished. On the Modules step after updating to 0.9, Remove said it had worked">
 <meta property="og:url" content="https://wittymediaserver.com/news/release/WittyMediaServer/v0.9.1-alpha/">
 <meta property="og:image" content="https://wittymediaserver.com/images/brand/social.png">
 <meta name="twitter:card" content="summary_large_image">
@@ -69,7 +69,7 @@
     <a class="crumb" href="/news/releases/"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>Release notes</a>
     <p class="eyebrow">Release · Alpha</p>
     <h1>WittyMediaServer 0.9.1-alpha</h1>
-    <p class="lead">Downloads for WittyMediaServer, with its notes on GitHub.</p>
+    <p class="lead">Post-update setup can always be finished. On the Modules step after updating to 0.9, Remove said it had worked</p>
     <div class="meta"><time datetime="2026-11-30">30 November 2026</time><span class="pill muted">Older version</span><a href="https://github.com/wittywilla/WittyMediaServer/releases/tag/v0.9.1-alpha" rel="noopener">On GitHub</a></div>
   </div>
 </header>
@@ -83,7 +83,10 @@
 <p>A fix for updating from 0.8: <strong>if you are on 0.9.0-alpha and post-update setup won’t let you finish, update to this one.</strong> Removing a module made for 0.8 on the Modules step did nothing, so setup could never be finished and nobody else could use the server. Remove now works, and a module with no 0.9 version yet can be kept turned off for now. Checked by the automated builds and tests on GitHub’s machines.</p>
 <h4 id="fixed">Fixed</h4>
 <ul><li><strong>Post-update setup can always be finished.</strong> On the Modules step after updating to 0.9, Remove said it had worked but left a module from the store on the list, so setup could never be finished: the module manager took a module made for an older server, which it turns off, for one already gone. Remove now takes it off, keeping its settings, saved data and the libraries that need it (they wait for it). A module with no version for this server yet also has <strong>Keep it off for now</strong>: it stays turned off, everything else works, and once a version for this server is out the banner for administrators offers Update.</li></ul></div>
-      
+      <div class="prose"><h2>Everything in this version</h2><p>Released 2026-11-30.</p>
+<p>A fix for updating from 0.8: <strong>if you are on 0.9.0-alpha and post-update setup won’t let you finish, update to this one.</strong> Removing a module made for 0.8 on the Modules step did nothing, so setup could never be finished and nobody else could use the server. Remove now works, and a module with no 0.9 version yet can be kept turned off for now. Checked by the automated builds and tests on GitHub’s machines.</p>
+<h4 id="fixed">Fixed</h4>
+<ul><li><strong>Post-update setup can always be finished.</strong> On the Modules step after updating to 0.9, Remove said it had worked but left a module from the store on the list, so setup could never be finished: the module manager took a module made for an older server, which it turns off, for one already gone. Remove now takes it off, keeping its settings, saved data and the libraries that need it (they wait for it). A module with no version for this server yet also has <strong>Keep it off for now</strong>: it stays turned off, everything else works, and once a version for this server is out the banner for administrators offers Update.</li></ul></div>
       
       
       <div class="btn-row mt-4">
