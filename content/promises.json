@@ -16,10 +16,10 @@
       "short": "No DRM. No kill switch. Not even ours",
       "title": "No DRM. No kill switch.",
       "line": "Nobody, including us, can switch your server off.",
-      "text": "WittyMediaServer has no activation, no licence check and no account with us. No one, including us, can switch off your server, lock you out of it, or limit what it does because they don’t like how you use it. The one thing that ever reaches a server from outside is a signed security notice: a module’s publisher can withdraw a version with a security flaw, so it stops running until you update it. That’s in the open-source code too, and it never decides what you may watch or do.",
+      "text": "WittyMediaServer has no activation, no license check and no account with us. No one, including us, can switch off your server, lock you out of it, or limit what it does because they don’t like how you use it. The one thing that ever reaches a server from outside is a signed security notice: a module’s publisher can withdraw a version with a security flaw, so it stops running until you update it. That’s in the open-source code too, and it never decides what you may watch or do.",
       "link": {
         "href": "https://github.com/wittywilla/WittyMediaServer/blob/master/LICENSE",
-        "label": "The licence that guarantees it"
+        "label": "The license that guarantees it"
       }
     },
     {
@@ -52,7 +52,7 @@
       "short": "Open source since the first commit, not since it got awkward",
       "title": "Open since the first commit",
       "line": "Not “source available”. Not “open once we’ve worked out how to charge for it”.",
-      "text": "Open source from the very first commit. Not “open source soon”. Not “source available”. Not “open once we’ve worked out how to charge for it”. It started under permissive licences (MIT, then Apache-2.0), and for 0.8.0-alpha it moved to copyleft, so it stays open for good: the server and its modules under AGPL-3.0-or-later, and the apps under GPL-3.0-or-later. All of it, from the first line.",
+      "text": "Open source from the very first commit. Not “open source soon”. Not “source available”. Not “open once we’ve worked out how to charge for it”. It started under permissive licenses (MIT, then Apache-2.0), and for 0.8.0-alpha it moved to copyleft, so it stays open for good: the server and its modules under AGPL-3.0-or-later, and the apps under GPL-3.0-or-later. All of it, from the first line.",
       "link": {
         "href": "https://github.com/wittywilla/WittyMediaServer",
         "label": "Read every line"
@@ -63,18 +63,19 @@
       "short": "Every tool it’s built with, named and credited",
       "title": "Built in the open, tools included",
       "line": "Standing on giants’ shoulders is fine. Pretending they’re yours isn’t.",
-      "text": "Every library and tool it’s made with is listed, with its licence and the people who wrote it. Standing on the shoulders of giants is fine. Pretending the shoulders are yours isn’t.",
+      "text": "Every library and tool it’s made with is listed, with its license and the people who wrote it. Standing on the shoulders of giants is fine. Pretending the shoulders are yours isn’t.",
       "link": {
         "href": "https://github.com/wittywilla/WittyMediaServer/blob/master/THIRD_PARTY_LICENSES.md",
-        "label": "Every third-party licence"
+        "label": "Every third-party license"
       }
     },
     {
       "icon": "shield",
       "short": "Licences and credits, actually done. It isn’t hard",
-      "title": "Licences and credits, actually done",
-      "line": "A media server can look great without borrowing anyone’s film posters. Who knew.",
-      "text": "Every screenshot shows only openly licensed or public-domain media, and every work in it is credited with its licence. It turns out a media server can look great without borrowing anyone’s film posters. Who knew.",
+      "title": "Licenses and credits, actually done",
+      "anchor": "licences-and-credits-actually-done",
+      "line": "A media server can look great without borrowing anyone’s movie posters. Who knew.",
+      "text": "Every screenshot shows only openly licensed or public-domain media, and every work in it is credited with its license. It turns out a media server can look great without borrowing anyone’s movie posters. Who knew.",
       "link": {
         "href": "/credits/",
         "label": "Every picture’s credits"
@@ -92,7 +93,7 @@
       "short": "Remote access free, every feature, forever",
       "title": "Remote access is free. All of it. Forever.",
       "line": "It’s your server. You already paid for the electricity.",
-      "text": "Watching away from home costs nothing, for every feature, and always will. No subscription to stream your own films to your own phone, no remote add-on, and nothing that works on your Wi-Fi only until you pay. It’s your server. You already paid for the electricity.",
+      "text": "Watching away from home costs nothing, for every feature, and always will. No subscription to stream your own movies to your own phone, no remote add-on, and nothing that works on your Wi-Fi only until you pay. It’s your server. You already paid for the electricity.",
       "link": {
         "href": "/docs/remote/",
         "label": "Setting up remote access"

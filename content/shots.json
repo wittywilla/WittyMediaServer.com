@@ -1,5 +1,9 @@
 {
   "$comment": "The screenshots the site shows, in images/shots/<id>.webp: WittyMediaServer 0.8 in the Lumen layout and Witty colours, on a test server filled only with the openly licensed media in WittyDemoMedia. Every work each one shows is recorded in content/licences.json under shots/<id>. UPDATING.md says how to take them again.",
+  "taken": {
+    "today": { "version": "0.8.0-alpha", "branch": "v0.8.0-alpha", "layout": "Lumen", "theme": "Witty", "note": "Taken on the release branch, checked 15 and 16 November 2026, before the release was published; the exact commit was not recorded." },
+    "next": { "version": "0.10.0-alpha", "branch": "testing", "commit": "6b35debb4", "built": "December 25, 2026", "layout": "Lumen", "theme": "Witty" }
+  },
   "groups": [
     "Films and TV",
     "Discs",
@@ -13,7 +17,7 @@
   ],
   "shots": [
     {
-      "id": "home",
+      "id": "home", "nextAlt": "Home with the open film Wing It! featured large, a greeting to Willow and a row of recently added movies",
       "group": "Films and TV",
       "title": "Home",
       "alt": "Home in WittyMediaServer: a large picture from Wing It!, the libraries as tiles, and rows of films and shows"
@@ -25,7 +29,7 @@
       "alt": "Rows of recently added titles on Home, each peeking at the next card"
     },
     {
-      "id": "movies",
+      "id": "movies", "nextAlt": "Films in shelves by genre, with filters above",
       "group": "Films and TV",
       "title": "Your film library",
       "alt": "A wall of film posters, with filters and sorting above it"
@@ -37,7 +41,7 @@
       "alt": "Sintel’s page, with its poster, plot, Play button and details"
     },
     {
-      "id": "tv-shows",
+      "id": "tv-shows", "nextAlt": "TV shows in shelves by genre",
       "group": "Films and TV",
       "title": "TV shows",
       "alt": "A grid of TV show posters"
@@ -73,7 +77,7 @@
       "alt": "The music library: albums and artists"
     },
     {
-      "id": "karaoke-veil",
+      "id": "karaoke-veil", "nextTitle": "Words in time with the song", "nextAlt": "Take Me Out to the Ball Game playing, with its words following along beside the cover",
       "group": "Music",
       "title": "Karaoke over Northern Veil",
       "alt": "Karaoke on Take Me Out to the Ball Game: the line being sung fills word by word over WittyVisualizer’s Northern Veil, with Voice and Music sliders, Key and word timing below"
@@ -151,7 +155,7 @@
       "alt": "A timeline of photos, grouped by month"
     },
     {
-      "id": "games",
+      "id": "games", "nextAlt": "WittyPlay’s games room: a game ready to play, and the ones added recently",
       "group": "Games",
       "title": "Games",
       "alt": "WittyPlay’s games, each on a little console, grouped by system"
@@ -199,7 +203,7 @@
       "alt": "WittyTV on a phone: the channel playing at the top, and the guide under it"
     },
     {
-      "id": "phone-karaoke",
+      "id": "phone-karaoke", "nextTitle": "Words on a phone", "nextAlt": "A song on a phone, with the line being sung picked out",
       "group": "On a phone",
       "title": "Karaoke on a phone",
       "alt": "Karaoke on a phone: the song’s name, Follow along or Read, the words over a visualizer, and the play and Voice controls below"

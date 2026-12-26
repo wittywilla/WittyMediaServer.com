@@ -44,8 +44,21 @@
 
   const themeName = (theme) => $(`.swatch[data-theme="${theme}"] .nm`)?.textContent.trim() || theme
 
+  // The in-progress version's pictures follow the site's theme, where that picture was taken in it.
+  // Only the address changes, so a picture still loads lazily and keeps its description.
+  const themePictures = (theme) => {
+    for (const img of $$('img[data-themed]')) {
+      const has = img.dataset.themed.split(' ').includes(theme), id = img.dataset.shot
+      const src = has ? `/images/themed/${theme}/${id}.webp` : `/images/next/shots/${id}.webp`
+      if (img.getAttribute('src') === src) continue
+      img.setAttribute('src', src)
+      const link = img.closest('a.zoom'); if (link) link.setAttribute('href', src)
+      for (const s of $$(`[data-theme-for="${id}"]`)) s.textContent = themeName(has ? theme : 'default')
+    }
+  }
   const setTheme = (theme) => {
     root.dataset.theme = theme
+    themePictures(theme)
     // The browser's own bar takes the page's colour.
     const meta = $('meta[name="theme-color"]')
     if (meta) meta.content = getComputedStyle(root).getPropertyValue('--bg').trim() || meta.content
@@ -163,7 +176,10 @@
         for (const b of $$('.layouts [data-exp]', tryBox)) b.disabled = !any(b.dataset.exp)
         stage.dataset.form = st.form
         const { w, h } = data.size[st.form]
-        const src = `/images/looks/${st.form}/${st.exp}/${st.theme}.webp${data.v || ''}`
+        const nextPic = !['stable', 'beta', 'alpha'].includes(document.documentElement.dataset.channel) && data.next?.[st.form]?.[st.exp]?.includes(st.theme)
+        const src = `/images/${nextPic ? 'next/' : ''}looks/${st.form}/${st.exp}/${st.theme}.webp${data.v || ''}`
+        const old = $('[data-try-old]', tryBox)
+        if (old) old.hidden = !!nextPic
         want = src
         screen.classList.add('loading')
         const next = new Image(); next.src = src
@@ -188,6 +204,7 @@
         history.replaceState(null, '', u)
         if (say) announce(`${x.name}, ${tname}, on ${st.form === 'phone' ? 'a phone' : 'a computer'}`)
       }
+      addEventListener('wms-version', () => show(false))
       // Each group is a radio group: one Tab stop, and the arrows move and choose.
       const group = (sel, attr, set) => {
         const box = $(sel, tryBox)
@@ -315,37 +332,193 @@
     for (const f of $$('.file', list)) f.classList.toggle('primary', f === mine)
     list.prepend(mine)
   }
-  // Download page: the switch that shows each file's name. Off unless turned on; the
-  // inline script in the head sets the class before the page draws, so it doesn't jump.
-  // There's one beside the tabs and one above each product's files; only one shows at a
-  // time, and they all stay in step.
-  const namesSwitches = $$('[data-file-names]')
-  const nameBoxes = namesSwitches.map((l) => $('input', l))
-  const namesOn = document.documentElement.classList.contains('file-names')
-  for (const box of nameBoxes) {
-    box.checked = namesOn
-    box.addEventListener('change', () => {
-      document.documentElement.classList.toggle('file-names', box.checked)
-      for (const other of nameBoxes) other.checked = box.checked
-      store.set('wms-site-file-names', box.checked ? '1' : null)
+  // Release channels: a pick is remembered on this device until the way back is pressed.
+  const rootEl = document.documentElement
+  // "Your version": the same setting as the download page's channels.
+  for (const pick of $$('[data-version]')) {
+    const [, app = '', page] = /^\/download\/((?:reader|player|relay)\/)?(?:(stable|beta|alpha|nightly|testing)\/)?/.exec(location.pathname) || []
+    pick.value = page || rootEl.dataset.channel || 'testing'
+    pick.addEventListener('change', () => {
+      store.set('wms-site-channel', pick.value)
+      if (location.pathname.startsWith('/download/') && location.pathname !== '/download/') return location.assign(`/download/${app}${pick.value}/`)
+      rootEl.dataset.channel = pick.value
+      dispatchEvent(new Event('wms-version'))
     })
   }
-  for (const l of namesSwitches) l.hidden = false
-  // Download page: a release channel that isn't out yet. Hovering or focusing it shows why;
-  // a tap or click shows it too (there's no hover on a touch screen), until a tap elsewhere,
-  // Escape, or a few seconds pass.
-  for (const b of $$('[data-chan-soon]')) {
-    const wrap = b.parentElement
-    let timer
-    const close = () => { wrap.classList.remove('open'); clearTimeout(timer) }
-    b.addEventListener('click', () => {
-      for (const w of $$('.chan-wrap.open')) if (w !== wrap) w.classList.remove('open')
-      wrap.classList.add('open')
-      clearTimeout(timer)
-      timer = setTimeout(close, 4000)
+  // The docs version (lib/sections/docs-version.mjs): testing unless another was chosen. At /docs/ an
+  // address that points into one version's list shows that list, without changing what was chosen.
+  const docsPick = document.querySelector('[data-docs-pick]')
+  for (const a of $$('[data-docs-version]')) a.addEventListener('click', () => store.set('wms-docs-version', a.dataset.docsVersion))
+  const panels = document.querySelector('.docs-panels')
+  if (panels) {
+    const show = () => {
+      const target = location.hash.length > 1 ? document.getElementById(location.hash.slice(1)) : null
+      const id = target?.closest('[data-docs-panel]')?.dataset.docsPanel || (store.get('wms-docs-version') === 'release' ? 'release' : 'testing')
+      for (const p of $$('[data-docs-panel]', panels)) p.hidden = p.dataset.docsPanel !== id
+      if (docsPick) docsPick.value = docsPick.querySelector(`[data-id="${id}"]`).value
+      panels.dataset.shown = id
+      target?.scrollIntoView()
+    }
+    addEventListener('hashchange', show)
+    show()
+  }
+  if (docsPick) {
+    docsPick.addEventListener('change', () => {
+      store.set('wms-docs-version', docsPick.selectedOptions[0].dataset.id)
+      location.assign(docsPick.value)
     })
-    b.addEventListener('keydown', (e) => { if (e.key === 'Escape') close() })
-    document.addEventListener('click', (e) => { if (!wrap.contains(e.target)) close() })
+    // Coming back with the Back button shows the page's own version again.
+    if (!panels) addEventListener('pageshow', () => { docsPick.value = [...docsPick.options].find((o) => o.defaultSelected).value })
+  }
+  for (const a of $$('[data-channel-pick]')) a.addEventListener('click', () => store.set('wms-site-channel', a.dataset.channelPick || rootEl.dataset.recommended || null))
+  // The release channel chooser: each dot sets the same setting as the header's.
+  const orbits = $$('[data-orbit-pick]')
+  if (orbits.length) {
+    // Off the download pages, and on the chooser page, a pick stays put; on a download page it goes to that channel's page.
+    const stays = !/^\/download\/./.test(location.pathname)
+    const page = /^\/download\/(?:(?:reader|player|relay)\/)?(stable|beta|alpha|nightly|testing)\//.exec(location.pathname)?.[1]
+    const mark = (id) => {
+      for (const o of orbits) {
+        for (const d of $$('[data-orbit]', o)) {
+          const on = d.dataset.orbit === id
+          d.classList.toggle('on', on)
+          d.setAttribute('aria-checked', String(on))
+          d.tabIndex = on ? 0 : -1
+          if (on) { const n = $('.orbit-name', o); n.firstElementChild.textContent = d.dataset.name; n.lastElementChild.textContent = d.dataset.say }
+        }
+        for (const k of $$('.orbit-key', o)) k.classList.toggle('on', k.dataset.ring === id)
+        for (const r of $$('[data-lit]', o)) r.classList.toggle('on', r.dataset.lit === id)
+        o.classList.remove('p-stable', 'p-beta', 'p-alpha', 'p-nightly', 'p-testing')
+        o.classList.add(`p-${id}`)
+      }
+      for (const el of $$('[data-has]')) {
+        const now = JSON.parse(el.dataset.has)[id]
+        if (!now) continue
+        el.textContent = now.say
+        // The server and client tile keeps its one button; each app card's goes to the channel's page.
+        const button = el.closest('.hub-app')?.querySelector('a.btn')
+        if (button) button.href = now.href
+      }
+    }
+    const pick = (dot) => {
+      const id = dot.dataset.orbit
+      store.set('wms-site-channel', id)
+      rootEl.dataset.channel = id
+      for (const select of $$('[data-version]')) select.value = id
+      if (!stays) { try { sessionStorage.setItem('wms-scroll', String(scrollY)) } catch {} return location.assign(dot.getAttribute('href')) }
+      dot.classList.remove('popped'); void dot.offsetWidth; dot.classList.add('popped')
+      dispatchEvent(new Event('wms-version'))
+    }
+    for (const o of orbits) {
+      const dots = $$('[data-orbit]', o)
+      $('.orbit-field', o).setAttribute('role', 'radiogroup')
+      dots.forEach((dot, i) => {
+        dot.setAttribute('role', 'radio')
+        dot.addEventListener('click', (e) => { e.preventDefault(); pick(dot) })
+        dot.addEventListener('keydown', (e) => {
+          const step = { ArrowRight: 1, ArrowDown: 1, ArrowLeft: -1, ArrowUp: -1 }[e.key]
+          if (e.key === ' ') { e.preventDefault(); return pick(dot) }
+          if (!step) return
+          e.preventDefault()
+          const next = dots[(i + step + dots.length) % dots.length]
+          next.focus()
+          // Where picking would leave the page, arrows only move; Enter or Space picks.
+          if (stays) pick(next)
+        })
+      })
+      for (const ring of $$('[data-ring]', o)) ring.addEventListener('click', (e) => { e.preventDefault(); pick(dots.find((d) => d.dataset.orbit === ring.dataset.ring)) })
+    }
+    mark(page || rootEl.dataset.channel || orbits[0].dataset.rec || 'alpha')
+    // The next page starts where this one was, with the dots where they had got to.
+    try { const y = sessionStorage.getItem('wms-scroll'); sessionStorage.removeItem('wms-scroll'); if (y) scrollTo({ top: Number(y), behavior: 'instant' }) } catch {}
+    for (const spin of $$('.orbit-spin')) spin.style.animationDelay = `-${(Date.now() / 1000) % 90}s`
+    addEventListener('wms-version', () => mark(rootEl.dataset.channel))
+  }
+  // The kinds of device on a download page fold away, and stay as they were left.
+  const kinds = $$('details.kind')
+  if (kinds.length) {
+    const read = () => { try { return JSON.parse(store.get('wms-kinds') || '{}') } catch { return {} } }
+    const toggle = $('[data-kinds]')
+    const label = () => { if (toggle) toggle.textContent = kinds.some((k) => k.open) ? 'Collapse all' : 'Expand all' }
+    const holds = (k, id) => Boolean($(`[aria-controls="${id}"]`, k))
+    const saved = read()
+    // Closed, but for the kind this device is (or computers, when that isn't known) and any left open.
+    const own = [`app-${sysGuess}`, ...(sysGuess === 'android' ? ['app-phone'] : [])]
+    const mine = kinds.find((k) => own.some((id) => holds(k, id)))
+    const first = mine || kinds.find((k) => k.dataset.kind === 'Computers')
+    for (const k of kinds) k.open = k === mine || (saved[k.dataset.kind] ?? k === first)
+    const keep = (list) => store.set('wms-kinds', JSON.stringify(Object.assign(read(), Object.fromEntries(list.map((k) => [k.dataset.kind, k.open])))))
+    for (const k of kinds) {
+      $('summary', k).addEventListener('click', () => setTimeout(() => keep([k])))
+      // A folded kind doesn't leave its download panel open below.
+      k.addEventListener('toggle', () => {
+        if (!k.open) for (const t of $$('[data-tile][aria-expanded="true"]', k)) t.click()
+        label()
+      })
+    }
+    toggle?.addEventListener('click', () => { const open = !kinds.some((k) => k.open); for (const k of kinds) k.open = open; keep(kinds); label() })
+    // A jump to these tiles (Other Platforms) opens them.
+    addEventListener('click', (e) => {
+      const to = e.target.closest?.('a[href^="#"]')?.getAttribute('href').slice(1)
+      const target = to && document.getElementById(to)
+      if (target) for (const k of kinds) if (target.contains(k) || holds(k, to)) k.open = true
+    })
+    label()
+  }
+  // Download page: the one button for this device.
+  const get = $('[data-get]')
+  if (get) {
+    const mine = $$(`.get-one[data-os="${sysGuess}"]`, get)
+    const show = (el) => { for (const x of $$('.get-one', get)) x.classList.toggle('on', x === el) }
+    if (!mine.length) get.classList.add('all')
+    else {
+      show(mine.find((x) => x.dataset.arch === (sysGuess === 'macos' ? 'arm64' : 'amd64')) || mine[0])
+      archGuess(sysGuess).then((arch) => { const el = mine.find((x) => x.dataset.arch === arch); if (el) show(el) })
+    }
+  }
+  for (const list of $$('[data-client-get]')) {
+    const mine = $(`li[data-os="${sysGuess}"]`, list)
+    if (mine) for (const li of $$('li', list)) li.hidden = li !== mine
+  }
+  // On a phone: share or copy the page's address, to open it on the computer.
+  for (const b of $$('[data-share]')) {
+    if (!navigator.share && !navigator.clipboard) continue
+    b.hidden = false
+    b.addEventListener('click', async () => {
+      const url = location.origin + location.pathname, said = b.nextElementSibling
+      try {
+        if (navigator.share) await navigator.share({ title: 'WittyMediaServer downloads', url })
+        else { await navigator.clipboard.writeText(url); said.textContent = 'Link copied.' }
+      } catch (e) { if (e.name !== 'AbortError') said.textContent = url }
+    })
+  }
+  // Download pages: one version shows at a time, picked from the list or by the address (#v-…).
+  for (const box of $$('[data-versions]')) {
+    const select = $('select', box), panels = $$('.rel', box)
+    const show = (id) => {
+      if (!panels.some((p) => p.id === id)) return
+      select.value = id
+      for (const p of panels) p.classList.toggle('on', p.id === id)
+    }
+    const fromAddress = () => show(location.hash.slice(1))
+    select.addEventListener('change', () => { show(select.value); history.replaceState(null, '', `#${select.value}`) })
+    addEventListener('hashchange', fromAddress)
+    fromAddress()
+  }
+  // An address that points into a folded part opens it.
+  const openTo = () => {
+    const t = location.hash.length > 1 && document.getElementById(decodeURIComponent(location.hash.slice(1)))
+    if (!t) return
+    for (let el = t; el; el = el.parentElement) if (el.tagName === 'DETAILS') el.open = true
+    t.scrollIntoView()
+  }
+  addEventListener('hashchange', openTo)
+  openTo()
+  // News: with a channel chosen, its releases show; when it has none, everything does.
+  const chosen = rootEl.dataset.channel
+  if (chosen) {
+    const all = $$('article.entry[data-channel]')
+    if (all.some((e) => e.dataset.channel === chosen)) for (const e of all) e.classList.toggle('off-channel', e.dataset.channel !== chosen)
   }
   // Product tabs on the download page.
   const tabs = $('[data-tabs]')
@@ -404,22 +577,110 @@
     show()
   }
 
+  // ---------- a header that fits ----------
+  const bar = $('.topbar .wrap')
+  if (bar) {
+    const fit = () => {
+      rootEl.classList.remove('slim', 'tight')
+      const full = () => matchMedia('(min-width: 1140px)').matches && bar.scrollWidth > bar.clientWidth
+      // First the menu loses its pictures; only if that isn't enough does it go to the bottom bar.
+      if (full()) rootEl.classList.add('slim')
+      if (full()) rootEl.classList.add('tight')
+    }
+    fit()
+    addEventListener('resize', fit)
+    addEventListener('load', fit)
+    document.fonts?.ready.then(fit)
+    const name = $('.topbar .brand')
+    if (name && window.MutationObserver) new MutationObserver(fit).observe(name, { subtree: true, childList: true, characterData: true })
+  }
+
+  // ---------- download tiles: one panel for the chosen one ----------
+  // Each group has its own chosen tile; the visitor's own system is chosen to begin with.
+  for (const group of $$('[data-picks] .pick-group')) {
+    const tiles = $$('[data-tile]', group), panels = $$('.pick-panel', group)
+    const show = (key) => {
+      for (const t of tiles) { t.setAttribute('role', 'button'); t.setAttribute('aria-expanded', String(t.getAttribute('aria-controls') === key)) }
+      for (const p of panels) p.hidden = p.id !== key
+    }
+    const fromHash = () => {
+      const target = location.hash.length > 1 && document.getElementById(location.hash.slice(1))
+      const panel = target && target.closest('.pick-panel')
+      if (!panel || !group.contains(panel)) return false
+      show(panel.id); target.scrollIntoView()
+      return true
+    }
+    for (const t of tiles) {
+      const toggle = (e) => { e.preventDefault(); show(t.getAttribute('aria-expanded') === 'true' ? '' : t.getAttribute('aria-controls')) }
+      t.addEventListener('click', toggle)
+      t.addEventListener('keydown', (e) => { if (e.key === ' ') toggle(e) })
+    }
+    if (!fromHash()) {
+      const own = [`get-${sysGuess}`, `app-${sysGuess}`, ...(sysGuess === 'android' ? ['app-phone'] : [])]
+      show(own.find((key) => panels.some((p) => p.id === key)) || '')
+    }
+    addEventListener('hashchange', fromHash)
+  }
+
+  // ---------- the feature carousel ----------
+  // It slides on its own, and stops for a pointer, focus, a finger, the Pause button, a pick from the
+  // list, or a device that asks for less motion. Without a script it is a row to scroll, with links.
+  const feat = $('[data-feat]')
+  if (feat) {
+    const track = $('.feat-track', feat), cards = $$('.feat-card', feat), links = $$('[data-feat-go]', feat), pause = $('[data-feat-pause]', feat)
+    const still = matchMedia('(prefers-reduced-motion: reduce)')
+    let at = 0, stopped = still.matches, held = false, seen = true
+    const mark = (i) => {
+      at = i
+      links.forEach((a, n) => (n === i ? a.setAttribute('aria-current', 'true') : a.removeAttribute('aria-current')))
+    }
+    const stop = (value) => { stopped = value; pause.textContent = value ? 'Play' : 'Pause' }
+    const go = (i, say) => {
+      const n = (i + cards.length) % cards.length
+      const far = Math.abs(n - at) > 1
+      track.scrollTo({ left: cards[n].offsetLeft - cards[0].offsetLeft, behavior: still.matches || far ? 'instant' : 'smooth' })
+      if (far) { track.classList.remove('fade'); void track.offsetWidth; track.classList.add('fade') }
+      mark(n)
+      if (say) announce(cards[n].getAttribute('aria-label'))
+    }
+    stop(stopped)
+    links.forEach((a, i) => a.addEventListener('click', (e) => { e.preventDefault(); stop(true); go(i, true) }))
+    $('[data-feat-prev]', feat).addEventListener('click', () => { stop(true); go(at - 1, true) })
+    $('[data-feat-next]', feat).addEventListener('click', () => { stop(true); go(at + 1, true) })
+    pause.addEventListener('click', () => stop(!stopped))
+    let settle
+    track.addEventListener('scroll', () => {
+      clearTimeout(settle)
+      settle = setTimeout(() => mark(Math.round(track.scrollLeft / (cards[1].offsetLeft - cards[0].offsetLeft))), 120)
+    }, { passive: true })
+    const main = $('.feat-main', feat)
+    main.addEventListener('mouseenter', () => (held = true))
+    main.addEventListener('mouseleave', () => (held = false))
+    track.addEventListener('touchstart', () => stop(true), { passive: true })
+    still.addEventListener?.('change', () => stop(still.matches))
+    if (window.IntersectionObserver) new IntersectionObserver(([e]) => (seen = e.isIntersecting), { threshold: 0.4 }).observe(main)
+    setInterval(() => { if (!stopped && !held && seen && !document.hidden && !feat.contains(document.activeElement)) go(at + 1) }, 6000)
+  }
+
   // ---------- the picture viewer ----------
   const viewer = $('#viewer')
   if (viewer && viewer.showModal) {
     const zooms = $$('.zoom')
     let at = 0, opener = null
+    // Only the pictures of the version being shown.
+    const shown = () => zooms.filter((z) => z.offsetParent !== null)
     const show = (i) => {
-      at = (i + zooms.length) % zooms.length
-      const b = zooms[at], img = $('img', b)
+      const list = shown()
+      at = (i + list.length) % list.length
+      const b = list[at], img = $('img', b)
       $('img', viewer).src = img.currentSrc || img.src
       $('img', viewer).alt = img.alt
       $('figcaption', viewer).innerHTML = b.closest('figure')?.querySelector('.cap')?.innerHTML || ''
     }
     // Without a script each picture is a link to the larger file; with one it opens here.
-    zooms.forEach((b, i) => b.addEventListener('click', (e) => {
+    zooms.forEach((b) => b.addEventListener('click', (e) => {
       if (e.button || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return
-      e.preventDefault(); opener = b; show(i); viewer.showModal()
+      e.preventDefault(); opener = b; show(shown().indexOf(b)); viewer.showModal()
     }))
     viewer.addEventListener('close', () => { opener?.focus(); opener = null })
     $('.prev', viewer)?.addEventListener('click', () => show(at - 1))
@@ -428,7 +689,7 @@
     viewer.addEventListener('click', (e) => { if (e.target === viewer || e.target.matches('figure')) viewer.close() })
     viewer.addEventListener('keydown', (e) => {
       if (zooms.length < 2) return
-      const to = { ArrowRight: at + 1, ArrowLeft: at - 1, Home: 0, End: zooms.length - 1 }[e.key]
+      const to = { ArrowRight: at + 1, ArrowLeft: at - 1, Home: 0, End: shown().length - 1 }[e.key]
       if (to != null) { e.preventDefault(); show(to) }
     })
     if (zooms.length < 2) $$('.nav-btn', viewer).forEach((b) => (b.hidden = true))
@@ -438,7 +699,7 @@
   // The pages were made when the site was last built. This asks GitHub, at most
   // every ten minutes per visit, whether a release has come out since.
   const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]))
-  const day = (d) => new Date(d).toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC' })
+  const day = (d) => new Date(d).toLocaleDateString('en-US', { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC' })
   const getJSON = async (url) => {
     const hit = session.get(url)
     if (hit && Date.now() - hit.at < 600000) return hit.data

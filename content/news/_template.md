@@ -13,12 +13,11 @@ The part after the date becomes the page's address: `/news/what-changed/`.
 Then change the lines at the top:
 
 - **title** and **summary**: what people see in lists.
-- **date**: the day it's published, as year-month-day.
+- **date**: the day it's published, as year-month-day. The newest article leads the news and the home page.
+- **updated**: the day of a big rewrite, if there is one. It counts as the article's newest day.
 - **release**: the repository and tag it's about, or delete the line if it isn't about a release.
 - **image**: a picture from content/shots.json, such as home, dvd-menu or wittytv-guide, or delete the line.
 - **draft**: delete this line when it's ready. A draft isn't published.
-- **pinned**: add `pinned: true` to keep an article first on the home page and in the news, even after newer ones. Delete it to let the article move down again.
-- **button**: with `pinned`, a button on the home page beside Download that opens the article, such as `button: Read why`.
 
 Write the article here, below the second line of dashes. **Bold**, *italic*, [links](https://example.com),
 lists and `code` all work. Plain and short, as in the server's own pages.

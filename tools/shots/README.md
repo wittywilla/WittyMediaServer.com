@@ -1,5 +1,7 @@
 # Taking the website's pictures
 
+**All at once:** `node tools/shots/all.mjs <new folder>` starts a throwaway server, fills it and takes everything (see the top of the file). Not yet run: the server start, sign-in and look calls still need checking against the new server. The steps below were written for the earlier one.
+
 Every screenshot on the site comes from a test server built from the release's branch and filled only with the openly licensed media in `D:\WittyDemoMedia` (its own README says where each work came from). Never point it at anyone's own media.
 
 What you need: Node.js 20 or newer, Python 3 with Pillow, and a Playwright install with its Chromium (`PLAYWRIGHT_DIR`, by default `D:\build-tools\site-audit\`). `WMS_PASSWORD` is a test password of your choosing for the test server's two accounts; it never goes in a file.

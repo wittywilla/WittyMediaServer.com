@@ -14,15 +14,14 @@
 .docs-jump .chip:hover .i { color: var(--accent-text); }
 .docs-hub { padding-block: clamp(40px, 6vw, 72px) var(--section); }
 .docs-group + .docs-group { margin-top: clamp(48px, 7vw, 80px); }
-.docs-group-head { display: flex; align-items: flex-start; gap: var(--sp-4); margin-bottom: var(--sp-6); max-width: 720px; }
-.docs-group-head .tile { flex: none; }
-.docs-group-head h2 { font-size: var(--text-2xl); letter-spacing: var(--tracking-heading); }
-.docs-group-head p { color: var(--fg-2); }
+.docs-group-head { margin-bottom: var(--sp-5); }
+.docs-group-head h3 { font-size: var(--text-2xl); letter-spacing: var(--tracking-heading); }
+.docs-group-head p { color: var(--fg-2); max-width: 62ch; }
 .doc-card { padding: var(--sp-5) var(--sp-6); gap: var(--sp-2); }
-.doc-card h3 { font-size: var(--text-lg); color: var(--fg); }
+.doc-card h4 { font-size: var(--text-lg); color: var(--fg); }
 .doc-card p { font-size: var(--text-md); }
-.doc-card:hover h3 { color: var(--accent-text); }
-.doc-card .go { padding-top: var(--sp-2); font-size: var(--text-sm); }
+.doc-card:hover h4 { color: var(--accent-text); }
+.doc-card .go { margin-top: auto; padding-top: var(--sp-2); font-size: var(--text-sm); }
 .doc-card .go .muted { font-weight: 500; }
 .docs-foot { margin-top: clamp(48px, 7vw, 80px); padding-top: var(--sp-6); border-top: 1px solid var(--border); font-size: var(--text-sm); max-width: 72ch; }
 .docs-foot a { color: var(--fg-2); }
@@ -30,7 +29,7 @@
 /* a guide */
 .docs-layout { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--sp-8); padding-block: var(--sp-6) var(--section); }
 .docs-side, .doc-toc { display: none; }
-.doc { min-width: 0; }
+.doc { min-width: 0; width: 100%; max-width: 46rem; justify-self: center; }
 
 /* the two menus on phones */
 .docs-menu, .doc-toc-small { border: 1px solid var(--border); border-radius: var(--r-md); background: var(--bg-2); }
@@ -158,7 +157,7 @@
 }
 /* and the table of contents on the right */
 @media (min-width: 1200px) {
-  .docs-layout.has-toc { grid-template-columns: 220px minmax(0, 1fr) 210px; }
+  .docs-layout { grid-template-columns: 220px minmax(0, 1fr) 210px; }
   .doc-toc {
     display: block; position: sticky; top: calc(var(--topbar-h) + 24px); align-self: start;
     max-height: calc(100dvh - var(--topbar-h) - 48px); overflow-y: auto; overscroll-behavior: contain; scrollbar-width: thin;
@@ -169,3 +168,30 @@
   .docs-side, .doc-toc, .docs-menu, .doc-toc-small, .doc-pager, .h-anchor { display: none !important; }
   .docs-layout { display: block; }
 }
+
+/* which version the docs are for: the header's drop-down (.ver-pick, style/channels.css) */
+.docs-ver { display: flex; flex-wrap: wrap; justify-content: center; gap: 4px 20px; }
+.docs-ver .ver-pick select { max-width: none; padding: 0 30px; }
+.docs-group-head:not(:has(p)) { align-items: center; }
+.docs-group-head { display: flex; align-items: flex-start; gap: var(--sp-4); }
+.docs-group-head .tile { flex: none; }
+.docs-jump .chip .i { color: var(--fg-3); }
+.docs-jump .chip:hover .i { color: var(--accent-text); }
+.docs-describes { margin-top: var(--sp-3); color: var(--fg-2); font-size: var(--text-sm); }
+
+/* the centred heads */
+.docs-head, .docs-panel-head, .doc-head { text-align: center; }
+.docs-head h1, .docs-head .lead, .docs-panel-head p, .doc-head h1, .doc-head .lead { margin-inline: auto; }
+.docs-head .btn-row, .docs-panel-head .btn-row, .doc-head .meta, .doc-head .eyebrow { justify-content: center; }
+.docs-head .eyebrow { justify-content: center; }
+.docs-panel-head { margin-bottom: clamp(32px, 5vw, 56px); }
+.docs-panel-head h2 { font-size: var(--text-2xl); letter-spacing: var(--tracking-heading); }
+.docs-panel-head p { color: var(--fg-2); margin-top: var(--sp-2); max-width: 62ch; }
+.docs-panel-head .btn-row { margin-top: var(--sp-4); }
+.docs-release-head { padding-top: var(--sp-10); }
+[data-docs-panel="testing"] .docs-hub { padding-top: var(--sp-4); }
+.docs-jump .wrap { justify-content: safe center; }
+html.js .docs-panels:not([data-shown]) [data-docs-panel="release"] { display: none; }
+[data-docs-panel][hidden] { display: none; }
+.doc-head .docs-ver { margin-top: var(--sp-5); }
+@media (min-width: 900px) { .docs-jump .wrap { flex-wrap: wrap; } }

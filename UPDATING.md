@@ -59,7 +59,7 @@ The site's screenshots are its own, in `images/shots/`, and the Try it page's ar
 
 To show another screenshot, put it in `images/shots/<name>.webp` and add a line to `content/shots.json` with its name, a title, a description for people who can't see it, and its group. The build leaves it out until `content/licences.json` has a record of every work in it (`shots/<name>`); `tools/shots/credits.py` writes one.
 
-**Layouts and colours:** the server's experiences and themes are copied into `content/look.json` by `node tools/sync-look.mjs <a WittyMediaServer checkout>`. Run it from the same branch the pictures were taken from, so the colours match them.
+**Layouts and colours:** the server's experiences and themes are copied into `content/look.json` by `node tools/sync-look.mjs <WittyMediaServer checkout> <WittyMediaSDK checkout>`, which reads the server's `testing` branch and changes neither.
 
 ## Add a project
 
@@ -77,7 +77,7 @@ Every build fetches these from GitHub, and GitHub builds every hour, so they nee
 | The logo, favicon, social picture and hero backgrounds (`images/brand`) | WittyMediaServer's genicon: run `scripts/sync-brand.sh` (its `docs/BRAND.md`) |
 | The font, Inter (`fonts/`) | [rsms/inter](https://github.com/rsms/inter) releases, SIL Open Font License: replace the `.woff2` files and `Inter-OFL.txt` together |
 | Screenshots and their credits | Taken by `tools/shots/` (see its README), recorded in `content/licences.json` |
-| Layouts and colours | The server's `pkg/sdui/experiences/` and `themes/`, copied into `content/look.json` by `tools/sync-look.mjs` |
+| Looks and color themes | The server's own files (through WittyMediaSDK), copied into `content/look.json` by `tools/sync-look.mjs` |
 
 The news and module pages also check GitHub when someone opens them, and show a release that's come out since the last build. Its own page arrives with the next build.
 

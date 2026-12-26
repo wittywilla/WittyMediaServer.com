@@ -14,4 +14,4 @@ Reaching a media server from outside the home has always meant a choice between 
 
 **Honestly.** It's off until you turn it on, it's new and has never been audited, and it hasn't been tried across two real home routers yet. If you're happy to make an account, Tailscale is still the better-proven choice. If you aren't, this is much safer than forwarding a port.
 
-[How it works](/remote/), and the [remote access guide](/docs/remote/#peer-to-peer-connections) to turn it on.
+[How it works](/remote/), and the [remote access guide](/docs/remote/#private-connections) to turn it on.

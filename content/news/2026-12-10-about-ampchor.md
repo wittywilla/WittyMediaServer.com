@@ -2,8 +2,6 @@
 title: What we found when we looked at Ampchor
 summary: Ampchor, a closed-source media app, promoted its paid tier with at least 42 copyrighted films, series, albums and games it doesn't own, and kept them up through a two-week sale after 11 requests to take them down. Its app leaves components out of its licence notice, and after we described its files, our copy of the free app was switched off. Here is the evidence.
 date: 2026-12-10
-pinned: true
-button: Why you shouldn't trust AmpChor
 ---
 
 **Ampchor** is a closed-source media app for Mac, Windows, Linux and phones, run by [**Ampchor LLC**](https://egov.sos.state.or.us/br/pkg_web_name_srch_inq.do_name_srch?p_name=&p_regist_nbr=259583798&p_srch=PHASE1&p_print=FALSE&p_entity_status=ACTINA), a limited liability company [registered with the Oregon Secretary of State](https://egov.sos.state.or.us/br/pkg_web_name_srch_inq.do_name_srch?p_name=&p_regist_nbr=259583798&p_srch=PHASE1&p_print=FALSE&p_entity_status=ACTINA) on June 30, 2026, with its [principal place of business](https://egov.sos.state.or.us/br/pkg_web_name_srch_inq.do_name_srch?p_name=&p_regist_nbr=259583798&p_srch=PHASE1&p_print=FALSE&p_entity_status=ACTINA) in Portland, Oregon. Its domain, ampchor.com, was [registered](https://lookup.icann.org/en/lookup?name=ampchor.com) the same day, June 30, 2026, to an owner in Oregon. It's free to use at home, and sells a paid tier, **Ampchor Pro**.

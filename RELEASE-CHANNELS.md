@@ -9,31 +9,25 @@ WittyPlay, the website and every module. Read it before you make a branch, a rel
 - Every project is in **alpha**. None is ready to be recommended as a beta yet; getting there is the goal.
 - The plan below starts after WittyMediaServer's next release, 0.9.5-alpha. Until then, nothing here changes.
 
-## The sites, later
+## One site
 
-The three branches will each publish a site of their own:
-
-| Branch | Site |
-|---|---|
-| `alpha` | alpha.wittymediaserver.com |
-| `beta` | beta.wittymediaserver.com |
-| `master` | wittymediaserver.com |
-
-**Don't build the alpha or beta sites yet.** They're for future planning, and wait until they're asked for. The site
-has no version numbers of its own: it moves with its branch.
+There is one site, on one address. Release channels are not separate sites or subdomains. `/download/` gives the
+recommended version, and `/download/stable/`, `/download/beta/`, `/download/alpha/`, `/download/nightly/` and
+`/download/testing/` show each channel. A channel is told from a release's tag (`lib/channels.mjs`). The site has no
+version numbers of its own.
 
 ## The three branches
 
 Every repository ends up with exactly three long-lived branches:
 
-| Branch | What it is | When it moves | WittyMediaServer.com versions |
+| Branch | What it is | When it moves | Release channel |
 |---|---|---|---|
-| `alpha` | Where all work lands. Builds every night. | Every merged pull request | — |
-| `beta` | Ready to recommend to testers | When an alpha is promoted | — |
-| `master` | Stable | Only at a stable release | — |
+| `alpha` | Where all work lands. Builds every night. | Every merged pull request | Nightly, Alpha |
+| `beta` | Ready to recommend to testers | When an alpha is promoted | Beta |
+| `master` | Stable | Only at a stable release | Stable |
 
 - The default branch is `main` now. Whether it's renamed `master` to match WittyMediaServer is still to be decided; until then, read `master` in this file as this repository's stable branch.
-- Pull requests go to `alpha`. The site isn't tagged: each branch publishes its own site.
+- Pull requests go to `alpha`. The site isn't tagged.
 
 ## Clearing out old branches
 

@@ -1,0 +1,369 @@
+/* SPDX-License-Identifier: AGPL-3.0-or-later */
+/* Copyright (C) 2026 WittyWilla and contributors */
+/* Release channels (the "orbits") and the download page. Phones first. */
+.p-stable { --chan: #3ad29f; } .p-beta { --chan: #4da3ff; } .p-alpha { --chan: #9174ff; } .p-testing { --chan: #e0a030; } .p-nightly { --chan: #e0679a; }
+.chan-dot { display: inline-block; flex: none; width: .8em; height: .8em; border-radius: 50%; background: var(--chan); box-shadow: 0 0 0 1px var(--fg-3); }
+
+/* A chosen channel, on every page: a dot on the logo, and its name with the way back. */
+html[data-channel] .topbar .brand { position: relative; }
+html[data-channel] .topbar .brand::after { content: ""; position: absolute; left: 24px; top: -2px; width: 12px; height: 12px; border-radius: 50%; background: var(--chan); border: 2px solid var(--bg); }
+html[data-channel="stable"] { --chan: #3ad29f; } html[data-channel="beta"] { --chan: #4da3ff; } html[data-channel="alpha"] { --chan: #9174ff; } html[data-channel="testing"] { --chan: #e0a030; } html[data-channel="nightly"] { --chan: #e0679a; }
+
+.center { text-align: center; }
+.stack.center { justify-items: center; }
+.narrow-col { width: 100%; max-width: var(--narrow); margin-inline: auto; }
+.two-up { display: grid; gap: var(--sp-8); grid-template-columns: minmax(0, 1fr); width: 100%; max-width: 1100px; margin-inline: auto; align-items: start; }
+@media (min-width: 900px) { .two-up { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.two-up > * { align-content: start; min-width: 0; }
+.col-h { display: flex; align-items: center; gap: 10px; font-size: var(--text-xl); }
+.col-h .num { display: inline-grid; place-items: center; width: 32px; height: 32px; border-radius: 50%; background: var(--accent-soft); border: 1px solid var(--accent-line); font-size: var(--text-base); }
+
+.dl-hero { display: grid; justify-items: center; gap: var(--sp-3); text-align: center; padding: var(--sp-6) var(--sp-4); border: 1px solid var(--accent-line); border-radius: var(--r-xl); background: var(--bg-2); width: 100%; max-width: var(--narrow); margin-inline: auto; }
+.chan-line { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 6px; }
+.get { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--sp-4); width: 100%; justify-items: center; }
+.get-one { display: grid; justify-items: center; gap: var(--sp-2); max-width: 100%; }
+.get-one p { color: var(--fg-2); font-size: var(--text-sm); }
+.get-one .btn { white-space: normal; padding-block: 10px; }
+/* Without scripts every system is listed. With them, only this device's; all again if it can't be told. */
+html.js .get[data-get]:not(.all) .get-one:not(.on) { display: none; }
+html.js .get[data-get].all [data-os="android"], html.js .get[data-get].all [data-os="ios"], html:not(.js) .get[data-get] [data-os="android"], html:not(.js) .get[data-get] [data-os="ios"] { display: none; }
+
+details.where { border: 1px solid var(--border); border-radius: var(--r-lg); background: var(--bg-2); min-width: 0; }
+details.where > summary { display: flex; align-items: center; gap: 12px; padding: 12px 14px; cursor: pointer; list-style: none; border-radius: var(--r-lg); }
+details.where > summary::-webkit-details-marker { display: none; }
+details.where > summary::after { content: "+"; margin-left: auto; font-size: var(--text-xl); color: var(--fg-2); }
+details.where[open] > summary::after { content: "−"; }
+.where-sum { display: grid; min-width: 0; font-size: var(--text-sm); }
+.where-title { font-size: var(--text-base); font-weight: 650; }
+.where-body { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--sp-4); padding: 4px 14px 16px; overflow-wrap: anywhere; }
+.sys-grid { display: grid; gap: var(--sp-4); grid-template-columns: minmax(0, 1fr); }
+.dl .sys { padding: var(--sp-4); background: transparent; }
+.dl .file .fname { display: block; }
+.dl .file .i { grid-row: 1 / span 3; }
+.plain { margin: 0; padding-left: 1.2em; }
+.notice p + p { margin-top: var(--sp-2); }
+
+/* The orbits: a drawing beside the list from tablets up; on a phone, the list alone. */
+.entry.off-channel { display: none; }
+
+/* Large text on a narrow screen: the top bar and the tab bar shrink their words, never push the page wider. */
+.topbar .brand { flex-shrink: 1; min-width: 0; }
+.topbar .brand > span:not(.brand-measure) { overflow: hidden; text-overflow: ellipsis; min-width: 0; }
+.tabbar { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+html:not(.js) .tabbar { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.tabbar a, .tabbar button { min-width: 0; overflow: hidden; }
+.page-head h1, .hero h1, main h2, main h3, main p, .btn, .feed a { overflow-wrap: anywhere; }
+.hero-grid > *, .page-head .wrap > *, .stack > *, .news-grid > * { min-width: 0; }
+.pill { height: auto; min-height: 24px; white-space: normal; }
+.pill.warn { color: color-mix(in srgb, var(--warn) 65%, var(--fg)); }
+.notice a { color: var(--fg); font-weight: 600; }
+.footer .cols { grid-template-columns: repeat(auto-fit, minmax(min(100%, 9rem), 1fr)); overflow-wrap: anywhere; }
+.footer .cols > * { min-width: 0; }
+.btn > span, .btn { white-space: normal; }
+.section-head .more, a.more { white-space: normal; }
+.btn-row > .btn { min-width: 0; }
+
+/* Home: centered headings, what you can do in two columns, and the looks as drawings. */
+.section-head.mid { margin-inline: auto; justify-items: center; text-align: center; }
+.section-head.mid .stack { justify-items: center; }
+.section-head.mid .eyebrow { justify-self: center; justify-content: center; }
+.does { gap: var(--sp-4); }
+.does ul { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--sp-3); }
+.does li { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 12px; align-items: center; color: var(--fg-2); }
+.look-list { list-style: none; margin: 0 auto; padding: 0; display: flex; flex-wrap: wrap; justify-content: center; gap: var(--sp-5) var(--sp-4); }
+.look-list li { display: grid; align-content: start; gap: 2px; flex: 0 1 calc(50% - var(--sp-4)); min-width: min(140px, 100%); text-align: center; }
+@media (min-width: 700px) { .look-list li { flex-basis: calc(25% - var(--sp-4)); } }
+@media (min-width: 1040px) { .look-list li { flex-basis: calc(100% / 7 - var(--sp-4)); } }
+.look-list span { color: var(--fg-2); font-size: var(--text-sm); }
+.look-art { width: 100%; height: auto; border-radius: var(--r-md); border: 1px solid var(--border-strong); margin-bottom: var(--sp-2); }
+@media (max-width: 1039px) { .hero-grid { grid-template-columns: minmax(0, 1fr); } }
+.section-head, .section-head .stack, .section-head.row { grid-template-columns: minmax(0, 1fr); }
+@media (min-width: 700px) { .section-head.row { grid-template-columns: minmax(0, 1fr) auto; } }
+.cta .btn-row > .btn, .hero .btn-row > .btn { min-width: 0; max-width: 100%; }
+.hero-head, .hero-copy { grid-template-columns: minmax(0, 1fr); }
+.hero-head h1 span { overflow-wrap: anywhere; }
+.hero h1 { font-size: min(var(--display), 19vw); }
+
+/* A centered page header, no taller than its words. */
+.page-head.mid { padding-block: var(--sp-8) var(--sp-4); text-align: center; }
+.page-head.mid .wrap { display: grid; justify-items: center; grid-template-columns: minmax(0, 1fr); }
+.page-head.mid .lead { margin-inline: auto; }
+.page-head.mid + .section { padding-top: var(--sp-4); }
+
+.gap-above { margin-top: var(--sp-12); }
+.share-said:empty { display: none; }
+.hero .btn { text-wrap: balance; }
+.hero ~ .section { padding-block: clamp(32px, 4.5vw, 64px); }
+.pill.ok { color: color-mix(in srgb, var(--ok) 65%, var(--fg)); }
+
+/* "Your version", in the header. Nothing picked shows the next version; Stable, Beta and Alpha show today's. */
+.ver-pick { display: none; }
+html.js .ver-pick { display: block; }
+/* The chosen version sits in the middle: the arrow is drawn here, with the same room on both sides. */
+.ver-pick select { appearance: none; -webkit-appearance: none; min-height: 48px; max-width: 11em; font: inherit; font-size: var(--text-sm); color: var(--fg); background-color: var(--bg); border: 1px solid var(--border-strong); border-radius: 999px; padding: 0 22px; text-align: center; text-align-last: center;
+  background-image: linear-gradient(45deg, transparent 50%, currentColor 50%), linear-gradient(-45deg, transparent 50%, currentColor 50%); background-repeat: no-repeat; background-position: right 14px top 52%, right 9px top 52%; background-size: 5px 5px; }
+.ver-pick option, .ver-pick optgroup { background: var(--bg-2); color: var(--fg); text-align: start; }
+@media (forced-colors: active) { .ver-pick select { appearance: auto; -webkit-appearance: auto; background-image: none; } }
+.ver { text-align: center; }
+.ver p { margin: var(--sp-4) auto 0; color: var(--fg-2); font-size: var(--text-sm); }
+.only-stable, .only-beta { display: none; }
+html[data-channel="stable"] .only-stable, html[data-channel="beta"] .only-beta { display: block; }
+html:not([data-channel="stable"], [data-channel="beta"], [data-channel="alpha"]) .when-today, html:not([data-channel="stable"], [data-channel="beta"], [data-channel="alpha"]) main .wip, html:not([data-channel="stable"], [data-channel="beta"], [data-channel="alpha"]) main .page-head .meta .pill.mono { display: none !important; }
+html:is([data-channel="stable"], [data-channel="beta"], [data-channel="alpha"]) .when-next { display: none !important; }
+/* The header has to fit a 360px phone with the switch in it. */
+@media (max-width: 520px) { .topbar .wrap { gap: 6px; } .topbar .brand { font-size: .9rem; gap: 6px; } .topbar .tools { gap: 4px; } }
+@media (max-width: 480px) { html.js .topbar [data-theme-btn] { display: none; } .ver-pick select { max-width: 9.4em; padding: 0 20px; } }
+.drawer-themes { display: none !important; }
+@media (max-width: 480px) { html.js .drawer-themes { display: flex !important; } }
+
+/* The feature carousel: the card, and a list of everything in it. Phones first. */
+.feat { display: flex; flex-direction: column-reverse; gap: var(--sp-5); max-width: 1000px; margin-inline: auto; }
+.feat-main { min-width: 0; }
+.feat-track { display: flex; gap: var(--sp-4); overflow-x: auto; scroll-snap-type: x mandatory; list-style: none; margin: 0; padding: 0; scrollbar-width: thin; }
+.feat-card { flex: 0 0 100%; scroll-snap-align: start; text-align: center; background: var(--bg-2); border: 1px solid var(--border); border-radius: var(--r-md); padding: var(--sp-4); }
+.feat-card h3 { margin: var(--sp-3) 0 var(--sp-2); }
+.feat-pic { aspect-ratio: 16 / 10; display: grid; place-items: center; overflow: hidden; border-radius: 10px; background: var(--hover); }
+.feat-pic img { width: 100%; height: 100%; object-fit: cover; object-position: top; }
+.feat-pic img[height="844"], .feat-pic img[height="1688"], .feat-pic img[height="1125"] { object-fit: contain; }
+.feat-pic { grid-template-rows: minmax(0, 1fr); grid-template-columns: minmax(0, 1fr); }
+.feat-pic img { min-height: 0; min-width: 0; }
+.era .feat-pic:has(img[height="844"]) { aspect-ratio: auto; height: 30rem; background: transparent; }
+.feat-pic.plain .i { width: 56px; height: 56px; color: var(--fg-3); }
+.feat-ctl { display: flex; justify-content: center; align-items: center; gap: var(--sp-3); margin-top: var(--sp-3); }
+.feat-ctl .icon-btn, .feat-ctl .btn { min-width: 48px; min-height: 48px; }
+.feat-ctl .next .i { transform: scaleX(-1); }
+.feat-list ul { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; list-style: none; margin: 0; padding: 0; }
+.feat-list a { display: inline-flex; align-items: center; min-height: 48px; padding: 0 14px; border: 2px solid var(--border); border-radius: 999px; color: var(--fg); font-size: var(--text-sm); text-decoration: none; }
+.feat-list a[aria-current="true"] { border-color: var(--fg); box-shadow: inset 0 0 0 2px var(--fg); text-decoration: underline; text-underline-offset: 4px; }
+.feat-ctl .btn { min-width: 6.5em; justify-content: center; }
+@media (prefers-reduced-motion: no-preference) { .feat-track.fade { animation: feat-fade .35s ease-out; } @keyframes feat-fade { from { opacity: 0; } } }
+@media (min-width: 900px) { .feat { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr); align-items: center; } }
+.era { text-align: center; }
+.era h3 { margin-top: var(--sp-3); }
+.feat-pic.plain span { color: var(--fg-3); }
+.feat-track, .feat-card { position: relative; }
+/* The header never overlaps: when the name, the menu and the tools don't fit, the menu goes to the bottom bar.
+   scripts/site.js measures (the name can be a long joke); without it the menu waits for a wide screen. */
+@media (min-width: 1140px) {
+  .topbar .brand, .topbar .nav, .topbar .tools { flex-shrink: 0; }
+  html.tight .topbar .nav { display: none; }
+  html.tight .tabbar { display: grid; }
+  html.tight .drawer, html.tight .scrim { display: block; }
+  html.tight body { padding-bottom: var(--tabbar-space); }
+}
+@media (1140px <= width < 1360px) {
+  html:not(.js) .topbar .nav { display: none; }
+  html:not(.js) .tabbar { display: grid; }
+}
+/* The Docker block is laid out by its own width: the words above the code unless there is really room. */
+.docker-card { container: docker / inline-size; }
+.docker-card .docker-body { grid-template-columns: minmax(0, 1fr); }
+@container docker (min-width: 720px) { .docker-card .docker-body { grid-template-columns: minmax(0, 1fr) minmax(0, 1.35fr); gap: var(--sp-8); } }
+.docker-code .codebox pre { overflow-x: auto; white-space: pre; padding-top: 56px; }
+.docker-picks, .docker-pick, .docker-seg { justify-content: center; }
+/* Download choices: equal tiles in two columns, and one panel under both, so nothing leaves a gap. */
+.picks { width: 100%; max-width: 1000px; margin-inline: auto; display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--sp-6); }
+.pick-group { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--sp-3); text-align: center; min-width: 0; }
+.pick-group > .col-h { justify-content: center; margin-inline: auto; }
+.pick-group > p { margin: 0; }
+.tiles { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; }
+.pick { box-sizing: border-box; flex: 0 0 11rem; min-height: 6rem; display: grid; justify-items: center; align-content: center; gap: 4px; text-align: center; padding: 10px; color: var(--fg); text-decoration: none; border: 1px solid var(--border); border-radius: var(--r-lg); background: var(--bg-2); overflow-wrap: anywhere; }
+@media (max-width: 640px) { .pick { flex-basis: calc(50% - 5px); } }
+.pick span { font-size: var(--text-xs); color: var(--fg-2); }
+.pick .i { width: 24px; height: 24px; }
+.pick[aria-expanded="true"] { border: 3px solid var(--fg); }
+.pick[aria-expanded="true"] strong { text-decoration: underline; text-underline-offset: 4px; }
+.pick[aria-expanded="true"]::after { content: "\25BC"; font-size: .7rem; }
+.pick-panel { text-align: start; border: 1px solid var(--border); border-radius: var(--r-lg); background: var(--bg-2); padding-top: var(--sp-4); min-width: 0; scroll-margin-top: calc(var(--topbar-h) + 16px); }
+.pick-panel[hidden] { display: none; }
+.pick-panel > h4 { text-align: center; margin: 0 14px var(--sp-3); }
+/* Download never wraps. */
+.topbar .gh-dl, .topbar .gh-dl span { white-space: nowrap; overflow-wrap: normal; flex-shrink: 0; }
+/* Headings stay centered whatever the width of their section, so they don't jump left and right. */
+@media (min-width: 1140px) { html.slim .topbar .nav a .i { display: none; } html.slim .topbar .nav a { padding: 0 7px; } html.slim .topbar .nav { margin-left: 0; } }
+/* The two sides, never to be confused: their own card, number, icon, badge and tint. */
+.roles { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--sp-4); width: 100%; max-width: 1000px; margin-inline: auto; }
+@media (min-width: 760px) { .roles { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.role { --role: var(--accent); border: 2px solid var(--role); border-top-width: 8px; border-radius: var(--r-lg); background: color-mix(in srgb, var(--role) 9%, var(--bg)); padding: var(--sp-4) 12px; min-width: 0; text-align: center; }
+.role-client { --role: #0b8a74; border-style: dashed; border-top-style: solid; }
+.roles .role { display: grid; gap: var(--sp-3); align-content: start; justify-items: center; }
+.role-head { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 10px; }
+.role-head h2, .role-head h3 { margin: 0; font-size: 1.5rem; }
+.role-head .tile { background: color-mix(in srgb, var(--role) 22%, var(--bg)); color: var(--fg); }
+.role-badge { border: 2px solid var(--role); border-radius: 999px; padding: 2px 12px; font-size: var(--text-sm); font-weight: 700; color: var(--fg); background: var(--bg); }
+.role-line { margin: 0; color: var(--fg); max-width: 34rem; }
+.role .get-one p, .get.client p { color: var(--fg); font-size: var(--text-sm); margin: 0; }
+.get.client li { display: grid; justify-items: center; gap: var(--sp-2); }
+.get.client li[hidden] { display: none; }
+.get.client .btn { white-space: normal; padding-block: 10px; }
+.role-flow { display: flex; justify-content: center; align-items: center; gap: 14px; }
+.role-flow span { display: flex; gap: 8px; border: 2px solid var(--accent); border-radius: var(--r-lg); padding: 8px 12px; }
+.role-flow .flow-client { border-color: #0b8a74; border-style: dashed; }
+.role-flow .i { width: 28px; height: 28px; }
+.pick-group .pick-panel { margin-top: var(--sp-2); }
+.role-head { flex-direction: column; }
+.role-head .tile { width: 72px; height: 72px; border-radius: 18px; }
+.role-head .tile .i { width: 40px; height: 40px; }
+/* Side by side, the two cards share their rows: headings, lines and download buttons sit level. */
+.roles .role { grid-row: span 3; grid-template-rows: subgrid; row-gap: var(--sp-3); }
+.roles { row-gap: var(--sp-4); }
+.roles > .role > ul { align-self: start; margin: 0; }
+.roles > .role > ul > li { align-content: start; }
+.role-line { margin-inline: auto; }
+/* Standalone apps. */
+.app-grid { display: flex; flex-wrap: wrap; justify-content: center; gap: var(--sp-4); }
+.app-card { flex: 0 1 18rem; min-width: min(100%, 15rem); display: flex; flex-direction: column; align-items: center; text-align: center; gap: var(--sp-2); }
+.app-card h3, .app-card h4, .app-card p { margin: 0; }
+.app-card .btn, .app-card .pill { margin-top: auto; }
+.app-needs { font-size: var(--text-sm); color: var(--fg-2); }
+.app-card.planned { border-style: dashed; }
+.tiles-head { margin: var(--sp-2) 0 0; text-align: center; font-size: var(--text-sm); text-transform: uppercase; letter-spacing: .08em; }
+.pick.planned { border-style: dashed; }
+.pick .pill { font-size: var(--text-xs); color: var(--fg); }
+.role-server, .role-client { scroll-margin-top: calc(var(--topbar-h) + 16px); }
+#files { scroll-margin-top: calc(var(--topbar-h) + 16px); }
+/* The download chooser: one large choice, then each standalone app in an even row. */
+.page-head.mid + .hub { padding-top: 0; }
+.hub-main { display: grid; justify-items: center; gap: var(--sp-4); width: 100%; max-width: 1000px; margin-inline: auto; padding: var(--sp-6) var(--sp-4); border: 3px solid var(--accent); border-radius: var(--r-lg); background: color-mix(in srgb, var(--accent) 7%, var(--bg)); text-align: center; }
+.hub-main h2 { margin: 0; font-size: 2rem; overflow-wrap: anywhere; }
+.hub-parts { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--sp-4); width: 100%; max-width: 760px; }
+@media (min-width: 640px) { .hub-parts { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.hub-part { --role: var(--accent); display: flex; flex-direction: column; align-items: center; gap: var(--sp-2); padding: var(--sp-4) 12px; border: 2px solid var(--role); border-radius: var(--r-lg); background: var(--bg); }
+.hub-part.role-client { --role: #0b8a74; border-style: dashed; }
+.hub-part .tile { width: 56px; height: 56px; background: color-mix(in srgb, var(--role) 20%, var(--bg)); color: var(--fg); }
+.hub-part .tile .i { width: 30px; height: 30px; }
+.hub-part h3, .hub-part p { margin: 0; }
+.hub-part .role-badge { margin-top: auto; }
+.hub-main .btn { white-space: normal; }
+.hub-app.planned { border-style: dashed; }
+.hub-none { margin-top: auto !important; min-height: 44px; display: flex; align-items: center; font-weight: 600; color: var(--fg-2); }
+.hub-apps { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr)); gap: var(--sp-4); width: 100%; max-width: 1000px; margin-inline: auto; }
+.hub-app { display: flex; flex-direction: column; align-items: center; text-align: center; gap: var(--sp-2); padding: var(--sp-4); }
+.hub-app .tile { width: 64px; height: 64px; }
+.hub-app .tile .i { width: 34px; height: 34px; }
+.hub-app h3, .hub-app p { margin: 0; }
+.hub-on { font-size: var(--text-sm); color: var(--fg-2); }
+.hub-app .btn { margin-top: auto; }
+.hub-planned { font-size: var(--text-sm); }
+
+/* The release channel chooser: the orbit, with its invitation and the channel names beside it. */
+.orbit-pick { display: grid; justify-items: center; gap: var(--sp-3); width: 100%; max-width: 860px; margin-inline: auto; text-align: center; scroll-margin-top: calc(var(--topbar-h) + 16px); }
+.orbit-pick p { margin: 0; }
+.orbit-field { position: relative; width: 232px; height: 232px; flex: none; }
+.orbit-art { display: block; width: 100%; height: 100%; }
+.orbit-art .ring { fill: none; stroke: var(--control-line, var(--fg-3)); stroke-width: 1; }
+.orbit-art .ring-hit { fill: none; stroke: transparent; stroke-width: 9; cursor: pointer; pointer-events: stroke; }
+.orbit-spin { position: absolute; inset: 0; pointer-events: none; }
+.orbit-dot { position: absolute; width: 48px; height: 48px; margin: -24px 0 0 -24px; display: grid; place-items: center; border-radius: 50%; cursor: pointer; pointer-events: auto; }
+.orbit-dot span { width: 18px; height: 18px; border-radius: 50%; background: var(--chan); border: 2px solid var(--bg); box-shadow: 0 0 0 1px var(--fg-3); }
+.orbit-dot:hover span { width: 24px; height: 24px; }
+.orbit-dot.on span { width: 28px; height: 28px; box-shadow: 0 0 0 3px var(--fg); }
+.orbit-dot:focus-visible { outline: 3px solid var(--focus, var(--fg)); outline-offset: -2px; }
+.orbit-words { display: grid; grid-template-columns: minmax(0, 1fr); justify-items: center; gap: var(--sp-2); width: 100%; min-width: 0; }
+.orbit-invite { font-size: 1.25rem; font-weight: 800; }
+.orbit-keys { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px; width: 100%; max-width: 22rem; }
+.orbit-key { display: inline-flex; align-items: center; justify-content: center; gap: 6px; min-height: 48px; padding: 0 10px; white-space: nowrap; border: 2px solid var(--border); border-radius: 999px; color: var(--fg); font-weight: 600; text-decoration: none; }
+.orbit-key span { width: 14px; height: 14px; border-radius: 50%; background: var(--chan); box-shadow: 0 0 0 1px var(--fg-3); }
+.orbit-key:hover { border-color: var(--accent); }
+.orbit-key.on { border-color: var(--fg); box-shadow: inset 0 0 0 2px var(--fg); }
+.orbit-name { font-size: var(--text-sm); color: var(--fg-2); height: 6.6em; overflow: hidden; }
+.orbit-name strong { font-size: 1rem; color: var(--fg); }
+@media (min-width: 720px) { .orbit-keys { grid-template-columns: repeat(5, max-content); max-width: none; } }
+@media (min-width: 900px) {
+  .orbit-pick { grid-template-columns: 232px 34rem; justify-content: center; align-items: center; gap: var(--sp-5); text-align: start; }
+  .orbit-words { justify-items: start; }
+  .orbit-name { height: 4.4em; width: 100%; }
+  .orbit-keys { grid-template-columns: repeat(5, max-content); max-width: none; }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .orbit-spin { animation: orbit-turn 90s linear infinite; }
+  .orbit-field:hover .orbit-spin, .orbit-field:focus-within .orbit-spin { animation-play-state: paused; }
+  @keyframes orbit-turn { to { transform: rotate(360deg); } }
+  .orbit-dot span { transition: width .15s, height .15s; }
+  .orbit-dot.popped span { animation: orbit-pop .45s ease-out; }
+  @keyframes orbit-pop { 40% { transform: scale(1.6); } }
+}
+.hub-channel { font-weight: 600; }
+/* The heading sits close over the chooser, so the download buttons stay on the first screen. */
+.page-head.mid { padding-bottom: var(--sp-2); }
+.page-head.mid + .section.dl { padding-top: var(--sp-2); }
+/* Each channel has its own ring and starting place; the dots turn together, so they never meet. */
+.orbit-dot.p-stable { left: 50.00%; top: 33.93%; }
+.orbit-dot.p-beta { left: 63.38%; top: 68.42%; }
+.orbit-dot.p-alpha { left: 21.98%; top: 40.90%; }
+.orbit-dot.p-nightly { left: 84.39%; top: 38.83%; }
+.orbit-dot.p-testing { left: 24.81%; top: 84.67%; }
+.orbit-art .ring.on { stroke: var(--chan); stroke-width: 3; }
+.orbit-art .mark-gap { fill: var(--bg); }
+.orbit-art .mark-dot { fill: var(--chan); }
+/* Kinds of device: each heading is a button that folds its tiles away. */
+.kind > summary { display: flex; justify-content: center; align-items: center; min-height: 48px; cursor: pointer; list-style: none; border-bottom: 1px solid var(--border); }
+.kind > summary::-webkit-details-marker { display: none; }
+.kind > summary h4 { display: flex; align-items: center; gap: 8px; margin: 0; }
+.kind > summary h4 .i { width: 20px; height: 20px; }
+.kind > summary::after { content: ""; width: 8px; height: 8px; margin-left: 12px; border: solid currentColor; border-width: 0 2px 2px 0; transform: rotate(45deg); }
+.kind:not([open]) > summary::after { transform: rotate(-45deg); }
+.kind-count { display: none; font-size: var(--text-xs); border: 1px solid var(--border); border-radius: 999px; padding: 0 8px; }
+.kind:not([open]) .kind-count { display: inline-block; }
+.kind[open] > .tiles { margin-top: var(--sp-3); }
+/* A centered line under a centered heading stays centered, however narrow its measure. */
+.role p, .hub-part p, .pick-group > p { margin-inline: auto; text-align: center; }
+/* The two products: the name over each, and on the chooser page each card is a link. */
+.role-product { margin: 0; font-size: var(--text-sm); font-weight: 700; color: var(--fg-2); }
+a.hub-part { color: var(--fg); text-decoration: none; }
+a.hub-part:hover { background: color-mix(in srgb, var(--role) 10%, var(--bg)); box-shadow: 0 0 0 2px var(--role); }
+a.hub-part:focus-visible { outline: 3px solid var(--focus, var(--fg)); outline-offset: 3px; }
+.tm { font-size: var(--text-xs); }
+.orbit-name { width: 100%; }
+.role-head { flex-direction: column; flex-wrap: nowrap; }
+.hub-part .role-head { height: 100%; width: 100%; }
+.hub-part .role-head .role-badge { margin-top: auto; }
+.product { display: flex; justify-content: center; align-items: center; gap: 8px; margin: 0; white-space: nowrap; }
+.role-head .product { font-size: clamp(1.1rem, 5.4vw, 1.5rem); }
+.app-logo { width: 28px; height: 28px; flex: none; }
+.page-head h1 .app-logo { width: 1em; height: 1em; display: inline-block; vertical-align: -.12em; margin-right: .3em; }
+.product-kind { margin: 0; font-weight: 700; color: var(--fg-2); }
+/* Small print and notes span the page's width. */
+.footer .base p, .where-legal, .docs-foot, .bk-note, .stage-cap { max-width: none; }
+/* The server, client apps, remote and modules pages: centered, one width, balanced pairs. */
+.duo { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--sp-5); width: 100%; max-width: 1100px; margin-inline: auto; }
+@media (min-width: 760px) { .duo { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.duo > .card { display: flex; flex-direction: column; align-items: center; gap: var(--sp-3); text-align: center; }
+.duo .ticks { text-align: start; }
+.card.band { display: flex; flex-direction: column; align-items: center; gap: var(--sp-3); text-align: center; width: 100%; max-width: 1100px; margin-inline: auto; }
+.card.band h2, .card.band p { margin: 0; }
+.trio, .phones { display: grid; gap: var(--sp-4); width: 100%; max-width: 1100px; margin-inline: auto; grid-template-columns: minmax(0, 1fr); align-items: start; }
+@media (min-width: 760px) { .trio { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+.phones { grid-template-columns: repeat(2, minmax(0, 1fr)); max-width: 900px; }
+@media (min-width: 760px) { .phones { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+.page-pic { margin: 0; width: 100%; text-align: center; }
+.page-pic img { width: 100%; height: auto; aspect-ratio: 16 / 10; object-fit: cover; object-position: top; border: 1px solid var(--border); border-radius: var(--r-md); }
+.page-pic.tall img { aspect-ratio: 9 / 19; border-radius: var(--r-lg); }
+.page-pic figcaption { margin-top: 6px; font-size: var(--text-xs); color: var(--fg-2); }
+.section.tight { padding-block: var(--sp-4); }
+.small { font-size: var(--text-sm); }
+#start .wrap > ol, #browser .wrap > p, #untried .wrap > ul { max-width: 760px; margin-inline: auto; }
+
+/* Which version a picture was taken on: small and quiet. */
+.taken-line { margin: var(--space-3, 12px) auto 0; padding: 0 16px; text-align: center; font-size: var(--text-xs); color: var(--fg-2); }
+.taken a, .taken-line a { color: inherit; display: inline-block; padding-block: 3px; }
+.pic-meta, .page-pic figcaption .taken { font-size: var(--text-xs); color: var(--fg-2); }
+.feat-card .pic-meta { margin: 0; text-align: center; }
+
+/* Download pages: the version selector and the chosen version. */
+.versions-box { width: 100%; min-width: 0; }
+.rel { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--sp-3); padding: var(--sp-4); border: 1px solid var(--border); border-radius: var(--r-lg); background: var(--bg-2); text-align: start; overflow-wrap: anywhere; scroll-margin-top: 90px; }
+.rel > h3, .rel > p { margin: 0; text-align: center; }
+html.js .rel:not(.on) { display: none; }
+.rel-pick select { min-height: 44px; max-width: 100%; font: inherit; color: var(--fg); background: var(--bg-3); border: 1px solid var(--control-line); border-radius: var(--r-md); padding: 0 10px; }
+.rel .files { grid-template-columns: repeat(auto-fit, minmax(min(100%, 19rem), 1fr)); }
+.two-up:has(> .era) { align-items: stretch; }
+.two-up:has(> .era) > * { display: grid; align-content: center; }
+
+/* Links that stand on their own get a target at least 24px high. On a link in a line of text the
+   padding enlarges what can be pressed without moving anything. */
+main a:not([class]), main a.src, main a.news-all, .eyebrow a { padding-block: 4px; }
+.lic a { display: inline-block; min-width: 24px; }
+#docker-setup { width: 100%; min-width: 0; grid-template-columns: minmax(0, 1fr); }
+#docker-setup .docker-card { justify-self: center; width: 100%; max-width: 900px; }
+.docker-card, .docker-card pre, pre { text-align: left; }

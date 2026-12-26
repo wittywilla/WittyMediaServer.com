@@ -34,6 +34,2077 @@
   "CC-BY-SA-3.0-RS"
  ],
  "pictures": {
+  "next/shots/books": {
+      "version": "0.10.0-alpha",
+      "branch": "testing",
+      "commit": "6b35debb4",
+      "built": "December 25, 2026",
+      "layout": "Lumen",
+      "theme": "Witty",
+      "works": [
+        {
+          "title": "The Art of War",
+          "by": "Sun Tzu, read by LibriVox volunteers",
+          "licence": "Public domain",
+          "source": "https://archive.org/details/art_of_war_librivox"
+        },
+        {
+          "title": "The Adventures of Tom Sawyer",
+          "by": "Mark Twain, read by LibriVox volunteers",
+          "licence": "Public domain",
+          "source": "https://archive.org/details/tom_sawyer_librivox"
+        },
+        {
+          "title": "The Adventures of Sherlock Holmes",
+          "by": "Arthur Conan Doyle, read by LibriVox volunteers",
+          "licence": "Public domain",
+          "source": "https://archive.org/details/adventures_holmes"
+        },
+        {
+          "title": "Alice's Adventures in Wonderland",
+          "by": "Lewis Carroll, read by LibriVox volunteers",
+          "licence": "Public domain",
+          "source": "https://archive.org/details/alices_adventures_1003"
+        },
+        {
+          "title": "Anne of Green Gables",
+          "by": "Lucy Maud Montgomery, read by LibriVox volunteers",
+          "licence": "Public domain",
+          "source": "https://archive.org/details/anne_greengables_librivox"
+        },
+        {
+          "title": "The Count of Monte Cristo",
+          "by": "Alexandre Dumas",
+          "licence": "CC0-1.0",
+          "source": "https://standardebooks.org/ebooks/alexandre-dumas/the-count-of-monte-cristo/chapman-and-hall"
+        },
+        {
+          "title": "Alice’s Adventures in Wonderland",
+          "by": "Lewis Carroll",
+          "licence": "CC0-1.0",
+          "source": "https://standardebooks.org/ebooks/lewis-carroll/alices-adventures-in-wonderland/john-tenniel"
+        },
+        {
+          "title": "Crime and Punishment",
+          "by": "Fyodor Dostoevsky",
+          "licence": "CC0-1.0",
+          "source": "https://standardebooks.org/ebooks/fyodor-dostoevsky/crime-and-punishment/constance-garnett"
+        },
+        {
+          "title": "The Adventures of Sherlock Holmes",
+          "by": "Arthur Conan Doyle",
+          "licence": "CC0-1.0",
+          "source": "https://standardebooks.org/ebooks/arthur-conan-doyle/the-adventures-of-sherlock-holmes"
+        },
+        {
+          "title": "Beautiful Stories from Shakespeare",
+          "by": "E. Nesbit",
+          "licence": "CC0-1.0",
+          "source": "https://standardebooks.org/ebooks/e-nesbit/beautiful-stories-from-shakespeare"
+        },
+        {
+          "title": "The Brothers Karamazov",
+          "by": "Fyodor Dostoevsky",
+          "licence": "CC0-1.0",
+          "source": "https://standardebooks.org/ebooks/fyodor-dostoevsky/the-brothers-karamazov/constance-garnett"
+        },
+        {
+          "title": "The Art of War",
+          "by": "Sun Tzu",
+          "licence": "CC0-1.0",
+          "source": "https://standardebooks.org/ebooks/sun-tzu/the-art-of-war/lionel-giles"
+        },
+        {
+          "title": "Barlasch of the Guard",
+          "by": "Henry Seton Merriman",
+          "licence": "CC0-1.0",
+          "source": "https://standardebooks.org/ebooks/henry-seton-merriman/barlasch-of-the-guard"
+        },
+        {
+          "title": "The Autobiography of a Super-Tramp",
+          "by": "W. H. Davies",
+          "licence": "CC0-1.0",
+          "source": "https://standardebooks.org/ebooks/w-h-davies/the-autobiography-of-a-super-tramp"
+        },
+        {
+          "title": "Anna Karenina",
+          "by": "Leo Tolstoy",
+          "licence": "CC0-1.0",
+          "source": "https://standardebooks.org/ebooks/leo-tolstoy/anna-karenina/constance-garnett"
+        },
+        {
+          "title": "A Christmas Carol",
+          "by": "Charles Dickens",
+          "licence": "CC0-1.0",
+          "source": "https://standardebooks.org/ebooks/charles-dickens/a-christmas-carol"
+        },
+        {
+          "title": "Dialogues",
+          "by": "Plato",
+          "licence": "CC0-1.0",
+          "source": "https://standardebooks.org/ebooks/plato/dialogues/benjamin-jowett"
+        },
+        {
+          "title": "The Art of Illustration",
+          "by": "C. H. Spurgeon",
+          "licence": "CC0-1.0",
+          "source": "https://standardebooks.org/ebooks/c-h-spurgeon/the-art-of-illustration"
+        },
+        {
+          "title": "The Divine Comedy",
+          "by": "Dante Alighieri",
+          "licence": "CC0-1.0",
+          "source": "https://standardebooks.org/ebooks/dante-alighieri/the-divine-comedy/henry-wadsworth-longfellow"
+        },
+        {
+          "title": "The Call of the Wild",
+          "by": "Jack London",
+          "licence": "CC0-1.0",
+          "source": "https://standardebooks.org/ebooks/jack-london/the-call-of-the-wild"
+        },
+        {
+          "title": "Anne of Green Gables",
+          "by": "L. M. Montgomery",
+          "licence": "CC0-1.0",
+          "source": "https://standardebooks.org/ebooks/l-m-montgomery/anne-of-green-gables"
+        },
+        {
+          "title": "The Adventures of Huckleberry Finn",
+          "by": "Mark Twain",
+          "licence": "CC0-1.0",
+          "source": "https://standardebooks.org/ebooks/mark-twain/the-adventures-of-huckleberry-finn"
+        },
+        {
+          "title": "Contending Forces",
+          "by": "Pauline E. Hopkins",
+          "licence": "CC0-1.0",
+          "source": "https://standardebooks.org/ebooks/pauline-e-hopkins/contending-forces"
+        },
+        {
+          "title": "At the Mountains of Madness",
+          "by": "H. P. Lovecraft",
+          "licence": "CC0-1.0",
+          "source": "https://standardebooks.org/ebooks/h-p-lovecraft/at-the-mountains-of-madness"
+        },
+        {
+          "title": "The Adventures of Tom Sawyer",
+          "by": "Mark Twain",
+          "licence": "CC0-1.0",
+          "source": "https://standardebooks.org/ebooks/mark-twain/the-adventures-of-tom-sawyer"
+        },
+        {
+          "title": "Demons",
+          "by": "Fyodor Dostoevsky",
+          "licence": "CC0-1.0",
+          "source": "https://standardebooks.org/ebooks/fyodor-dostoevsky/demons/constance-garnett"
+        },
+        {
+          "title": "As I Lay Dying",
+          "by": "William Faulkner",
+          "licence": "CC0-1.0",
+          "source": "https://standardebooks.org/ebooks/william-faulkner/as-i-lay-dying"
+        },
+        {
+          "title": "The Casebook of Sherlock Holmes",
+          "by": "Arthur Conan Doyle",
+          "licence": "CC0-1.0",
+          "source": "https://standardebooks.org/ebooks/arthur-conan-doyle/the-casebook-of-sherlock-holmes"
+        },
+        {
+          "title": "Beyond Good and Evil",
+          "by": "Friedrich Nietzsche",
+          "licence": "CC0-1.0",
+          "source": "https://standardebooks.org/ebooks/friedrich-nietzsche/beyond-good-and-evil/helen-zimmern"
+        },
+        {
+          "title": "WittyMediaServer’s own interface",
+          "by": "WittyMediaServer contributors",
+          "licence": "Own work",
+          "source": "https://github.com/wittywilla/WittyMediaServer"
+        }
+      ],
+      "checked": "2026-12-26"
+    },
+  "next/shots/dvd-item": {
+      "version": "0.10.0-alpha",
+      "branch": "testing",
+      "commit": "6b35debb4",
+      "built": "December 25, 2026",
+      "layout": "Lumen",
+      "theme": "Witty",
+      "works": [
+        {
+          "title": "WittyMediaServer’s own interface",
+          "by": "WittyMediaServer contributors",
+          "licence": "Own work",
+          "source": "https://github.com/wittywilla/WittyMediaServer"
+        }
+      ],
+      "checked": "2026-12-26"
+    },
+  "next/shots/dvd-menu": {
+      "version": "0.10.0-alpha",
+      "branch": "testing",
+      "commit": "6b35debb4",
+      "built": "December 25, 2026",
+      "layout": "Lumen",
+      "theme": "Witty",
+      "works": [
+        {
+          "title": "WittyMediaServer’s own interface",
+          "by": "WittyMediaServer contributors",
+          "licence": "Own work",
+          "source": "https://github.com/wittywilla/WittyMediaServer"
+        }
+      ],
+      "checked": "2026-12-26"
+    },
+  "next/shots/film-page": {
+      "version": "0.10.0-alpha",
+      "branch": "testing",
+      "commit": "6b35debb4",
+      "built": "December 25, 2026",
+      "layout": "Lumen",
+      "theme": "Witty",
+      "works": [
+        {
+          "title": "Princess Iron Fan (1941)",
+          "by": "Wan Laiming and Wan Guchan",
+          "licence": "Public domain",
+          "source": "https://commons.wikimedia.org/wiki/File:Tie_Shan_Gongzhu_-_%E9%90%B5%E6%89%87%E5%85%AC%E4%B8%BB.ogv"
+        },
+        {
+          "title": "Gulliver’s Travels",
+          "by": "Jonathan Swift",
+          "licence": "CC0-1.0",
+          "source": "https://standardebooks.org/ebooks/jonathan-swift/gullivers-travels"
+        },
+        {
+          "title": "Elephants Dream (2006)",
+          "by": "Orange Open Movie Project",
+          "licence": "CC-BY-2.5",
+          "source": "https://commons.wikimedia.org/wiki/File:Elephants_Dream_(2006)_1080p24.webm"
+        },
+        {
+          "title": "Glass Half (2015)",
+          "by": "Blender Institute",
+          "licence": "CC-BY-4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Glass_Half_-_Blender_Open_Movie-full_movie.webm"
+        },
+        {
+          "title": "The Daily Dweebs (2017)",
+          "by": "Blender Institute",
+          "licence": "CC-BY-4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:The_Daily_Dweebs_-_Blender_Open_Movie-full_movie.webm"
+        },
+        {
+          "title": "Cosmos Laundromat (2015)",
+          "by": "Blender Institute",
+          "licence": "CC-BY-SA-3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Cosmos_Laundromat_-_First_Cycle_-_Official_Blender_Foundation_release.webm"
+        },
+        {
+          "title": "Sprite Fright (2021)",
+          "by": "Blender Studio",
+          "licence": "CC-BY-4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Sprite_Fright_-_Blender_Open_Movie-full_movie.webm"
+        },
+        {
+          "title": "Wing It! (2023)",
+          "by": "Blender Studio",
+          "licence": "CC-BY-4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:WING_IT!_-_Blender_Open_Movie-full_movie.webm"
+        },
+        {
+          "title": "Sita Sings the Blues (2008)",
+          "by": "Nina Paley",
+          "licence": "CC0-1.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Sita_Sings_the_Blues.webm"
+        },
+        {
+          "title": "Hero (2018)",
+          "by": "Blender Animation Studio",
+          "licence": "CC-BY-4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:HERO_-_Blender_Open_Movie-full_movie.webm"
+        },
+        {
+          "title": "Spring (2019)",
+          "by": "Blender Animation Studio",
+          "licence": "CC-BY-4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Spring_-_Blender_Open_Movie.webm"
+        },
+        {
+          "title": "Singularity (2024)",
+          "by": "Blender Studio",
+          "licence": "CC-BY-4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:SINGULARITY_-_Blender_Open_Movie-full_movie.webm"
+        },
+        {
+          "title": "Sintel (2010)",
+          "by": "Blender Foundation",
+          "licence": "CC-BY-3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Sintel_movie_4K.webm"
+        },
+        {
+          "title": "Gulliver's Travels (1939)",
+          "by": "Dave Fleischer",
+          "licence": "Public domain",
+          "source": "https://commons.wikimedia.org/wiki/File:Gulliver%27s_Travels_(1939).webm"
+        },
+        {
+          "title": "WittyMediaServer’s own interface",
+          "by": "WittyMediaServer contributors",
+          "licence": "Own work",
+          "source": "https://github.com/wittywilla/WittyMediaServer"
+        }
+      ],
+      "checked": "2026-12-26"
+    },
+  "next/shots/games": {
+      "version": "0.10.0-alpha",
+      "branch": "testing",
+      "commit": "6b35debb4",
+      "built": "December 25, 2026",
+      "layout": "Lumen",
+      "theme": "Witty",
+      "works": [
+        {
+          "title": "WittyMediaServer’s own interface",
+          "by": "WittyMediaServer contributors",
+          "licence": "Own work",
+          "source": "https://github.com/wittywilla/WittyMediaServer"
+        }
+      ],
+      "checked": "2026-12-26"
+    },
+  "next/shots/home-shelves": {
+      "version": "0.10.0-alpha",
+      "branch": "testing",
+      "commit": "6b35debb4",
+      "built": "December 25, 2026",
+      "layout": "Lumen",
+      "theme": "Witty",
+      "works": [
+        {
+          "title": "Sol Levante",
+          "by": "Production I.G",
+          "licence": "CC-BY-4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Sol_Levante.webm"
+        },
+        {
+          "title": "The Adventures of Sherlock Holmes",
+          "by": "Arthur Conan Doyle, read by LibriVox volunteers",
+          "licence": "Public domain",
+          "source": "https://archive.org/details/adventures_holmes"
+        },
+        {
+          "title": "Peter Pan",
+          "by": "J. M. Barrie, read by LibriVox volunteers",
+          "licence": "Public domain",
+          "source": "https://archive.org/details/peter_pan_0707_librivox"
+        },
+        {
+          "title": "The Odyssey",
+          "by": "Homer, read by LibriVox volunteers",
+          "licence": "Public domain",
+          "source": "https://archive.org/details/odyssey_butler_librivox"
+        },
+        {
+          "title": "The Secret Garden",
+          "by": "Frances Hodgson Burnett, read by LibriVox volunteers",
+          "licence": "Public domain",
+          "source": "https://archive.org/details/secret_garden_librivox"
+        },
+        {
+          "title": "Dracula",
+          "by": "Bram Stoker, read by LibriVox volunteers",
+          "licence": "Public domain",
+          "source": "https://archive.org/details/dracula_librivox"
+        },
+        {
+          "title": "The Adventures of Pinocchio",
+          "by": "Carlo Collodi, read by LibriVox volunteers",
+          "licence": "Public domain",
+          "source": "https://archive.org/details/adventures_pinocchio_librivox"
+        },
+        {
+          "title": "Grimms' Fairy Tales",
+          "by": "Jacob and Wilhelm Grimm, read by LibriVox volunteers",
+          "licence": "Public domain",
+          "source": "https://archive.org/details/grimms_english_librivox"
+        },
+        {
+          "title": "A Tale of Two Cities",
+          "by": "Charles Dickens, read by LibriVox volunteers",
+          "licence": "Public domain",
+          "source": "https://archive.org/details/tale_two_cities_librivox"
+        },
+        {
+          "title": "Treasure Island",
+          "by": "Robert Louis Stevenson, read by LibriVox volunteers",
+          "licence": "Public domain",
+          "source": "https://archive.org/details/treasure_island_ap_librivox"
+        },
+        {
+          "title": "The Time Machine",
+          "by": "H. G. Wells, read by LibriVox volunteers",
+          "licence": "Public domain",
+          "source": "https://archive.org/details/timemachine_sjm_librivox"
+        },
+        {
+          "title": "The Wonderful Wizard of Oz",
+          "by": "L. Frank Baum, read by LibriVox volunteers",
+          "licence": "Public domain",
+          "source": "https://archive.org/details/wizard_of_oz"
+        },
+        {
+          "title": "Walden",
+          "by": "Henry David Thoreau, read by LibriVox volunteers",
+          "licence": "Public domain",
+          "source": "https://archive.org/details/walden_librivox"
+        },
+        {
+          "title": "Robinson Crusoe",
+          "by": "Daniel Defoe, read by LibriVox volunteers",
+          "licence": "Public domain",
+          "source": "https://archive.org/details/robinson_crusoe_librivox"
+        },
+        {
+          "title": "Jane Eyre",
+          "by": "Charlotte Bronte, read by LibriVox volunteers",
+          "licence": "Public domain",
+          "source": "https://archive.org/details/jane_eyre_librivox"
+        },
+        {
+          "title": "Dracula",
+          "by": "Bram Stoker",
+          "licence": "CC0-1.0",
+          "source": "https://standardebooks.org/ebooks/bram-stoker/dracula"
+        },
+        {
+          "title": "Jane Eyre",
+          "by": "Charlotte Brontë",
+          "licence": "CC0-1.0",
+          "source": "https://standardebooks.org/ebooks/charlotte-bronte/jane-eyre"
+        },
+        {
+          "title": "The Adventures of Sherlock Holmes",
+          "by": "Arthur Conan Doyle",
+          "licence": "CC0-1.0",
+          "source": "https://standardebooks.org/ebooks/arthur-conan-doyle/the-adventures-of-sherlock-holmes"
+        },
+        {
+          "title": "The Time Machine",
+          "by": "H. G. Wells",
+          "licence": "CC0-1.0",
+          "source": "https://standardebooks.org/ebooks/h-g-wells/the-time-machine"
+        },
+        {
+          "title": "Wuthering Heights",
+          "by": "Emily Brontë",
+          "licence": "CC0-1.0",
+          "source": "https://standardebooks.org/ebooks/emily-bronte/wuthering-heights"
+        },
+        {
+          "title": "The Odyssey",
+          "by": "Homer",
+          "licence": "CC0-1.0",
+          "source": "https://standardebooks.org/ebooks/homer/the-odyssey/william-cullen-bryant"
+        },
+        {
+          "title": "Treasure Island",
+          "by": "Robert Louis Stevenson",
+          "licence": "CC0-1.0",
+          "source": "https://standardebooks.org/ebooks/robert-louis-stevenson/treasure-island"
+        },
+        {
+          "title": "To the Lighthouse",
+          "by": "Virginia Woolf",
+          "licence": "CC0-1.0",
+          "source": "https://standardebooks.org/ebooks/virginia-woolf/to-the-lighthouse"
+        },
+        {
+          "title": "Tao Te Ching",
+          "by": "Laozi",
+          "licence": "CC0-1.0",
+          "source": "https://standardebooks.org/ebooks/laozi/tao-te-ching/james-legge"
+        },
+        {
+          "title": "Ulysses",
+          "by": "James Joyce",
+          "licence": "CC0-1.0",
+          "source": "https://standardebooks.org/ebooks/james-joyce/ulysses"
+        },
+        {
+          "title": "Walden",
+          "by": "Henry David Thoreau",
+          "licence": "CC0-1.0",
+          "source": "https://standardebooks.org/ebooks/henry-david-thoreau/walden"
+        },
+        {
+          "title": "A Tale of Two Cities",
+          "by": "Charles Dickens",
+          "licence": "CC0-1.0",
+          "source": "https://standardebooks.org/ebooks/charles-dickens/a-tale-of-two-cities"
+        },
+        {
+          "title": "The War of the Worlds",
+          "by": "H. G. Wells",
+          "licence": "CC0-1.0",
+          "source": "https://standardebooks.org/ebooks/h-g-wells/the-war-of-the-worlds"
+        },
+        {
+          "title": "The Vultures",
+          "by": "Henry Seton Merriman",
+          "licence": "CC0-1.0",
+          "source": "https://standardebooks.org/ebooks/henry-seton-merriman/the-vultures"
+        },
+        {
+          "title": "The Wonderful Wizard of Oz",
+          "by": "L. Frank Baum",
+          "licence": "CC0-1.0",
+          "source": "https://standardebooks.org/ebooks/l-frank-baum/the-wonderful-wizard-of-oz"
+        },
+        {
+          "title": "The Wealth of Nations",
+          "by": "Adam Smith",
+          "licence": "CC0-1.0",
+          "source": "https://standardebooks.org/ebooks/adam-smith/the-wealth-of-nations"
+        },
+        {
+          "title": "Gulliver’s Travels",
+          "by": "Jonathan Swift",
+          "licence": "CC0-1.0",
+          "source": "https://standardebooks.org/ebooks/jonathan-swift/gullivers-travels"
+        },
+        {
+          "title": "The Turn of the Screw",
+          "by": "Henry James",
+          "licence": "CC0-1.0",
+          "source": "https://standardebooks.org/ebooks/henry-james/the-turn-of-the-screw"
+        },
+        {
+          "title": "The Secret Garden",
+          "by": "Frances Hodgson Burnett",
+          "licence": "CC0-1.0",
+          "source": "https://standardebooks.org/ebooks/frances-hodgson-burnett/the-secret-garden"
+        },
+        {
+          "title": "Within and Without",
+          "by": "George MacDonald",
+          "licence": "CC0-1.0",
+          "source": "https://standardebooks.org/ebooks/george-macdonald/within-and-without"
+        },
+        {
+          "title": "Winnie-the-Pooh",
+          "by": "A. A. Milne",
+          "licence": "CC0-1.0",
+          "source": "https://standardebooks.org/ebooks/a-a-milne/winnie-the-pooh"
+        },
+        {
+          "title": "Elephants Dream (2006)",
+          "by": "Orange Open Movie Project",
+          "licence": "CC-BY-2.5",
+          "source": "https://commons.wikimedia.org/wiki/File:Elephants_Dream_(2006)_1080p24.webm"
+        },
+        {
+          "title": "Big Buck Bunny (2008)",
+          "by": "Blender Foundation",
+          "licence": "CC-BY-3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Big_Buck_Bunny_4K.webm"
+        },
+        {
+          "title": "Glass Half (2015)",
+          "by": "Blender Institute",
+          "licence": "CC-BY-4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Glass_Half_-_Blender_Open_Movie-full_movie.webm"
+        },
+        {
+          "title": "Coffee Run (2020)",
+          "by": "Blender Studio",
+          "licence": "CC-BY-4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Coffee_Run_-_Blender_Open_Movie-full_movie.webm"
+        },
+        {
+          "title": "Cosmos Laundromat (2015)",
+          "by": "Blender Institute",
+          "licence": "CC-BY-SA-3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Cosmos_Laundromat_-_First_Cycle_-_Official_Blender_Foundation_release.webm"
+        },
+        {
+          "title": "Wing It! (2023)",
+          "by": "Blender Studio",
+          "licence": "CC-BY-4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:WING_IT!_-_Blender_Open_Movie-full_movie.webm"
+        },
+        {
+          "title": "A Trip to the Moon (1902)",
+          "by": "Georges Méliès",
+          "licence": "Public domain",
+          "source": "https://commons.wikimedia.org/wiki/File:Le_Voyage_dans_la_Lune_(1902).webm"
+        },
+        {
+          "title": "Hero (2018)",
+          "by": "Blender Animation Studio",
+          "licence": "CC-BY-4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:HERO_-_Blender_Open_Movie-full_movie.webm"
+        },
+        {
+          "title": "Charge (2022)",
+          "by": "Blender Studio",
+          "licence": "CC-BY-4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Charge_-_Blender_Open_Movie-full_movie.webm"
+        },
+        {
+          "title": "Battleship Potemkin (1925)",
+          "by": "Sergei Eisenstein",
+          "licence": "Public domain",
+          "source": "https://commons.wikimedia.org/wiki/File:Battleship_Potemkin_(1925)_by_Sergei_Eisenstein.webm"
+        },
+        {
+          "title": "Detour (1945)",
+          "by": "Edgar G. Ulmer",
+          "licence": "Public domain",
+          "source": "https://commons.wikimedia.org/wiki/File:Detour_(1945)_by_Edgar_G._Ulmer.webm"
+        },
+        {
+          "title": "Gulliver's Travels (1939)",
+          "by": "Dave Fleischer",
+          "licence": "Public domain",
+          "source": "https://commons.wikimedia.org/wiki/File:Gulliver%27s_Travels_(1939).webm"
+        },
+        {
+          "title": "Carnival of Souls (1962)",
+          "by": "Herk Harvey",
+          "licence": "Public domain",
+          "source": "https://commons.wikimedia.org/wiki/File:Carnival_of_Souls_(1962)_by_Herk_Harvey.webm"
+        },
+        {
+          "title": "D.O.A. (1949)",
+          "by": "Rudolph Maté",
+          "licence": "Public domain",
+          "source": "https://commons.wikimedia.org/wiki/File:DOA,_1949.ogv"
+        },
+        {
+          "title": "Charade (1963)",
+          "by": "Stanley Donen",
+          "licence": "Public domain",
+          "source": "https://commons.wikimedia.org/wiki/File:Charade_(1963).webm"
+        },
+        {
+          "title": "Heart and Soul",
+          "by": "Ash Electric",
+          "licence": "CC-BY-4.0",
+          "source": "https://archive.org/details/SRS16313"
+        },
+        {
+          "title": "Collide",
+          "by": "Aryll Fae",
+          "licence": "CC-BY-4.0",
+          "source": "https://archive.org/details/SRS08807"
+        },
+        {
+          "title": "Chillin' In Tonight's Sky",
+          "by": "Artificial.Music",
+          "licence": "CC-BY-4.0",
+          "source": "https://archive.org/details/SRS02607"
+        },
+        {
+          "title": "Yes, And...",
+          "by": "Advances in Obsolete Technology",
+          "licence": "CC-BY-4.0",
+          "source": "https://archive.org/details/AIOT_YesAnd"
+        },
+        {
+          "title": "Short Circuits",
+          "by": "Brevyn",
+          "licence": "CC-BY-4.0",
+          "source": "https://archive.org/details/brevyn-short-circuits-2020"
+        },
+        {
+          "title": "Geo-Sync Deluxe",
+          "by": "BLUnderwood",
+          "licence": "CC-BY-3.0",
+          "source": "https://archive.org/details/BLUnderwood_Geo_Sync_Deluxe"
+        },
+        {
+          "title": "Direct To Video",
+          "by": "Chris Zabriskie",
+          "licence": "CC-BY-3.0",
+          "source": "https://archive.org/details/ChrisZabriskieDirectToVideo"
+        },
+        {
+          "title": "I Am A Man Who Will Fight For Your Honor",
+          "by": "Chris Zabriskie",
+          "licence": "CC-BY-3.0",
+          "source": "https://archive.org/details/ChrisZabriskieIAmAManWhoWillFightForYourHonor"
+        },
+        {
+          "title": "Out Of It",
+          "by": "Brad Sucks",
+          "licence": "CC-BY-SA-3.0",
+          "source": "https://archive.org/details/Out_Of_It-3406"
+        },
+        {
+          "title": "Hiding Place",
+          "by": "CellarDoor",
+          "licence": "CC-BY-2.5",
+          "source": "https://archive.org/details/USR-017"
+        },
+        {
+          "title": "WittyMediaServer’s own interface",
+          "by": "WittyMediaServer contributors",
+          "licence": "Own work",
+          "source": "https://github.com/wittywilla/WittyMediaServer"
+        }
+      ],
+      "checked": "2026-12-26"
+    },
+  "next/shots/home": {
+      "version": "0.10.0-alpha",
+      "branch": "testing",
+      "commit": "6b35debb4",
+      "built": "December 25, 2026",
+      "layout": "Lumen",
+      "theme": "Witty",
+      "works": [
+        {
+          "title": "Sol Levante",
+          "by": "Production I.G",
+          "licence": "CC-BY-4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Sol_Levante.webm"
+        },
+        {
+          "title": "The Adventures of Sherlock Holmes",
+          "by": "Arthur Conan Doyle, read by LibriVox volunteers",
+          "licence": "Public domain",
+          "source": "https://archive.org/details/adventures_holmes"
+        },
+        {
+          "title": "Peter Pan",
+          "by": "J. M. Barrie, read by LibriVox volunteers",
+          "licence": "Public domain",
+          "source": "https://archive.org/details/peter_pan_0707_librivox"
+        },
+        {
+          "title": "The Odyssey",
+          "by": "Homer, read by LibriVox volunteers",
+          "licence": "Public domain",
+          "source": "https://archive.org/details/odyssey_butler_librivox"
+        },
+        {
+          "title": "The Secret Garden",
+          "by": "Frances Hodgson Burnett, read by LibriVox volunteers",
+          "licence": "Public domain",
+          "source": "https://archive.org/details/secret_garden_librivox"
+        },
+        {
+          "title": "Dracula",
+          "by": "Bram Stoker, read by LibriVox volunteers",
+          "licence": "Public domain",
+          "source": "https://archive.org/details/dracula_librivox"
+        },
+        {
+          "title": "The Adventures of Pinocchio",
+          "by": "Carlo Collodi, read by LibriVox volunteers",
+          "licence": "Public domain",
+          "source": "https://archive.org/details/adventures_pinocchio_librivox"
+        },
+        {
+          "title": "Grimms' Fairy Tales",
+          "by": "Jacob and Wilhelm Grimm, read by LibriVox volunteers",
+          "licence": "Public domain",
+          "source": "https://archive.org/details/grimms_english_librivox"
+        },
+        {
+          "title": "A Tale of Two Cities",
+          "by": "Charles Dickens, read by LibriVox volunteers",
+          "licence": "Public domain",
+          "source": "https://archive.org/details/tale_two_cities_librivox"
+        },
+        {
+          "title": "Treasure Island",
+          "by": "Robert Louis Stevenson, read by LibriVox volunteers",
+          "licence": "Public domain",
+          "source": "https://archive.org/details/treasure_island_ap_librivox"
+        },
+        {
+          "title": "The Time Machine",
+          "by": "H. G. Wells, read by LibriVox volunteers",
+          "licence": "Public domain",
+          "source": "https://archive.org/details/timemachine_sjm_librivox"
+        },
+        {
+          "title": "The Wonderful Wizard of Oz",
+          "by": "L. Frank Baum, read by LibriVox volunteers",
+          "licence": "Public domain",
+          "source": "https://archive.org/details/wizard_of_oz"
+        },
+        {
+          "title": "Walden",
+          "by": "Henry David Thoreau, read by LibriVox volunteers",
+          "licence": "Public domain",
+          "source": "https://archive.org/details/walden_librivox"
+        },
+        {
+          "title": "Robinson Crusoe",
+          "by": "Daniel Defoe, read by LibriVox volunteers",
+          "licence": "Public domain",
+          "source": "https://archive.org/details/robinson_crusoe_librivox"
+        },
+        {
+          "title": "Jane Eyre",
+          "by": "Charlotte Bronte, read by LibriVox volunteers",
+          "licence": "Public domain",
+          "source": "https://archive.org/details/jane_eyre_librivox"
+        },
+        {
+          "title": "Dracula",
+          "by": "Bram Stoker",
+          "licence": "CC0-1.0",
+          "source": "https://standardebooks.org/ebooks/bram-stoker/dracula"
+        },
+        {
+          "title": "Jane Eyre",
+          "by": "Charlotte Brontë",
+          "licence": "CC0-1.0",
+          "source": "https://standardebooks.org/ebooks/charlotte-bronte/jane-eyre"
+        },
+        {
+          "title": "The Adventures of Sherlock Holmes",
+          "by": "Arthur Conan Doyle",
+          "licence": "CC0-1.0",
+          "source": "https://standardebooks.org/ebooks/arthur-conan-doyle/the-adventures-of-sherlock-holmes"
+        },
+        {
+          "title": "The Time Machine",
+          "by": "H. G. Wells",
+          "licence": "CC0-1.0",
+          "source": "https://standardebooks.org/ebooks/h-g-wells/the-time-machine"
+        },
+        {
+          "title": "Wuthering Heights",
+          "by": "Emily Brontë",
+          "licence": "CC0-1.0",
+          "source": "https://standardebooks.org/ebooks/emily-bronte/wuthering-heights"
+        },
+        {
+          "title": "The Odyssey",
+          "by": "Homer",
+          "licence": "CC0-1.0",
+          "source": "https://standardebooks.org/ebooks/homer/the-odyssey/william-cullen-bryant"
+        },
+        {
+          "title": "Treasure Island",
+          "by": "Robert Louis Stevenson",
+          "licence": "CC0-1.0",
+          "source": "https://standardebooks.org/ebooks/robert-louis-stevenson/treasure-island"
+        },
+        {
+          "title": "To the Lighthouse",
+          "by": "Virginia Woolf",
+          "licence": "CC0-1.0",
+          "source": "https://standardebooks.org/ebooks/virginia-woolf/to-the-lighthouse"
+        },
+        {
+          "title": "Tao Te Ching",
+          "by": "Laozi",
+          "licence": "CC0-1.0",
+          "source": "https://standardebooks.org/ebooks/laozi/tao-te-ching/james-legge"
+        },
+        {
+          "title": "Ulysses",
+          "by": "James Joyce",
+          "licence": "CC0-1.0",
+          "source": "https://standardebooks.org/ebooks/james-joyce/ulysses"
+        },
+        {
+          "title": "Walden",
+          "by": "Henry David Thoreau",
+          "licence": "CC0-1.0",
+          "source": "https://standardebooks.org/ebooks/henry-david-thoreau/walden"
+        },
+        {
+          "title": "A Tale of Two Cities",
+          "by": "Charles Dickens",
+          "licence": "CC0-1.0",
+          "source": "https://standardebooks.org/ebooks/charles-dickens/a-tale-of-two-cities"
+        },
+        {
+          "title": "The War of the Worlds",
+          "by": "H. G. Wells",
+          "licence": "CC0-1.0",
+          "source": "https://standardebooks.org/ebooks/h-g-wells/the-war-of-the-worlds"
+        },
+        {
+          "title": "The Vultures",
+          "by": "Henry Seton Merriman",
+          "licence": "CC0-1.0",
+          "source": "https://standardebooks.org/ebooks/henry-seton-merriman/the-vultures"
+        },
+        {
+          "title": "The Wonderful Wizard of Oz",
+          "by": "L. Frank Baum",
+          "licence": "CC0-1.0",
+          "source": "https://standardebooks.org/ebooks/l-frank-baum/the-wonderful-wizard-of-oz"
+        },
+        {
+          "title": "The Wealth of Nations",
+          "by": "Adam Smith",
+          "licence": "CC0-1.0",
+          "source": "https://standardebooks.org/ebooks/adam-smith/the-wealth-of-nations"
+        },
+        {
+          "title": "Gulliver’s Travels",
+          "by": "Jonathan Swift",
+          "licence": "CC0-1.0",
+          "source": "https://standardebooks.org/ebooks/jonathan-swift/gullivers-travels"
+        },
+        {
+          "title": "The Turn of the Screw",
+          "by": "Henry James",
+          "licence": "CC0-1.0",
+          "source": "https://standardebooks.org/ebooks/henry-james/the-turn-of-the-screw"
+        },
+        {
+          "title": "The Secret Garden",
+          "by": "Frances Hodgson Burnett",
+          "licence": "CC0-1.0",
+          "source": "https://standardebooks.org/ebooks/frances-hodgson-burnett/the-secret-garden"
+        },
+        {
+          "title": "Within and Without",
+          "by": "George MacDonald",
+          "licence": "CC0-1.0",
+          "source": "https://standardebooks.org/ebooks/george-macdonald/within-and-without"
+        },
+        {
+          "title": "Winnie-the-Pooh",
+          "by": "A. A. Milne",
+          "licence": "CC0-1.0",
+          "source": "https://standardebooks.org/ebooks/a-a-milne/winnie-the-pooh"
+        },
+        {
+          "title": "Elephants Dream (2006)",
+          "by": "Orange Open Movie Project",
+          "licence": "CC-BY-2.5",
+          "source": "https://commons.wikimedia.org/wiki/File:Elephants_Dream_(2006)_1080p24.webm"
+        },
+        {
+          "title": "Big Buck Bunny (2008)",
+          "by": "Blender Foundation",
+          "licence": "CC-BY-3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Big_Buck_Bunny_4K.webm"
+        },
+        {
+          "title": "Glass Half (2015)",
+          "by": "Blender Institute",
+          "licence": "CC-BY-4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Glass_Half_-_Blender_Open_Movie-full_movie.webm"
+        },
+        {
+          "title": "Coffee Run (2020)",
+          "by": "Blender Studio",
+          "licence": "CC-BY-4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Coffee_Run_-_Blender_Open_Movie-full_movie.webm"
+        },
+        {
+          "title": "Cosmos Laundromat (2015)",
+          "by": "Blender Institute",
+          "licence": "CC-BY-SA-3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Cosmos_Laundromat_-_First_Cycle_-_Official_Blender_Foundation_release.webm"
+        },
+        {
+          "title": "Wing It! (2023)",
+          "by": "Blender Studio",
+          "licence": "CC-BY-4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:WING_IT!_-_Blender_Open_Movie-full_movie.webm"
+        },
+        {
+          "title": "A Trip to the Moon (1902)",
+          "by": "Georges Méliès",
+          "licence": "Public domain",
+          "source": "https://commons.wikimedia.org/wiki/File:Le_Voyage_dans_la_Lune_(1902).webm"
+        },
+        {
+          "title": "Hero (2018)",
+          "by": "Blender Animation Studio",
+          "licence": "CC-BY-4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:HERO_-_Blender_Open_Movie-full_movie.webm"
+        },
+        {
+          "title": "Charge (2022)",
+          "by": "Blender Studio",
+          "licence": "CC-BY-4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Charge_-_Blender_Open_Movie-full_movie.webm"
+        },
+        {
+          "title": "Battleship Potemkin (1925)",
+          "by": "Sergei Eisenstein",
+          "licence": "Public domain",
+          "source": "https://commons.wikimedia.org/wiki/File:Battleship_Potemkin_(1925)_by_Sergei_Eisenstein.webm"
+        },
+        {
+          "title": "Detour (1945)",
+          "by": "Edgar G. Ulmer",
+          "licence": "Public domain",
+          "source": "https://commons.wikimedia.org/wiki/File:Detour_(1945)_by_Edgar_G._Ulmer.webm"
+        },
+        {
+          "title": "Gulliver's Travels (1939)",
+          "by": "Dave Fleischer",
+          "licence": "Public domain",
+          "source": "https://commons.wikimedia.org/wiki/File:Gulliver%27s_Travels_(1939).webm"
+        },
+        {
+          "title": "Carnival of Souls (1962)",
+          "by": "Herk Harvey",
+          "licence": "Public domain",
+          "source": "https://commons.wikimedia.org/wiki/File:Carnival_of_Souls_(1962)_by_Herk_Harvey.webm"
+        },
+        {
+          "title": "D.O.A. (1949)",
+          "by": "Rudolph Maté",
+          "licence": "Public domain",
+          "source": "https://commons.wikimedia.org/wiki/File:DOA,_1949.ogv"
+        },
+        {
+          "title": "Charade (1963)",
+          "by": "Stanley Donen",
+          "licence": "Public domain",
+          "source": "https://commons.wikimedia.org/wiki/File:Charade_(1963).webm"
+        },
+        {
+          "title": "Heart and Soul",
+          "by": "Ash Electric",
+          "licence": "CC-BY-4.0",
+          "source": "https://archive.org/details/SRS16313"
+        },
+        {
+          "title": "Collide",
+          "by": "Aryll Fae",
+          "licence": "CC-BY-4.0",
+          "source": "https://archive.org/details/SRS08807"
+        },
+        {
+          "title": "Chillin' In Tonight's Sky",
+          "by": "Artificial.Music",
+          "licence": "CC-BY-4.0",
+          "source": "https://archive.org/details/SRS02607"
+        },
+        {
+          "title": "Yes, And...",
+          "by": "Advances in Obsolete Technology",
+          "licence": "CC-BY-4.0",
+          "source": "https://archive.org/details/AIOT_YesAnd"
+        },
+        {
+          "title": "Short Circuits",
+          "by": "Brevyn",
+          "licence": "CC-BY-4.0",
+          "source": "https://archive.org/details/brevyn-short-circuits-2020"
+        },
+        {
+          "title": "Geo-Sync Deluxe",
+          "by": "BLUnderwood",
+          "licence": "CC-BY-3.0",
+          "source": "https://archive.org/details/BLUnderwood_Geo_Sync_Deluxe"
+        },
+        {
+          "title": "Direct To Video",
+          "by": "Chris Zabriskie",
+          "licence": "CC-BY-3.0",
+          "source": "https://archive.org/details/ChrisZabriskieDirectToVideo"
+        },
+        {
+          "title": "I Am A Man Who Will Fight For Your Honor",
+          "by": "Chris Zabriskie",
+          "licence": "CC-BY-3.0",
+          "source": "https://archive.org/details/ChrisZabriskieIAmAManWhoWillFightForYourHonor"
+        },
+        {
+          "title": "Out Of It",
+          "by": "Brad Sucks",
+          "licence": "CC-BY-SA-3.0",
+          "source": "https://archive.org/details/Out_Of_It-3406"
+        },
+        {
+          "title": "Hiding Place",
+          "by": "CellarDoor",
+          "licence": "CC-BY-2.5",
+          "source": "https://archive.org/details/USR-017"
+        },
+        {
+          "title": "WittyMediaServer’s own interface",
+          "by": "WittyMediaServer contributors",
+          "licence": "Own work",
+          "source": "https://github.com/wittywilla/WittyMediaServer"
+        }
+      ],
+      "checked": "2026-12-26"
+    },
+  "next/shots/module-store": {
+      "version": "0.10.0-alpha",
+      "branch": "testing",
+      "commit": "6b35debb4",
+      "built": "December 25, 2026",
+      "layout": "Lumen",
+      "theme": "Witty",
+      "works": [
+        {
+          "title": "WittyMediaServer’s own interface",
+          "by": "WittyMediaServer contributors",
+          "licence": "Own work",
+          "source": "https://github.com/wittywilla/WittyMediaServer"
+        }
+      ],
+      "checked": "2026-12-26"
+    },
+  "next/shots/movies": {
+      "version": "0.10.0-alpha",
+      "branch": "testing",
+      "commit": "6b35debb4",
+      "built": "December 25, 2026",
+      "layout": "Lumen",
+      "theme": "Witty",
+      "works": [
+        {
+          "title": "Princess Iron Fan (1941)",
+          "by": "Wan Laiming and Wan Guchan",
+          "licence": "Public domain",
+          "source": "https://commons.wikimedia.org/wiki/File:Tie_Shan_Gongzhu_-_%E9%90%B5%E6%89%87%E5%85%AC%E4%B8%BB.ogv"
+        },
+        {
+          "title": "Gulliver’s Travels",
+          "by": "Jonathan Swift",
+          "licence": "CC0-1.0",
+          "source": "https://standardebooks.org/ebooks/jonathan-swift/gullivers-travels"
+        },
+        {
+          "title": "Elephants Dream (2006)",
+          "by": "Orange Open Movie Project",
+          "licence": "CC-BY-2.5",
+          "source": "https://commons.wikimedia.org/wiki/File:Elephants_Dream_(2006)_1080p24.webm"
+        },
+        {
+          "title": "Big Buck Bunny (2008)",
+          "by": "Blender Foundation",
+          "licence": "CC-BY-3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Big_Buck_Bunny_4K.webm"
+        },
+        {
+          "title": "Glass Half (2015)",
+          "by": "Blender Institute",
+          "licence": "CC-BY-4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Glass_Half_-_Blender_Open_Movie-full_movie.webm"
+        },
+        {
+          "title": "The Daily Dweebs (2017)",
+          "by": "Blender Institute",
+          "licence": "CC-BY-4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:The_Daily_Dweebs_-_Blender_Open_Movie-full_movie.webm"
+        },
+        {
+          "title": "Coffee Run (2020)",
+          "by": "Blender Studio",
+          "licence": "CC-BY-4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Coffee_Run_-_Blender_Open_Movie-full_movie.webm"
+        },
+        {
+          "title": "Cosmos Laundromat (2015)",
+          "by": "Blender Institute",
+          "licence": "CC-BY-SA-3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Cosmos_Laundromat_-_First_Cycle_-_Official_Blender_Foundation_release.webm"
+        },
+        {
+          "title": "Sprite Fright (2021)",
+          "by": "Blender Studio",
+          "licence": "CC-BY-4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Sprite_Fright_-_Blender_Open_Movie-full_movie.webm"
+        },
+        {
+          "title": "Wing It! (2023)",
+          "by": "Blender Studio",
+          "licence": "CC-BY-4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:WING_IT!_-_Blender_Open_Movie-full_movie.webm"
+        },
+        {
+          "title": "Tears of Steel (2012)",
+          "by": "Blender Foundation",
+          "licence": "CC-BY-3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Tears_of_Steel_1080p.webm"
+        },
+        {
+          "title": "The Great Train Robbery (1903)",
+          "by": "Edwin S. Porter",
+          "licence": "Public domain",
+          "source": "https://commons.wikimedia.org/wiki/File:The_Great_Train_Robbery_1903.webm"
+        },
+        {
+          "title": "A Trip to the Moon (1902)",
+          "by": "Georges Méliès",
+          "licence": "Public domain",
+          "source": "https://commons.wikimedia.org/wiki/File:Le_Voyage_dans_la_Lune_(1902).webm"
+        },
+        {
+          "title": "The Cabinet of Dr. Caligari (1920)",
+          "by": "Robert Wiene",
+          "licence": "Public domain",
+          "source": "https://commons.wikimedia.org/wiki/File:The_Cabinet_of_Dr._Caligari.webm"
+        },
+        {
+          "title": "Sita Sings the Blues (2008)",
+          "by": "Nina Paley",
+          "licence": "CC0-1.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Sita_Sings_the_Blues.webm"
+        },
+        {
+          "title": "Hero (2018)",
+          "by": "Blender Animation Studio",
+          "licence": "CC-BY-4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:HERO_-_Blender_Open_Movie-full_movie.webm"
+        },
+        {
+          "title": "Spring (2019)",
+          "by": "Blender Animation Studio",
+          "licence": "CC-BY-4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Spring_-_Blender_Open_Movie.webm"
+        },
+        {
+          "title": "Sherlock Jr. (1924)",
+          "by": "Buster Keaton",
+          "licence": "Public domain",
+          "source": "https://commons.wikimedia.org/wiki/File:Sherlock_Jr._(1924).webm"
+        },
+        {
+          "title": "Nosferatu (1922)",
+          "by": "F. W. Murnau",
+          "licence": "Public domain",
+          "source": "https://commons.wikimedia.org/wiki/File:Nosferatu_(1922,_English_titles_1947).webm"
+        },
+        {
+          "title": "Charge (2022)",
+          "by": "Blender Studio",
+          "licence": "CC-BY-4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Charge_-_Blender_Open_Movie-full_movie.webm"
+        },
+        {
+          "title": "Safety Last! (1923)",
+          "by": "Fred C. Newmeyer and Sam Taylor",
+          "licence": "Public domain",
+          "source": "https://commons.wikimedia.org/wiki/File:Safety_Last_(1923).webm"
+        },
+        {
+          "title": "Singularity (2024)",
+          "by": "Blender Studio",
+          "licence": "CC-BY-4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:SINGULARITY_-_Blender_Open_Movie-full_movie.webm"
+        },
+        {
+          "title": "The Kid (1921)",
+          "by": "Charlie Chaplin",
+          "licence": "Public domain",
+          "source": "https://commons.wikimedia.org/wiki/File:The_Kid_(1921)_by_Charlie_Chaplin.webm"
+        },
+        {
+          "title": "Sintel (2010)",
+          "by": "Blender Foundation",
+          "licence": "CC-BY-3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Sintel_movie_4K.webm"
+        },
+        {
+          "title": "The Phantom of the Opera (1925)",
+          "by": "Rupert Julian",
+          "licence": "Public domain",
+          "source": "https://commons.wikimedia.org/wiki/File:The_Phantom_of_the_Opera_(1925)_reissue_1929.webm"
+        },
+        {
+          "title": "Battleship Potemkin (1925)",
+          "by": "Sergei Eisenstein",
+          "licence": "Public domain",
+          "source": "https://commons.wikimedia.org/wiki/File:Battleship_Potemkin_(1925)_by_Sergei_Eisenstein.webm"
+        },
+        {
+          "title": "His Girl Friday (1940)",
+          "by": "Howard Hawks",
+          "licence": "Public domain",
+          "source": "https://commons.wikimedia.org/wiki/File:His_Girl_Friday_(1940).ogv"
+        },
+        {
+          "title": "The General (1926)",
+          "by": "Buster Keaton and Clyde Bruckman",
+          "licence": "Public domain",
+          "source": "https://commons.wikimedia.org/wiki/File:The_General_(1926).webm"
+        },
+        {
+          "title": "Gulliver's Travels (1939)",
+          "by": "Dave Fleischer",
+          "licence": "Public domain",
+          "source": "https://commons.wikimedia.org/wiki/File:Gulliver%27s_Travels_(1939).webm"
+        },
+        {
+          "title": "Carnival of Souls (1962)",
+          "by": "Herk Harvey",
+          "licence": "Public domain",
+          "source": "https://commons.wikimedia.org/wiki/File:Carnival_of_Souls_(1962)_by_Herk_Harvey.webm"
+        },
+        {
+          "title": "Plan 9 from Outer Space (1959)",
+          "by": "Ed Wood",
+          "licence": "Public domain",
+          "source": "https://commons.wikimedia.org/wiki/File:Plan_9_from_Outer_Space_(1959_film).webm"
+        },
+        {
+          "title": "The Last Man on Earth (1964)",
+          "by": "Ubaldo Ragona and Sidney Salkow",
+          "licence": "Public domain",
+          "source": "https://commons.wikimedia.org/wiki/File:The_Last_Man_on_Earth_(1964)_by_Ubaldo_Ragona_and_Sidney_Salkow.webm"
+        },
+        {
+          "title": "Night of the Living Dead (1968)",
+          "by": "George A. Romero",
+          "licence": "Public domain",
+          "source": "https://commons.wikimedia.org/wiki/File:Night_of_the_Living_Dead_(1968_film).webm"
+        },
+        {
+          "title": "Charade (1963)",
+          "by": "Stanley Donen",
+          "licence": "Public domain",
+          "source": "https://commons.wikimedia.org/wiki/File:Charade_(1963).webm"
+        },
+        {
+          "title": "WittyMediaServer’s own interface",
+          "by": "WittyMediaServer contributors",
+          "licence": "Own work",
+          "source": "https://github.com/wittywilla/WittyMediaServer"
+        }
+      ],
+      "checked": "2026-12-26"
+    },
+  "next/shots/music": {
+      "version": "0.10.0-alpha",
+      "branch": "testing",
+      "commit": "6b35debb4",
+      "built": "December 25, 2026",
+      "layout": "Lumen",
+      "theme": "Witty",
+      "works": [
+        {
+          "title": "Heart and Soul",
+          "by": "Ash Electric",
+          "licence": "CC-BY-4.0",
+          "source": "https://archive.org/details/SRS16313"
+        },
+        {
+          "title": "Collide",
+          "by": "Aryll Fae",
+          "licence": "CC-BY-4.0",
+          "source": "https://archive.org/details/SRS08807"
+        },
+        {
+          "title": "Chillin' In Tonight's Sky",
+          "by": "Artificial.Music",
+          "licence": "CC-BY-4.0",
+          "source": "https://archive.org/details/SRS02607"
+        },
+        {
+          "title": "Yes, And...",
+          "by": "Advances in Obsolete Technology",
+          "licence": "CC-BY-4.0",
+          "source": "https://archive.org/details/AIOT_YesAnd"
+        },
+        {
+          "title": "Geo-Sync Deluxe",
+          "by": "BLUnderwood",
+          "licence": "CC-BY-3.0",
+          "source": "https://archive.org/details/BLUnderwood_Geo_Sync_Deluxe"
+        },
+        {
+          "title": "Room With A View",
+          "by": "Softspace",
+          "licence": "CC-BY-3.0",
+          "source": "https://archive.org/details/mt012"
+        },
+        {
+          "title": "Smoke and Mirrors",
+          "by": "MonoCulture",
+          "licence": "CC-BY-2.5",
+          "source": "https://archive.org/details/USR-002"
+        },
+        {
+          "title": "Saturday We're Even",
+          "by": "Pro Audio",
+          "licence": "CC-BY-2.5",
+          "source": "https://archive.org/details/USR-007"
+        },
+        {
+          "title": "Music for Spaceports",
+          "by": "Photophob",
+          "licence": "CC-BY-2.5",
+          "source": "https://archive.org/details/EAR014"
+        },
+        {
+          "title": "WittyMediaServer’s own interface",
+          "by": "WittyMediaServer contributors",
+          "licence": "Own work",
+          "source": "https://github.com/wittywilla/WittyMediaServer"
+        }
+      ],
+      "checked": "2026-12-26"
+    },
+  "next/shots/phone-film": {
+      "version": "0.10.0-alpha",
+      "branch": "testing",
+      "commit": "6b35debb4",
+      "built": "December 25, 2026",
+      "layout": "Lumen",
+      "theme": "Witty",
+      "works": [
+        {
+          "title": "Princess Iron Fan (1941)",
+          "by": "Wan Laiming and Wan Guchan",
+          "licence": "Public domain",
+          "source": "https://commons.wikimedia.org/wiki/File:Tie_Shan_Gongzhu_-_%E9%90%B5%E6%89%87%E5%85%AC%E4%B8%BB.ogv"
+        },
+        {
+          "title": "Gulliver’s Travels",
+          "by": "Jonathan Swift",
+          "licence": "CC0-1.0",
+          "source": "https://standardebooks.org/ebooks/jonathan-swift/gullivers-travels"
+        },
+        {
+          "title": "Elephants Dream (2006)",
+          "by": "Orange Open Movie Project",
+          "licence": "CC-BY-2.5",
+          "source": "https://commons.wikimedia.org/wiki/File:Elephants_Dream_(2006)_1080p24.webm"
+        },
+        {
+          "title": "Glass Half (2015)",
+          "by": "Blender Institute",
+          "licence": "CC-BY-4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Glass_Half_-_Blender_Open_Movie-full_movie.webm"
+        },
+        {
+          "title": "The Daily Dweebs (2017)",
+          "by": "Blender Institute",
+          "licence": "CC-BY-4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:The_Daily_Dweebs_-_Blender_Open_Movie-full_movie.webm"
+        },
+        {
+          "title": "Cosmos Laundromat (2015)",
+          "by": "Blender Institute",
+          "licence": "CC-BY-SA-3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Cosmos_Laundromat_-_First_Cycle_-_Official_Blender_Foundation_release.webm"
+        },
+        {
+          "title": "Sprite Fright (2021)",
+          "by": "Blender Studio",
+          "licence": "CC-BY-4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Sprite_Fright_-_Blender_Open_Movie-full_movie.webm"
+        },
+        {
+          "title": "Wing It! (2023)",
+          "by": "Blender Studio",
+          "licence": "CC-BY-4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:WING_IT!_-_Blender_Open_Movie-full_movie.webm"
+        },
+        {
+          "title": "Sita Sings the Blues (2008)",
+          "by": "Nina Paley",
+          "licence": "CC0-1.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Sita_Sings_the_Blues.webm"
+        },
+        {
+          "title": "Hero (2018)",
+          "by": "Blender Animation Studio",
+          "licence": "CC-BY-4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:HERO_-_Blender_Open_Movie-full_movie.webm"
+        },
+        {
+          "title": "Spring (2019)",
+          "by": "Blender Animation Studio",
+          "licence": "CC-BY-4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Spring_-_Blender_Open_Movie.webm"
+        },
+        {
+          "title": "Singularity (2024)",
+          "by": "Blender Studio",
+          "licence": "CC-BY-4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:SINGULARITY_-_Blender_Open_Movie-full_movie.webm"
+        },
+        {
+          "title": "Sintel (2010)",
+          "by": "Blender Foundation",
+          "licence": "CC-BY-3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Sintel_movie_4K.webm"
+        },
+        {
+          "title": "Gulliver's Travels (1939)",
+          "by": "Dave Fleischer",
+          "licence": "Public domain",
+          "source": "https://commons.wikimedia.org/wiki/File:Gulliver%27s_Travels_(1939).webm"
+        },
+        {
+          "title": "WittyMediaServer’s own interface",
+          "by": "WittyMediaServer contributors",
+          "licence": "Own work",
+          "source": "https://github.com/wittywilla/WittyMediaServer"
+        }
+      ],
+      "checked": "2026-12-26"
+    },
+  "next/shots/phone-home": {
+      "version": "0.10.0-alpha",
+      "branch": "testing",
+      "commit": "6b35debb4",
+      "built": "December 25, 2026",
+      "layout": "Lumen",
+      "theme": "Witty",
+      "works": [
+        {
+          "title": "Sol Levante",
+          "by": "Production I.G",
+          "licence": "CC-BY-4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Sol_Levante.webm"
+        },
+        {
+          "title": "Gulliver’s Travels",
+          "by": "Jonathan Swift",
+          "licence": "CC0-1.0",
+          "source": "https://standardebooks.org/ebooks/jonathan-swift/gullivers-travels"
+        },
+        {
+          "title": "Elephants Dream (2006)",
+          "by": "Orange Open Movie Project",
+          "licence": "CC-BY-2.5",
+          "source": "https://commons.wikimedia.org/wiki/File:Elephants_Dream_(2006)_1080p24.webm"
+        },
+        {
+          "title": "Big Buck Bunny (2008)",
+          "by": "Blender Foundation",
+          "licence": "CC-BY-3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Big_Buck_Bunny_4K.webm"
+        },
+        {
+          "title": "Glass Half (2015)",
+          "by": "Blender Institute",
+          "licence": "CC-BY-4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Glass_Half_-_Blender_Open_Movie-full_movie.webm"
+        },
+        {
+          "title": "Wing It! (2023)",
+          "by": "Blender Studio",
+          "licence": "CC-BY-4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:WING_IT!_-_Blender_Open_Movie-full_movie.webm"
+        },
+        {
+          "title": "A Trip to the Moon (1902)",
+          "by": "Georges Méliès",
+          "licence": "Public domain",
+          "source": "https://commons.wikimedia.org/wiki/File:Le_Voyage_dans_la_Lune_(1902).webm"
+        },
+        {
+          "title": "Hero (2018)",
+          "by": "Blender Animation Studio",
+          "licence": "CC-BY-4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:HERO_-_Blender_Open_Movie-full_movie.webm"
+        },
+        {
+          "title": "Charge (2022)",
+          "by": "Blender Studio",
+          "licence": "CC-BY-4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Charge_-_Blender_Open_Movie-full_movie.webm"
+        },
+        {
+          "title": "Battleship Potemkin (1925)",
+          "by": "Sergei Eisenstein",
+          "licence": "Public domain",
+          "source": "https://commons.wikimedia.org/wiki/File:Battleship_Potemkin_(1925)_by_Sergei_Eisenstein.webm"
+        },
+        {
+          "title": "Detour (1945)",
+          "by": "Edgar G. Ulmer",
+          "licence": "Public domain",
+          "source": "https://commons.wikimedia.org/wiki/File:Detour_(1945)_by_Edgar_G._Ulmer.webm"
+        },
+        {
+          "title": "Gulliver's Travels (1939)",
+          "by": "Dave Fleischer",
+          "licence": "Public domain",
+          "source": "https://commons.wikimedia.org/wiki/File:Gulliver%27s_Travels_(1939).webm"
+        },
+        {
+          "title": "Carnival of Souls (1962)",
+          "by": "Herk Harvey",
+          "licence": "Public domain",
+          "source": "https://commons.wikimedia.org/wiki/File:Carnival_of_Souls_(1962)_by_Herk_Harvey.webm"
+        },
+        {
+          "title": "Charade (1963)",
+          "by": "Stanley Donen",
+          "licence": "Public domain",
+          "source": "https://commons.wikimedia.org/wiki/File:Charade_(1963).webm"
+        },
+        {
+          "title": "Heart and Soul",
+          "by": "Ash Electric",
+          "licence": "CC-BY-4.0",
+          "source": "https://archive.org/details/SRS16313"
+        },
+        {
+          "title": "Collide",
+          "by": "Aryll Fae",
+          "licence": "CC-BY-4.0",
+          "source": "https://archive.org/details/SRS08807"
+        },
+        {
+          "title": "Chillin' In Tonight's Sky",
+          "by": "Artificial.Music",
+          "licence": "CC-BY-4.0",
+          "source": "https://archive.org/details/SRS02607"
+        },
+        {
+          "title": "Yes, And...",
+          "by": "Advances in Obsolete Technology",
+          "licence": "CC-BY-4.0",
+          "source": "https://archive.org/details/AIOT_YesAnd"
+        },
+        {
+          "title": "Short Circuits",
+          "by": "Brevyn",
+          "licence": "CC-BY-4.0",
+          "source": "https://archive.org/details/brevyn-short-circuits-2020"
+        },
+        {
+          "title": "Geo-Sync Deluxe",
+          "by": "BLUnderwood",
+          "licence": "CC-BY-3.0",
+          "source": "https://archive.org/details/BLUnderwood_Geo_Sync_Deluxe"
+        },
+        {
+          "title": "Out Of It",
+          "by": "Brad Sucks",
+          "licence": "CC-BY-SA-3.0",
+          "source": "https://archive.org/details/Out_Of_It-3406"
+        },
+        {
+          "title": "Hiding Place",
+          "by": "CellarDoor",
+          "licence": "CC-BY-2.5",
+          "source": "https://archive.org/details/USR-017"
+        },
+        {
+          "title": "WittyMediaServer’s own interface",
+          "by": "WittyMediaServer contributors",
+          "licence": "Own work",
+          "source": "https://github.com/wittywilla/WittyMediaServer"
+        }
+      ],
+      "checked": "2026-12-26"
+    },
+  "next/shots/phone-movies": {
+      "version": "0.10.0-alpha",
+      "branch": "testing",
+      "commit": "6b35debb4",
+      "built": "December 25, 2026",
+      "layout": "Lumen",
+      "theme": "Witty",
+      "works": [
+        {
+          "title": "Princess Iron Fan (1941)",
+          "by": "Wan Laiming and Wan Guchan",
+          "licence": "Public domain",
+          "source": "https://commons.wikimedia.org/wiki/File:Tie_Shan_Gongzhu_-_%E9%90%B5%E6%89%87%E5%85%AC%E4%B8%BB.ogv"
+        },
+        {
+          "title": "Gulliver’s Travels",
+          "by": "Jonathan Swift",
+          "licence": "CC0-1.0",
+          "source": "https://standardebooks.org/ebooks/jonathan-swift/gullivers-travels"
+        },
+        {
+          "title": "Elephants Dream (2006)",
+          "by": "Orange Open Movie Project",
+          "licence": "CC-BY-2.5",
+          "source": "https://commons.wikimedia.org/wiki/File:Elephants_Dream_(2006)_1080p24.webm"
+        },
+        {
+          "title": "Big Buck Bunny (2008)",
+          "by": "Blender Foundation",
+          "licence": "CC-BY-3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Big_Buck_Bunny_4K.webm"
+        },
+        {
+          "title": "Glass Half (2015)",
+          "by": "Blender Institute",
+          "licence": "CC-BY-4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Glass_Half_-_Blender_Open_Movie-full_movie.webm"
+        },
+        {
+          "title": "The Daily Dweebs (2017)",
+          "by": "Blender Institute",
+          "licence": "CC-BY-4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:The_Daily_Dweebs_-_Blender_Open_Movie-full_movie.webm"
+        },
+        {
+          "title": "Coffee Run (2020)",
+          "by": "Blender Studio",
+          "licence": "CC-BY-4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Coffee_Run_-_Blender_Open_Movie-full_movie.webm"
+        },
+        {
+          "title": "Cosmos Laundromat (2015)",
+          "by": "Blender Institute",
+          "licence": "CC-BY-SA-3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Cosmos_Laundromat_-_First_Cycle_-_Official_Blender_Foundation_release.webm"
+        },
+        {
+          "title": "Sprite Fright (2021)",
+          "by": "Blender Studio",
+          "licence": "CC-BY-4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Sprite_Fright_-_Blender_Open_Movie-full_movie.webm"
+        },
+        {
+          "title": "Wing It! (2023)",
+          "by": "Blender Studio",
+          "licence": "CC-BY-4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:WING_IT!_-_Blender_Open_Movie-full_movie.webm"
+        },
+        {
+          "title": "The Great Train Robbery (1903)",
+          "by": "Edwin S. Porter",
+          "licence": "Public domain",
+          "source": "https://commons.wikimedia.org/wiki/File:The_Great_Train_Robbery_1903.webm"
+        },
+        {
+          "title": "A Trip to the Moon (1902)",
+          "by": "Georges Méliès",
+          "licence": "Public domain",
+          "source": "https://commons.wikimedia.org/wiki/File:Le_Voyage_dans_la_Lune_(1902).webm"
+        },
+        {
+          "title": "The Cabinet of Dr. Caligari (1920)",
+          "by": "Robert Wiene",
+          "licence": "Public domain",
+          "source": "https://commons.wikimedia.org/wiki/File:The_Cabinet_of_Dr._Caligari.webm"
+        },
+        {
+          "title": "Hero (2018)",
+          "by": "Blender Animation Studio",
+          "licence": "CC-BY-4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:HERO_-_Blender_Open_Movie-full_movie.webm"
+        },
+        {
+          "title": "Spring (2019)",
+          "by": "Blender Animation Studio",
+          "licence": "CC-BY-4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Spring_-_Blender_Open_Movie.webm"
+        },
+        {
+          "title": "Sherlock Jr. (1924)",
+          "by": "Buster Keaton",
+          "licence": "Public domain",
+          "source": "https://commons.wikimedia.org/wiki/File:Sherlock_Jr._(1924).webm"
+        },
+        {
+          "title": "Nosferatu (1922)",
+          "by": "F. W. Murnau",
+          "licence": "Public domain",
+          "source": "https://commons.wikimedia.org/wiki/File:Nosferatu_(1922,_English_titles_1947).webm"
+        },
+        {
+          "title": "Charge (2022)",
+          "by": "Blender Studio",
+          "licence": "CC-BY-4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Charge_-_Blender_Open_Movie-full_movie.webm"
+        },
+        {
+          "title": "Safety Last! (1923)",
+          "by": "Fred C. Newmeyer and Sam Taylor",
+          "licence": "Public domain",
+          "source": "https://commons.wikimedia.org/wiki/File:Safety_Last_(1923).webm"
+        },
+        {
+          "title": "Singularity (2024)",
+          "by": "Blender Studio",
+          "licence": "CC-BY-4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:SINGULARITY_-_Blender_Open_Movie-full_movie.webm"
+        },
+        {
+          "title": "The Kid (1921)",
+          "by": "Charlie Chaplin",
+          "licence": "Public domain",
+          "source": "https://commons.wikimedia.org/wiki/File:The_Kid_(1921)_by_Charlie_Chaplin.webm"
+        },
+        {
+          "title": "Sintel (2010)",
+          "by": "Blender Foundation",
+          "licence": "CC-BY-3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Sintel_movie_4K.webm"
+        },
+        {
+          "title": "The Phantom of the Opera (1925)",
+          "by": "Rupert Julian",
+          "licence": "Public domain",
+          "source": "https://commons.wikimedia.org/wiki/File:The_Phantom_of_the_Opera_(1925)_reissue_1929.webm"
+        },
+        {
+          "title": "Battleship Potemkin (1925)",
+          "by": "Sergei Eisenstein",
+          "licence": "Public domain",
+          "source": "https://commons.wikimedia.org/wiki/File:Battleship_Potemkin_(1925)_by_Sergei_Eisenstein.webm"
+        },
+        {
+          "title": "His Girl Friday (1940)",
+          "by": "Howard Hawks",
+          "licence": "Public domain",
+          "source": "https://commons.wikimedia.org/wiki/File:His_Girl_Friday_(1940).ogv"
+        },
+        {
+          "title": "The General (1926)",
+          "by": "Buster Keaton and Clyde Bruckman",
+          "licence": "Public domain",
+          "source": "https://commons.wikimedia.org/wiki/File:The_General_(1926).webm"
+        },
+        {
+          "title": "Gulliver's Travels (1939)",
+          "by": "Dave Fleischer",
+          "licence": "Public domain",
+          "source": "https://commons.wikimedia.org/wiki/File:Gulliver%27s_Travels_(1939).webm"
+        },
+        {
+          "title": "Carnival of Souls (1962)",
+          "by": "Herk Harvey",
+          "licence": "Public domain",
+          "source": "https://commons.wikimedia.org/wiki/File:Carnival_of_Souls_(1962)_by_Herk_Harvey.webm"
+        },
+        {
+          "title": "Plan 9 from Outer Space (1959)",
+          "by": "Ed Wood",
+          "licence": "Public domain",
+          "source": "https://commons.wikimedia.org/wiki/File:Plan_9_from_Outer_Space_(1959_film).webm"
+        },
+        {
+          "title": "The Last Man on Earth (1964)",
+          "by": "Ubaldo Ragona and Sidney Salkow",
+          "licence": "Public domain",
+          "source": "https://commons.wikimedia.org/wiki/File:The_Last_Man_on_Earth_(1964)_by_Ubaldo_Ragona_and_Sidney_Salkow.webm"
+        },
+        {
+          "title": "Night of the Living Dead (1968)",
+          "by": "George A. Romero",
+          "licence": "Public domain",
+          "source": "https://commons.wikimedia.org/wiki/File:Night_of_the_Living_Dead_(1968_film).webm"
+        },
+        {
+          "title": "Charade (1963)",
+          "by": "Stanley Donen",
+          "licence": "Public domain",
+          "source": "https://commons.wikimedia.org/wiki/File:Charade_(1963).webm"
+        },
+        {
+          "title": "WittyMediaServer’s own interface",
+          "by": "WittyMediaServer contributors",
+          "licence": "Own work",
+          "source": "https://github.com/wittywilla/WittyMediaServer"
+        }
+      ],
+      "checked": "2026-12-26"
+    },
+  "next/shots/reader-comic": {
+      "version": "0.10.0-alpha",
+      "branch": "testing",
+      "commit": "6b35debb4",
+      "built": "December 25, 2026",
+      "layout": "Lumen",
+      "theme": "Witty",
+      "works": [
+        {
+          "title": "WittyMediaServer’s own interface",
+          "by": "WittyMediaServer contributors",
+          "licence": "Own work",
+          "source": "https://github.com/wittywilla/WittyMediaServer"
+        }
+      ],
+      "checked": "2026-12-26"
+    },
+  "next/shots/settings-appearance": {
+      "version": "0.10.0-alpha",
+      "branch": "testing",
+      "commit": "6b35debb4",
+      "built": "December 25, 2026",
+      "layout": "Lumen",
+      "theme": "Witty",
+      "works": [
+        {
+          "title": "WittyMediaServer’s own interface",
+          "by": "WittyMediaServer contributors",
+          "licence": "Own work",
+          "source": "https://github.com/wittywilla/WittyMediaServer"
+        }
+      ],
+      "checked": "2026-12-26"
+    },
+  "next/shots/tv-show-page": {
+      "version": "0.10.0-alpha",
+      "branch": "testing",
+      "commit": "6b35debb4",
+      "built": "December 25, 2026",
+      "layout": "Lumen",
+      "theme": "Witty",
+      "works": [
+        {
+          "title": "ESOcast: Episode 218",
+          "by": "European Southern Observatory",
+          "licence": "CC-BY-4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:ESOcast_218.webm"
+        },
+        {
+          "title": "ESOcast: Light",
+          "by": "European Southern Observatory",
+          "licence": "CC-BY-4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:ESOcast_228_Light.webm"
+        },
+        {
+          "title": "ESOcast: Episode 241",
+          "by": "European Southern Observatory",
+          "licence": "CC-BY-4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:ESOcast_241.webm"
+        },
+        {
+          "title": "ESOcast: Light",
+          "by": "European Southern Observatory",
+          "licence": "CC-BY-4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:ESOcast_243_Light.webm"
+        },
+        {
+          "title": "ESOcast: Light",
+          "by": "European Southern Observatory",
+          "licence": "CC-BY-4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:ESOcast_248_Light.webm"
+        },
+        {
+          "title": "ESOcast: Light",
+          "by": "European Southern Observatory",
+          "licence": "CC-BY-4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:ESOcast_249_Light.webm"
+        },
+        {
+          "title": "ESOcast: Episode 252",
+          "by": "European Southern Observatory",
+          "licence": "CC-BY-4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:ESOcast_252.webm"
+        },
+        {
+          "title": "ESOcast: Light",
+          "by": "European Southern Observatory",
+          "licence": "CC-BY-4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:ESOcast_253_Light.webm"
+        },
+        {
+          "title": "ESOcast: Light",
+          "by": "European Southern Observatory",
+          "licence": "CC-BY-4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:ESOcast_254_Light.webm"
+        },
+        {
+          "title": "ESOcast: Episode 255",
+          "by": "European Southern Observatory",
+          "licence": "CC-BY-4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:ESOcast_255.webm"
+        },
+        {
+          "title": "ESOcast: Light",
+          "by": "European Southern Observatory",
+          "licence": "CC-BY-4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:ESOcast_256_Light.webm"
+        },
+        {
+          "title": "ESOcast: Light",
+          "by": "European Southern Observatory",
+          "licence": "CC-BY-4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:ESOcast_258_Light.webm"
+        },
+        {
+          "title": "ESOcast: Light",
+          "by": "European Southern Observatory",
+          "licence": "CC-BY-4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:ESOcast_261_Light.webm"
+        },
+        {
+          "title": "ESOcast: Light",
+          "by": "European Southern Observatory",
+          "licence": "CC-BY-4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:ESOcast_262_Light.webm"
+        },
+        {
+          "title": "ESOcast: Light",
+          "by": "European Southern Observatory",
+          "licence": "CC-BY-4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:ESOcast_264_Light.webm"
+        },
+        {
+          "title": "ESOcast: Light",
+          "by": "European Southern Observatory",
+          "licence": "CC-BY-4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:ESOcast_265_Light.webm"
+        },
+        {
+          "title": "ESOcast: Light",
+          "by": "European Southern Observatory",
+          "licence": "CC-BY-4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:ESOcast_266_Light.webm"
+        },
+        {
+          "title": "ESOcast: Light",
+          "by": "European Southern Observatory",
+          "licence": "CC-BY-4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:ESOcast_269_Light.webm"
+        },
+        {
+          "title": "Hubblecast: Light",
+          "by": "ESA/Hubble",
+          "licence": "CC-BY-4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Hubblecast_105_Light.webm"
+        },
+        {
+          "title": "Hubblecast: Light",
+          "by": "ESA/Hubble",
+          "licence": "CC-BY-4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Hubblecast_115_Light.webm"
+        },
+        {
+          "title": "Hubblecast: Light",
+          "by": "ESA/Hubble",
+          "licence": "CC-BY-4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Hubblecast_117_Light.webm"
+        },
+        {
+          "title": "WittyMediaServer’s own interface",
+          "by": "WittyMediaServer contributors",
+          "licence": "Own work",
+          "source": "https://github.com/wittywilla/WittyMediaServer"
+        }
+      ],
+      "checked": "2026-12-26"
+    },
+  "next/shots/tv-shows": {
+      "version": "0.10.0-alpha",
+      "branch": "testing",
+      "commit": "6b35debb4",
+      "built": "December 25, 2026",
+      "layout": "Lumen",
+      "theme": "Witty",
+      "works": [
+        {
+          "title": "WittyMediaServer’s own interface",
+          "by": "WittyMediaServer contributors",
+          "licence": "Own work",
+          "source": "https://github.com/wittywilla/WittyMediaServer"
+        }
+      ],
+      "checked": "2026-12-26"
+    },
   "home": {
    "works": [
     {
@@ -3040,6 +5111,11 @@
    "checked": "2026-11-04"
   },
   "shots/books": {
+   "version": "0.8.0-alpha",
+   "branch": "v0.8.0-alpha",
+   "layout": "Lumen",
+   "theme": "Witty",
+   "note": "Taken on the release branch, checked 15 and 16 November 2026, before the release was published; the exact commit was not recorded.",
    "works": [
     {
      "title": "Alice’s Adventures in Wonderland",
@@ -3093,6 +5169,11 @@
    "checked": "2026-11-15"
   },
   "shots/comics": {
+   "version": "0.8.0-alpha",
+   "branch": "v0.8.0-alpha",
+   "layout": "Lumen",
+   "theme": "Witty",
+   "note": "Taken on the release branch, checked 15 and 16 November 2026, before the release was published; the exact commit was not recorded.",
    "works": [
     {
      "title": "11th Aero Squadron - Emblem",
@@ -3302,6 +5383,11 @@
    "checked": "2026-11-15"
   },
   "shots/dvd-item": {
+   "version": "0.8.0-alpha",
+   "branch": "v0.8.0-alpha",
+   "layout": "Lumen",
+   "theme": "Witty",
+   "note": "Taken on the release branch, checked 15 and 16 November 2026, before the release was published; the exact commit was not recorded.",
    "works": [
     {
      "title": "Sintel (2010)",
@@ -3325,6 +5411,11 @@
    "checked": "2026-11-15"
   },
   "shots/dvd-menu": {
+   "version": "0.8.0-alpha",
+   "branch": "v0.8.0-alpha",
+   "layout": "Lumen",
+   "theme": "Witty",
+   "note": "Taken on the release branch, checked 15 and 16 November 2026, before the release was published; the exact commit was not recorded.",
    "works": [
     {
      "title": "Sintel (Durian Open Movie), original box-set NTSC DVD",
@@ -3348,6 +5439,11 @@
    "checked": "2026-11-15"
   },
   "shots/film-page": {
+   "version": "0.8.0-alpha",
+   "branch": "v0.8.0-alpha",
+   "layout": "Lumen",
+   "theme": "Witty",
+   "note": "Taken on the release branch, checked 15 and 16 November 2026, before the release was published; the exact commit was not recorded.",
    "works": [
     {
      "title": "Fanart: Sintel",
@@ -3431,6 +5527,11 @@
    "checked": "2026-11-15"
   },
   "shots/games": {
+   "version": "0.8.0-alpha",
+   "branch": "v0.8.0-alpha",
+   "layout": "Lumen",
+   "theme": "Witty",
+   "note": "Taken on the release branch, checked 15 and 16 November 2026, before the release was published; the exact commit was not recorded.",
    "works": [
     {
      "title": "10 PRINT",
@@ -3514,6 +5615,11 @@
    "checked": "2026-11-15"
   },
   "shots/home-shelves": {
+   "version": "0.8.0-alpha",
+   "branch": "v0.8.0-alpha",
+   "layout": "Lumen",
+   "theme": "Witty",
+   "note": "Taken on the release branch, checked 15 and 16 November 2026, before the release was published; the exact commit was not recorded.",
    "works": [
     {
      "title": "Carnival of Souls (1962)",
@@ -3759,6 +5865,11 @@
    "checked": "2026-11-15"
   },
   "shots/home": {
+   "version": "0.8.0-alpha",
+   "branch": "v0.8.0-alpha",
+   "layout": "Lumen",
+   "theme": "Witty",
+   "note": "Taken on the release branch, checked 15 and 16 November 2026, before the release was published; the exact commit was not recorded.",
    "works": [
     {
      "title": "Fanart: The Great Train Robbery",
@@ -3824,6 +5935,11 @@
    "checked": "2026-11-15"
   },
   "shots/module-store": {
+   "version": "0.8.0-alpha",
+   "branch": "v0.8.0-alpha",
+   "layout": "Lumen",
+   "theme": "Witty",
+   "note": "Taken on the release branch, checked 15 and 16 November 2026, before the release was published; the exact commit was not recorded.",
    "works": [
     {
      "title": "WittyMediaServer’s own interface",
@@ -3835,6 +5951,11 @@
    "checked": "2026-11-15"
   },
   "shots/movies": {
+   "version": "0.8.0-alpha",
+   "branch": "v0.8.0-alpha",
+   "layout": "Lumen",
+   "theme": "Witty",
+   "note": "Taken on the release branch, checked 15 and 16 November 2026, before the release was published; the exact commit was not recorded.",
    "works": [
     {
      "title": "Battleship Potemkin (1925)",
@@ -4164,6 +6285,11 @@
    "checked": "2026-11-15"
   },
   "shots/music": {
+   "version": "0.8.0-alpha",
+   "branch": "v0.8.0-alpha",
+   "layout": "Lumen",
+   "theme": "Witty",
+   "note": "Taken on the release branch, checked 15 and 16 November 2026, before the release was published; the exact commit was not recorded.",
    "works": [
     {
      "title": "Accumulation",
@@ -4283,6 +6409,11 @@
    "checked": "2026-11-15"
   },
   "shots/phone-film": {
+   "version": "0.8.0-alpha",
+   "branch": "v0.8.0-alpha",
+   "layout": "Lumen",
+   "theme": "Witty",
+   "note": "Taken on the release branch, checked 15 and 16 November 2026, before the release was published; the exact commit was not recorded.",
    "works": [
     {
      "title": "Fanart: Sintel",
@@ -4366,6 +6497,11 @@
    "checked": "2026-11-15"
   },
   "shots/phone-guide": {
+   "version": "0.8.0-alpha",
+   "branch": "v0.8.0-alpha",
+   "layout": "Lumen",
+   "theme": "Witty",
+   "note": "Taken on the release branch, checked 15 and 16 November 2026, before the release was published; the exact commit was not recorded.",
    "works": [
     {
      "title": "ComiColor Cartoons: Happy Days",
@@ -4437,6 +6573,11 @@
    "checked": "2026-11-16"
   },
   "shots/phone-home": {
+   "version": "0.8.0-alpha",
+   "branch": "v0.8.0-alpha",
+   "layout": "Lumen",
+   "theme": "Witty",
+   "note": "Taken on the release branch, checked 15 and 16 November 2026, before the release was published; the exact commit was not recorded.",
    "works": [
     {
      "title": "Fanart: The Great Train Robbery",
@@ -4508,6 +6649,11 @@
    "checked": "2026-11-15"
   },
   "shots/phone-movies": {
+   "version": "0.8.0-alpha",
+   "branch": "v0.8.0-alpha",
+   "layout": "Lumen",
+   "theme": "Witty",
+   "note": "Taken on the release branch, checked 15 and 16 November 2026, before the release was published; the exact commit was not recorded.",
    "works": [
     {
      "title": "Battleship Potemkin (1925)",
@@ -4687,6 +6833,11 @@
    "checked": "2026-11-15"
   },
   "shots/photos": {
+   "version": "0.8.0-alpha",
+   "branch": "v0.8.0-alpha",
+   "layout": "Lumen",
+   "theme": "Witty",
+   "note": "Taken on the release branch, checked 15 and 16 November 2026, before the release was published; the exact commit was not recorded.",
    "works": [
     {
      "title": "'One of the wards in the hospital at Scutari'. Wellcome M0007724 - restoration, cropped",
@@ -4794,6 +6945,11 @@
    "checked": "2026-11-15"
   },
   "shots/reader-comic": {
+   "version": "0.8.0-alpha",
+   "branch": "v0.8.0-alpha",
+   "layout": "Lumen",
+   "theme": "Witty",
+   "note": "Taken on the release branch, checked 15 and 16 November 2026, before the release was published; the exact commit was not recorded.",
    "works": [
     {
      "title": "Pepper&Carrot, episode 12: Autumn Clearout",
@@ -4811,6 +6967,11 @@
    "checked": "2026-11-15"
   },
   "shots/settings-appearance": {
+   "version": "0.8.0-alpha",
+   "branch": "v0.8.0-alpha",
+   "layout": "Lumen",
+   "theme": "Witty",
+   "note": "Taken on the release branch, checked 15 and 16 November 2026, before the release was published; the exact commit was not recorded.",
    "works": [
     {
      "title": "WittyMediaServer’s own interface",
@@ -4822,6 +6983,11 @@
    "checked": "2026-11-15"
   },
   "shots/tv-show-page": {
+   "version": "0.8.0-alpha",
+   "branch": "v0.8.0-alpha",
+   "layout": "Lumen",
+   "theme": "Witty",
+   "note": "Taken on the release branch, checked 15 and 16 November 2026, before the release was published; the exact commit was not recorded.",
    "works": [
     {
      "title": "Poster, fanart and episode pictures: Apollo Mission Films",
@@ -4941,6 +7107,11 @@
    "checked": "2026-11-15"
   },
   "shots/tv-shows": {
+   "version": "0.8.0-alpha",
+   "branch": "v0.8.0-alpha",
+   "layout": "Lumen",
+   "theme": "Witty",
+   "note": "Taken on the release branch, checked 15 and 16 November 2026, before the release was published; the exact commit was not recorded.",
    "works": [
     {
      "title": "Poster, fanart and episode pictures: Apollo Mission Films",
@@ -5060,6 +7231,11 @@
    "checked": "2026-11-15"
   },
   "shots/wittytv-guide": {
+   "version": "0.8.0-alpha",
+   "branch": "v0.8.0-alpha",
+   "layout": "Lumen",
+   "theme": "Witty",
+   "note": "Taken on the release branch, checked 15 and 16 November 2026, before the release was published; the exact commit was not recorded.",
    "works": [
     {
      "title": "Big Buck Bunny (2008)",
@@ -5263,6 +7439,11 @@
    "checked": "2026-11-16"
   },
   "looks/desktop/aero": {
+   "version": "0.8.0-alpha",
+   "branch": "v0.8.0-alpha",
+   "layout": "aero",
+   "theme": "each of the 15",
+   "note": "Taken on the release branch, checked 15 and 16 November 2026, before the release was published; the exact commit was not recorded.",
    "works": [
     {
      "title": "1924 Hedges-Atkins Supply Co Comic Calendar, wth Krazy Kat by Herriman 1921 strip",
@@ -6606,6 +8787,11 @@
    "checked": "2026-11-15"
   },
   "looks/desktop/bigpicture": {
+   "version": "0.8.0-alpha",
+   "branch": "v0.8.0-alpha",
+   "layout": "bigpicture",
+   "theme": "each of the 15",
+   "note": "Taken on the release branch, checked 15 and 16 November 2026, before the release was published; the exact commit was not recorded.",
    "works": [
     {
      "title": "1924 Hedges-Atkins Supply Co Comic Calendar, wth Krazy Kat by Herriman 1921 strip",
@@ -7949,6 +10135,11 @@
    "checked": "2026-11-15"
   },
   "looks/desktop/classic": {
+   "version": "0.8.0-alpha",
+   "branch": "v0.8.0-alpha",
+   "layout": "classic",
+   "theme": "each of the 15",
+   "note": "Taken on the release branch, checked 15 and 16 November 2026, before the release was published; the exact commit was not recorded.",
    "works": [
     {
      "title": "1924 Hedges-Atkins Supply Co Comic Calendar, wth Krazy Kat by Herriman 1921 strip",
@@ -9292,6 +11483,11 @@
    "checked": "2026-11-15"
   },
   "looks/desktop/classicCable": {
+   "version": "0.8.0-alpha",
+   "branch": "v0.8.0-alpha",
+   "layout": "classicCable",
+   "theme": "each of the 15",
+   "note": "Taken on the release branch, checked 15 and 16 November 2026, before the release was published; the exact commit was not recorded.",
    "works": [
     {
      "title": "1924 Hedges-Atkins Supply Co Comic Calendar, wth Krazy Kat by Herriman 1921 strip",
@@ -11523,6 +13719,11 @@
    "checked": "2026-11-15"
   },
   "looks/desktop/classicSatellite": {
+   "version": "0.8.0-alpha",
+   "branch": "v0.8.0-alpha",
+   "layout": "classicSatellite",
+   "theme": "each of the 15",
+   "note": "Taken on the release branch, checked 15 and 16 November 2026, before the release was published; the exact commit was not recorded.",
    "works": [
     {
      "title": "1924 Hedges-Atkins Supply Co Comic Calendar, wth Krazy Kat by Herriman 1921 strip",
@@ -12866,6 +15067,11 @@
    "checked": "2026-11-15"
   },
   "looks/desktop/compact": {
+   "version": "0.8.0-alpha",
+   "branch": "v0.8.0-alpha",
+   "layout": "compact",
+   "theme": "each of the 15",
+   "note": "Taken on the release branch, checked 15 and 16 November 2026, before the release was published; the exact commit was not recorded.",
    "works": [
     {
      "title": "1924 Hedges-Atkins Supply Co Comic Calendar, wth Krazy Kat by Herriman 1921 strip",
@@ -15097,6 +17303,11 @@
    "checked": "2026-11-15"
   },
   "looks/desktop/crossbar": {
+   "version": "0.8.0-alpha",
+   "branch": "v0.8.0-alpha",
+   "layout": "crossbar",
+   "theme": "each of the 15",
+   "note": "Taken on the release branch, checked 15 and 16 November 2026, before the release was published; the exact commit was not recorded.",
    "works": [
     {
      "title": "Carnival of Souls (1962)",
@@ -15768,6 +17979,11 @@
    "checked": "2026-11-16"
   },
   "looks/desktop/dashboard": {
+   "version": "0.8.0-alpha",
+   "branch": "v0.8.0-alpha",
+   "layout": "dashboard",
+   "theme": "each of the 15",
+   "note": "Taken on the release branch, checked 15 and 16 November 2026, before the release was published; the exact commit was not recorded.",
    "works": [
     {
      "title": "Carnival of Souls (1962)",
@@ -16031,6 +18247,11 @@
    "checked": "2026-11-15"
   },
   "looks/desktop/lumen": {
+   "version": "0.8.0-alpha",
+   "branch": "v0.8.0-alpha",
+   "layout": "lumen",
+   "theme": "each of the 15",
+   "note": "Taken on the release branch, checked 15 and 16 November 2026, before the release was published; the exact commit was not recorded.",
    "works": [
     {
      "title": "1924 Hedges-Atkins Supply Co Comic Calendar, wth Krazy Kat by Herriman 1921 strip",
@@ -17374,6 +19595,11 @@
    "checked": "2026-11-15"
   },
   "looks/desktop/marquee": {
+   "version": "0.8.0-alpha",
+   "branch": "v0.8.0-alpha",
+   "layout": "marquee",
+   "theme": "each of the 15",
+   "note": "Taken on the release branch, checked 15 and 16 November 2026, before the release was published; the exact commit was not recorded.",
    "works": [
     {
      "title": "1924 Hedges-Atkins Supply Co Comic Calendar, wth Krazy Kat by Herriman 1921 strip",
@@ -18915,6 +21141,11 @@
    "checked": "2026-11-15"
   },
   "looks/desktop/paper": {
+   "version": "0.8.0-alpha",
+   "branch": "v0.8.0-alpha",
+   "layout": "paper",
+   "theme": "each of the 15",
+   "note": "Taken on the release branch, checked 15 and 16 November 2026, before the release was published; the exact commit was not recorded.",
    "works": [
     {
      "title": "1924 Hedges-Atkins Supply Co Comic Calendar, wth Krazy Kat by Herriman 1921 strip",
@@ -20258,6 +22489,11 @@
    "checked": "2026-11-15"
   },
   "looks/desktop/rail": {
+   "version": "0.8.0-alpha",
+   "branch": "v0.8.0-alpha",
+   "layout": "rail",
+   "theme": "each of the 15",
+   "note": "Taken on the release branch, checked 15 and 16 November 2026, before the release was published; the exact commit was not recorded.",
    "works": [
     {
      "title": "1924 Hedges-Atkins Supply Co Comic Calendar, wth Krazy Kat by Herriman 1921 strip",
@@ -21601,6 +23837,11 @@
    "checked": "2026-11-15"
   },
   "looks/desktop/retro": {
+   "version": "0.8.0-alpha",
+   "branch": "v0.8.0-alpha",
+   "layout": "retro",
+   "theme": "each of the 15",
+   "note": "Taken on the release branch, checked 15 and 16 November 2026, before the release was published; the exact commit was not recorded.",
    "works": [
     {
      "title": "1924 Hedges-Atkins Supply Co Comic Calendar, wth Krazy Kat by Herriman 1921 strip",
@@ -23832,6 +26073,11 @@
    "checked": "2026-11-15"
   },
   "looks/desktop/stage": {
+   "version": "0.8.0-alpha",
+   "branch": "v0.8.0-alpha",
+   "layout": "stage",
+   "theme": "each of the 15",
+   "note": "Taken on the release branch, checked 15 and 16 November 2026, before the release was published; the exact commit was not recorded.",
    "works": [
     {
      "title": "1924 Hedges-Atkins Supply Co Comic Calendar, wth Krazy Kat by Herriman 1921 strip",
@@ -25175,6 +27421,11 @@
    "checked": "2026-11-15"
   },
   "looks/phone/aero": {
+   "version": "0.8.0-alpha",
+   "branch": "v0.8.0-alpha",
+   "layout": "aero",
+   "theme": "each of the 15",
+   "note": "Taken on the release branch, checked 15 and 16 November 2026, before the release was published; the exact commit was not recorded.",
    "works": [
     {
      "title": "Alice's Adventures in Wonderland",
@@ -25642,6 +27893,11 @@
    "checked": "2026-11-15"
   },
   "looks/phone/bigpicture": {
+   "version": "0.8.0-alpha",
+   "branch": "v0.8.0-alpha",
+   "layout": "bigpicture",
+   "theme": "each of the 15",
+   "note": "Taken on the release branch, checked 15 and 16 November 2026, before the release was published; the exact commit was not recorded.",
    "works": [
     {
      "title": "Alice's Adventures in Wonderland",
@@ -26109,6 +28365,11 @@
    "checked": "2026-11-15"
   },
   "looks/phone/classic": {
+   "version": "0.8.0-alpha",
+   "branch": "v0.8.0-alpha",
+   "layout": "classic",
+   "theme": "each of the 15",
+   "note": "Taken on the release branch, checked 15 and 16 November 2026, before the release was published; the exact commit was not recorded.",
    "works": [
     {
      "title": "Alice's Adventures in Wonderland",
@@ -26576,6 +28837,11 @@
    "checked": "2026-11-15"
   },
   "looks/phone/classicCable": {
+   "version": "0.8.0-alpha",
+   "branch": "v0.8.0-alpha",
+   "layout": "classicCable",
+   "theme": "each of the 15",
+   "note": "Taken on the release branch, checked 15 and 16 November 2026, before the release was published; the exact commit was not recorded.",
    "works": [
     {
      "title": "1924 Hedges-Atkins Supply Co Comic Calendar, wth Krazy Kat by Herriman 1921 strip",
@@ -28633,6 +30899,11 @@
    "checked": "2026-11-15"
   },
   "looks/phone/classicSatellite": {
+   "version": "0.8.0-alpha",
+   "branch": "v0.8.0-alpha",
+   "layout": "classicSatellite",
+   "theme": "each of the 15",
+   "note": "Taken on the release branch, checked 15 and 16 November 2026, before the release was published; the exact commit was not recorded.",
    "works": [
     {
      "title": "Alice's Adventures in Wonderland",
@@ -29100,6 +31371,11 @@
    "checked": "2026-11-15"
   },
   "looks/phone/compact": {
+   "version": "0.8.0-alpha",
+   "branch": "v0.8.0-alpha",
+   "layout": "compact",
+   "theme": "each of the 15",
+   "note": "Taken on the release branch, checked 15 and 16 November 2026, before the release was published; the exact commit was not recorded.",
    "works": [
     {
      "title": "1924 Hedges-Atkins Supply Co Comic Calendar, wth Krazy Kat by Herriman 1921 strip",
@@ -31157,6 +33433,11 @@
    "checked": "2026-11-15"
   },
   "looks/phone/crossbar": {
+   "version": "0.8.0-alpha",
+   "branch": "v0.8.0-alpha",
+   "layout": "crossbar",
+   "theme": "each of the 15",
+   "note": "Taken on the release branch, checked 15 and 16 November 2026, before the release was published; the exact commit was not recorded.",
    "works": [
     {
      "title": "Charge (2022)",
@@ -31792,6 +34073,11 @@
    "checked": "2026-11-16"
   },
   "looks/phone/dashboard": {
+   "version": "0.8.0-alpha",
+   "branch": "v0.8.0-alpha",
+   "layout": "dashboard",
+   "theme": "each of the 15",
+   "note": "Taken on the release branch, checked 15 and 16 November 2026, before the release was published; the exact commit was not recorded.",
    "works": [
     {
      "title": "Carnival of Souls (1962)",
@@ -32055,6 +34341,11 @@
    "checked": "2026-11-15"
   },
   "looks/phone/lumen": {
+   "version": "0.8.0-alpha",
+   "branch": "v0.8.0-alpha",
+   "layout": "lumen",
+   "theme": "each of the 15",
+   "note": "Taken on the release branch, checked 15 and 16 November 2026, before the release was published; the exact commit was not recorded.",
    "works": [
     {
      "title": "Alice's Adventures in Wonderland",
@@ -32522,6 +34813,11 @@
    "checked": "2026-11-15"
   },
   "looks/phone/marquee": {
+   "version": "0.8.0-alpha",
+   "branch": "v0.8.0-alpha",
+   "layout": "marquee",
+   "theme": "each of the 15",
+   "note": "Taken on the release branch, checked 15 and 16 November 2026, before the release was published; the exact commit was not recorded.",
    "works": [
     {
      "title": "Alice's Adventures in Wonderland",
@@ -33115,6 +35411,11 @@
    "checked": "2026-11-15"
   },
   "looks/phone/paper": {
+   "version": "0.8.0-alpha",
+   "branch": "v0.8.0-alpha",
+   "layout": "paper",
+   "theme": "each of the 15",
+   "note": "Taken on the release branch, checked 15 and 16 November 2026, before the release was published; the exact commit was not recorded.",
    "works": [
     {
      "title": "Alice's Adventures in Wonderland",
@@ -33582,6 +35883,11 @@
    "checked": "2026-11-15"
   },
   "looks/phone/rail": {
+   "version": "0.8.0-alpha",
+   "branch": "v0.8.0-alpha",
+   "layout": "rail",
+   "theme": "each of the 15",
+   "note": "Taken on the release branch, checked 15 and 16 November 2026, before the release was published; the exact commit was not recorded.",
    "works": [
     {
      "title": "Alice's Adventures in Wonderland",
@@ -34049,6 +36355,11 @@
    "checked": "2026-11-15"
   },
   "looks/phone/retro": {
+   "version": "0.8.0-alpha",
+   "branch": "v0.8.0-alpha",
+   "layout": "retro",
+   "theme": "each of the 15",
+   "note": "Taken on the release branch, checked 15 and 16 November 2026, before the release was published; the exact commit was not recorded.",
    "works": [
     {
      "title": "1924 Hedges-Atkins Supply Co Comic Calendar, wth Krazy Kat by Herriman 1921 strip",
@@ -36106,6 +38417,11 @@
    "checked": "2026-11-15"
   },
   "looks/phone/stage": {
+   "version": "0.8.0-alpha",
+   "branch": "v0.8.0-alpha",
+   "layout": "stage",
+   "theme": "each of the 15",
+   "note": "Taken on the release branch, checked 15 and 16 November 2026, before the release was published; the exact commit was not recorded.",
    "works": [
     {
      "title": "Alice's Adventures in Wonderland",
@@ -36573,6 +38889,11 @@
    "checked": "2026-11-15"
   },
   "shots/setup-look": {
+   "version": "0.8.0-alpha",
+   "branch": "v0.8.0-alpha",
+   "layout": "Lumen",
+   "theme": "Witty",
+   "note": "Taken on the release branch, checked 15 and 16 November 2026, before the release was published; the exact commit was not recorded.",
    "works": [
     {
      "title": "WittyMediaServer’s own interface",
@@ -36584,6 +38905,11 @@
    "checked": "2026-11-15"
   },
   "shots/viz-bars": {
+   "version": "0.8.0-alpha",
+   "branch": "v0.8.0-alpha",
+   "layout": "Lumen",
+   "theme": "Witty",
+   "note": "Taken on the release branch, checked 15 and 16 November 2026, before the release was published; the exact commit was not recorded.",
    "works": [
     {
      "title": "Take Me Out to the Ball Game (Edward Meeker)",
@@ -36601,6 +38927,11 @@
    "checked": "2026-11-16"
   },
   "shots/viz-waves": {
+   "version": "0.8.0-alpha",
+   "branch": "v0.8.0-alpha",
+   "layout": "Lumen",
+   "theme": "Witty",
+   "note": "Taken on the release branch, checked 15 and 16 November 2026, before the release was published; the exact commit was not recorded.",
    "works": [
     {
      "title": "Take Me Out to the Ball Game (Edward Meeker)",
@@ -36618,6 +38949,11 @@
    "checked": "2026-11-16"
   },
   "shots/viz-drift": {
+   "version": "0.8.0-alpha",
+   "branch": "v0.8.0-alpha",
+   "layout": "Lumen",
+   "theme": "Witty",
+   "note": "Taken on the release branch, checked 15 and 16 November 2026, before the release was published; the exact commit was not recorded.",
    "works": [
     {
      "title": "Take Me Out to the Ball Game (Edward Meeker)",
@@ -36635,6 +38971,11 @@
    "checked": "2026-11-16"
   },
   "shots/viz-warp": {
+   "version": "0.8.0-alpha",
+   "branch": "v0.8.0-alpha",
+   "layout": "Lumen",
+   "theme": "Witty",
+   "note": "Taken on the release branch, checked 15 and 16 November 2026, before the release was published; the exact commit was not recorded.",
    "works": [
     {
      "title": "Take Me Out to the Ball Game (Edward Meeker)",
@@ -36652,6 +38993,11 @@
    "checked": "2026-11-16"
   },
   "shots/viz-molten": {
+   "version": "0.8.0-alpha",
+   "branch": "v0.8.0-alpha",
+   "layout": "Lumen",
+   "theme": "Witty",
+   "note": "Taken on the release branch, checked 15 and 16 November 2026, before the release was published; the exact commit was not recorded.",
    "works": [
     {
      "title": "Take Me Out to the Ball Game (Edward Meeker)",
@@ -36669,6 +39015,11 @@
    "checked": "2026-11-16"
   },
   "shots/viz-veil": {
+   "version": "0.8.0-alpha",
+   "branch": "v0.8.0-alpha",
+   "layout": "Lumen",
+   "theme": "Witty",
+   "note": "Taken on the release branch, checked 15 and 16 November 2026, before the release was published; the exact commit was not recorded.",
    "works": [
     {
      "title": "Take Me Out to the Ball Game (Edward Meeker)",
@@ -36686,6 +39037,11 @@
    "checked": "2026-11-16"
   },
   "shots/karaoke-veil": {
+   "version": "0.8.0-alpha",
+   "branch": "v0.8.0-alpha",
+   "layout": "Lumen",
+   "theme": "Witty",
+   "note": "Taken on the release branch, checked 15 and 16 November 2026, before the release was published; the exact commit was not recorded.",
    "works": [
     {
      "title": "Take Me Out to the Ball Game (Edward Meeker)",
@@ -36703,6 +39059,11 @@
    "checked": "2026-11-16"
   },
   "shots/karaoke-molten": {
+   "version": "0.8.0-alpha",
+   "branch": "v0.8.0-alpha",
+   "layout": "Lumen",
+   "theme": "Witty",
+   "note": "Taken on the release branch, checked 15 and 16 November 2026, before the release was published; the exact commit was not recorded.",
    "works": [
     {
      "title": "Take Me Out to the Ball Game (Edward Meeker)",
@@ -36720,6 +39081,11 @@
    "checked": "2026-11-16"
   },
   "shots/karaoke-warp": {
+   "version": "0.8.0-alpha",
+   "branch": "v0.8.0-alpha",
+   "layout": "Lumen",
+   "theme": "Witty",
+   "note": "Taken on the release branch, checked 15 and 16 November 2026, before the release was published; the exact commit was not recorded.",
    "works": [
     {
      "title": "Take Me Out to the Ball Game (Edward Meeker)",
@@ -36737,6 +39103,11 @@
    "checked": "2026-11-16"
   },
   "shots/phone-karaoke": {
+   "version": "0.8.0-alpha",
+   "branch": "v0.8.0-alpha",
+   "layout": "Lumen",
+   "theme": "Witty",
+   "note": "Taken on the release branch, checked 15 and 16 November 2026, before the release was published; the exact commit was not recorded.",
    "works": [
     {
      "title": "Take Me Out to the Ball Game (Edward Meeker)",
@@ -36752,6 +39123,138 @@
     }
    ],
    "checked": "2026-11-16"
+  },
+  "wittytube/shots/2005": {
+   "version": "0.10.0-alpha",
+   "branch": "testing",
+   "commit": "663a0ef",
+   "works": [
+    {
+     "title": "Demo videos, made-up accounts and WittyTube’s own pages",
+     "by": "WittyMediaServer project",
+     "licence": "Own work"
+    }
+   ]
+  },
+  "wittytube/shots/2007": {
+   "version": "0.10.0-alpha",
+   "branch": "testing",
+   "commit": "663a0ef",
+   "works": [
+    {
+     "title": "Demo videos, made-up accounts and WittyTube’s own pages",
+     "by": "WittyMediaServer project",
+     "licence": "Own work"
+    }
+   ]
+  },
+  "wittytube/shots/2009": {
+   "version": "0.10.0-alpha",
+   "branch": "testing",
+   "commit": "663a0ef",
+   "works": [
+    {
+     "title": "Demo videos, made-up accounts and WittyTube’s own pages",
+     "by": "WittyMediaServer project",
+     "licence": "Own work"
+    }
+   ]
+  },
+  "wittytube/shots/2011": {
+   "version": "0.10.0-alpha",
+   "branch": "testing",
+   "commit": "663a0ef",
+   "works": [
+    {
+     "title": "Demo videos, made-up accounts and WittyTube’s own pages",
+     "by": "WittyMediaServer project",
+     "licence": "Own work"
+    }
+   ]
+  },
+  "wittytube/shots/2013": {
+   "version": "0.10.0-alpha",
+   "branch": "testing",
+   "commit": "663a0ef",
+   "works": [
+    {
+     "title": "Demo videos, made-up accounts and WittyTube’s own pages",
+     "by": "WittyMediaServer project",
+     "licence": "Own work"
+    }
+   ]
+  },
+  "wittytube/shots/2017": {
+   "version": "0.10.0-alpha",
+   "branch": "testing",
+   "commit": "663a0ef",
+   "works": [
+    {
+     "title": "Demo videos, made-up accounts and WittyTube’s own pages",
+     "by": "WittyMediaServer project",
+     "licence": "Own work"
+    }
+   ]
+  },
+  "wittytube/shots/today": {
+   "version": "0.10.0-alpha",
+   "branch": "testing",
+   "commit": "663a0ef",
+   "works": [
+    {
+     "title": "Demo videos, made-up accounts and WittyTube’s own pages",
+     "by": "WittyMediaServer project",
+     "licence": "Own work"
+    }
+   ]
+  },
+  "wittytube/shots/years": {
+   "version": "0.10.0-alpha",
+   "branch": "testing",
+   "commit": "663a0ef",
+   "works": [
+    {
+     "title": "Demo videos, made-up accounts and WittyTube’s own pages",
+     "by": "WittyMediaServer project",
+     "licence": "Own work"
+    }
+   ]
+  },
+  "wittytube/shots/verticals": {
+   "version": "0.10.0-alpha",
+   "branch": "testing",
+   "commit": "663a0ef",
+   "works": [
+    {
+     "title": "Demo videos, made-up accounts and WittyTube’s own pages",
+     "by": "WittyMediaServer project",
+     "licence": "Own work"
+    }
+   ]
+  },
+  "wittytube/shots/vertical-phone": {
+   "version": "0.10.0-alpha",
+   "branch": "testing",
+   "commit": "663a0ef",
+   "works": [
+    {
+     "title": "Demo videos, made-up accounts and WittyTube’s own pages",
+     "by": "WittyMediaServer project",
+     "licence": "Own work"
+    }
+   ]
+  },
+  "wittytube/shots/channel-phone": {
+   "version": "0.10.0-alpha",
+   "branch": "testing",
+   "commit": "663a0ef",
+   "works": [
+    {
+     "title": "Demo videos, made-up accounts and WittyTube’s own pages",
+     "by": "WittyMediaServer project",
+     "licence": "Own work"
+    }
+   ]
   }
  }
 }

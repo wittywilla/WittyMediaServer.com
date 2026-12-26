@@ -111,6 +111,16 @@ export function check({ root, out, d }) {
     if (Buffer.byteLength(html) > 200_000) warn(`${where} is ${Math.round(Buffer.byteLength(html) / 1000)} KB; pages should stay under 200 KB`)
     if (/\sstyle="/.test(html)) err(`${where} has a style attribute, which the page’s security policy blocks`)
   }
+  // The front page's "New" line is the newest article by the day it was updated, with nothing set by hand.
+  const newsDir = path.join(root, 'content', 'news')
+  const newest = fs.readdirSync(newsDir).filter((f) => f.endsWith('.md') && !f.startsWith('_'))
+    .map((f) => { const t = fs.readFileSync(path.join(newsDir, f), 'utf8').split(/^---\s*$/m)[1] || ''; const field = (k) => (t.match(new RegExp(`^${k}:\\s*(.*?)\\s*$`, 'm')) || [])[1]; return { f, when: field('updated') || field('date') || f.slice(0, 10), draft: field('draft') === 'true' } })
+    .filter((n) => !n.draft).sort((x, y) => y.when.localeCompare(x.when) || y.f.localeCompare(x.f))[0]
+  if (newest) {
+    const address = `/news/${newest.f.replace(/\.md$/, '').replace(/^\d{4}-\d{2}-\d{2}-/, '')}/`
+    const home = fs.readFileSync(path.join(out, 'index.html'), 'utf8')
+    if (!home.includes(`class="version" href="${address}"`)) err(`the front page’s “New” line doesn’t lead to the newest article, ${address}`)
+  }
   // GitHub not answering stops a publish (the workflow looks for these words); repositories that
   // answered with no releases yet are fine, and the pages say "no release yet".
   if (d && d.releasesUnanswered?.length) warn(`no releases were found: is GitHub reachable? It didn't answer for ${d.releasesUnanswered.join(', ')}`)

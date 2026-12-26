@@ -1,12 +1,16 @@
 {
- "$comment": "Made by tools/sync-look.mjs from WittyMediaServer's themes/*/theme.json and pkg/sdui/experiences/*.json. Don't edit by hand: run the tool again after taking new pictures.",
- "server": "0.8.0-alpha",
+ "$comment": "Made by tools/sync-look.mjs from the looks and themes in the server’s own files. Don’t edit by hand: run the tool again.",
+ "from": {
+  "server": "033ccb6af",
+  "sdk": "5c8bc22c"
+ },
  "themes": [
   {
    "id": "default",
    "name": "Witty",
    "description": "The house look: deep slate with a violet accent.",
    "scheme": "dark",
+   "radius": 10,
    "colors": {
     "bg": "#0f1115",
     "bg2": "#171a21",
@@ -15,11 +19,11 @@
     "fg": "#e8eaf0",
     "fg2": "#a9afbd",
     "fg3": "#848b99",
-    "accent": "#7955ff",
+    "accent": "#6334ff",
     "accentHover": "#6a4df0",
     "accentFg": "#ffffff",
-    "accentText": "#9174ff",
-    "brandAccent": "#9174ff",
+    "accentText": "#9a7bff",
+    "brandAccent": "#9271ff",
     "danger": "#ff5c6c",
     "ok": "#3ad29f",
     "warn": "#e0a030",
@@ -28,23 +32,23 @@
     "controlLine": "#6f7480",
     "hover": "#e8eaf012",
     "pressed": "#e8eaf01f",
-    "accentSoft": "#7955ff24",
-    "accentLine": "#7955ff73",
+    "accentSoft": "#6334ff24",
+    "accentLine": "#6334ff73",
     "okSoft": "#3ad29f21",
     "warnSoft": "#e0a03021",
     "dangerSoft": "#ff5c6c1c",
-    "focus": "#9174ff",
+    "focus": "#9a7bff",
     "onImage": "#ffffff",
     "scrim": "#000000ad",
     "overlay": "#00000099"
-   },
-   "radius": 10
+   }
   },
   {
    "id": "light",
    "name": "Light",
    "description": "Clean, bright grey with a violet accent.",
    "scheme": "light",
+   "radius": 10,
    "colors": {
     "bg": "#f4f5f8",
     "bg2": "#ffffff",
@@ -53,36 +57,36 @@
     "fg": "#15171c",
     "fg2": "#4a5160",
     "fg3": "#636b7a",
-    "accent": "#6d4fe0",
+    "accent": "#5d3fe0",
     "accentHover": "#5838c9",
     "accentFg": "#ffffff",
-    "accentText": "#6d4fe0",
-    "brandAccent": "#6d4fe0",
-    "danger": "#cf2537",
-    "ok": "#117b50",
-    "warn": "#9b5d00",
+    "accentText": "#5b3de0",
+    "brandAccent": "#5b3de0",
+    "danger": "#b92131",
+    "ok": "#0f6b46",
+    "warn": "#895200",
     "border": "#15171c1a",
     "borderStrong": "#15171c33",
     "controlLine": "#838992",
     "hover": "#15171c12",
     "pressed": "#15171c1f",
-    "accentSoft": "#6d4fe024",
-    "accentLine": "#6d4fe073",
-    "okSoft": "#117b5021",
-    "warnSoft": "#9b5d0021",
-    "dangerSoft": "#cf25371c",
-    "focus": "#6d4fe0",
+    "accentSoft": "#5d3fe024",
+    "accentLine": "#5d3fe073",
+    "okSoft": "#0f6b4621",
+    "warnSoft": "#89520021",
+    "dangerSoft": "#b921311c",
+    "focus": "#5b3de0",
     "onImage": "#ffffff",
     "scrim": "#000000ad",
     "overlay": "#14182073"
-   },
-   "radius": 10
+   }
   },
   {
    "id": "midnight",
    "name": "Midnight",
    "description": "Blue-black, with a clear blue accent.",
    "scheme": "dark",
+   "radius": 10,
    "colors": {
     "bg": "#0b1120",
     "bg2": "#111a2e",
@@ -91,7 +95,7 @@
     "fg": "#e6ecf7",
     "fg2": "#a8b4ca",
     "fg3": "#8592aa",
-    "accent": "#2f6fed",
+    "accent": "#1251e9",
     "accentHover": "#2560d4",
     "accentFg": "#ffffff",
     "accentText": "#6ea4ff",
@@ -104,8 +108,8 @@
     "controlLine": "#496bb4",
     "hover": "#e6ecf712",
     "pressed": "#e6ecf71f",
-    "accentSoft": "#2f6fed24",
-    "accentLine": "#2f6fed73",
+    "accentSoft": "#1251e924",
+    "accentLine": "#1251e973",
     "okSoft": "#3ad29f21",
     "warnSoft": "#e8ae3f21",
     "dangerSoft": "#ff6b781c",
@@ -113,14 +117,14 @@
     "onImage": "#ffffff",
     "scrim": "#000000ad",
     "overlay": "#00000099"
-   },
-   "radius": 10
+   }
   },
   {
    "id": "oled",
    "name": "True black",
    "description": "Pure black, kind to OLED screens at night.",
    "scheme": "dark",
+   "radius": 10,
    "colors": {
     "bg": "#000000",
     "bg2": "#0b0b0d",
@@ -129,7 +133,7 @@
     "fg": "#f2f2f5",
     "fg2": "#adadb6",
     "fg3": "#8b8b95",
-    "accent": "#7955ff",
+    "accent": "#6334ff",
     "accentHover": "#6a4df0",
     "accentFg": "#ffffff",
     "accentText": "#9f86ff",
@@ -142,8 +146,8 @@
     "controlLine": "#616170",
     "hover": "#f2f2f512",
     "pressed": "#f2f2f51f",
-    "accentSoft": "#7955ff24",
-    "accentLine": "#7955ff73",
+    "accentSoft": "#6334ff24",
+    "accentLine": "#6334ff73",
     "okSoft": "#3ad29f21",
     "warnSoft": "#e0a03021",
     "dangerSoft": "#ff5c6c1c",
@@ -151,52 +155,14 @@
     "onImage": "#ffffff",
     "scrim": "#000000ad",
     "overlay": "#00000099"
-   },
-   "radius": 10
-  },
-  {
-   "id": "evergreen",
-   "name": "Evergreen",
-   "description": "Dark forest tones with a fresh green.",
-   "scheme": "dark",
-   "colors": {
-    "bg": "#0d1512",
-    "bg2": "#141e1a",
-    "bg3": "#1b2823",
-    "bg4": "#25352e",
-    "fg": "#e6efe9",
-    "fg2": "#a6b6ad",
-    "fg3": "#83948a",
-    "accent": "#2fb67c",
-    "accentHover": "#259a68",
-    "accentFg": "#06140e",
-    "accentText": "#4fcf97",
-    "brandAccent": "#4fcf97",
-    "danger": "#ff6b78",
-    "ok": "#4fcf97",
-    "warn": "#e0a030",
-    "border": "#e6efe91a",
-    "borderStrong": "#e6efe933",
-    "controlLine": "#507768",
-    "hover": "#e6efe912",
-    "pressed": "#e6efe91f",
-    "accentSoft": "#2fb67c24",
-    "accentLine": "#2fb67c73",
-    "okSoft": "#4fcf9721",
-    "warnSoft": "#e0a03021",
-    "dangerSoft": "#ff6b781c",
-    "focus": "#4fcf97",
-    "onImage": "#ffffff",
-    "scrim": "#000000ad",
-    "overlay": "#00000099"
-   },
-   "radius": 10
+   }
   },
   {
    "id": "cinema",
    "name": "Cinema",
    "description": "Warm near-black and amber, for a dim room.",
    "scheme": "dark",
+   "radius": 10,
    "colors": {
     "bg": "#14110e",
     "bg2": "#1c1815",
@@ -227,14 +193,52 @@
     "onImage": "#ffffff",
     "scrim": "#000000ad",
     "overlay": "#00000099"
-   },
-   "radius": 10
+   }
+  },
+  {
+   "id": "evergreen",
+   "name": "Evergreen",
+   "description": "Dark forest tones with a fresh green.",
+   "scheme": "dark",
+   "radius": 10,
+   "colors": {
+    "bg": "#0d1512",
+    "bg2": "#141e1a",
+    "bg3": "#1b2823",
+    "bg4": "#25352e",
+    "fg": "#e6efe9",
+    "fg2": "#a6b6ad",
+    "fg3": "#83948a",
+    "accent": "#2fb67c",
+    "accentHover": "#259a68",
+    "accentFg": "#06140e",
+    "accentText": "#4fcf97",
+    "brandAccent": "#4fcf97",
+    "danger": "#ff6b78",
+    "ok": "#4fcf97",
+    "warn": "#e0a030",
+    "border": "#e6efe91a",
+    "borderStrong": "#e6efe933",
+    "controlLine": "#507768",
+    "hover": "#e6efe912",
+    "pressed": "#e6efe91f",
+    "accentSoft": "#2fb67c24",
+    "accentLine": "#2fb67c73",
+    "okSoft": "#4fcf9721",
+    "warnSoft": "#e0a03021",
+    "dangerSoft": "#ff6b781c",
+    "focus": "#4fcf97",
+    "onImage": "#ffffff",
+    "scrim": "#000000ad",
+    "overlay": "#00000099"
+   }
   },
   {
    "id": "paper",
    "name": "Paper",
    "description": "Warm off-white and rust, easy on the eyes by day.",
    "scheme": "light",
+   "radius": 10,
    "colors": {
     "bg": "#f6f2ea",
     "bg2": "#fffdf8",
@@ -243,230 +247,36 @@
     "fg": "#221d16",
     "fg2": "#574e41",
     "fg3": "#6d6354",
-    "accent": "#a14b1b",
+    "accent": "#97461b",
     "accentHover": "#8a3f16",
     "accentFg": "#ffffff",
-    "accentText": "#a14b1b",
-    "brandAccent": "#a14b1b",
-    "danger": "#b8222f",
-    "ok": "#116b45",
-    "warn": "#8a5300",
+    "accentText": "#93441a",
+    "brandAccent": "#93441a",
+    "danger": "#b2212d",
+    "ok": "#116944",
+    "warn": "#824e00",
     "border": "#221d161a",
     "borderStrong": "#221d1633",
     "controlLine": "#8b8272",
     "hover": "#221d1612",
     "pressed": "#221d161f",
-    "accentSoft": "#a14b1b24",
-    "accentLine": "#a14b1b73",
-    "okSoft": "#116b4521",
-    "warnSoft": "#8a530021",
-    "dangerSoft": "#b8222f1c",
-    "focus": "#a14b1b",
+    "accentSoft": "#97461b24",
+    "accentLine": "#97461b73",
+    "okSoft": "#11694421",
+    "warnSoft": "#824e0021",
+    "dangerSoft": "#b2212d1c",
+    "focus": "#93441a",
     "onImage": "#ffffff",
     "scrim": "#000000ad",
     "overlay": "#14182073"
-   },
-   "radius": 10
-  },
-  {
-   "id": "contrast",
-   "name": "High contrast",
-   "description": "Black and white with bright yellow, for the clearest reading.",
-   "scheme": "dark",
-   "colors": {
-    "bg": "#000000",
-    "bg2": "#000000",
-    "bg3": "#141414",
-    "bg4": "#2b2b2b",
-    "fg": "#ffffff",
-    "fg2": "#e8e8e8",
-    "fg3": "#d0d0d0",
-    "accent": "#ffe14d",
-    "accentHover": "#ffd400",
-    "accentFg": "#000000",
-    "accentText": "#ffe14d",
-    "brandAccent": "#ffe14d",
-    "danger": "#ff9c9c",
-    "ok": "#6df2b8",
-    "warn": "#ffc95c",
-    "border": "#ffffff66",
-    "borderStrong": "#ffffff33",
-    "controlLine": "#b0b0b0",
-    "hover": "#ffffff12",
-    "pressed": "#ffffff1f",
-    "accentSoft": "#ffe14d24",
-    "accentLine": "#ffe14d73",
-    "okSoft": "#6df2b821",
-    "warnSoft": "#ffc95c21",
-    "dangerSoft": "#ff9c9c1c",
-    "focus": "#ffe14d",
-    "onImage": "#ffffff",
-    "scrim": "#000000ad",
-    "overlay": "#00000099"
-   },
-   "radius": 10
-  },
-  {
-   "id": "aeroday",
-   "name": "Aero Day",
-   "description": "Sky blue glass: gloss, gradients and a leaf-green hill.",
-   "scheme": "light",
-   "colors": {
-    "bg": "#cfeeff",
-    "bg2": "#ffffff",
-    "bg3": "#e7f6ff",
-    "bg4": "#d1e3ee",
-    "fg": "#0b3a5a",
-    "fg2": "#2f6a8c",
-    "fg3": "#436e86",
-    "accent": "#166fa1",
-    "accentHover": "#1a88c5",
-    "accentFg": "#ffffff",
-    "accentText": "#0a6aa8",
-    "brandAccent": "#0a6aa8",
-    "danger": "#b8222f",
-    "ok": "#116b45",
-    "warn": "#8a5300",
-    "border": "#0b3a5a1a",
-    "borderStrong": "#0b3a5a33",
-    "controlLine": "#688aa0",
-    "hover": "#0b3a5a12",
-    "pressed": "#0b3a5a1f",
-    "accentSoft": "#166fa124",
-    "accentLine": "#166fa173",
-    "okSoft": "#116b4521",
-    "warnSoft": "#8a530021",
-    "dangerSoft": "#b8222f1c",
-    "focus": "#0a6aa8",
-    "onImage": "#ffffff",
-    "scrim": "#000000ad",
-    "overlay": "#14182073"
-   },
-   "radius": 10,
-   "backdrop": "linear-gradient(180deg, #6fcfff 0%, #bfeaff 48%, #e1f8d6 100%)"
-  },
-  {
-   "id": "aeroaurora",
-   "name": "Aero Aurora",
-   "description": "Night glass: deep blue to teal, with a cyan glow.",
-   "scheme": "dark",
-   "colors": {
-    "bg": "#0b2a4a",
-    "bg2": "#123a5e",
-    "bg3": "#194a74",
-    "bg4": "#2e5b82",
-    "fg": "#eaf6ff",
-    "fg2": "#a8cfe6",
-    "fg3": "#9bbacf",
-    "accent": "#38c6f4",
-    "accentHover": "#31aed7",
-    "accentFg": "#00243a",
-    "accentText": "#7fdcff",
-    "brandAccent": "#7fdcff",
-    "danger": "#ff99a2",
-    "ok": "#3ad29f",
-    "warn": "#e8ae3f",
-    "border": "#eaf6ff1a",
-    "borderStrong": "#eaf6ff33",
-    "controlLine": "#4f9ad9",
-    "hover": "#eaf6ff12",
-    "pressed": "#eaf6ff1f",
-    "accentSoft": "#38c6f424",
-    "accentLine": "#38c6f473",
-    "okSoft": "#3ad29f21",
-    "warnSoft": "#e8ae3f21",
-    "dangerSoft": "#ff99a21c",
-    "focus": "#7fdcff",
-    "onImage": "#ffffff",
-    "scrim": "#000000ad",
-    "overlay": "#00000099"
-   },
-   "radius": 10,
-   "backdrop": "linear-gradient(180deg, #0a1f3d 0%, #0d3b66 55%, #0e6b7e 100%)"
-  },
-  {
-   "id": "aeromeadow",
-   "name": "Aero Meadow",
-   "description": "Spring green glass over a bright meadow.",
-   "scheme": "light",
-   "colors": {
-    "bg": "#d9f5cc",
-    "bg2": "#ffffff",
-    "bg3": "#ecfae4",
-    "bg4": "#d6e7d1",
-    "fg": "#0d3a22",
-    "fg2": "#2f6b47",
-    "fg3": "#477455",
-    "accent": "#217a36",
-    "accentHover": "#299944",
-    "accentFg": "#ffffff",
-    "accentText": "#146b2e",
-    "brandAccent": "#146b2e",
-    "danger": "#b8222f",
-    "ok": "#116b45",
-    "warn": "#8a5300",
-    "border": "#0d3a221a",
-    "borderStrong": "#0d3a2233",
-    "controlLine": "#708f78",
-    "hover": "#0d3a2212",
-    "pressed": "#0d3a221f",
-    "accentSoft": "#217a3624",
-    "accentLine": "#217a3673",
-    "okSoft": "#116b4521",
-    "warnSoft": "#8a530021",
-    "dangerSoft": "#b8222f1c",
-    "focus": "#146b2e",
-    "onImage": "#ffffff",
-    "scrim": "#000000ad",
-    "overlay": "#14182073"
-   },
-   "radius": 10,
-   "backdrop": "linear-gradient(180deg, #bfeaff 0%, #d9f5cc 45%, #8fe0a0 100%)"
-  },
-  {
-   "id": "aerosunset",
-   "name": "Aero Sunset",
-   "description": "Golden-hour glass, orange to pink to violet.",
-   "scheme": "light",
-   "colors": {
-    "bg": "#ffd9b8",
-    "bg2": "#fff6ee",
-    "bg3": "#ffe9d6",
-    "bg4": "#edd4c6",
-    "fg": "#4a1b3a",
-    "fg2": "#7a3d62",
-    "fg3": "#865468",
-    "accent": "#b23800",
-    "accentHover": "#e06b36",
-    "accentFg": "#ffffff",
-    "accentText": "#ae3f0f",
-    "brandAccent": "#ae3f0f",
-    "danger": "#b8222f",
-    "ok": "#116b45",
-    "warn": "#8a5300",
-    "border": "#4a1b3a1a",
-    "borderStrong": "#4a1b3a33",
-    "controlLine": "#99757d",
-    "hover": "#4a1b3a12",
-    "pressed": "#4a1b3a1f",
-    "accentSoft": "#b2380024",
-    "accentLine": "#b2380073",
-    "okSoft": "#116b4521",
-    "warnSoft": "#8a530021",
-    "dangerSoft": "#b8222f1c",
-    "focus": "#ae3f0f",
-    "onImage": "#ffffff",
-    "scrim": "#000000ad",
-    "overlay": "#14182073"
-   },
-   "radius": 10,
-   "backdrop": "linear-gradient(180deg, #ffd9a8 0%, #ffa06a 50%, #d46bb8 100%)"
+   }
   },
   {
    "id": "cable",
    "name": "Cable blue",
    "description": "A cable guide: deep blue, white text and yellow highlights.",
    "scheme": "dark",
+   "radius": 2,
    "colors": {
     "bg": "#08125e",
     "bg2": "#0b1a8a",
@@ -480,8 +290,8 @@
     "accentFg": "#08125e",
     "accentText": "#ffd84a",
     "brandAccent": "#ffd84a",
-    "danger": "#ff8a94",
-    "ok": "#3ad29f",
+    "danger": "#ff9ca4",
+    "ok": "#40d3a2",
     "warn": "#e8ae3f",
     "border": "#ffffff1a",
     "borderStrong": "#ffffff33",
@@ -490,15 +300,14 @@
     "pressed": "#ffffff1f",
     "accentSoft": "#ffd84a24",
     "accentLine": "#ffd84a73",
-    "okSoft": "#3ad29f21",
+    "okSoft": "#40d3a221",
     "warnSoft": "#e8ae3f21",
-    "dangerSoft": "#ff8a941c",
+    "dangerSoft": "#ff9ca41c",
     "focus": "#ffd84a",
     "onImage": "#ffffff",
     "scrim": "#000000ad",
     "overlay": "#00000099"
    },
-   "radius": 2,
    "backdrop": "linear-gradient(180deg, #0b1a8a 0%, #08125e 100%)"
   },
   {
@@ -506,6 +315,7 @@
    "name": "Satellite",
    "description": "Silver bars on dark teal with orange highlights.",
    "scheme": "dark",
+   "radius": 10,
    "colors": {
     "bg": "#0c1418",
     "bg2": "#16262e",
@@ -513,13 +323,13 @@
     "bg4": "#344852",
     "fg": "#eef3f6",
     "fg2": "#aebdc6",
-    "fg3": "#8e9ca3",
+    "fg3": "#98a5ab",
     "accent": "#ff8a1f",
     "accentHover": "#e0791b",
     "accentFg": "#1a0e00",
     "accentText": "#ffa84d",
     "brandAccent": "#ffa84d",
-    "danger": "#ff6b78",
+    "danger": "#ff828d",
     "ok": "#3ad29f",
     "warn": "#e8ae3f",
     "border": "#eef3f61a",
@@ -531,20 +341,20 @@
     "accentLine": "#ff8a1f73",
     "okSoft": "#3ad29f21",
     "warnSoft": "#e8ae3f21",
-    "dangerSoft": "#ff6b781c",
+    "dangerSoft": "#ff828d1c",
     "focus": "#ffa84d",
     "onImage": "#ffffff",
     "scrim": "#000000ad",
     "overlay": "#00000099"
    },
-   "radius": 10,
    "backdrop": "linear-gradient(180deg, #10303a 0%, #0c1418 100%)"
   },
   {
    "id": "teletext",
    "name": "Teletext",
-   "description": "Eight bright colours on black and blue, as teletext has.",
+   "description": "Eight bright colors on black and blue, as teletext has.",
    "scheme": "dark",
+   "radius": 2,
    "colors": {
     "bg": "#000000",
     "bg2": "#0000a8",
@@ -575,8 +385,201 @@
     "onImage": "#ffffff",
     "scrim": "#000000ad",
     "overlay": "#00000099"
+   }
+  },
+  {
+   "id": "contrast",
+   "name": "High contrast",
+   "description": "Black and white with bright yellow, for the clearest reading.",
+   "scheme": "dark",
+   "radius": 10,
+   "colors": {
+    "bg": "#000000",
+    "bg2": "#000000",
+    "bg3": "#141414",
+    "bg4": "#2b2b2b",
+    "fg": "#ffffff",
+    "fg2": "#e8e8e8",
+    "fg3": "#d0d0d0",
+    "accent": "#ffe14d",
+    "accentHover": "#ffd400",
+    "accentFg": "#000000",
+    "accentText": "#ffe14d",
+    "brandAccent": "#ffe14d",
+    "danger": "#ff9c9c",
+    "ok": "#6df2b8",
+    "warn": "#ffc95c",
+    "border": "#ffffff66",
+    "borderStrong": "#ffffff33",
+    "controlLine": "#b0b0b0",
+    "hover": "#ffffff12",
+    "pressed": "#ffffff1f",
+    "accentSoft": "#ffe14d24",
+    "accentLine": "#ffe14d73",
+    "okSoft": "#6df2b821",
+    "warnSoft": "#ffc95c21",
+    "dangerSoft": "#ff9c9c1c",
+    "focus": "#ffe14d",
+    "onImage": "#ffffff",
+    "scrim": "#000000ad",
+    "overlay": "#00000099"
+   }
+  },
+  {
+   "id": "aeroaurora",
+   "name": "Aero Aurora",
+   "description": "Night glass: deep blue to teal, with a cyan glow.",
+   "scheme": "dark",
+   "radius": 10,
+   "colors": {
+    "bg": "#0b2a4a",
+    "bg2": "#123a5e",
+    "bg3": "#194a74",
+    "bg4": "#2e5b82",
+    "fg": "#eaf6ff",
+    "fg2": "#b0d3e8",
+    "fg3": "#b7cddc",
+    "accent": "#38c6f4",
+    "accentHover": "#31aed7",
+    "accentFg": "#00243a",
+    "accentText": "#7fdcff",
+    "brandAccent": "#7fdcff",
+    "danger": "#ffb5bc",
+    "ok": "#7fe2c0",
+    "warn": "#efc576",
+    "border": "#eaf6ff1a",
+    "borderStrong": "#eaf6ff33",
+    "controlLine": "#4f9ad9",
+    "hover": "#eaf6ff12",
+    "pressed": "#eaf6ff1f",
+    "accentSoft": "#38c6f424",
+    "accentLine": "#38c6f473",
+    "okSoft": "#7fe2c021",
+    "warnSoft": "#efc57621",
+    "dangerSoft": "#ffb5bc1c",
+    "focus": "#7fdcff",
+    "onImage": "#ffffff",
+    "scrim": "#000000ad",
+    "overlay": "#00000099"
    },
-   "radius": 2
+   "backdrop": "linear-gradient(180deg, #0a1f3d 0%, #0d3458 55%, #0e3548 100%)"
+  },
+  {
+   "id": "aeroday",
+   "name": "Aero Day",
+   "description": "Sky blue glass: gloss, gradients and a leaf-green hill.",
+   "scheme": "light",
+   "radius": 10,
+   "colors": {
+    "bg": "#cfeeff",
+    "bg2": "#ffffff",
+    "bg3": "#e7f6ff",
+    "bg4": "#d1e3ee",
+    "fg": "#0b3a5a",
+    "fg2": "#2a5e7d",
+    "fg3": "#395d72",
+    "accent": "#166fa1",
+    "accentHover": "#13628e",
+    "accentFg": "#ffffff",
+    "accentText": "#095c92",
+    "brandAccent": "#095c92",
+    "danger": "#b4212e",
+    "ok": "#116b45",
+    "warn": "#875100",
+    "border": "#0b3a5a1a",
+    "borderStrong": "#0b3a5a33",
+    "controlLine": "#688aa0",
+    "hover": "#0b3a5a12",
+    "pressed": "#0b3a5a1f",
+    "accentSoft": "#166fa124",
+    "accentLine": "#166fa173",
+    "okSoft": "#116b4521",
+    "warnSoft": "#87510021",
+    "dangerSoft": "#b4212e1c",
+    "focus": "#095c92",
+    "onImage": "#ffffff",
+    "scrim": "#000000ad",
+    "overlay": "#14182073"
+   },
+   "backdrop": "linear-gradient(180deg, #abe3ff 0%, #bfeaff 48%, #e1f8d6 100%)"
+  },
+  {
+   "id": "aeromeadow",
+   "name": "Aero Meadow",
+   "description": "Spring green glass over a bright meadow.",
+   "scheme": "light",
+   "radius": 10,
+   "colors": {
+    "bg": "#d9f5cc",
+    "bg2": "#ffffff",
+    "bg3": "#ecfae4",
+    "bg4": "#d6e7d1",
+    "fg": "#0d3a22",
+    "fg2": "#2d6643",
+    "fg3": "#3c6348",
+    "accent": "#217a36",
+    "accentHover": "#1d6b30",
+    "accentFg": "#ffffff",
+    "accentText": "#14692d",
+    "brandAccent": "#14692d",
+    "danger": "#b8222f",
+    "ok": "#116b45",
+    "warn": "#8a5300",
+    "border": "#0d3a221a",
+    "borderStrong": "#0d3a2233",
+    "controlLine": "#708f78",
+    "hover": "#0d3a2212",
+    "pressed": "#0d3a221f",
+    "accentSoft": "#217a3624",
+    "accentLine": "#217a3673",
+    "okSoft": "#116b4521",
+    "warnSoft": "#8a530021",
+    "dangerSoft": "#b8222f1c",
+    "focus": "#14692d",
+    "onImage": "#ffffff",
+    "scrim": "#000000ad",
+    "overlay": "#14182073"
+   },
+   "backdrop": "linear-gradient(180deg, #bfeaff 0%, #d9f5cc 45%, #b1ecc2 100%)"
+  },
+  {
+   "id": "aerosunset",
+   "name": "Aero Sunset",
+   "description": "Golden-hour glass, orange to pink to violet.",
+   "scheme": "light",
+   "radius": 10,
+   "colors": {
+    "bg": "#ffd9b8",
+    "bg2": "#fff6ee",
+    "bg3": "#ffe9d6",
+    "bg4": "#edd4c6",
+    "fg": "#4a1b3a",
+    "fg2": "#7a3d62",
+    "fg3": "#6e4556",
+    "accent": "#b23800",
+    "accentHover": "#9d3100",
+    "accentFg": "#ffffff",
+    "accentText": "#8f340c",
+    "brandAccent": "#8f340c",
+    "danger": "#ab202c",
+    "ok": "#106441",
+    "warn": "#7d4b00",
+    "border": "#4a1b3a1a",
+    "borderStrong": "#4a1b3a33",
+    "controlLine": "#99757d",
+    "hover": "#4a1b3a12",
+    "pressed": "#4a1b3a1f",
+    "accentSoft": "#b2380024",
+    "accentLine": "#b2380073",
+    "okSoft": "#10644121",
+    "warnSoft": "#7d4b0021",
+    "dangerSoft": "#ab202c1c",
+    "focus": "#8f340c",
+    "onImage": "#ffffff",
+    "scrim": "#000000ad",
+    "overlay": "#14182073"
+   },
+   "backdrop": "linear-gradient(180deg, #ffd9a8 0%, #ffc4a0 50%, #f0c3e4 100%)"
   }
  ],
  "experiences": [
@@ -589,29 +592,22 @@
    "description": "Top pills, a billboard spotlight and rows that peek at the next card. The default.",
    "theme": "default",
    "nav": {
-    "web": "topTabs",
     "desktop": "topTabs",
-    "tablet": "topTabs",
+    "headset": "ornamentTabs",
     "phone": "bottomTabs",
+    "tablet": "topTabs",
     "tv": "tvTopMenu",
-    "headset": "ornamentTabs"
+    "web": "topTabs"
    },
-   "pages": {
-    "hero": "billboard"
+   "preview": {
+    "bg": "#0f1115",
+    "surface": "#1f232c",
+    "accent": "#7955ff"
    },
-   "effects": {
-    "glass": "none",
-    "gloss": "none",
-    "glow": "none",
-    "texture": "none",
-    "bevel": "none"
-   },
-   "shape": {
-    "radiusMultiple": 1.4,
-    "cardSet": "poster"
-   },
-   "type": "system",
-   "density": "comfortable"
+   "home": {
+    "hero": "billboard",
+    "rows": "default"
+   }
   },
   {
    "id": "rail",
@@ -622,30 +618,22 @@
    "description": "An icon rail that opens into a full menu and a drawer for each library, with title-on-art cards.",
    "theme": "cinema",
    "nav": {
-    "web": "railDrawer",
     "desktop": "railDrawer",
-    "tablet": "railDrawer",
+    "headset": "ornamentTabs",
     "phone": "bottomTabs",
+    "tablet": "railDrawer",
     "tv": "tvSideMenu",
-    "headset": "ornamentTabs"
+    "web": "railDrawer"
    },
-   "pages": {
+   "preview": {
+    "bg": "#120e0a",
+    "surface": "#261d14",
+    "accent": "#d98a1c"
+   },
+   "home": {
     "hero": "banner",
-    "cardStyle": "plate"
-   },
-   "effects": {
-    "glass": "none",
-    "gloss": "none",
-    "glow": "none",
-    "texture": "none",
-    "bevel": "none"
-   },
-   "shape": {
-    "radiusMultiple": 1.4,
-    "cardSet": "plate"
-   },
-   "type": "system",
-   "density": "comfortable"
+    "rows": "library"
+   }
   },
   {
    "id": "stage",
@@ -656,32 +644,22 @@
    "description": "A see-through menu over a full-bleed spotlight, then rows of wide cards that overlap the art.",
    "theme": "midnight",
    "nav": {
-    "web": "topTabs",
     "desktop": "topTabs",
-    "tablet": "topTabs",
+    "headset": "ornamentTabs",
     "phone": "bottomTabs",
+    "tablet": "topTabs",
     "tv": "tvTopMenu",
-    "headset": "ornamentTabs"
+    "web": "topTabs"
    },
-   "pages": {
+   "preview": {
+    "bg": "#0b1120",
+    "surface": "#18233b",
+    "accent": "#2f6fed"
+   },
+   "home": {
     "hero": "billboard",
-    "cardStyle": "landscape",
-    "seeAllCard": true,
-    "density": "comfortable"
-   },
-   "effects": {
-    "glass": "none",
-    "gloss": "none",
-    "glow": "subtle",
-    "texture": "none",
-    "bevel": "none"
-   },
-   "shape": {
-    "radiusMultiple": 1.2,
-    "cardSet": "landscape"
-   },
-   "type": "system",
-   "density": "comfortable"
+    "rows": "overlap"
+   }
   },
   {
    "id": "aero",
@@ -692,29 +670,22 @@
    "description": "Glossy glass bars, bevelled pills, sky and leaf gradients and rounded corners. Gloss and gradients, no heavy blur.",
    "theme": "aeroday",
    "nav": {
-    "web": "floatingGlassBar",
     "desktop": "floatingGlassBar",
-    "tablet": "floatingGlassBar",
+    "headset": "ornamentTabs",
     "phone": "bottomTabs",
+    "tablet": "floatingGlassBar",
     "tv": "tvTopMenu",
-    "headset": "ornamentTabs"
+    "web": "floatingGlassBar"
    },
-   "pages": {
-    "hero": "billboard"
+   "preview": {
+    "bg": "#bfeaff",
+    "surface": "#e7f6ff",
+    "accent": "#1e9be0"
    },
-   "effects": {
-    "glass": "full",
-    "gloss": "full",
-    "glow": "subtle",
-    "texture": "none",
-    "bevel": "full"
-   },
-   "shape": {
-    "radiusMultiple": 2,
-    "cardSet": "poster"
-   },
-   "type": "rounded",
-   "density": "comfortable"
+   "home": {
+    "hero": "billboard",
+    "rows": "default"
+   }
   },
   {
    "id": "classic",
@@ -725,29 +696,22 @@
    "description": "The menu down the side, a tab bar on a phone and the top menu on a television. Today's design, polished.",
    "theme": "default",
    "nav": {
-    "web": "sidebar",
     "desktop": "sidebar",
-    "tablet": "sidebar",
+    "headset": "ornamentTabs",
     "phone": "bottomTabs",
+    "tablet": "sidebar",
     "tv": "tvTopMenu",
-    "headset": "ornamentTabs"
+    "web": "sidebar"
    },
-   "pages": {
-    "hero": "billboard"
+   "preview": {
+    "bg": "#0f1115",
+    "surface": "#1f232c",
+    "accent": "#7955ff"
    },
-   "effects": {
-    "glass": "none",
-    "gloss": "none",
-    "glow": "none",
-    "texture": "none",
-    "bevel": "none"
-   },
-   "shape": {
-    "radiusMultiple": 1,
-    "cardSet": "poster"
-   },
-   "type": "system",
-   "density": "comfortable"
+   "home": {
+    "hero": "billboard",
+    "rows": "default"
+   }
   },
   {
    "id": "classicCable",
@@ -755,35 +719,25 @@
    "name": "Classic Cable",
    "tagline": "Blue guide",
    "icon": "guide",
-   "description": "Flat blue rows, yellow highlights and coloured band headings, like a cable guide.",
+   "description": "Flat blue rows, yellow highlights and colored band headings, like a cable guide.",
    "theme": "cable",
    "nav": {
-    "web": "cableBar",
     "desktop": "cableBar",
-    "tablet": "cableBar",
+    "headset": "ornamentTabs",
     "phone": "bottomTabs",
+    "tablet": "cableBar",
     "tv": "cableBar",
-    "headset": "ornamentTabs"
+    "web": "cableBar"
    },
-   "pages": {
+   "preview": {
+    "bg": "#08125e",
+    "surface": "#0f2bb8",
+    "accent": "#ffd84a"
+   },
+   "home": {
     "hero": "row",
-    "cardStyle": "landscape",
-    "rowsAsLists": true,
-    "sectionStyle": "band"
-   },
-   "effects": {
-    "glass": "none",
-    "gloss": "none",
-    "glow": "none",
-    "texture": "none",
-    "bevel": "none"
-   },
-   "shape": {
-    "radiusMultiple": 0,
-    "cardSet": "list"
-   },
-   "type": "mono",
-   "density": "compact"
+    "rows": "list"
+   }
   },
   {
    "id": "classicSatellite",
@@ -794,30 +748,22 @@
    "description": "Silver bevelled bars, orange highlights and logo tiles for channels.",
    "theme": "satellite",
    "nav": {
-    "web": "bevelBar",
     "desktop": "bevelBar",
-    "tablet": "bevelBar",
+    "headset": "ornamentTabs",
     "phone": "bottomTabs",
+    "tablet": "bevelBar",
     "tv": "bevelBar",
-    "headset": "ornamentTabs"
+    "web": "bevelBar"
    },
-   "pages": {
+   "preview": {
+    "bg": "#0c1418",
+    "surface": "#1f3540",
+    "accent": "#ff8a1f"
+   },
+   "home": {
     "hero": "billboard",
-    "sectionStyle": "underline"
-   },
-   "effects": {
-    "glass": "none",
-    "gloss": "subtle",
-    "glow": "none",
-    "texture": "none",
-    "bevel": "full"
-   },
-   "shape": {
-    "radiusMultiple": 0.6,
-    "cardSet": "poster"
-   },
-   "type": "system",
-   "density": "comfortable"
+    "rows": "default"
+   }
   },
   {
    "id": "compact",
@@ -828,31 +774,22 @@
    "description": "A rail and a line per title: the most on the screen at once, for power users and long libraries.",
    "theme": "oled",
    "nav": {
-    "web": "rail",
     "desktop": "rail",
-    "tablet": "rail",
+    "headset": "ornamentTabs",
     "phone": "bottomTabs",
+    "tablet": "rail",
     "tv": "tvSideMenu",
-    "headset": "ornamentTabs"
+    "web": "rail"
    },
-   "pages": {
+   "preview": {
+    "bg": "#000000",
+    "surface": "#151515",
+    "accent": "#4da3ff"
+   },
+   "home": {
     "hero": "row",
-    "rowsAsLists": true,
-    "density": "compact"
-   },
-   "effects": {
-    "glass": "none",
-    "gloss": "none",
-    "glow": "none",
-    "texture": "none",
-    "bevel": "none"
-   },
-   "shape": {
-    "radiusMultiple": 0.8,
-    "cardSet": "row"
-   },
-   "type": "system",
-   "density": "compact"
+    "rows": "list"
+   }
   },
   {
    "id": "paper",
@@ -863,30 +800,22 @@
    "description": "Top tabs, big serif type and generous space, on warm paper.",
    "theme": "paper",
    "nav": {
-    "web": "topTabs",
     "desktop": "topTabs",
+    "headset": "ornamentTabs",
+    "phone": "bottomTabs",
     "tablet": "topTabs",
-    "phone": "topTabs",
     "tv": "tvTopMenu",
-    "headset": "ornamentTabs"
+    "web": "topTabs"
    },
-   "pages": {
+   "preview": {
+    "bg": "#f6f0e6",
+    "surface": "#e6dccb",
+    "accent": "#b4491f"
+   },
+   "home": {
     "hero": "banner",
-    "sectionStyle": "underline"
-   },
-   "effects": {
-    "glass": "none",
-    "gloss": "none",
-    "glow": "none",
-    "texture": "none",
-    "bevel": "none"
-   },
-   "shape": {
-    "radiusMultiple": 0.4,
-    "cardSet": "poster"
-   },
-   "type": "serif",
-   "density": "spacious"
+    "rows": "default"
+   }
   },
   {
    "id": "marquee",
@@ -894,33 +823,25 @@
    "name": "Marquee",
    "tagline": "Poster carousel",
    "icon": "movie",
-   "description": "One big title at a time in a centred carousel of posters.",
+   "description": "One big title at a time in a centered carousel of posters.",
    "theme": "cinema",
    "nav": {
-    "web": "topTabs",
     "desktop": "topTabs",
-    "tablet": "topTabs",
+    "headset": "ornamentTabs",
     "phone": "bottomTabs",
+    "tablet": "topTabs",
     "tv": "tvTopMenu",
-    "headset": "ornamentTabs"
+    "web": "topTabs"
    },
-   "pages": {
+   "preview": {
+    "bg": "#140d0d",
+    "surface": "#2a1a1a",
+    "accent": "#e0a030"
+   },
+   "home": {
     "hero": "carousel",
-    "cardSize": "l"
-   },
-   "effects": {
-    "glass": "none",
-    "gloss": "none",
-    "glow": "subtle",
-    "texture": "none",
-    "bevel": "none"
-   },
-   "shape": {
-    "radiusMultiple": 1,
-    "cardSet": "carousel"
-   },
-   "type": "system",
-   "density": "comfortable"
+    "rows": "carousel"
+   }
   },
   {
    "id": "crossbar",
@@ -931,30 +852,22 @@
    "description": "A horizontal bar of categories with a vertical list under the chosen one. Games and music first.",
    "theme": "evergreen",
    "nav": {
-    "web": "crossbar",
     "desktop": "crossbar",
-    "tablet": "crossbar",
+    "headset": "ornamentTabs",
     "phone": "bottomTabs",
+    "tablet": "crossbar",
     "tv": "crossbar",
-    "headset": "ornamentTabs"
+    "web": "crossbar"
    },
-   "pages": {
+   "preview": {
+    "bg": "#07140f",
+    "surface": "#153027",
+    "accent": "#3ddc84"
+   },
+   "home": {
     "hero": "row",
-    "crossbar": true
-   },
-   "effects": {
-    "glass": "none",
-    "gloss": "none",
-    "glow": "subtle",
-    "texture": "none",
-    "bevel": "none"
-   },
-   "shape": {
-    "radiusMultiple": 1.6,
-    "cardSet": "tile"
-   },
-   "type": "system",
-   "density": "comfortable"
+    "rows": "crossbar"
+   }
   },
   {
    "id": "bigpicture",
@@ -965,33 +878,22 @@
    "description": "Huge tiles, few choices and the strongest focus, with larger type and targets.",
    "theme": "contrast",
    "nav": {
-    "web": "topTabs",
     "desktop": "topTabs",
-    "tablet": "topTabs",
+    "headset": "ornamentTabs",
     "phone": "bottomTabs",
+    "tablet": "topTabs",
     "tv": "tvTopMenu",
-    "headset": "ornamentTabs"
+    "web": "topTabs"
    },
-   "pages": {
+   "preview": {
+    "bg": "#000000",
+    "surface": "#1a1a1a",
+    "accent": "#ffd84a"
+   },
+   "home": {
     "hero": "billboard",
-    "gridsAsRows": true,
-    "cardSize": "l",
-    "cardStyle": "tile",
-    "seeAllCard": true
-   },
-   "effects": {
-    "glass": "none",
-    "gloss": "none",
-    "glow": "none",
-    "texture": "none",
-    "bevel": "none"
-   },
-   "shape": {
-    "radiusMultiple": 2.4,
-    "cardSet": "tile"
-   },
-   "type": "system",
-   "density": "spacious"
+    "rows": "tiles"
+   }
   },
   {
    "id": "dashboard",
@@ -999,33 +901,25 @@
    "name": "Dashboard",
    "tagline": "Widgets",
    "icon": "chart",
-   "description": "A tile grid of widgets: continue watching, on TV now, statistics, server status, a clock. Every tile movable.",
+   "description": "A tile grid of widgets: continue watching, statistics, server status, a clock. Every tile movable.",
    "theme": "midnight",
    "nav": {
-    "web": "rail",
     "desktop": "rail",
-    "tablet": "rail",
+    "headset": "ornamentTabs",
     "phone": "bottomTabs",
+    "tablet": "rail",
     "tv": "tvSideMenu",
-    "headset": "ornamentTabs"
+    "web": "rail"
    },
-   "pages": {
+   "preview": {
+    "bg": "#0d1117",
+    "surface": "#1b2430",
+    "accent": "#22c3b8"
+   },
+   "home": {
     "hero": "row",
-    "widgets": true
-   },
-   "effects": {
-    "glass": "none",
-    "gloss": "none",
-    "glow": "none",
-    "texture": "none",
-    "bevel": "none"
-   },
-   "shape": {
-    "radiusMultiple": 1.4,
-    "cardSet": "tile"
-   },
-   "type": "system",
-   "density": "comfortable"
+    "rows": "widgets"
+   }
   },
   {
    "id": "retro",
@@ -1033,35 +927,25 @@
    "name": "Retro",
    "tagline": "Teletext",
    "icon": "tv",
-   "description": "Teletext and CRT: block type, eight colours and colour-coded keys. Scanlines are off until turned on.",
+   "description": "Teletext and CRT: block type, eight colors and color-coded keys. Scanlines are off until turned on.",
    "theme": "teletext",
    "nav": {
-    "web": "teleKeys",
     "desktop": "teleKeys",
-    "tablet": "teleKeys",
+    "headset": "ornamentTabs",
     "phone": "bottomTabs",
+    "tablet": "teleKeys",
     "tv": "teleKeys",
-    "headset": "ornamentTabs"
+    "web": "teleKeys"
    },
-   "pages": {
+   "preview": {
+    "bg": "#000000",
+    "surface": "#0000a8",
+    "accent": "#ffff00"
+   },
+   "home": {
     "hero": "row",
-    "cardStyle": "block",
-    "rowsAsLists": true,
-    "sectionStyle": "band"
-   },
-   "effects": {
-    "glass": "none",
-    "gloss": "none",
-    "glow": "subtle",
-    "texture": "full",
-    "bevel": "none"
-   },
-   "shape": {
-    "radiusMultiple": 0,
-    "cardSet": "block"
-   },
-   "type": "mono",
-   "density": "compact"
+    "rows": "list"
+   }
   }
  ]
 }

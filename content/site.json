@@ -2,14 +2,14 @@
   "$comment": "Words and settings every page shares. Change a sentence here and every page that uses it changes with it. See UPDATING.md.",
   "name": "WittyMediaServer",
   "url": "https://wittymediaserver.com",
-  "language": "en-GB",
+  "language": "en-US",
   "owner": "wittywilla",
   "ownerName": "WittyWilla",
   "ownerLinks": "https://wittywilla.online/",
 
   "say": {
     "tagline": "Your media, right at home.",
-    "lead": "Your films, shows, discs, music, books and games, on every screen in your home.",
+    "lead": "Your movies, shows, discs, music, books and games, on every screen in your home.",
     "what": "A self-hosted media server that plays DVDs and Blu-rays with their real menus, in any browser.",
     "server": "Self-hosted software that keeps your films, shows, discs, music, books and games on a computer you own, and streams them to every screen in your home. It plays DVDs and Blu-rays with their real menus, in any browser.",
     "serverWhere": "Install it on the computer that holds your media. Every other screen reaches it through a web browser, with no app needed.",
@@ -22,6 +22,7 @@
     "reader": "Read and annotate books, PDFs and comics on your own device, with no server and nothing uploaded.",
     "readerShort": "A reader for books, PDFs and comics, with notes and a pen, on your own device.",
     "relay": "A relay you run yourself in Docker, for when an app away from home can’t connect straight to your server. It passes on end-to-end encrypted traffic it can’t read.",
+    "relayNext": "In progress: a relay for when an app away from home can’t connect straight to your server. It passes on end-to-end encrypted traffic it can’t read, and you add it to your server with one code.",
     "standalone": "Neither needs a server, and neither connects to one: they’re for files on the computer in front of you.",
     "modules": "Modules add what your server can do, such as DVD menus, streamed games or live TV. Most are projects of their own, signed, and added from Settings → Modules while the server keeps running.",
     "modulesPages": "A module built for module API 4 carries its own pages, rows for Home, menu entries, settings and colours, as data the server checks before it uses them. Every app that draws the server’s pages draws the module’s too, with nothing of the module built into the app.",
@@ -29,19 +30,13 @@
     "noMedia": "No media comes with WittyMediaServer.",
     "shotsNote": "Pictures from a test server filled with openly licensed and public-domain media.",
     "encrypted": "Copy-protected discs, encrypted broadcasts and encrypted game files are refused with a plain message. Nothing here unlocks them.",
-    "privacy": "This site has no cookies, trackers or analytics. Your choice of colours is kept in your own browser.",
+    "privacy": "This site has no cookies, trackers or analytics. Your choice of colors and release channel is kept in your own browser.",
     "licence": "AGPL-3.0-or-later",
     "appsLicence": "GPL-3.0-or-later",
     "licences": "The server, its modules, WittyModule, the module catalog and this website are under the GNU Affero General Public License v3.0 (or later). WittyMediaClient, WittyReader and WittyMediaPlayer are under the GNU General Public License v3.0 (or later).",
     "platforms": ["Windows", "macOS", "Linux", "FreeBSD", "Docker"]
   },
 
-  "channel": "alpha",
-  "channels": [
-    { "id": "alpha", "name": "Alpha", "url": "https://alpha.wittymediaserver.com/download/", "live": false },
-    { "id": "beta", "name": "Beta", "url": "https://beta.wittymediaserver.com/download/", "live": false },
-    { "id": "stable", "name": "Stable", "url": "https://wittymediaserver.com/download/", "live": false }
-  ],
   "repos": {
     "server": "wittywilla/WittyMediaServer",
     "client": "wittywilla/WittyMediaClient",
@@ -71,10 +66,9 @@
 
   "nav": [
     { "href": "/server/", "label": "Server" },
-    { "href": "/client/", "label": "Client" },
+    { "href": "/client/", "label": "Client apps" },
     { "href": "/remote/", "label": "Remote" },
     { "href": "/modules/", "label": "Modules" },
-    { "href": "/karaoke/", "label": "Karaoke" },
     { "href": "/try/", "label": "Try it" },
     { "href": "/docs/", "label": "Docs" },
     { "href": "/news/", "label": "News" }

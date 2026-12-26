@@ -36,6 +36,7 @@ import { GitHub } from './lib/github.mjs'
 import { gather } from './lib/data.mjs'
 import { ctx, THEME_SCRIPT } from './lib/layout.mjs'
 import * as P from './lib/pages.mjs'
+import { CHANNELS } from './lib/channels.mjs'
 import { esc, hash, write, isoDate } from './lib/util.mjs'
 import { releaseSummary } from './lib/layout.mjs'
 import { check } from './check.mjs'
@@ -89,6 +90,15 @@ async function build() {
     for (const f of fs.readdirSync(path.join(newsPictures, dir))) write(path.join(OUT, 'images', 'news', dir, f), fs.readFileSync(path.join(newsPictures, dir, f)))
   }
 
+  // WittyTube's pictures, each with its own record as wittytube/shots/<id>.
+  const tubeDir = path.join(root, 'images', 'wittytube')
+  if (fs.existsSync(tubeDir)) {
+    const ids = fs.readdirSync(tubeDir).filter((f) => f.endsWith('.webp')).map((f) => f.slice(0, -5))
+    const tube = licenceProblems(root, ids.map((id) => ({ id })), {}, 'wittytube/')
+    for (const p of tube.problems) log(`  ! ${p.message}`)
+    for (const id of ids) if (!tube.blocked.has(`wittytube/shots/${id}`)) write(path.join(OUT, 'images', 'wittytube', `${id}.webp`), fs.readFileSync(path.join(tubeDir, `${id}.webp`)))
+  }
+
   // Only openly licensed and public-domain media is ever shown: see content/licences.json.
   const licence = licenceProblems(root, d.shots, d.looks)
   for (const s of d.shots) {
@@ -98,26 +108,50 @@ async function build() {
     write(path.join(OUT, 'images', 'shots', `${s.id}.webp`), buf)
     Object.assign(s, webpSize(buf), { local: true })
   }
+  const nextLicence = licenceProblems(root, d.shots.filter((s) => s.next), d.looksNext, 'next/')
+  licence.problems.push(...nextLicence.problems)
+  for (const s of d.shots) {
+    if (!s.next || nextLicence.blocked.has(`next/shots/${s.id}`)) continue
+    const buf = fs.readFileSync(s.next.file)
+    write(path.join(OUT, 'images', 'next', 'shots', `${s.id}.webp`), buf)
+    Object.assign(s.next, webpSize(buf), { local: true })
+    // The same scene in each of the other themes, shown when the site wears that theme.
+    s.next.themed = d.themes.map((t) => t.id).filter((t) => {
+      const file = path.join(root, 'images', 'themed', t, `${s.id}.webp`)
+      if (t === 'default' || !fs.existsSync(file)) return false
+      write(path.join(OUT, 'images', 'themed', t, `${s.id}.webp`), fs.readFileSync(file))
+      return true
+    })
+  }
   // The Try it page's pictures: each layout's Home in every theme, on a computer and a phone.
   // They are kept for a week like every picture, so their addresses carry one hash of them all: a retake is new addresses.
   let lookCount = 0
   const lookHash = crypto.createHash('sha256')
-  for (const [form, byExp] of Object.entries(d.looks)) {
-    for (const [exp, themes] of Object.entries(byExp)) {
-      if (licence.blocked.has(`looks/${form}/${exp}`)) { byExp[exp] = []; continue }
-      for (const t of themes) {
-        const rel = path.join('images', 'looks', form, exp, `${t}.webp`)
-        const buf = fs.readFileSync(path.join(root, rel))
-        write(path.join(OUT, rel), buf)
-        lookHash.update(rel).update(buf)
-        lookCount++
+  for (const [dir, all, blocked] of [['looks', d.looks, licence.blocked], [path.join('next', 'looks'), d.looksNext, nextLicence.blocked]]) {
+    for (const [form, byExp] of Object.entries(all)) {
+      for (const [exp, themes] of Object.entries(byExp)) {
+        if (blocked.has(`${dir.startsWith('next') ? 'next/' : ''}looks/${form}/${exp}`)) { byExp[exp] = []; continue }
+        for (const t of themes) {
+          const rel = path.join('images', dir, form, exp, `${t}.webp`)
+          const buf = fs.readFileSync(path.join(root, rel))
+          write(path.join(OUT, rel), buf)
+          lookHash.update(rel).update(buf)
+          lookCount++
+        }
       }
     }
   }
   ctx.assets.looksV = '?v=' + lookHash.digest('hex').slice(0, 10)
 
   // Module icons, checked against the catalog's checksums.
+  // A newer icon from the module's own repository (images/modules/<id>.svg) wins over the catalog's.
   for (const m of d.modules) {
+    const own = path.join(root, 'images', 'modules', `${m.id}.svg`)
+    if (fs.existsSync(own)) {
+      write(path.join(OUT, 'images', 'modules', `${m.id}.svg`), fs.readFileSync(own))
+      m.icon64 = `/images/modules/${m.id}.svg`
+      continue
+    }
     if (!m.iconUrl) continue
     const buf = await gh.get(m.iconUrl)
     if (!buf) continue
@@ -160,8 +194,8 @@ async function build() {
   const pages = [
     P.home(), P.server(), P.client(), P.player(), P.reader(), P.projects(),
     P.modulesPage(), ...d.modules.map(P.modulePage),
-    P.newsPage(), P.newsArticlesPage(), P.newsReleasesPage(), ...d.news.map(P.articlePage), ...d.releases.map(P.releasePage),
-    P.download(), P.gallery(), P.tryPage(), P.karaokePage(), P.notFound(),
+    P.newsPage(), P.newsArticlesPage(), ...d.news.map(P.articlePage), P.releasesMoved(), ...d.releases.map(P.releaseMoved),
+    P.downloadHub(), P.download(), ...CHANNELS.map((c) => P.download(c.id)), ...['reader', 'player', 'relay'].flatMap((k) => [P.appDownload(k), ...CHANNELS.map((c) => P.appDownload(k, c.id))]), P.gallery(), P.tryPage(), P.karaokePage(), P.notFound(),
     ...sections.flatMap((mod) => mod.pages ? mod.pages(d) : []),
   ]
   for (const p of pages) write(path.join(OUT, p.file || path.join(p.path, 'index.html')), p.html)
@@ -247,7 +281,7 @@ function webpSize(b) {
 function feed(d) {
   const items = [
     ...d.news.map((n) => ({ id: `${d.site.url}/news/${n.slug}/`, title: n.title, date: n.date, summary: n.summary })),
-    ...d.releases.map((r) => ({ id: d.site.url + r.path, title: `${r.productName} ${r.version}`, date: r.date, summary: releaseSummary(r) })),
+    ...d.releases.map((r) => ({ id: d.site.url + r.old, link: d.site.url + r.path, title: `${r.productName} ${r.version}`, date: r.date, summary: releaseSummary(r) })),
   ].sort((a, b) => String(b.date).localeCompare(String(a.date))).slice(0, 40)
   const when = (x) => new Date(x).toISOString()
   return `<?xml version="1.0" encoding="utf-8"?>
@@ -261,7 +295,7 @@ function feed(d) {
   <author><name>${esc(d.site.ownerName)}</name></author>
 ${items.map((i) => `  <entry>
     <title>${esc(i.title)}</title>
-    <link href="${esc(i.id)}"/>
+    <link href="${esc(i.link || i.id)}"/>
     <id>${esc(i.id)}</id>
     <updated>${when(i.date)}</updated>
     <summary>${esc(i.summary)}</summary>
