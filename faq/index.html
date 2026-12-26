@@ -1,17 +1,17 @@
 <!doctype html>
-<html lang="en-GB" data-theme="default">
+<html lang="en-US" data-theme="default" data-recommended="alpha">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-rkz7DBUIJjp7n6Du7CWSXwE6DREcPQm5iiNqm4+bnC0='; style-src 'self'; img-src 'self' data:; connect-src 'self' https://api.github.com https://raw.githubusercontent.com; font-src 'self'; base-uri 'self'; form-action 'none'; object-src 'none'; manifest-src 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-d7hjQJ2Uc9nLghMvsDxYYMemoccegqjBK6sG386kUSE='; style-src 'self'; img-src 'self' data:; connect-src 'self' https://api.github.com https://raw.githubusercontent.com; font-src 'self'; base-uri 'self'; form-action 'none'; object-src 'none'; manifest-src 'self'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Questions and answers · WittyMediaServer</title>
-<meta name="description" content="Is it free, what computer it needs, watching away from home, discs and copy protection, updates and privacy: answered from the guides.">
+<meta name="description" content="Short answers to what people ask before they install it.">
 <link rel="canonical" href="https://wittymediaserver.com/faq/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="WittyMediaServer">
 <meta property="og:title" content="Questions and answers">
-<meta property="og:description" content="Is it free, what computer it needs, watching away from home, discs and copy protection, updates and privacy: answered from the guides.">
+<meta property="og:description" content="Short answers to what people ask before they install it.">
 <meta property="og:url" content="https://wittymediaserver.com/faq/">
 <meta property="og:image" content="https://wittymediaserver.com/images/brand/social.png">
 <meta name="twitter:card" content="summary_large_image">
@@ -23,18 +23,19 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=7208149007">
 <link rel="manifest" href="/site.webmanifest">
 <link rel="alternate" type="application/atom+xml" title="WittyMediaServer news" href="/news/feed.xml">
-<link rel="stylesheet" href="/assets/site.2a1a7372ca.css">
-<script>(function(){var t,d=document.documentElement;try{t=localStorage.getItem('wms-site-theme')}catch(e){}if(!t)t=matchMedia('(prefers-color-scheme: light)').matches?'light':'default';d.dataset.theme=t;d.classList.add('js');try{if(localStorage.getItem('wms-site-file-names')==='1')d.classList.add('file-names')}catch(e){}var m=document.querySelector('meta[name=theme-color]'),b=getComputedStyle(d).getPropertyValue('--bg').trim();if(m&&b)m.content=b})()</script>
-<script src="/assets/site.78ca5b40c0.js" defer></script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is WittyMediaServer?","acceptedAnswer":{"@type":"Answer","text":"Self-hosted software that keeps your films, shows, discs, music, books and games on a computer you own, and streams them to every screen in your home. It plays DVDs and Blu-rays with their real menus, in any browser. Install it on the computer that holds your media. Every other screen reaches it through a web browser, with no app needed."}},{"@type":"Question","name":"Is it free?","acceptedAnswer":{"@type":"Answer","text":"Yes. It’s open source under the GNU Affero General Public License v3.0 (or later): you can use it, change it and share it, commercially or not, as long as you keep the licence, offer the source to those who use it over a network, and (please) keep its NOTICE file. Its modules, WittyModule and the module catalog are under the same licence. The apps, WittyMediaClient, WittyReader and WittyMediaPlayer, are under the GNU GPL v3.0 (or later). There’s no account to make and nothing to pay for. Free keys for TMDB and TheTVDB add more details, and are optional. WittyRelay, shown greyed out in Settings → Remote Access, doesn’t exist yet: it’s planned as a free service, and nothing on your server uses it."}},{"@type":"Question","name":"Is it ready to rely on?","acceptedAnswer":{"@type":"Answer","text":"Alpha software: it changes quickly and can fail or lose data. Keep backups, including your data folder, before you upgrade. It stays in alpha until every planned feature is at least partly built. The roadmap shows what’s being finished, what’s still to build, and what hasn’t been tried on real hardware yet."}},{"@type":"Question","name":"How is it different from just sharing folders?","acceptedAnswer":{"@type":"Answer","text":"A shared folder hands each device a file and leaves the rest to it. If that device can’t play the file, you’re stuck, and nothing remembers where you were. WittyMediaServer gives each title a page with its poster and details, remembers where everyone stopped, and converts what a device can’t play while you watch. It adds profiles with their own progress, Kids limits, disc menus in a browser, and channels made from your library. It can still read your media from a shared folder on another computer."}},{"@type":"Question","name":"Who makes it?","acceptedAnswer":{"@type":"Answer","text":"Wilhelmina Willow Poortenga, known on GitHub as WittyWilla, as a project of one maintainer. It’s built in the open on GitHub, where anyone can read the code, share ideas and report problems. AI tools, including Claude by Anthropic and GitHub Copilot, are used as tools to help create this software, its documentation and this website. Nothing about that is hidden: commits written with Claude’s help say so in a “Co-Authored-By” line, and the whole history is public."}},{"@type":"Question","name":"What computer do I need?","acceptedAnswer":{"@type":"Answer","text":"One that stays on while you watch: Windows 10 or 11, macOS 11 or newer, Linux, FreeBSD 14 or newer, or a NAS that runs Docker. FFmpeg, which converts video, comes with every download except FreeBSD on arm64, so there’s usually nothing else to install. There’s no minimum specification yet: writing one is on the roadmap. As a rough guide, a Raspberry Pi 4 or 5 converts video up to 720p, and an Intel N100 with Quick Sync up to 1080p. Files your devices play as they are, such as MP4 with H.264 and AAC, cost almost nothing on any machine. On a small machine, such as a Raspberry Pi 3, an old mini PC or a container given little memory, the server fits itself to what it finds: it keeps its own memory to about a quarter of the machine’s, does less at once, and lets a library scan wait while a video is being converted."}},{"@type":"Question","name":"Do I install anything on my TV or phone?","acceptedAnswer":{"@type":"Answer","text":"No. Every other screen reaches the server through a web browser, with no app needed. WittyMediaClient is an optional app for TV boxes, phones, tablets and desktops, and it’s early."}},{"@type":"Question","name":"Does it need the internet, or an account?","acceptedAnswer":{"@type":"Answer","text":"No account with anyone. Your accounts live on your own server: setup makes the first one, and you add the rest of your household. It plays at home with no internet at all. The internet is used to add modules, which download signed from the official list; to fetch posters and details, using names taken from your files and folders; and to ask GitHub about updates twice a day. Each can be turned off, and setup lets you carry on without modules and add them later."}},{"@type":"Question","name":"Can I run it in Docker or on a NAS?","acceptedAnswer":{"@type":"Answer","text":"Yes. The image is ghcr.io/wittywilla/wittymediaserver:alpha, with your settings in a volume and your media mounted read-only. The installing guide covers Docker and a NAS step by step."}},{"@type":"Question","name":"Can I watch away from home?","acceptedAnswer":{"@type":"Answer","text":"Yes, once you choose to. Until you turn on Settings → Remote Access and follow its steps, the server refuses every connection from outside your home network, even if your router lets it through. The recommended way is a private network such as Tailscale or NetBird: nothing is opened on your router, so the internet can’t see your server. Forwarding a port isn’t recommended. This is alpha software that hasn’t had an independent security audit, so treat every protection as a help, not a guarantee. The apps can also reach your server peer to peer, with nothing set up on the router and no account with anyone. It’s off until you turn it on in Settings → Remote Access, which first lists who is contacted and what they see, and only devices on the server’s list may connect. Web browsers can’t use it."}},{"@type":"Question","name":"Which formats does it play?","acceptedAnswer":{"@type":"Answer","text":"Nearly any video, plus music, audiobooks, podcasts, EPUB, PDF, comics and photos. A file’s content decides, not its name. When a device can’t play a file as it is, the server does the least it can: it rewraps it, converts only the sound, or, when nothing simpler would play, converts the picture too. Your files aren’t changed. Which codecs you can use depends on the FFmpeg on your machine."}},{"@type":"Question","name":"Can everyone at home have their own profile?","acceptedAnswer":{"@type":"Answer","text":"Yes. Each profile keeps its own progress, favourites, settings and picture, picked from Who’s watching?, and a shared screen can switch profile without signing out. Kids profiles show only titles up to the age you choose, and titles with no rating stay hidden until you say otherwise. Parental controls set an age for each kind of media, collections and tags to allow or hide, switches for games, recording, downloads, watch parties and more, and screen time with bedtimes and a parents’ PIN. Age limits rely on ratings, which can be missing or wrong, so they’re a help, not a guarantee."}},{"@type":"Question","name":"Does it come with any films, music or games?","acceptedAnswer":{"@type":"Answer","text":"No media comes with WittyMediaServer. It organises and streams media you already have the right to use. No games, BIOS files or cores come with it, and the project doesn’t link to them."}},{"@type":"Question","name":"Will it play my DVDs and Blu-rays?","acceptedAnswer":{"@type":"Answer","text":"Yes, from disc images such as .iso and .img, and from folders that hold VIDEO_TS or BDMV, with their real menus, in a browser. That’s the WittyDVD and WittyBluray modules, which you add from the store. Many commercial Blu-rays write their menus in Java. Those play their main feature directly unless you install Java on the server and turn their menus on. Retail Blu-rays haven’t been tried yet. To play straight from a drive on a Windows PC, WittyMediaPlayer can, and it can also make a disc image to add to your server."}},{"@type":"Question","name":"What about copy protection?","acceptedAnswer":{"@type":"Answer","text":"Copy-protected media is refused, and nothing here unlocks it. A CSS-scrambled DVD or an AACS-encrypted Blu-ray is listed with a plain message and can’t be played, and BD+ is never run. Encrypted broadcasts and encrypted game files are refused too. No plugin or setting changes that. A disc without copy protection just plays."}},{"@type":"Question","name":"What are modules?","acceptedAnswer":{"@type":"Answer","text":"Modules add what your server can do, such as DVD menus, streamed games or live TV. Most are projects of their own, signed, and added from Settings → Modules while the server keeps running. The server works without any of them. Only administrators add, update or remove them, and removing one leaves your media, history and settings as they are."}},{"@type":"Question","name":"How do updates work?","acceptedAnswer":{"@type":"Answer","text":"Twice a day the server asks GitHub for its list of releases, and puts a dot on Settings when there’s a newer one. Nothing about you or your library is sent, and nothing installs until an administrator presses Update now in Settings → About. Every update is checked against the project’s signing key before it’s installed, and your data folder is never written. Modules have a choice of their own: tell you, install by themselves, or look only when you ask. A release found to be unsafe is withdrawn, and a server running it says so."}},{"@type":"Question","name":"Could an update lose my data?","acceptedAnswer":{"@type":"Answer","text":"It’s alpha software, so it could, and a backup is the answer. Settings → Backup makes one ZIP of your server’s data and details, protected with a password. Your media files are never in it: they stay where they are."}},{"@type":"Question","name":"Will it change my files?","acceptedAnswer":{"@type":"Answer","text":"Playing never changes a file, and uninstalling leaves your media where it is. Setup asks whether posters and details are saved beside your files or kept on the server."}},{"@type":"Question","name":"Is my data private?","acceptedAnswer":{"@type":"Answer","text":"There’s no telemetry, no account with the project and no cloud. Your files, watch history, passwords and logs aren’t sent anywhere. What does leave your server is listed in Settings → Legal → Privacy, with what controls each one: mostly names taken from your file and folder names, sent to the details services you keep on, and the update check to GitHub."}},{"@type":"Question","name":"How do I report a security problem?","acceptedAnswer":{"@type":"Answer","text":"Privately, with Report a vulnerability on the project’s GitHub security page, and never in a public issue. Only the newest release gets security fixes."}},{"@type":"Question","name":"Where do I get help, or suggest a feature?","acceptedAnswer":{"@type":"Answer","text":"Ask in GitHub Discussions, and share ideas in its Ideas category. Report a bug as an issue. The help page says what to include."}},{"@type":"Question","name":"Can I help build it?","acceptedAnswer":{"@type":"Answer","text":"Yes. Issues and pull requests are welcome. Discs, games, readers and more are modules with repositories of their own, so you can work on one without the rest. Trying it for real helps too. A TV and its remote, or a retail Blu-ray, are among what it hasn’t met yet."}}]}</script>
+<link rel="stylesheet" href="/assets/site.c00ea97011.css">
+<script>(function(){var t,d=document.documentElement;try{t=localStorage.getItem('wms-site-theme')}catch(e){}if(!t)t=matchMedia('(prefers-color-scheme: light)').matches?'light':'default';d.dataset.theme=t;d.classList.add('js');if(location.pathname==='/download/'&&/^#(server|client|docker|upgrade|checks|channels|get-|app-)/.test(location.hash))location.replace('/download/server-client/'+location.hash);try{var c=localStorage.getItem('wms-site-channel');if(/^(stable|beta|alpha|testing|nightly)$/.test(c)){d.dataset.channel=c;var p=location.pathname,m=p.match(/^\/download\/(server-client|reader|player|relay)\/$/);if(m)location.replace((m[1]==='server-client'?'/download/':p)+c+'/'+location.search+location.hash)}}catch(e){}var m=document.querySelector('meta[name=theme-color]'),b=getComputedStyle(d).getPropertyValue('--bg').trim();if(m&&b)m.content=b})()</script>
+<script src="/assets/site.c8cdf9b1a1.js" defer></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Is it free?","acceptedAnswer":{"@type":"Answer","text":"Yes. It is open source, and there is no paid edition."}},{"@type":"Question","name":"Does it come with movies or music?","acceptedAnswer":{"@type":"Answer","text":"No. You add your own media, and only media you have the right to use."}},{"@type":"Question","name":"What does it run on?","acceptedAnswer":{"@type":"Answer","text":"It is made for Windows, macOS, Linux, FreeBSD and Docker. Other screens in your home use a web browser."}},{"@type":"Question","name":"Is the next version ready?","acceptedAnswer":{"@type":"Answer","text":"Not yet. It is still being built. Today’s download is an alpha too, so keep backups."}},{"@type":"Question","name":"Can it play my discs?","acceptedAnswer":{"@type":"Answer","text":"Disc images need a module. Encrypted discs aren’t played."}},{"@type":"Question","name":"Can I watch away from home?","acceptedAnswer":{"@type":"Answer","text":"Yes, with the app, once an administrator turns on Remote access in the server’s settings. There is no charge for it. In progress: in the next version it is under Settings → Away from home. A rewritten WittyRelay helps where a network blocks the way, and your server has one built in for friends you give a code."}},{"@type":"Question","name":"What does this website keep about me?","acceptedAnswer":{"@type":"Answer","text":"No cookies and no trackers. Your choice of colors and release channel stays in your own browser."}}]}</script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to the content</a>
 <header class="topbar">
   <div class="wrap">
     <a class="brand" href="/" aria-label="WittyMediaServer, home"><img src="/images/icon.svg?v=9cf5c423a5" alt="" width="34" height="34"><span>Witty<b>Media</b>Server</span></a>
-    <nav class="nav" aria-label="Main"><a href="/server/"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="4" width="18" height="7" rx="2"/><rect x="3" y="13" width="18" height="7" rx="2"/><path d="M7 7.5h.01M7 16.5h.01"/></svg>Server</a><a href="/client/"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="2" y="5" width="14" height="10" rx="1.5"/><path d="M6 19h6"/><rect x="17" y="8" width="5" height="12" rx="1"/></svg>Client</a><a href="/remote/"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="9" y="2" width="6" height="5" rx="1"/><rect x="2" y="17" width="6" height="5" rx="1"/><rect x="16" y="17" width="6" height="5" rx="1"/><path d="M12 7v5M5 17v-2.5h14V17"/></svg>Remote</a><a href="/modules/"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M10 3h4v2.5a1.5 1.5 0 1 0 3 0V3h2a2 2 0 0 1 2 2v4h-2.5a1.5 1.5 0 1 0 0 3H21v7a2 2 0 0 1-2 2h-4v-2.5a1.5 1.5 0 1 0-3 0V21H5a2 2 0 0 1-2-2v-5h2.5a1.5 1.5 0 1 0 0-3H3V5a2 2 0 0 1 2-2z"/></svg>Modules</a><a href="/karaoke/"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M9 18V6l11-2v12"/><circle cx="6.5" cy="18" r="2.5"/><circle cx="17.5" cy="16" r="2.5"/></svg>Karaoke</a><a href="/try/"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="4" width="18" height="16" rx="2.5"/><path d="M3 9h18M9 9v11"/></svg>Try it</a><a href="/docs/"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 5a2 2 0 0 1 2-2h13v15H6a2 2 0 0 0-2 2z"/><path d="M4 20a2 2 0 0 0 2 2h13v-4"/><path d="M9 7h6"/></svg>Docs</a><a href="/news/"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 8h10M7 12h10M7 16h6"/></svg>News</a></nav>
+    <nav class="nav" aria-label="Main"><a href="/server/"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="4" width="18" height="7" rx="2"/><rect x="3" y="13" width="18" height="7" rx="2"/><path d="M7 7.5h.01M7 16.5h.01"/></svg>Server</a><a href="/client/"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="2" y="5" width="14" height="10" rx="1.5"/><path d="M6 19h6"/><rect x="17" y="8" width="5" height="12" rx="1"/></svg>Client apps</a><a href="/remote/"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="9" y="2" width="6" height="5" rx="1"/><rect x="2" y="17" width="6" height="5" rx="1"/><rect x="16" y="17" width="6" height="5" rx="1"/><path d="M12 7v5M5 17v-2.5h14V17"/></svg>Remote</a><a href="/modules/"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M10 3h4v2.5a1.5 1.5 0 1 0 3 0V3h2a2 2 0 0 1 2 2v4h-2.5a1.5 1.5 0 1 0 0 3H21v7a2 2 0 0 1-2 2h-4v-2.5a1.5 1.5 0 1 0-3 0V21H5a2 2 0 0 1-2-2v-5h2.5a1.5 1.5 0 1 0 0-3H3V5a2 2 0 0 1 2-2z"/></svg>Modules</a><a href="/try/"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="4" width="18" height="16" rx="2.5"/><path d="M3 9h18M9 9v11"/></svg>Try it</a><a href="/docs/"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 5a2 2 0 0 1 2-2h13v15H6a2 2 0 0 0-2 2z"/><path d="M4 20a2 2 0 0 0 2 2h13v-4"/><path d="M9 7h6"/></svg>Docs</a><a href="/news/"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 8h10M7 12h10M7 16h6"/></svg>News</a></nav>
     <div class="tools">
+      <span class="ver-pick"><label class="sr-only" for="ver">Your version</label><select id="ver" data-version title="Your version"><optgroup label="Next version, no download yet"><option value="nightly">Nightly</option><option value="testing" selected>Testing</option></optgroup><optgroup label="Today, 0.9.5 alpha"><option value="stable">Stable (empty)</option><option value="beta">Beta (empty)</option><option value="alpha">Alpha</option></optgroup></select></span>
       <button class="icon-btn" type="button" data-theme-btn aria-haspopup="dialog" aria-expanded="false" aria-controls="themes" aria-label="Choose a theme" title="Choose a theme"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3a9 9 0 1 0 0 18c1.1 0 1.7-.8 1.7-1.7 0-.5-.2-.9-.5-1.2-.3-.3-.5-.7-.5-1.2 0-.9.8-1.7 1.7-1.7H16a5 5 0 0 0 5-5c0-4-4-7.2-9-7.2z"/><circle cx="7.5" cy="11" r="1.2"/><circle cx="10.5" cy="7.3" r="1.2"/><circle cx="15" cy="7.8" r="1.2"/></svg></button>
       <a class="icon-btn gh" href="https://github.com/wittywilla/WittyMediaServer" rel="noopener" aria-label="WittyMediaServer on GitHub" title="WittyMediaServer on GitHub"><svg class="i gh-mark" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" stroke="none" d="M10.226 17.284c-2.965-.36-5.054-2.493-5.054-5.256 0-1.123.404-2.336 1.078-3.144-.292-.741-.247-2.314.09-2.965.898-.112 2.111.36 2.83 1.01.853-.269 1.752-.404 2.853-.404 1.1 0 1.999.135 2.807.382.696-.629 1.932-1.1 2.83-.988.315.606.36 2.179.067 2.942.72.854 1.101 2 1.101 3.167 0 2.763-2.089 4.852-5.098 5.234.763.494 1.28 1.572 1.28 2.807v2.336c0 .674.561 1.056 1.235.786 4.066-1.55 7.255-5.615 7.255-10.646C23.5 6.188 18.334 1 11.978 1 5.62 1 .5 6.188.5 12.545c0 4.986 3.167 9.12 7.435 10.669.606.225 1.19-.18 1.19-.786V20.63a2.9 2.9 0 0 1-1.078.224c-1.483 0-2.359-.808-2.987-2.313-.247-.607-.517-.966-1.034-1.033-.27-.023-.359-.135-.359-.27 0-.27.45-.471.898-.471.652 0 1.213.404 1.797 1.235.45.651.921.943 1.483.943.561 0 .92-.202 1.437-.719.382-.381.674-.718.944-.943"/></svg></a>
       <a class="btn small primary gh-dl" href="/download/"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg><span>Download</span></a>
@@ -42,24 +43,24 @@
   </div>
 </header>
 <div class="themes-pop" id="themes" role="dialog" aria-labelledby="themes-title">
-  <h2 id="themes-title">Colours</h2>
+  <h2 id="themes-title">Colors</h2>
   <p>The server’s own 15 themes, for this site. <a href="/try/">Try each one with every layout</a>.</p>
   <div class="swatches" role="radiogroup" aria-label="Themes">
     <button type="button" class="swatch" role="radio" aria-checked="false" data-theme="default" data-pv="default"><span class="pv"><i></i><u></u><b></b></span><span class="nm"><span>Witty</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span></button>
     <button type="button" class="swatch" role="radio" aria-checked="false" data-theme="light" data-pv="light"><span class="pv"><i></i><u></u><b></b></span><span class="nm"><span>Light</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span></button>
     <button type="button" class="swatch" role="radio" aria-checked="false" data-theme="midnight" data-pv="midnight"><span class="pv"><i></i><u></u><b></b></span><span class="nm"><span>Midnight</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span></button>
     <button type="button" class="swatch" role="radio" aria-checked="false" data-theme="oled" data-pv="oled"><span class="pv"><i></i><u></u><b></b></span><span class="nm"><span>True black</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span></button>
-    <button type="button" class="swatch" role="radio" aria-checked="false" data-theme="evergreen" data-pv="evergreen"><span class="pv"><i></i><u></u><b></b></span><span class="nm"><span>Evergreen</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span></button>
     <button type="button" class="swatch" role="radio" aria-checked="false" data-theme="cinema" data-pv="cinema"><span class="pv"><i></i><u></u><b></b></span><span class="nm"><span>Cinema</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span></button>
+    <button type="button" class="swatch" role="radio" aria-checked="false" data-theme="evergreen" data-pv="evergreen"><span class="pv"><i></i><u></u><b></b></span><span class="nm"><span>Evergreen</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span></button>
     <button type="button" class="swatch" role="radio" aria-checked="false" data-theme="paper" data-pv="paper"><span class="pv"><i></i><u></u><b></b></span><span class="nm"><span>Paper</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span></button>
-    <button type="button" class="swatch" role="radio" aria-checked="false" data-theme="contrast" data-pv="contrast"><span class="pv"><i></i><u></u><b></b></span><span class="nm"><span>High contrast</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span></button>
-    <button type="button" class="swatch" role="radio" aria-checked="false" data-theme="aeroday" data-pv="aeroday"><span class="pv"><i></i><u></u><b></b></span><span class="nm"><span>Aero Day</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span></button>
-    <button type="button" class="swatch" role="radio" aria-checked="false" data-theme="aeroaurora" data-pv="aeroaurora"><span class="pv"><i></i><u></u><b></b></span><span class="nm"><span>Aero Aurora</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span></button>
-    <button type="button" class="swatch" role="radio" aria-checked="false" data-theme="aeromeadow" data-pv="aeromeadow"><span class="pv"><i></i><u></u><b></b></span><span class="nm"><span>Aero Meadow</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span></button>
-    <button type="button" class="swatch" role="radio" aria-checked="false" data-theme="aerosunset" data-pv="aerosunset"><span class="pv"><i></i><u></u><b></b></span><span class="nm"><span>Aero Sunset</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span></button>
     <button type="button" class="swatch" role="radio" aria-checked="false" data-theme="cable" data-pv="cable"><span class="pv"><i></i><u></u><b></b></span><span class="nm"><span>Cable blue</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span></button>
     <button type="button" class="swatch" role="radio" aria-checked="false" data-theme="satellite" data-pv="satellite"><span class="pv"><i></i><u></u><b></b></span><span class="nm"><span>Satellite</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span></button>
     <button type="button" class="swatch" role="radio" aria-checked="false" data-theme="teletext" data-pv="teletext"><span class="pv"><i></i><u></u><b></b></span><span class="nm"><span>Teletext</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span></button>
+    <button type="button" class="swatch" role="radio" aria-checked="false" data-theme="contrast" data-pv="contrast"><span class="pv"><i></i><u></u><b></b></span><span class="nm"><span>High contrast</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span></button>
+    <button type="button" class="swatch" role="radio" aria-checked="false" data-theme="aeroaurora" data-pv="aeroaurora"><span class="pv"><i></i><u></u><b></b></span><span class="nm"><span>Aero Aurora</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span></button>
+    <button type="button" class="swatch" role="radio" aria-checked="false" data-theme="aeroday" data-pv="aeroday"><span class="pv"><i></i><u></u><b></b></span><span class="nm"><span>Aero Day</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span></button>
+    <button type="button" class="swatch" role="radio" aria-checked="false" data-theme="aeromeadow" data-pv="aeromeadow"><span class="pv"><i></i><u></u><b></b></span><span class="nm"><span>Aero Meadow</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span></button>
+    <button type="button" class="swatch" role="radio" aria-checked="false" data-theme="aerosunset" data-pv="aerosunset"><span class="pv"><i></i><u></u><b></b></span><span class="nm"><span>Aero Sunset</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span></button>
   </div>
   <button type="button" class="btn small ghost auto" aria-pressed="false"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg><span>Match my device<span class="auto-now"></span></span></button>
 </div>
@@ -70,206 +71,69 @@
     
     <p class="eyebrow">Questions</p>
     <h1>Questions and answers</h1>
-    <p class="lead">23 things people ask before they install it, each answered from the guides, with a link to read more.</p>
+    <p class="lead">Short answers to what people ask before they install it.</p>
     
     <div class="btn-row"><a class="btn ghost" href="/support/">Ask something else<svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
   </div>
-</header>
+</header><div class="ver wrap narrow"><p class="when-next">You’re seeing the next version, which is still being built and isn’t fully tested: it has nothing to download yet. Today’s download is <strong>0.9.5-alpha</strong>.</p><p class="only-stable">Stable: Rock solid. Not open yet. This shows 0.9.5-alpha.</p><p class="only-beta">Beta: Big, solid milestones with few surprises. Not open yet. This shows 0.9.5-alpha.</p></div>
 <section class="section">
   <div class="wrap">
-    <nav class="filters faq-topics" aria-label="Topics"><a class="chip" href="#basics">The basics<span class="n">5</span></a><a class="chip" href="#running">Getting it running<span class="n">4</span></a><a class="chip" href="#watching">Watching and listening<span class="n">4</span></a><a class="chip" href="#discs">Discs and copy protection<span class="n">2</span></a><a class="chip" href="#updates">Modules, updates and your files<span class="n">4</span></a><a class="chip" href="#privacy">Privacy and security<span class="n">2</span></a><a class="chip" href="#involved">Help and taking part<span class="n">2</span></a></nav>
-    <section class="faq-group" aria-labelledby="basics">
-      <h2 id="basics">The basics</h2>
+    <nav class="filters faq-topics" aria-label="Topics"><a class="chip" href="#start">Before you install<span class="n">4</span></a><a class="chip" href="#use">Using it<span class="n">3</span></a></nav>
+    <section class="faq-group" aria-labelledby="start">
+      <h2 id="start">Before you install</h2>
       <div class="faq-list">
-        <details class="qa" id="q-what">
-          <summary>What is WittyMediaServer?</summary>
-          <div class="a">
-            <p>Self-hosted software that keeps your films, shows, discs, music, books and games on a computer you own, and streams them to every screen in your home. It plays DVDs and Blu-rays with their real menus, in any browser.</p><p>Install it on the computer that holds your media. Every other screen reaches it through a web browser, with no app needed.</p>
-            <p class="more"><a href="/server/">The server</a><a href="/docs/getting-started/">Getting started</a></p>
-          </div>
-        </details>
         <details class="qa" id="q-free">
           <summary>Is it free?</summary>
           <div class="a">
-            <p>Yes. It’s open source under the <a href="https://www.gnu.org/licenses/agpl-3.0.html" rel="noopener">GNU Affero General Public License v3.0 (or later)</a>: you can use it, change it and share it, commercially or not, as long as you keep the licence, offer the source to those who use it over a network, and (please) keep its NOTICE file. Its modules, WittyModule and the module catalog are under the same licence. The apps, WittyMediaClient, WittyReader and WittyMediaPlayer, are under the <a href="https://www.gnu.org/licenses/gpl-3.0.html" rel="noopener">GNU GPL v3.0 (or later)</a>. There’s no account to make and nothing to pay for.</p><p>Free keys for TMDB and TheTVDB add more details, and are optional. <strong>WittyRelay</strong>, shown greyed out in <strong>Settings → Remote Access</strong>, doesn’t exist yet: it’s planned as a free service, and nothing on your server uses it.</p>
-            <p class="more"><a href="https://github.com/wittywilla/WittyMediaServer/blob/alpha/README.md#licence-and-legal" rel="noopener">Licence and legal<svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></a><a href="/docs/remote/#which-way-should-i-choose">Ways in from away</a></p>
-          </div>
-        </details>
-        <details class="qa" id="q-ready">
-          <summary>Is it ready to rely on?</summary>
-          <div class="a">
-            <p>Alpha software: it changes quickly and can fail or lose data. Keep backups, including your data folder, before you upgrade.</p><p>It stays in alpha until every planned feature is at least partly built. The roadmap shows what’s being finished, what’s still to build, and what hasn’t been tried on real hardware yet.</p>
-            <p class="more"><a href="/roadmap/">Roadmap</a><a href="/docs/backup/">Backup and restore</a></p>
-          </div>
-        </details>
-        <details class="qa" id="q-folders">
-          <summary>How is it different from just sharing folders?</summary>
-          <div class="a">
-            <p>A shared folder hands each device a file and leaves the rest to it. If that device can’t play the file, you’re stuck, and nothing remembers where you were.</p><p>WittyMediaServer gives each title a page with its poster and details, remembers where everyone stopped, and converts what a device can’t play while you watch. It adds profiles with their own progress, Kids limits, disc menus in a browser, and channels made from your library. It can still read your media from a shared folder on another computer.</p>
-            <p class="more"><a href="/server/">What it does</a><a href="/docs/libraries/#network-shares">Network shares</a></p>
-          </div>
-        </details>
-        <details class="qa" id="q-who">
-          <summary>Who makes it?</summary>
-          <div class="a">
-            <p>Wilhelmina Willow Poortenga, known on GitHub as <a href="https://github.com/wittywilla" rel="noopener">WittyWilla</a>, as a project of one maintainer. It’s built in the open on GitHub, where anyone can read the code, share ideas and report problems.</p><p>AI tools, including Claude by Anthropic and GitHub Copilot, are used as tools to help create this software, its documentation and this website. Nothing about that is hidden: commits written with Claude’s help say so in a “Co-Authored-By” line, and the whole history is public.</p>
-            <p class="more"><a href="/support/">Help and taking part</a><a href="https://github.com/wittywilla/WittyMediaServer" rel="noopener">Source code<svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></a></p>
-          </div>
-        </details>
-      </div>
-    </section>
-    <section class="faq-group" aria-labelledby="running">
-      <h2 id="running">Getting it running</h2>
-      <div class="faq-list">
-        <details class="qa" id="q-computer">
-          <summary>What computer do I need?</summary>
-          <div class="a">
-            <p>One that stays on while you watch: Windows 10 or 11, macOS 11 or newer, Linux, FreeBSD 14 or newer, or a NAS that runs Docker. FFmpeg, which converts video, comes with every download except FreeBSD on arm64, so there’s usually nothing else to install.</p><p>There’s no minimum specification yet: writing one is on the roadmap. As a rough guide, a Raspberry Pi 4 or 5 converts video up to 720p, and an Intel N100 with Quick Sync up to 1080p. Files your devices play as they are, such as MP4 with H.264 and AAC, cost almost nothing on any machine.</p><p>On a small machine, such as a Raspberry Pi 3, an old mini PC or a container given little memory, the server fits itself to what it finds: it keeps its own memory to about a quarter of the machine’s, does less at once, and lets a library scan wait while a video is being converted.</p>
-            <p class="more"><a href="/docs/getting-started/#what-you-need">What you need</a><a href="/docs/transcoding/#which-choice-for-which-machine">Which choice for which machine</a><a href="/docs/hardware/#small-machines">Small machines</a><a href="/download/">Download</a></p>
-          </div>
-        </details>
-        <details class="qa" id="q-devices">
-          <summary>Do I install anything on my TV or phone?</summary>
-          <div class="a">
-            <p>No. Every other screen reaches the server through a web browser, with no app needed.</p><p>WittyMediaClient is an optional app for TV boxes, phones, tablets and desktops, and it’s early.</p>
-            <p class="more"><a href="/docs/apps/">Apps and devices</a><a href="/client/">The apps</a></p>
-          </div>
-        </details>
-        <details class="qa" id="q-internet">
-          <summary>Does it need the internet, or an account?</summary>
-          <div class="a">
-            <p>No account with anyone. Your accounts live on your own server: setup makes the first one, and you add the rest of your household.</p><p>It plays at home with no internet at all. The internet is used to add modules, which download signed from the official list; to fetch posters and details, using names taken from your files and folders; and to ask GitHub about updates twice a day. Each can be turned off, and setup lets you carry on without modules and add them later.</p>
-            <p class="more"><a href="/docs/getting-started/#what-first-time-setup-asks">What first-time setup asks</a><a href="/privacy/">Privacy</a></p>
-          </div>
-        </details>
-        <details class="qa" id="q-docker">
-          <summary>Can I run it in Docker or on a NAS?</summary>
-          <div class="a">
-            <p>Yes. The image is <code>ghcr.io/wittywilla/wittymediaserver:alpha</code>, with your settings in a volume and your media mounted read-only. The installing guide covers Docker and a NAS step by step.</p>
-            <p class="more"><a href="/docs/install/#docker">Docker</a><a href="/docs/install/#a-nas">A NAS</a></p>
-          </div>
-        </details>
-      </div>
-    </section>
-    <section class="faq-group" aria-labelledby="watching">
-      <h2 id="watching">Watching and listening</h2>
-      <div class="faq-list">
-        <details class="qa" id="q-away">
-          <summary>Can I watch away from home?</summary>
-          <div class="a">
-            <p>Yes, once you choose to. Until you turn on <strong>Settings → Remote Access</strong> and follow its steps, the server refuses every connection from outside your home network, even if your router lets it through.</p><p>The recommended way is a private network such as Tailscale or NetBird: nothing is opened on your router, so the internet can’t see your server. Forwarding a port isn’t recommended. This is alpha software that hasn’t had an independent security audit, so treat every protection as a help, not a guarantee.</p><p>The apps can also reach your server peer to peer, with nothing set up on the router and no account with anyone. It’s off until you turn it on in <strong>Settings → Remote Access</strong>, which first lists who is contacted and what they see, and only devices on the server’s list may connect. Web browsers can’t use it.</p>
-            <p class="more"><a href="/docs/remote/">Remote access</a><a href="/docs/remote/#which-way-should-i-choose">Which way should I choose?</a><a href="/docs/p2p/">Peer-to-peer connections</a></p>
-          </div>
-        </details>
-        <details class="qa" id="q-formats">
-          <summary>Which formats does it play?</summary>
-          <div class="a">
-            <p>Nearly any video, plus music, audiobooks, podcasts, EPUB, PDF, comics and photos. A file’s content decides, not its name.</p><p>When a device can’t play a file as it is, the server does the least it can: it rewraps it, converts only the sound, or, when nothing simpler would play, converts the picture too. Your files aren’t changed. Which codecs you can use depends on the FFmpeg on your machine.</p>
-            <p class="more"><a href="/docs/supported-formats/">Supported formats</a><a href="/docs/transcoding/">Live transcoding</a></p>
-          </div>
-        </details>
-        <details class="qa" id="q-family">
-          <summary>Can everyone at home have their own profile?</summary>
-          <div class="a">
-            <p>Yes. Each profile keeps its own progress, favourites, settings and picture, picked from <em>Who’s watching?</em>, and a shared screen can switch profile without signing out. Kids profiles show only titles up to the age you choose, and titles with no rating stay hidden until you say otherwise.</p><p>Parental controls set an age for each kind of media, collections and tags to allow or hide, switches for games, recording, downloads, watch parties and more, and screen time with bedtimes and a parents’ PIN. Age limits rely on ratings, which can be missing or wrong, so they’re a help, not a guarantee.</p>
-            <p class="more"><a href="/docs/accounts/">Accounts and profiles</a><a href="/docs/accounts/#kids">Kids profiles</a><a href="/docs/profiles/">Profiles and parental controls</a></p>
+            <p>Yes. It is open source, and there is no paid edition.</p>
+            <p class="more"><a href="/download/">Download</a></p>
           </div>
         </details>
         <details class="qa" id="q-media">
-          <summary>Does it come with any films, music or games?</summary>
+          <summary>Does it come with movies or music?</summary>
           <div class="a">
-            <p>No media comes with WittyMediaServer. It organises and streams media you already have the right to use. No games, BIOS files or cores come with it, and the project doesn’t link to them.</p>
-            <p class="more"><a href="/docs/games/">Games</a><a href="/docs/libraries/">Libraries</a></p>
+            <p>No. You add your own media, and only media you have the right to use.</p>
+            <p class="more"><a href="/legal/">Legal notes</a></p>
+          </div>
+        </details>
+        <details class="qa" id="q-computer">
+          <summary>What does it run on?</summary>
+          <div class="a">
+            <p>It is made for Windows, macOS, Linux, FreeBSD and Docker. Other screens in your home use a web browser.</p>
+            <p class="more"><a href="/download/">Download</a></p>
+          </div>
+        </details>
+        <details class="qa" id="q-ready">
+          <summary>Is the next version ready?</summary>
+          <div class="a">
+            <p>Not yet. It is still being built. Today’s download is an alpha too, so keep backups.</p>
+            <p class="more"><a href="/news/">News</a></p>
           </div>
         </details>
       </div>
     </section>
-    <section class="faq-group" aria-labelledby="discs">
-      <h2 id="discs">Discs and copy protection</h2>
+    <section class="faq-group" aria-labelledby="use">
+      <h2 id="use">Using it</h2>
       <div class="faq-list">
         <details class="qa" id="q-discs">
-          <summary>Will it play my DVDs and Blu-rays?</summary>
+          <summary>Can it play my discs?</summary>
           <div class="a">
-            <p>Yes, from disc images such as <code>.iso</code> and <code>.img</code>, and from folders that hold <code>VIDEO_TS</code> or <code>BDMV</code>, with their real menus, in a browser. That’s the WittyDVD and WittyBluray modules, which you add from the store.</p><p>Many commercial Blu-rays write their menus in Java. Those play their main feature directly unless you install Java on the server and turn their menus on. Retail Blu-rays haven’t been tried yet. To play straight from a drive on a Windows PC, WittyMediaPlayer can, and it can also make a disc image to add to your server.</p>
-            <p class="more"><a href="/docs/dvd/">DVDs</a><a href="/docs/bluray/">Blu-rays</a><a href="/player/">WittyMediaPlayer</a></p>
+            <p>Disc images need a module. Encrypted discs aren’t played.</p>
+            <p class="more"><a href="/modules/">Modules</a></p>
           </div>
         </details>
-        <details class="qa" id="q-copy-protection">
-          <summary>What about copy protection?</summary>
+        <details class="qa" id="q-away">
+          <summary>Can I watch away from home?</summary>
           <div class="a">
-            <p>Copy-protected media is refused, and nothing here unlocks it. A CSS-scrambled DVD or an AACS-encrypted Blu-ray is listed with a plain message and can’t be played, and BD+ is never run. Encrypted broadcasts and encrypted game files are refused too. No plugin or setting changes that.</p><p>A disc without copy protection just plays.</p>
-            <p class="more"><a href="/docs/dvd/#adding-dvds">Adding DVDs</a><a href="/docs/bluray/#adding-discs">Adding Blu-rays</a></p>
+            <p>Yes, with the app, once an administrator turns on Remote access in the server’s settings. There is no charge for it.</p><p>In progress: in the next version it is under Settings → Away from home. A rewritten WittyRelay helps where a network blocks the way, and your server has one built in for friends you give a code.</p>
+            <p class="more"><a href="/download/relay/">Download WittyRelay</a></p>
           </div>
         </details>
-      </div>
-    </section>
-    <section class="faq-group" aria-labelledby="updates">
-      <h2 id="updates">Modules, updates and your files</h2>
-      <div class="faq-list">
-        <details class="qa" id="q-modules">
-          <summary>What are modules?</summary>
+        <details class="qa" id="q-privacy">
+          <summary>What does this website keep about me?</summary>
           <div class="a">
-            <p>Modules add what your server can do, such as DVD menus, streamed games or live TV. Most are projects of their own, signed, and added from Settings → Modules while the server keeps running.</p><p>The server works without any of them. Only administrators add, update or remove them, and removing one leaves your media, history and settings as they are.</p>
-            <p class="more"><a href="/modules/">Every module</a><a href="/docs/module-store/">Modules and the store</a></p>
-          </div>
-        </details>
-        <details class="qa" id="q-how-updates">
-          <summary>How do updates work?</summary>
-          <div class="a">
-            <p>Twice a day the server asks GitHub for its list of releases, and puts a dot on <strong>Settings</strong> when there’s a newer one. Nothing about you or your library is sent, and nothing installs until an administrator presses <strong>Update now</strong> in <strong>Settings → About</strong>.</p><p>Every update is checked against the project’s signing key before it’s installed, and your data folder is never written. Modules have a choice of their own: tell you, install by themselves, or look only when you ask. A release found to be unsafe is withdrawn, and a server running it says so.</p>
-            <p class="more"><a href="/docs/install/#updating">Updating</a><a href="/docs/module-store/#automatic-updates">Module updates</a></p>
-          </div>
-        </details>
-        <details class="qa" id="q-backups">
-          <summary>Could an update lose my data?</summary>
-          <div class="a">
-            <p>It’s alpha software, so it could, and a backup is the answer. <strong>Settings → Backup</strong> makes one ZIP of your server’s data and details, protected with a password. Your media files are never in it: they stay where they are.</p>
-            <p class="more"><a href="/docs/backup/">Backup and restore</a></p>
-          </div>
-        </details>
-        <details class="qa" id="q-files">
-          <summary>Will it change my files?</summary>
-          <div class="a">
-            <p>Playing never changes a file, and uninstalling leaves your media where it is. Setup asks whether posters and details are saved beside your files or kept on the server.</p>
-            <p class="more"><a href="/docs/metadata/#what-is-saved-next-to-your-media">What is saved next to your media</a><a href="/docs/uninstall/">Uninstalling</a></p>
-          </div>
-        </details>
-      </div>
-    </section>
-    <section class="faq-group" aria-labelledby="privacy">
-      <h2 id="privacy">Privacy and security</h2>
-      <div class="faq-list">
-        <details class="qa" id="q-private">
-          <summary>Is my data private?</summary>
-          <div class="a">
-            <p>There’s no telemetry, no account with the project and no cloud. Your files, watch history, passwords and logs aren’t sent anywhere.</p><p>What does leave your server is listed in <strong>Settings → Legal → Privacy</strong>, with what controls each one: mostly names taken from your file and folder names, sent to the details services you keep on, and the update check to GitHub.</p>
-            <p class="more"><a href="/privacy/">Privacy</a><a href="https://github.com/wittywilla/WittyMediaServer/blob/alpha/README.md#privacy-and-security" rel="noopener">Privacy and security<svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></a></p>
-          </div>
-        </details>
-        <details class="qa" id="q-report-security">
-          <summary>How do I report a security problem?</summary>
-          <div class="a">
-            <p>Privately, with <strong>Report a vulnerability</strong> on the project’s GitHub security page, and never in a public issue. Only the newest release gets security fixes.</p>
-            <p class="more"><a href="/support/#security">Security reports</a><a href="https://github.com/wittywilla/WittyMediaServer/blob/alpha/SECURITY.md" rel="noopener">Security policy<svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></a></p>
-          </div>
-        </details>
-      </div>
-    </section>
-    <section class="faq-group" aria-labelledby="involved">
-      <h2 id="involved">Help and taking part</h2>
-      <div class="faq-list">
-        <details class="qa" id="q-help">
-          <summary>Where do I get help, or suggest a feature?</summary>
-          <div class="a">
-            <p>Ask in GitHub Discussions, and share ideas in its Ideas category. Report a bug as an issue. The help page says what to include.</p>
-            <p class="more"><a href="/support/">Help and taking part</a><a href="/docs/troubleshooting/">Troubleshooting</a></p>
-          </div>
-        </details>
-        <details class="qa" id="q-contribute">
-          <summary>Can I help build it?</summary>
-          <div class="a">
-            <p>Yes. Issues and pull requests are welcome. Discs, games, readers and more are modules with repositories of their own, so you can work on one without the rest.</p><p>Trying it for real helps too. A TV and its remote, or a retail Blu-ray, are among what it hasn’t met yet.</p>
-            <p class="more"><a href="/support/#contribute">Contributing</a><a href="/roadmap/#real-world">What hasn’t met the real world</a></p>
+            <p>No cookies and no trackers. Your choice of colors and release channel stays in your own browser.</p>
+            <p class="more"><a href="/privacy/">Privacy</a></p>
           </div>
         </details>
       </div>
@@ -280,7 +144,7 @@
   <div class="wrap">
     <div class="cta">
       <h2>Didn’t find it?</h2>
-      <p>Ask in Discussions, or look through the guides. Everything in them is also inside the app, under Help.</p>
+      <p>Ask in Discussions, or look through the guides. </p>
       <div class="btn-row"><a class="btn primary" href="/support/">Get help<svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="btn" href="/docs/getting-started/">Getting started guide<svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
     </div>
   </div>
@@ -292,7 +156,7 @@
       <div class="about">
         <a class="brand" href="/" aria-label="WittyMediaServer, home"><img src="/images/icon.svg?v=9cf5c423a5" alt="" width="34" height="34"><span>Witty<b>Media</b>Server</span></a>
         <p>Your media, right at home. Self-hosted, open source and yours.</p>
-        <p class="muted">Latest: <a href="/news/release/WittyMediaServer/v0.9.5-alpha/">WittyMediaServer 0.9.5-alpha</a>, 16 December 2026.</p>
+        <p class="muted">Latest: <a href="/download/alpha/#v-wittymediaserver-v0-9-5-alpha">WittyMediaServer 0.9.5-alpha</a>, December 16, 2026.</p>
         <p class="maker">Made by WittyWilla. More projects and links at <a href="https://wittywilla.online/" rel="noopener">wittywilla.online</a></p>
       </div>
       <div>
@@ -302,7 +166,9 @@
           <li><a href="/client/">WittyMediaClient</a></li>
           <li><a href="/player/">WittyMediaPlayer</a></li>
           <li><a href="/reader/">WittyReader</a></li>
+          <li><a href="/download/#apps">Standalone apps</a></li>
           <li><a href="/modules/">Modules</a></li>
+          <li><a href="/wittytube/">WittyTube</a></li>
         </ul>
       </div>
       <div>
@@ -310,6 +176,7 @@
         <ul>
           <li><a href="/start/">New to media servers?</a></li>
           <li><a href="/try/">Try the looks</a></li>
+          <li><a href="/karaoke/">Karaoke</a></li>
           <li><a href="/docs/">Docs and guides</a></li>
           <li><a href="/faq/">Questions and answers</a></li>
           <li><a href="/download/">Download</a></li>
@@ -341,7 +208,8 @@
     </div>
     <div class="base">
       <p>Alpha software: it changes quickly and can fail or lose data. Keep backups, including your data folder, before you upgrade. No media comes with WittyMediaServer. Copy-protected discs, encrypted broadcasts and encrypted game files are refused with a plain message. Nothing here unlocks them.</p>
-      <p>This site has no cookies, trackers or analytics. Your choice of colours is kept in your own browser. <a href="/privacy/">How this site handles privacy</a>. <span class="js-only"><a href="#themes" data-open-themes>Change the colours</a>.</span></p>
+      <p>Android, Android TV and Google TV are trademarks of Google LLC. Fire TV is a trademark of Amazon.com, Inc. or its affiliates. Meta, Meta Quest and Oculus are trademarks of Meta Platforms, Inc. Steam and SteamVR are trademarks and/or registered trademarks of Valve Corporation. WittyMediaServer is not affiliated with, sponsored by or endorsed by any of them.</p>
+      <p>This site has no cookies, trackers or analytics. Your choice of colors and release channel is kept in your own browser. <a href="/privacy/">How this site handles privacy</a>. <span class="js-only"><a href="#themes" data-open-themes>Change the colors</a>.</span></p>
       <p>WittyMediaServer, its modules and <a href="https://github.com/wittywilla/wittymediaserver.com" rel="noopener">this website</a> are open source under the <a href="https://www.gnu.org/licenses/agpl-3.0.html" rel="noopener">GNU Affero General Public License v3.0 (or later)</a>, and the apps under the <a href="https://www.gnu.org/licenses/gpl-3.0.html" rel="noopener">GNU General Public License v3.0 (or later)</a>. Every picture shows only openly licensed or public-domain media, <a href="/credits/">each credited</a>.</p>
     </div>
   </div>
@@ -350,9 +218,9 @@
 <div class="scrim"></div>
 <div class="drawer" id="drawer" role="dialog" aria-label="More pages">
   <h2>Pages</h2>
-  <nav aria-label="More pages"><a href="/client/"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="2" y="5" width="14" height="10" rx="1.5"/><path d="M6 19h6"/><rect x="17" y="8" width="5" height="12" rx="1"/></svg>Client</a><a href="/karaoke/"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M9 18V6l11-2v12"/><circle cx="6.5" cy="18" r="2.5"/><circle cx="17.5" cy="16" r="2.5"/></svg>Karaoke</a><a href="/remote/"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="9" y="2" width="6" height="5" rx="1"/><rect x="2" y="17" width="6" height="5" rx="1"/><rect x="16" y="17" width="6" height="5" rx="1"/><path d="M12 7v5M5 17v-2.5h14V17"/></svg>Remote</a><a href="/modules/"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M10 3h4v2.5a1.5 1.5 0 1 0 3 0V3h2a2 2 0 0 1 2 2v4h-2.5a1.5 1.5 0 1 0 0 3H21v7a2 2 0 0 1-2 2h-4v-2.5a1.5 1.5 0 1 0-3 0V21H5a2 2 0 0 1-2-2v-5h2.5a1.5 1.5 0 1 0 0-3H3V5a2 2 0 0 1 2-2z"/></svg>Modules</a><a href="/news/"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 8h10M7 12h10M7 16h6"/></svg>News</a><a href="/gallery/"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M21 16l-5-5-9 9"/></svg>Gallery</a><a href="/download/"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>Download</a></nav>
+  <nav aria-label="More pages"><a href="/client/"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="2" y="5" width="14" height="10" rx="1.5"/><path d="M6 19h6"/><rect x="17" y="8" width="5" height="12" rx="1"/></svg>Client apps</a><a href="/karaoke/"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M9 18V6l11-2v12"/><circle cx="6.5" cy="18" r="2.5"/><circle cx="17.5" cy="16" r="2.5"/></svg>Karaoke</a><a href="/wittytube/"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3l9 5-9 5-9-5z"/><path d="M3 13l9 5 9-5"/></svg>WittyTube</a><a href="/remote/"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="9" y="2" width="6" height="5" rx="1"/><rect x="2" y="17" width="6" height="5" rx="1"/><rect x="16" y="17" width="6" height="5" rx="1"/><path d="M12 7v5M5 17v-2.5h14V17"/></svg>Remote</a><a href="/modules/"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M10 3h4v2.5a1.5 1.5 0 1 0 3 0V3h2a2 2 0 0 1 2 2v4h-2.5a1.5 1.5 0 1 0 0 3H21v7a2 2 0 0 1-2 2h-4v-2.5a1.5 1.5 0 1 0-3 0V21H5a2 2 0 0 1-2-2v-5h2.5a1.5 1.5 0 1 0 0-3H3V5a2 2 0 0 1 2-2z"/></svg>Modules</a><a href="/news/"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 8h10M7 12h10M7 16h6"/></svg>News</a><a href="/gallery/"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M21 16l-5-5-9 9"/></svg>Gallery</a><a href="/download/"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>Download</a><a href="/download/#apps"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3l8 4.5v9L12 21l-8-4.5v-9z"/><path d="M4 7.5l8 4.5 8-4.5M12 12v9"/></svg>Standalone apps</a></nav>
   <h2>Learn and take part</h2>
-  <nav aria-label="Learn and take part"><a href="/start/"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z"/><path d="M19 15l.8 2.2L22 18l-2.2.8L19 21l-.8-2.2L16 18l2.2-.8z"/></svg>New to media servers?</a><a href="/faq/"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M9 6h11M9 12h11M9 18h11M4.5 6h.01M4.5 12h.01M4.5 18h.01"/></svg>Questions and answers</a><a href="/roadmap/"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3l9 5-9 5-9-5z"/><path d="M3 13l9 5 9-5"/></svg>Roadmap</a><a href="/support/"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0"/><path d="M16 4.5a3.5 3.5 0 0 1 0 7M18.5 14.5a6.5 6.5 0 0 1 3 5.5"/></svg>Help and taking part</a><a href="/projects/"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3l9 5-9 5-9-5z"/><path d="M3 13l9 5 9-5"/></svg>Every project</a><a href="/player/"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="2.5"/><path d="M7.5 7.5a6.4 6.4 0 0 1 3-1.8"/></svg>WittyMediaPlayer</a><a href="/reader/"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 5a2 2 0 0 1 2-2h13v15H6a2 2 0 0 0-2 2z"/><path d="M4 20a2 2 0 0 0 2 2h13v-4"/><path d="M9 7h6"/></svg>WittyReader</a><a href="https://github.com/wittywilla/WittyMediaServer" rel="noopener"><svg class="i gh-mark" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" stroke="none" d="M10.226 17.284c-2.965-.36-5.054-2.493-5.054-5.256 0-1.123.404-2.336 1.078-3.144-.292-.741-.247-2.314.09-2.965.898-.112 2.111.36 2.83 1.01.853-.269 1.752-.404 2.853-.404 1.1 0 1.999.135 2.807.382.696-.629 1.932-1.1 2.83-.988.315.606.36 2.179.067 2.942.72.854 1.101 2 1.101 3.167 0 2.763-2.089 4.852-5.098 5.234.763.494 1.28 1.572 1.28 2.807v2.336c0 .674.561 1.056 1.235.786 4.066-1.55 7.255-5.615 7.255-10.646C23.5 6.188 18.334 1 11.978 1 5.62 1 .5 6.188.5 12.545c0 4.986 3.167 9.12 7.435 10.669.606.225 1.19-.18 1.19-.786V20.63a2.9 2.9 0 0 1-1.078.224c-1.483 0-2.359-.808-2.987-2.313-.247-.607-.517-.966-1.034-1.033-.27-.023-.359-.135-.359-.27 0-.27.45-.471.898-.471.652 0 1.213.404 1.797 1.235.45.651.921.943 1.483.943.561 0 .92-.202 1.437-.719.382-.381.674-.718.944-.943"/></svg>GitHub</a></nav>
+  <nav aria-label="Learn and take part"><a href="/start/"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z"/><path d="M19 15l.8 2.2L22 18l-2.2.8L19 21l-.8-2.2L16 18l2.2-.8z"/></svg>New to media servers?</a><a href="/faq/"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M9 6h11M9 12h11M9 18h11M4.5 6h.01M4.5 12h.01M4.5 18h.01"/></svg>Questions and answers</a><a href="/roadmap/"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3l9 5-9 5-9-5z"/><path d="M3 13l9 5 9-5"/></svg>Roadmap</a><a href="/support/"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0"/><path d="M16 4.5a3.5 3.5 0 0 1 0 7M18.5 14.5a6.5 6.5 0 0 1 3 5.5"/></svg>Help and taking part</a><a href="/projects/"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3l9 5-9 5-9-5z"/><path d="M3 13l9 5 9-5"/></svg>Every project</a><a href="/player/"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="2.5"/><path d="M7.5 7.5a6.4 6.4 0 0 1 3-1.8"/></svg>WittyMediaPlayer</a><a href="/reader/"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 5a2 2 0 0 1 2-2h13v15H6a2 2 0 0 0-2 2z"/><path d="M4 20a2 2 0 0 0 2 2h13v-4"/><path d="M9 7h6"/></svg>WittyReader</a><a class="drawer-themes" href="#themes" data-open-themes><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3a9 9 0 1 0 0 18c1.1 0 1.7-.8 1.7-1.7 0-.5-.2-.9-.5-1.2-.3-.3-.5-.7-.5-1.2 0-.9.8-1.7 1.7-1.7H16a5 5 0 0 0 5-5c0-4-4-7.2-9-7.2z"/><circle cx="7.5" cy="11" r="1.2"/><circle cx="10.5" cy="7.3" r="1.2"/><circle cx="15" cy="7.8" r="1.2"/></svg>Themes</a><a href="https://github.com/wittywilla/WittyMediaServer" rel="noopener"><svg class="i gh-mark" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" stroke="none" d="M10.226 17.284c-2.965-.36-5.054-2.493-5.054-5.256 0-1.123.404-2.336 1.078-3.144-.292-.741-.247-2.314.09-2.965.898-.112 2.111.36 2.83 1.01.853-.269 1.752-.404 2.853-.404 1.1 0 1.999.135 2.807.382.696-.629 1.932-1.1 2.83-.988.315.606.36 2.179.067 2.942.72.854 1.101 2 1.101 3.167 0 2.763-2.089 4.852-5.098 5.234.763.494 1.28 1.572 1.28 2.807v2.336c0 .674.561 1.056 1.235.786 4.066-1.55 7.255-5.615 7.255-10.646C23.5 6.188 18.334 1 11.978 1 5.62 1 .5 6.188.5 12.545c0 4.986 3.167 9.12 7.435 10.669.606.225 1.19-.18 1.19-.786V20.63a2.9 2.9 0 0 1-1.078.224c-1.483 0-2.359-.808-2.987-2.313-.247-.607-.517-.966-1.034-1.033-.27-.023-.359-.135-.359-.27 0-.27.45-.471.898-.471.652 0 1.213.404 1.797 1.235.45.651.921.943 1.483.943.561 0 .92-.202 1.437-.719.382-.381.674-.718.944-.943"/></svg>GitHub</a></nav>
 </div>
 </body>
 </html>

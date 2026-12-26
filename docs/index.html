@@ -1,9 +1,9 @@
 <!doctype html>
-<html lang="en-GB" data-theme="default">
+<html lang="en-US" data-theme="default" data-recommended="alpha">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-rkz7DBUIJjp7n6Du7CWSXwE6DREcPQm5iiNqm4+bnC0='; style-src 'self'; img-src 'self' data:; connect-src 'self' https://api.github.com https://raw.githubusercontent.com; font-src 'self'; base-uri 'self'; form-action 'none'; object-src 'none'; manifest-src 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-d7hjQJ2Uc9nLghMvsDxYYMemoccegqjBK6sG386kUSE='; style-src 'self'; img-src 'self' data:; connect-src 'self' https://api.github.com https://raw.githubusercontent.com; font-src 'self'; base-uri 'self'; form-action 'none'; object-src 'none'; manifest-src 'self'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Docs · WittyMediaServer</title>
 <meta name="description" content="Guides to installing, setting up and running WittyMediaServer, from your first film to remote access, backups and the command line.">
@@ -23,17 +23,18 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=7208149007">
 <link rel="manifest" href="/site.webmanifest">
 <link rel="alternate" type="application/atom+xml" title="WittyMediaServer news" href="/news/feed.xml">
-<link rel="stylesheet" href="/assets/site.2a1a7372ca.css">
-<script>(function(){var t,d=document.documentElement;try{t=localStorage.getItem('wms-site-theme')}catch(e){}if(!t)t=matchMedia('(prefers-color-scheme: light)').matches?'light':'default';d.dataset.theme=t;d.classList.add('js');try{if(localStorage.getItem('wms-site-file-names')==='1')d.classList.add('file-names')}catch(e){}var m=document.querySelector('meta[name=theme-color]'),b=getComputedStyle(d).getPropertyValue('--bg').trim();if(m&&b)m.content=b})()</script>
-<script src="/assets/site.78ca5b40c0.js" defer></script>
+<link rel="stylesheet" href="/assets/site.c00ea97011.css">
+<script>(function(){var t,d=document.documentElement;try{t=localStorage.getItem('wms-site-theme')}catch(e){}if(!t)t=matchMedia('(prefers-color-scheme: light)').matches?'light':'default';d.dataset.theme=t;d.classList.add('js');if(location.pathname==='/download/'&&/^#(server|client|docker|upgrade|checks|channels|get-|app-)/.test(location.hash))location.replace('/download/server-client/'+location.hash);try{var c=localStorage.getItem('wms-site-channel');if(/^(stable|beta|alpha|testing|nightly)$/.test(c)){d.dataset.channel=c;var p=location.pathname,m=p.match(/^\/download\/(server-client|reader|player|relay)\/$/);if(m)location.replace((m[1]==='server-client'?'/download/':p)+c+'/'+location.search+location.hash)}}catch(e){}var m=document.querySelector('meta[name=theme-color]'),b=getComputedStyle(d).getPropertyValue('--bg').trim();if(m&&b)m.content=b})()</script>
+<script src="/assets/site.c8cdf9b1a1.js" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to the content</a>
 <header class="topbar">
   <div class="wrap">
     <a class="brand" href="/" aria-label="WittyMediaServer, home"><img src="/images/icon.svg?v=9cf5c423a5" alt="" width="34" height="34"><span>Witty<b>Media</b>Server</span></a>
-    <nav class="nav" aria-label="Main"><a href="/server/"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="4" width="18" height="7" rx="2"/><rect x="3" y="13" width="18" height="7" rx="2"/><path d="M7 7.5h.01M7 16.5h.01"/></svg>Server</a><a href="/client/"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="2" y="5" width="14" height="10" rx="1.5"/><path d="M6 19h6"/><rect x="17" y="8" width="5" height="12" rx="1"/></svg>Client</a><a href="/remote/"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="9" y="2" width="6" height="5" rx="1"/><rect x="2" y="17" width="6" height="5" rx="1"/><rect x="16" y="17" width="6" height="5" rx="1"/><path d="M12 7v5M5 17v-2.5h14V17"/></svg>Remote</a><a href="/modules/"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M10 3h4v2.5a1.5 1.5 0 1 0 3 0V3h2a2 2 0 0 1 2 2v4h-2.5a1.5 1.5 0 1 0 0 3H21v7a2 2 0 0 1-2 2h-4v-2.5a1.5 1.5 0 1 0-3 0V21H5a2 2 0 0 1-2-2v-5h2.5a1.5 1.5 0 1 0 0-3H3V5a2 2 0 0 1 2-2z"/></svg>Modules</a><a href="/karaoke/"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M9 18V6l11-2v12"/><circle cx="6.5" cy="18" r="2.5"/><circle cx="17.5" cy="16" r="2.5"/></svg>Karaoke</a><a href="/try/"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="4" width="18" height="16" rx="2.5"/><path d="M3 9h18M9 9v11"/></svg>Try it</a><a href="/docs/" aria-current="page"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 5a2 2 0 0 1 2-2h13v15H6a2 2 0 0 0-2 2z"/><path d="M4 20a2 2 0 0 0 2 2h13v-4"/><path d="M9 7h6"/></svg>Docs</a><a href="/news/"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 8h10M7 12h10M7 16h6"/></svg>News</a></nav>
+    <nav class="nav" aria-label="Main"><a href="/server/"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="4" width="18" height="7" rx="2"/><rect x="3" y="13" width="18" height="7" rx="2"/><path d="M7 7.5h.01M7 16.5h.01"/></svg>Server</a><a href="/client/"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="2" y="5" width="14" height="10" rx="1.5"/><path d="M6 19h6"/><rect x="17" y="8" width="5" height="12" rx="1"/></svg>Client apps</a><a href="/remote/"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="9" y="2" width="6" height="5" rx="1"/><rect x="2" y="17" width="6" height="5" rx="1"/><rect x="16" y="17" width="6" height="5" rx="1"/><path d="M12 7v5M5 17v-2.5h14V17"/></svg>Remote</a><a href="/modules/"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M10 3h4v2.5a1.5 1.5 0 1 0 3 0V3h2a2 2 0 0 1 2 2v4h-2.5a1.5 1.5 0 1 0 0 3H21v7a2 2 0 0 1-2 2h-4v-2.5a1.5 1.5 0 1 0-3 0V21H5a2 2 0 0 1-2-2v-5h2.5a1.5 1.5 0 1 0 0-3H3V5a2 2 0 0 1 2-2z"/></svg>Modules</a><a href="/try/"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="4" width="18" height="16" rx="2.5"/><path d="M3 9h18M9 9v11"/></svg>Try it</a><a href="/docs/" aria-current="page"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 5a2 2 0 0 1 2-2h13v15H6a2 2 0 0 0-2 2z"/><path d="M4 20a2 2 0 0 0 2 2h13v-4"/><path d="M9 7h6"/></svg>Docs</a><a href="/news/"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 8h10M7 12h10M7 16h6"/></svg>News</a></nav>
     <div class="tools">
+      <span class="ver-pick"><label class="sr-only" for="ver">Your version</label><select id="ver" data-version title="Your version"><optgroup label="Next version, no download yet"><option value="nightly">Nightly</option><option value="testing" selected>Testing</option></optgroup><optgroup label="Today, 0.9.5 alpha"><option value="stable">Stable (empty)</option><option value="beta">Beta (empty)</option><option value="alpha">Alpha</option></optgroup></select></span>
       <button class="icon-btn" type="button" data-theme-btn aria-haspopup="dialog" aria-expanded="false" aria-controls="themes" aria-label="Choose a theme" title="Choose a theme"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3a9 9 0 1 0 0 18c1.1 0 1.7-.8 1.7-1.7 0-.5-.2-.9-.5-1.2-.3-.3-.5-.7-.5-1.2 0-.9.8-1.7 1.7-1.7H16a5 5 0 0 0 5-5c0-4-4-7.2-9-7.2z"/><circle cx="7.5" cy="11" r="1.2"/><circle cx="10.5" cy="7.3" r="1.2"/><circle cx="15" cy="7.8" r="1.2"/></svg></button>
       <a class="icon-btn gh" href="https://github.com/wittywilla/WittyMediaServer" rel="noopener" aria-label="WittyMediaServer on GitHub" title="WittyMediaServer on GitHub"><svg class="i gh-mark" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" stroke="none" d="M10.226 17.284c-2.965-.36-5.054-2.493-5.054-5.256 0-1.123.404-2.336 1.078-3.144-.292-.741-.247-2.314.09-2.965.898-.112 2.111.36 2.83 1.01.853-.269 1.752-.404 2.853-.404 1.1 0 1.999.135 2.807.382.696-.629 1.932-1.1 2.83-.988.315.606.36 2.179.067 2.942.72.854 1.101 2 1.101 3.167 0 2.763-2.089 4.852-5.098 5.234.763.494 1.28 1.572 1.28 2.807v2.336c0 .674.561 1.056 1.235.786 4.066-1.55 7.255-5.615 7.255-10.646C23.5 6.188 18.334 1 11.978 1 5.62 1 .5 6.188.5 12.545c0 4.986 3.167 9.12 7.435 10.669.606.225 1.19-.18 1.19-.786V20.63a2.9 2.9 0 0 1-1.078.224c-1.483 0-2.359-.808-2.987-2.313-.247-.607-.517-.966-1.034-1.033-.27-.023-.359-.135-.359-.27 0-.27.45-.471.898-.471.652 0 1.213.404 1.797 1.235.45.651.921.943 1.483.943.561 0 .92-.202 1.437-.719.382-.381.674-.718.944-.943"/></svg></a>
       <a class="btn small primary gh-dl" href="/download/"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg><span>Download</span></a>
@@ -41,39 +42,129 @@
   </div>
 </header>
 <div class="themes-pop" id="themes" role="dialog" aria-labelledby="themes-title">
-  <h2 id="themes-title">Colours</h2>
+  <h2 id="themes-title">Colors</h2>
   <p>The server’s own 15 themes, for this site. <a href="/try/">Try each one with every layout</a>.</p>
   <div class="swatches" role="radiogroup" aria-label="Themes">
     <button type="button" class="swatch" role="radio" aria-checked="false" data-theme="default" data-pv="default"><span class="pv"><i></i><u></u><b></b></span><span class="nm"><span>Witty</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span></button>
     <button type="button" class="swatch" role="radio" aria-checked="false" data-theme="light" data-pv="light"><span class="pv"><i></i><u></u><b></b></span><span class="nm"><span>Light</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span></button>
     <button type="button" class="swatch" role="radio" aria-checked="false" data-theme="midnight" data-pv="midnight"><span class="pv"><i></i><u></u><b></b></span><span class="nm"><span>Midnight</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span></button>
     <button type="button" class="swatch" role="radio" aria-checked="false" data-theme="oled" data-pv="oled"><span class="pv"><i></i><u></u><b></b></span><span class="nm"><span>True black</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span></button>
-    <button type="button" class="swatch" role="radio" aria-checked="false" data-theme="evergreen" data-pv="evergreen"><span class="pv"><i></i><u></u><b></b></span><span class="nm"><span>Evergreen</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span></button>
     <button type="button" class="swatch" role="radio" aria-checked="false" data-theme="cinema" data-pv="cinema"><span class="pv"><i></i><u></u><b></b></span><span class="nm"><span>Cinema</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span></button>
+    <button type="button" class="swatch" role="radio" aria-checked="false" data-theme="evergreen" data-pv="evergreen"><span class="pv"><i></i><u></u><b></b></span><span class="nm"><span>Evergreen</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span></button>
     <button type="button" class="swatch" role="radio" aria-checked="false" data-theme="paper" data-pv="paper"><span class="pv"><i></i><u></u><b></b></span><span class="nm"><span>Paper</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span></button>
-    <button type="button" class="swatch" role="radio" aria-checked="false" data-theme="contrast" data-pv="contrast"><span class="pv"><i></i><u></u><b></b></span><span class="nm"><span>High contrast</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span></button>
-    <button type="button" class="swatch" role="radio" aria-checked="false" data-theme="aeroday" data-pv="aeroday"><span class="pv"><i></i><u></u><b></b></span><span class="nm"><span>Aero Day</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span></button>
-    <button type="button" class="swatch" role="radio" aria-checked="false" data-theme="aeroaurora" data-pv="aeroaurora"><span class="pv"><i></i><u></u><b></b></span><span class="nm"><span>Aero Aurora</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span></button>
-    <button type="button" class="swatch" role="radio" aria-checked="false" data-theme="aeromeadow" data-pv="aeromeadow"><span class="pv"><i></i><u></u><b></b></span><span class="nm"><span>Aero Meadow</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span></button>
-    <button type="button" class="swatch" role="radio" aria-checked="false" data-theme="aerosunset" data-pv="aerosunset"><span class="pv"><i></i><u></u><b></b></span><span class="nm"><span>Aero Sunset</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span></button>
     <button type="button" class="swatch" role="radio" aria-checked="false" data-theme="cable" data-pv="cable"><span class="pv"><i></i><u></u><b></b></span><span class="nm"><span>Cable blue</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span></button>
     <button type="button" class="swatch" role="radio" aria-checked="false" data-theme="satellite" data-pv="satellite"><span class="pv"><i></i><u></u><b></b></span><span class="nm"><span>Satellite</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span></button>
     <button type="button" class="swatch" role="radio" aria-checked="false" data-theme="teletext" data-pv="teletext"><span class="pv"><i></i><u></u><b></b></span><span class="nm"><span>Teletext</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span></button>
+    <button type="button" class="swatch" role="radio" aria-checked="false" data-theme="contrast" data-pv="contrast"><span class="pv"><i></i><u></u><b></b></span><span class="nm"><span>High contrast</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span></button>
+    <button type="button" class="swatch" role="radio" aria-checked="false" data-theme="aeroaurora" data-pv="aeroaurora"><span class="pv"><i></i><u></u><b></b></span><span class="nm"><span>Aero Aurora</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span></button>
+    <button type="button" class="swatch" role="radio" aria-checked="false" data-theme="aeroday" data-pv="aeroday"><span class="pv"><i></i><u></u><b></b></span><span class="nm"><span>Aero Day</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span></button>
+    <button type="button" class="swatch" role="radio" aria-checked="false" data-theme="aeromeadow" data-pv="aeromeadow"><span class="pv"><i></i><u></u><b></b></span><span class="nm"><span>Aero Meadow</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span></button>
+    <button type="button" class="swatch" role="radio" aria-checked="false" data-theme="aerosunset" data-pv="aerosunset"><span class="pv"><i></i><u></u><b></b></span><span class="nm"><span>Aero Sunset</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span></button>
   </div>
   <button type="button" class="btn small ghost auto" aria-pressed="false"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg><span>Match my device<span class="auto-now"></span></span></button>
 </div>
 <main id="main">
 
-<header class="page-head">
+<div class="docs-panels">
+<header class="page-head docs-head">
   <div class="wrap">
     
     <p class="eyebrow">Docs</p>
     <h1>Guides to WittyMediaServer</h1>
-    <p class="lead">Installing it, setting it up, adding your media and keeping your server running. The same guides are inside the app, under Help.</p>
+    <p class="lead">Choose the version you have. Each guide says which one it describes.</p>
     
-    <div class="btn-row"><a class="btn primary" href="/docs/getting-started/">Getting started<svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="btn" href="/docs/install/"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>Installing</a></div>
+    <div class="btn-row"><div class="docs-ver"><span class="ver-pick"><label class="sr-only" for="docs-ver">Docs version</label><select id="docs-ver" data-docs-pick title="Docs version"><option value="#testing-guides" data-id="testing" selected>Testing guides</option><option value="#release-guides" data-id="release">0.9.5-alpha guides</option></select></span><noscript><a href="#testing-guides" aria-current="true">Testing guides</a> <a href="#release-guides">0.9.5-alpha guides</a></noscript></div></div>
   </div>
 </header>
+<section data-docs-panel="testing" id="testing-guides" aria-labelledby="testing-title">
+<div class="wrap docs-hub">
+  <div class="docs-panel-head">
+    <h2 id="testing-title">Testing version</h2>
+    <p>These guides describe the testing version, which isn’t released yet. They haven’t all been tried.</p>
+  </div>
+  <section class="docs-group" aria-labelledby="testing-start">
+    <div class="docs-group-head"><span class="tile"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z"/><path d="M19 15l.8 2.2L22 18l-2.2.8L19 21l-.8-2.2L16 18l2.2-.8z"/></svg></span><h3 id="testing-start">Start here</h3></div>
+    <div class="grid four">
+      <a class="card doc-card" href="/docs/next/install/">
+        <h4>Install</h4>
+        <p>Install the server on the computer that holds your media.</p>
+        <span class="go">Read<svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+      </a>
+      <a class="card doc-card" href="/docs/next/first-setup/">
+        <h4>First setup</h4>
+        <p>Setup happens in a web browser, in six steps: welcome, your account, modules, your media, look and finish.</p>
+        <span class="go">Read<svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+      </a>
+      <a class="card doc-card" href="/docs/next/add-media/">
+        <h4>Add your media</h4>
+        <p>Your files stay where they are.</p>
+        <span class="go">Read<svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+      </a>
+      <a class="card doc-card" href="/docs/next/upgrade/">
+        <h4>Upgrade from an earlier beta</h4>
+        <p>Setup can bring your earlier server&#39;s things over.</p>
+        <span class="go">Read<svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+      </a>
+    </div>
+  </section>
+  <section class="docs-group" aria-labelledby="testing-play">
+    <div class="docs-group-head"><span class="tile"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 4v16M17 4v16M3 9h4M3 15h4M17 9h4M17 15h4"/></svg></span><h3 id="testing-play">Watching and playing</h3></div>
+    <div class="grid four">
+      <a class="card doc-card" href="/docs/next/tv/">
+        <h4>Watch on a TV</h4>
+        <p>The app can find the server on your home network.</p>
+        <span class="go">Read<svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+      </a>
+      <a class="card doc-card" href="/docs/next/live-tv/">
+        <h4>Live TV</h4>
+        <p>Live TV comes from the WittyTuner module.</p>
+        <span class="go">Read<svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+      </a>
+      <a class="card doc-card" href="/docs/next/discs/">
+        <h4>Discs</h4>
+        <p>Disc images and disc folders play with the right module: WittyDVD for DVDs, WittyBluray for Blu-rays, WittyCD for audio CD images.</p>
+        <span class="go">Read<svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+      </a>
+      <a class="card doc-card" href="/docs/next/games/">
+        <h4>Games</h4>
+        <p>Play your own console games in a browser or the app.</p>
+        <span class="go">Read<svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+      </a>
+    </div>
+  </section>
+  <section class="docs-group" aria-labelledby="testing-running">
+    <div class="docs-group-head"><span class="tile"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="4" width="18" height="7" rx="2"/><rect x="3" y="13" width="18" height="7" rx="2"/><path d="M7 7.5h.01M7 16.5h.01"/></svg></span><h3 id="testing-running">Running and building</h3></div>
+    <div class="grid four">
+      <a class="card doc-card" href="/docs/next/away-from-home/">
+        <h4>Away from home</h4>
+        <p>Use your server from your phone, TV or laptop when you are somewhere else.</p>
+        <span class="go">Read<svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+      </a>
+      <a class="card doc-card" href="/docs/next/backups/">
+        <h4>Backups</h4>
+        <p>A backup is one ZIP file with your libraries, settings, accounts and watch history.</p>
+        <span class="go">Read<svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+      </a>
+      <a class="card doc-card" href="/docs/next/troubleshooting/">
+        <h4>When something goes wrong</h4>
+        <p>Start with Settings → Repair.</p>
+        <span class="go">Read<svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+      </a>
+      <a class="card doc-card" href="/docs/next/modules-reference/">
+        <h4>Modules reference</h4>
+        <p>For people who make modules.</p>
+        <span class="go">Read<svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+      </a>
+    </div>
+  </section>
+</div>
+</section>
+<section data-docs-panel="release" id="release-guides" aria-labelledby="release-title">
+<div class="wrap docs-panel-head docs-release-head">
+  <h2 id="release-title">Version 0.9.5-alpha</h2>
+  <p>These guides describe 0.9.5-alpha, the published release. The same guides are inside the app, under Help.</p>
+  <div class="btn-row"><a class="btn primary" href="/docs/getting-started/">Getting started<svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="btn" href="/docs/install/"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>Installing</a></div>
+</div>
 <nav class="docs-jump" aria-label="Groups of guides">
   <div class="wrap">
     <a class="chip" href="#start"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z"/><path d="M19 15l.8 2.2L22 18l-2.2.8L19 21l-.8-2.2L16 18l2.2-.8z"/></svg>Start here</a>
@@ -94,50 +185,50 @@
     <div class="docs-group-head">
       <span class="tile"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z"/><path d="M19 15l.8 2.2L22 18l-2.2.8L19 21l-.8-2.2L16 18l2.2-.8z"/></svg></span>
       <div class="stack tight">
-        <h2 id="start">Start here</h2>
+        <h3 id="start">Start here</h3>
         <p>What it needs, installing it, your first film, and everyone in your home signed in.</p>
       </div>
     </div>
-    <div class="grid three">
+    <div class="grid four">
       <a class="card doc-card" href="/docs/getting-started/">
-        <h3>Getting started</h3>
+        <h4>Getting started</h4>
         <p>This guide takes you from nothing to a film playing on your screen.</p>
-        <span class="go">Read <span class="muted">· changed 29 Nov 2026</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        <span class="go">Read <span class="muted">· changed Nov 29, 2026</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
       </a>
       <a class="card doc-card" href="/docs/hardware/">
-        <h3>What hardware it needs</h3>
+        <h4>What hardware it needs</h4>
         <p>What the server takes from the computer it runs on, from measurements rather than guesses, so you can tell whether an old computer, a small board or a NAS is enough.</p>
-        <span class="go">Read <span class="muted">· changed 29 Nov 2026</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        <span class="go">Read <span class="muted">· changed Nov 29, 2026</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
       </a>
       <a class="card doc-card" href="/docs/install/">
-        <h3>Installing WittyMediaServer</h3>
+        <h4>Installing WittyMediaServer</h4>
         <p>Install the server on Windows, macOS, Linux, FreeBSD, a NAS or in a container, keep it up to date, and find out what each program does.</p>
-        <span class="go">Read <span class="muted">· changed 30 Nov 2026</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        <span class="go">Read <span class="muted">· changed Nov 30, 2026</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
       </a>
       <a class="card doc-card" href="/docs/first-time-setup/">
-        <h3>First-time setup, step by step</h3>
+        <h4>First-time setup, step by step</h4>
         <p>First-time setup happens in a web browser only.</p>
-        <span class="go">Read <span class="muted">· changed 29 Nov 2026</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        <span class="go">Read <span class="muted">· changed Nov 29, 2026</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
       </a>
       <a class="card doc-card" href="/docs/apps/">
-        <h3>Apps and devices</h3>
+        <h4>Apps and devices</h4>
         <p>Every way to reach your server, and how to connect an app.</p>
-        <span class="go">Read <span class="muted">· changed 29 Nov 2026</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        <span class="go">Read <span class="muted">· changed Nov 29, 2026</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
       </a>
       <a class="card doc-card" href="/docs/accounts/">
-        <h3>Accounts and profiles</h3>
+        <h4>Accounts and profiles</h4>
         <p>This guide helps you add the people who use your server, decide what each may do, and look after passwords and sign-ins.</p>
-        <span class="go">Read <span class="muted">· changed 29 Nov 2026</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        <span class="go">Read <span class="muted">· changed Nov 29, 2026</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
       </a>
       <a class="card doc-card" href="/docs/profiles/">
-        <h3>Profiles and parental controls</h3>
+        <h4>Profiles and parental controls</h4>
         <p>This guide is for a household sharing one server: a TV everyone uses, a tablet that changes hands, children who should see less and for less time.</p>
-        <span class="go">Read <span class="muted">· changed 29 Nov 2026</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        <span class="go">Read <span class="muted">· changed Nov 29, 2026</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
       </a>
       <a class="card doc-card" href="/docs/troubleshooting/">
-        <h3>Troubleshooting</h3>
+        <h4>Troubleshooting</h4>
         <p>Find what you&#39;re seeing in the lists below, and what to do about it.</p>
-        <span class="go">Read <span class="muted">· changed 29 Nov 2026</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        <span class="go">Read <span class="muted">· changed Nov 29, 2026</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
       </a>
     </div>
   </section>
@@ -145,50 +236,50 @@
     <div class="docs-group-head">
       <span class="tile"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="8" width="18" height="11" rx="1.5"/><path d="M7 8v11M11 8v11M15 8v11M6 8l2-3h8l2 3"/></svg></span>
       <div class="stack tight">
-        <h2 id="docker">Docker and NAS</h2>
+        <h3 id="docker">Docker and NAS</h3>
         <p>The server in Docker, on a Linux machine or on each maker’s NAS.</p>
       </div>
     </div>
-    <div class="grid three">
+    <div class="grid four">
       <a class="card doc-card" href="/docs/docker/">
-        <h3>Docker</h3>
+        <h4>Docker</h4>
         <p>WittyMediaServer in a container, on a NAS, a Linux server or Docker Desktop: the image, its tags, the folders and settings it uses, hardware transcoding, hardening, a reverse proxy, and updating.</p>
-        <span class="go">Read <span class="muted">· changed 2 Dec 2026</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        <span class="go">Read <span class="muted">· changed Dec 2, 2026</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
       </a>
       <a class="card doc-card" href="/docs/docker-linux/">
-        <h3>Docker on a Linux machine</h3>
+        <h4>Docker on a Linux machine</h4>
         <p>WittyMediaServer with Docker on any Linux computer or server, such as Debian, Ubuntu, Fedora or OpenMediaVault, with Intel, AMD or NVIDIA graphics for hardware transcoding.</p>
-        <span class="go">Read <span class="muted">· changed 2 Dec 2026</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        <span class="go">Read <span class="muted">· changed Dec 2, 2026</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
       </a>
       <a class="card doc-card" href="/docs/docker-synology/">
-        <h3>Docker on a Synology NAS</h3>
+        <h4>Docker on a Synology NAS</h4>
         <p>WittyMediaServer in Container Manager on DSM 7.2 or later, with Intel graphics for hardware transcoding on the models that have it.</p>
-        <span class="go">Read <span class="muted">· changed 2 Dec 2026</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        <span class="go">Read <span class="muted">· changed Dec 2, 2026</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
       </a>
       <a class="card doc-card" href="/docs/docker-qnap/">
-        <h3>Docker on a QNAP NAS</h3>
+        <h4>Docker on a QNAP NAS</h4>
         <p>WittyMediaServer in Container Station 3 on QTS 5 or QuTS hero, with Intel or AMD graphics for hardware transcoding where the model has them.</p>
-        <span class="go">Read <span class="muted">· changed 2 Dec 2026</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        <span class="go">Read <span class="muted">· changed Dec 2, 2026</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
       </a>
       <a class="card doc-card" href="/docs/docker-unraid/">
-        <h3>Docker on Unraid</h3>
+        <h4>Docker on Unraid</h4>
         <p>WittyMediaServer on Unraid 6.12 or 7, from the template in this project or as a compose file, with Intel, AMD or NVIDIA graphics for hardware transcoding.</p>
-        <span class="go">Read <span class="muted">· changed 2 Dec 2026</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        <span class="go">Read <span class="muted">· changed Dec 2, 2026</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
       </a>
       <a class="card doc-card" href="/docs/docker-truenas/">
-        <h3>Docker on TrueNAS SCALE</h3>
+        <h4>Docker on TrueNAS SCALE</h4>
         <p>WittyMediaServer as a custom app on TrueNAS SCALE 24.10 (Electric Eel) or later, which runs apps with Docker, with Intel, AMD or NVIDIA graphics for hardware transcoding.</p>
-        <span class="go">Read <span class="muted">· changed 2 Dec 2026</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        <span class="go">Read <span class="muted">· changed Dec 2, 2026</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
       </a>
       <a class="card doc-card" href="/docs/docker-asustor/">
-        <h3>Docker on an Asustor NAS</h3>
+        <h4>Docker on an Asustor NAS</h4>
         <p>WittyMediaServer on ADM 4.2 or later, with Portainer to create it from a compose file, and Intel graphics for hardware transcoding where the model has them.</p>
-        <span class="go">Read <span class="muted">· changed 2 Dec 2026</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        <span class="go">Read <span class="muted">· changed Dec 2, 2026</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
       </a>
       <a class="card doc-card" href="/docs/docker-ugreen/">
-        <h3>Docker on a UGREEN NAS</h3>
+        <h4>Docker on a UGREEN NAS</h4>
         <p>WittyMediaServer on a UGREEN NASync (UGOS Pro), with its Intel graphics for hardware transcoding.</p>
-        <span class="go">Read <span class="muted">· changed 2 Dec 2026</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        <span class="go">Read <span class="muted">· changed Dec 2, 2026</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
       </a>
     </div>
   </section>
@@ -196,55 +287,55 @@
     <div class="docs-group-head">
       <span class="tile"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 4v16M17 4v16M3 9h4M3 15h4M17 9h4M17 15h4"/></svg></span>
       <div class="stack tight">
-        <h2 id="watch">Watching and listening</h2>
+        <h3 id="watch">Watching and listening</h3>
         <p>The player, watch parties, and everything you can watch, hear and read on your server.</p>
       </div>
     </div>
     <div class="grid three">
       <a class="card doc-card" href="/docs/playing/">
-        <h3>Watching and listening</h3>
+        <h4>Watching and listening</h4>
         <p>Use this guide to get the most from the player: its controls and keys, tracks and subtitles, and what happens behind the picture.</p>
-        <span class="go">Read <span class="muted">· changed 8 Dec 2026</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        <span class="go">Read <span class="muted">· changed Dec 8, 2026</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
       </a>
       <a class="card doc-card" href="/docs/syncplay/">
-        <h3>Watch parties</h3>
+        <h4>Watch parties</h4>
         <p>Watch something with other people at the same moment, each on their own screen, at home or far away.</p>
-        <span class="go">Read <span class="muted">· changed 29 Nov 2026</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        <span class="go">Read <span class="muted">· changed Nov 29, 2026</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
       </a>
       <a class="card doc-card" href="/docs/music/">
-        <h3>Music, audiobooks and podcasts</h3>
+        <h4>Music, audiobooks and podcasts</h4>
         <p>Use this guide to set up your music, audiobooks and podcasts, and to get the most from the player: the queue, stations, the full-screen player, the visualizer, sound settings and audio CDs.</p>
-        <span class="go">Read <span class="muted">· changed 29 Nov 2026</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        <span class="go">Read <span class="muted">· changed Nov 29, 2026</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
       </a>
       <a class="card doc-card" href="/docs/lyrics-karaoke/">
-        <h3>Lyrics and karaoke</h3>
+        <h4>Lyrics and karaoke</h4>
         <p>Use this guide to get words that follow your music, sing along in karaoke, add your own lyrics, and fix them when they&#39;re wrong.</p>
-        <span class="go">Read <span class="muted">· changed 29 Nov 2026</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        <span class="go">Read <span class="muted">· changed Nov 29, 2026</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
       </a>
       <a class="card doc-card" href="/docs/books/">
-        <h3>Books, PDFs and comics</h3>
+        <h4>Books, PDFs and comics</h4>
         <p>Use this guide to set up a library of books, PDFs, comics and manga, and read them with your place, bookmarks, highlights and notes kept on your server.</p>
-        <span class="go">Read <span class="muted">· changed 29 Nov 2026</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        <span class="go">Read <span class="muted">· changed Nov 29, 2026</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
       </a>
       <a class="card doc-card" href="/docs/photos/">
-        <h3>Photos</h3>
+        <h4>Photos</h4>
         <p>Use this guide to set up a gallery of your own pictures and clips, then browse it by timeline, albums, folders and map, upload to it and share from it.</p>
-        <span class="go">Read <span class="muted">· changed 29 Nov 2026</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        <span class="go">Read <span class="muted">· changed Nov 29, 2026</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
       </a>
       <a class="card doc-card" href="/docs/creator-videos/">
-        <h3>Creator videos, music videos and concerts</h3>
+        <h4>Creator videos, music videos and concerts</h4>
         <p>Use this guide to lay out your archive of creators&#39; videos the way people know from video sites, with subscriptions, a page per channel, comments and what&#39;s next.</p>
-        <span class="go">Read <span class="muted">· changed 2 Nov 2026</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        <span class="go">Read <span class="muted">· changed Nov 2, 2026</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
       </a>
       <a class="card doc-card" href="/docs/shorts/">
-        <h3>Vertical videos</h3>
+        <h4>Vertical videos</h4>
         <p>Use this guide to set up a feed of vertical videos from files you already have, with likes, comments, creators and a For You page worked out on your server alone.</p>
-        <span class="go">Read <span class="muted">· changed 2 Nov 2026</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        <span class="go">Read <span class="muted">· changed Nov 2, 2026</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
       </a>
       <a class="card doc-card" href="/docs/collections/">
-        <h3>Collections, radio and Your year</h3>
+        <h4>Collections, radio and Your year</h4>
         <p>Gather things from any library into lists, listen to internet radio stations, and see what you watched and listened to this year.</p>
-        <span class="go">Read <span class="muted">· changed 2 Nov 2026</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        <span class="go">Read <span class="muted">· changed Nov 2, 2026</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
       </a>
     </div>
   </section>
@@ -252,40 +343,40 @@
     <div class="docs-group-head">
       <span class="tile"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3l9 5-9 5-9-5z"/><path d="M3 13l9 5 9-5"/></svg></span>
       <div class="stack tight">
-        <h2 id="libraries">Libraries</h2>
+        <h3 id="libraries">Libraries</h3>
         <p>Adding your folders, naming your files, and putting wrong details right.</p>
       </div>
     </div>
     <div class="grid three">
       <a class="card doc-card" href="/docs/libraries/">
-        <h3>Libraries</h3>
-        <p>This guide helps you add your media, lay out and name your files so they&#39;re recognised, and decide who sees what.</p>
-        <span class="go">Read <span class="muted">· changed 29 Nov 2026</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        <h4>Libraries</h4>
+        <p>This guide helps you add your media, lay out and name your files so they&#39;re recognized, and decide who sees what.</p>
+        <span class="go">Read <span class="muted">· changed Nov 29, 2026</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
       </a>
       <a class="card doc-card" href="/docs/media-types/">
-        <h3>What each media type supports</h3>
+        <h4>What each media type supports</h4>
         <p>Use this guide to choose what to add to your server: for each kind of media, it says which library to make, which files it takes, what works, what needs a module, and what&#39;s refused.</p>
-        <span class="go">Read <span class="muted">· changed 23 Nov 2026</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        <span class="go">Read <span class="muted">· changed Nov 23, 2026</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
       </a>
       <a class="card doc-card" href="/docs/supported-formats/">
-        <h3>Supported formats</h3>
+        <h4>Supported formats</h4>
         <p>This page is made from the server&#39;s own list of formats (internal/mediatypes), so it always matches what the server does.</p>
-        <span class="go">Read <span class="muted">· changed 2 Nov 2026</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        <span class="go">Read <span class="muted">· changed Nov 2, 2026</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
       </a>
       <a class="card doc-card" href="/docs/metadata/">
-        <h3>Where details come from</h3>
+        <h4>Where details come from</h4>
         <p>Learn how the server finds titles, plots, posters and ratings for what&#39;s on it, what each source needs and what it&#39;s sent, and what the optional logos and streaming listings mean.</p>
-        <span class="go">Read <span class="muted">· changed 16 Dec 2026</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        <span class="go">Read <span class="muted">· changed Dec 16, 2026</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
       </a>
       <a class="card doc-card" href="/docs/fixing-metadata/">
-        <h3>Fixing wrong details</h3>
+        <h4>Fixing wrong details</h4>
         <p>Put right a wrong match, title, poster or episode number, on one title or hundreds.</p>
-        <span class="go">Read <span class="muted">· changed 24 Nov 2026</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        <span class="go">Read <span class="muted">· changed Nov 24, 2026</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
       </a>
       <a class="card doc-card" href="/docs/metadata-folder/">
-        <h3>The metadata folder</h3>
+        <h4>The metadata folder</h4>
         <p>Look inside the folder of plain text files the server can write for your titles, fix what&#39;s wrong with any text editor, and know what&#39;s safe to change.</p>
-        <span class="go">Read <span class="muted">· changed 11 Nov 2026</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        <span class="go">Read <span class="muted">· changed Nov 11, 2026</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
       </a>
     </div>
   </section>
@@ -293,25 +384,25 @@
     <div class="docs-group-head">
       <span class="tile"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="2.5"/><path d="M7.5 7.5a6.4 6.4 0 0 1 3-1.8"/></svg></span>
       <div class="stack tight">
-        <h2 id="discs">Discs</h2>
+        <h3 id="discs">Discs</h3>
         <p>DVDs and Blu-rays with their real menus, and checking a disc that won’t play.</p>
       </div>
     </div>
     <div class="grid three">
       <a class="card doc-card" href="/docs/dvd/">
-        <h3>DVDs</h3>
+        <h4>DVDs</h4>
         <p>Use this guide to add DVD images and folders to your server and play them with their real menus, in a browser.</p>
-        <span class="go">Read <span class="muted">· changed 29 Nov 2026</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        <span class="go">Read <span class="muted">· changed Nov 29, 2026</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
       </a>
       <a class="card doc-card" href="/docs/bluray/">
-        <h3>Blu-rays</h3>
+        <h4>Blu-rays</h4>
         <p>Use this guide to add Blu-ray images and folders to your server, play them with their real menus in a browser, and decide about discs with Java menus.</p>
-        <span class="go">Read <span class="muted">· changed 29 Nov 2026</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        <span class="go">Read <span class="muted">· changed Nov 29, 2026</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
       </a>
       <a class="card doc-card" href="/docs/diagnoser/">
-        <h3>WittyDiagnoser</h3>
+        <h4>WittyDiagnoser</h4>
         <p>Check a disc that won&#39;t play or a drive that misbehaves, and read in plain words what&#39;s wrong.</p>
-        <span class="go">Read <span class="muted">· changed 29 Nov 2026</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        <span class="go">Read <span class="muted">· changed Nov 29, 2026</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
       </a>
     </div>
   </section>
@@ -319,20 +410,20 @@
     <div class="docs-group-head">
       <span class="tile"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 8h12a4 4 0 0 1 4 4v1.5a3.5 3.5 0 0 1-6.3 2.1L14.5 14h-5l-1.2 1.6A3.5 3.5 0 0 1 2 13.5V12a4 4 0 0 1 4-4z"/><path d="M7 11v3M5.5 12.5h3"/><circle cx="16" cy="11.5" r=".6"/><circle cx="18" cy="13.5" r=".6"/></svg></span>
       <div class="stack tight">
-        <h2 id="games">Games</h2>
+        <h3 id="games">Games</h3>
         <p>Your own games, streamed from the server, and the PCs you play on.</p>
       </div>
     </div>
     <div class="grid three">
       <a class="card doc-card" href="/docs/games/">
-        <h3>Games</h3>
+        <h4>Games</h4>
         <p>Play your own console games in a browser or the app, with whatever controller you have.</p>
-        <span class="go">Read <span class="muted">· changed 7 Dec 2026</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        <span class="go">Read <span class="muted">· changed Dec 7, 2026</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
       </a>
       <a class="card doc-card" href="/docs/game-rigs/">
-        <h3>Game PCs</h3>
+        <h4>Game PCs</h4>
         <p>Play the games on any PC running Sunshine, in your browser or the app, through this server.</p>
-        <span class="go">Read <span class="muted">· changed 16 Dec 2026</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        <span class="go">Read <span class="muted">· changed Dec 16, 2026</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
       </a>
     </div>
   </section>
@@ -340,20 +431,20 @@
     <div class="docs-group-head">
       <span class="tile"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="6" width="18" height="13" rx="2"/><path d="M8 2l4 4 4-4"/></svg></span>
       <div class="stack tight">
-        <h2 id="tv">TV</h2>
+        <h3 id="tv">TV</h3>
         <p>TV shows, your own channels, live TV and the guide.</p>
       </div>
     </div>
     <div class="grid three">
       <a class="card doc-card" href="/docs/tv/">
-        <h3>TV shows</h3>
-        <p>Use this guide to add TV shows, name their files so each episode is recognised, and fix a show that was matched wrongly.</p>
-        <span class="go">Read <span class="muted">· changed 14 Nov 2026</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        <h4>TV shows</h4>
+        <p>Use this guide to add TV shows, name their files so each episode is recognized, and fix a show that was matched wrongly.</p>
+        <span class="go">Read <span class="muted">· changed Nov 14, 2026</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
       </a>
       <a class="card doc-card" href="/docs/channels/">
-        <h3>Channels and live TV</h3>
+        <h4>Channels and live TV</h4>
         <p>Use this guide to make always-on TV channels from your own library, add live TV from tuners and IPTV, and find your way around the guide.</p>
-        <span class="go">Read <span class="muted">· changed 16 Dec 2026</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        <span class="go">Read <span class="muted">· changed Dec 16, 2026</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
       </a>
     </div>
   </section>
@@ -361,25 +452,25 @@
     <div class="docs-group-head">
       <span class="tile"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3a9 9 0 1 0 0 18c1.1 0 1.7-.8 1.7-1.7 0-.5-.2-.9-.5-1.2-.3-.3-.5-.7-.5-1.2 0-.9.8-1.7 1.7-1.7H16a5 5 0 0 0 5-5c0-4-4-7.2-9-7.2z"/><circle cx="7.5" cy="11" r="1.2"/><circle cx="10.5" cy="7.3" r="1.2"/><circle cx="15" cy="7.8" r="1.2"/></svg></span>
       <div class="stack tight">
-        <h2 id="settings">Settings</h2>
+        <h3 id="settings">Settings</h3>
         <p>Where every setting lives, the modules you add, and how it looks.</p>
       </div>
     </div>
     <div class="grid three">
       <a class="card doc-card" href="/docs/settings/">
-        <h3>Settings tour</h3>
+        <h4>Settings tour</h4>
         <p>Use this guide to find where a setting lives and what it does.</p>
-        <span class="go">Read <span class="muted">· changed 29 Nov 2026</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        <span class="go">Read <span class="muted">· changed Nov 29, 2026</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
       </a>
       <a class="card doc-card" href="/docs/module-store/">
-        <h3>Modules and the store</h3>
+        <h4>Modules and the store</h4>
         <p>Modules are the parts of WittyMediaServer you can add and take away.</p>
-        <span class="go">Read <span class="muted">· changed 3 Dec 2026</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        <span class="go">Read <span class="muted">· changed Dec 3, 2026</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
       </a>
       <a class="card doc-card" href="/docs/themes/">
-        <h3>Themes</h3>
-        <p>A theme changes how WittyMediaServer looks: its colours, its corners, even its font.</p>
-        <span class="go">Read <span class="muted">· changed 29 Nov 2026</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        <h4>Themes</h4>
+        <p>A theme changes how WittyMediaServer looks: its colors, its corners, even its font.</p>
+        <span class="go">Read <span class="muted">· changed Nov 29, 2026</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
       </a>
     </div>
   </section>
@@ -387,70 +478,70 @@
     <div class="docs-group-head">
       <span class="tile"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="4" width="18" height="7" rx="2"/><rect x="3" y="13" width="18" height="7" rx="2"/><path d="M7 7.5h.01M7 16.5h.01"/></svg></span>
       <div class="stack tight">
-        <h2 id="server">Running a server</h2>
+        <h3 id="server">Running a server</h3>
         <p>Reaching it from away, keeping it healthy, converting video and the command line.</p>
       </div>
     </div>
-    <div class="grid three">
+    <div class="grid four">
       <a class="card doc-card" href="/docs/remote/">
-        <h3>Remote access</h3>
+        <h4>Remote access</h4>
         <p>Use this guide to reach your server safely when you&#39;re away from home.</p>
-        <span class="go">Read <span class="muted">· changed 30 Nov 2026</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        <span class="go">Read <span class="muted">· changed Nov 30, 2026</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
       </a>
       <a class="card doc-card" href="/docs/backup/">
-        <h3>Backup and restore</h3>
+        <h4>Backup and restore</h4>
         <p>Keep a copy of your server&#39;s data and metadata in one ZIP file, and bring it back after a reset, a failed drive or a move to another machine.</p>
-        <span class="go">Read <span class="muted">· changed 29 Nov 2026</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        <span class="go">Read <span class="muted">· changed Nov 29, 2026</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
       </a>
       <a class="card doc-card" href="/docs/repair/">
-        <h3>Repair</h3>
+        <h4>Repair</h4>
         <p>Find and fix problems with the server&#39;s own data and install, from Settings → Repair or from the command line when the server won&#39;t start.</p>
-        <span class="go">Read <span class="muted">· changed 29 Nov 2026</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        <span class="go">Read <span class="muted">· changed Nov 29, 2026</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
       </a>
       <a class="card doc-card" href="/docs/transcoding/">
-        <h3>Live transcoding</h3>
+        <h4>Live transcoding</h4>
         <p>Use this guide to choose the settings under Settings → Live transcoding, which decide what happens while someone watches a video their device can&#39;t play as it is.</p>
-        <span class="go">Read <span class="muted">· changed 29 Nov 2026</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        <span class="go">Read <span class="muted">· changed Nov 29, 2026</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
       </a>
       <a class="card doc-card" href="/docs/library-transcoding/">
-        <h3>Library transcoding</h3>
+        <h4>Library transcoding</h4>
         <p>Use this guide to convert the files in a library ahead of time, so they play without the server converting them while someone watches.</p>
-        <span class="go">Read <span class="muted">· changed 2 Nov 2026</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        <span class="go">Read <span class="muted">· changed Nov 2, 2026</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
       </a>
       <a class="card doc-card" href="/docs/tdarr/">
-        <h3>Using Tdarr</h3>
+        <h4>Using Tdarr</h4>
         <p>Use this guide to connect a Tdarr server you already run, so this server can show what it&#39;s doing and hand it files.</p>
-        <span class="go">Read <span class="muted">· changed 2 Nov 2026</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        <span class="go">Read <span class="muted">· changed Nov 2, 2026</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
       </a>
       <a class="card doc-card" href="/docs/tasks/">
-        <h3>Background tasks</h3>
+        <h4>Background tasks</h4>
         <p>See what your server is busy with, how far along it is and what went wrong, from the activity button in the top bar.</p>
-        <span class="go">Read <span class="muted">· changed 29 Nov 2026</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        <span class="go">Read <span class="muted">· changed Nov 29, 2026</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
       </a>
       <a class="card doc-card" href="/docs/stats/">
-        <h3>Server statistics</h3>
+        <h4>Server statistics</h4>
         <p>See what your server&#39;s machine, streams and libraries are doing, on a screen you arrange yourself.</p>
-        <span class="go">Read <span class="muted">· changed 14 Nov 2026</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        <span class="go">Read <span class="muted">· changed Nov 14, 2026</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
       </a>
       <a class="card doc-card" href="/docs/logging/">
-        <h3>Logs</h3>
+        <h4>Logs</h4>
         <p>Find out what the server was doing when something went wrong, and make a sanitized ZIP you can safely pass to someone helping you.</p>
-        <span class="go">Read <span class="muted">· changed 29 Nov 2026</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        <span class="go">Read <span class="muted">· changed Nov 29, 2026</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
       </a>
       <a class="card doc-card" href="/docs/config/">
-        <h3>Config file and folders</h3>
+        <h4>Config file and folders</h4>
         <p>Set what the server has to know before it starts: its port, where it keeps its data, and a few security switches that a web page can&#39;t change.</p>
-        <span class="go">Read <span class="muted">· changed 29 Nov 2026</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        <span class="go">Read <span class="muted">· changed Nov 29, 2026</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
       </a>
       <a class="card doc-card" href="/docs/reference/">
-        <h3>Command line reference</h3>
+        <h4>Command line reference</h4>
         <p>Look up every wittymediaserver command, and how to script the server through its API.</p>
-        <span class="go">Read <span class="muted">· changed 2 Dec 2026</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        <span class="go">Read <span class="muted">· changed Dec 2, 2026</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
       </a>
       <a class="card doc-card" href="/docs/uninstall/">
-        <h3>Uninstalling WittyMediaServer</h3>
+        <h4>Uninstalling WittyMediaServer</h4>
         <p>Remove WittyMediaServer from any system, keeping your library or deleting everything, and clean up by hand if something went wrong.</p>
-        <span class="go">Read <span class="muted">· changed 18 Nov 2026</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        <span class="go">Read <span class="muted">· changed Nov 18, 2026</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
       </a>
     </div>
   </section>
@@ -458,60 +549,60 @@
     <div class="docs-group-head">
       <span class="tile"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 9l3 3-3 3M12.5 15H17"/></svg></span>
       <div class="stack tight">
-        <h2 id="dev">For developers</h2>
+        <h3 id="dev">For developers</h3>
         <p>How the server, the apps and modules work inside, how it’s measured, and building it on a Mac.</p>
       </div>
     </div>
     <div class="grid three">
       <a class="card doc-card" href="/docs/pages/">
-        <h3>Pages and the menu</h3>
+        <h4>Pages and the menu</h4>
         <p>Home, each library, a title&#39;s page, Search and the main menu are described by the server, and every app draws them from that description.</p>
-        <span class="go">Read <span class="muted">· changed 12 Nov 2026</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        <span class="go">Read <span class="muted">· changed Nov 12, 2026</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
       </a>
       <a class="card doc-card" href="/docs/sdui/">
-        <h3>Server-Driven UI (SDUI)</h3>
+        <h4>Server-Driven UI (SDUI)</h4>
         <p>WittyMediaServer describes the pages of its apps as data.</p>
-        <span class="go">Read <span class="muted">· changed 8 Dec 2026</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        <span class="go">Read <span class="muted">· changed Dec 8, 2026</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
       </a>
       <a class="card doc-card" href="/docs/sdui-modules/">
-        <h3>Modules in server-driven UI</h3>
+        <h4>Modules in server-driven UI</h4>
         <p>A module&#39;s part of every app is data that ships with the module.</p>
-        <span class="go">Read <span class="muted">· changed 16 Dec 2026</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        <span class="go">Read <span class="muted">· changed Dec 16, 2026</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
       </a>
       <a class="card doc-card" href="/docs/remote-protocol/">
-        <h3>Remote Protocol</h3>
+        <h4>Remote Protocol</h4>
         <p>How one WittyMedia client plays on, and steers, another: a phone choosing what the TV plays, a tablet pausing the browser in the next room, a film handed from one screen to the next.</p>
-        <span class="go">Read <span class="muted">· changed 11 Nov 2026</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        <span class="go">Read <span class="muted">· changed Nov 11, 2026</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
       </a>
       <a class="card doc-card" href="/docs/p2p/">
-        <h3>Private connections</h3>
+        <h4>Private connections</h4>
         <p>For developers.</p>
-        <span class="go">Read <span class="muted">· changed 29 Nov 2026</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        <span class="go">Read <span class="muted">· changed Nov 29, 2026</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
       </a>
       <a class="card doc-card" href="/docs/gaming-stream/">
-        <h3>Games: one stream for every device</h3>
+        <h4>Games: one stream for every device</h4>
         <p>How a game&#39;s picture, sound and controls travel between the server and every client: browsers on computers and phones, the Apple app on Apple TV, iPhone, iPad and Vision Pro, and the Android app on phones, tablets and Android TV, at home and away.</p>
-        <span class="go">Read <span class="muted">· changed 29 Nov 2026</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        <span class="go">Read <span class="muted">· changed Nov 29, 2026</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
       </a>
       <a class="card doc-card" href="/docs/performance/">
-        <h3>Performance</h3>
+        <h4>Performance</h4>
         <p>How heavy the server is on the machine it runs on, measured the same way for each release so that one can be compared with the next.</p>
-        <span class="go">Read <span class="muted">· changed 24 Nov 2026</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        <span class="go">Read <span class="muted">· changed Nov 24, 2026</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
       </a>
       <a class="card doc-card" href="/docs/ffmpeg-benchmark/">
-        <h3>Measuring FFmpeg</h3>
+        <h4>Measuring FFmpeg</h4>
         <p>How to measure what FFmpeg costs the server when something plays, so that a change to how it&#39;s run can be judged by numbers before and after.</p>
-        <span class="go">Read <span class="muted">· changed 29 Nov 2026</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        <span class="go">Read <span class="muted">· changed Nov 29, 2026</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
       </a>
       <a class="card doc-card" href="/docs/macos/">
-        <h3>Working on a Mac</h3>
+        <h4>Working on a Mac</h4>
         <p>How to set up a Mac from nothing to build, run, test and package WittyMediaServer, where it keeps its files on a Mac, and what hasn&#39;t worked or hasn&#39;t been tried there yet.</p>
-        <span class="go">Read <span class="muted">· changed 29 Nov 2026</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        <span class="go">Read <span class="muted">· changed Nov 29, 2026</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
       </a>
       <a class="card doc-card" href="/docs/brand/">
-        <h3>The family&#39;s logo: orbitw</h3>
+        <h4>The family&#39;s logo: orbitw</h4>
         <p>Every logo, icon and background of WittyMediaServer, WittyMediaClient, WittyMediaPlayer, WittyReader, the modules and the website is drawn by one program, scripts/genicon, from the drawings in internal/brandart.</p>
-        <span class="go">Read <span class="muted">· changed 16 Nov 2026</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        <span class="go">Read <span class="muted">· changed Nov 16, 2026</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
       </a>
     </div>
   </section>
@@ -519,69 +610,71 @@
     <div class="docs-group-head">
       <span class="tile"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M9 6h11M9 12h11M9 18h11M4.5 6h.01M4.5 12h.01M4.5 18h.01"/></svg></span>
       <div class="stack tight">
-        <h2 id="more">More guides</h2>
+        <h3 id="more">More guides</h3>
         <p>Other guides from the server’s repository.</p>
       </div>
     </div>
     <div class="grid three">
       <a class="card doc-card" href="/docs/data-folder/">
-        <h3>The data folder</h3>
+        <h4>The data folder</h4>
         <p>WittyMediaServer keeps everything it makes in one folder: your library&#39;s details, accounts, settings, artwork, modules and logs.</p>
-        <span class="go">Read <span class="muted">· changed 29 Nov 2026</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        <span class="go">Read <span class="muted">· changed Nov 29, 2026</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
       </a>
       <a class="card doc-card" href="/docs/live-tv/">
-        <h3>Live TV: tuners, IPTV and the guide</h3>
+        <h4>Live TV: tuners, IPTV and the guide</h4>
         <p>Live TV comes from the WittyTuner module: network tuner boxes, IPTV playlists (M3U and M3U8), single streams, SAT&gt;IP, TV cards and capture devices.</p>
-        <span class="go">Read <span class="muted">· changed 29 Nov 2026</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        <span class="go">Read <span class="muted">· changed Nov 29, 2026</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
       </a>
       <a class="card doc-card" href="/docs/minimum-hardware/">
-        <h3>Minimum hardware</h3>
+        <h4>Minimum hardware</h4>
         <p>What kind of computer the server needs, in plain words, from figures measured on a deliberately small machine.</p>
-        <span class="go">Read <span class="muted">· changed 29 Nov 2026</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        <span class="go">Read <span class="muted">· changed Nov 29, 2026</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
       </a>
       <a class="card doc-card" href="/docs/modules-api6/">
-        <h3>Module API 6: a module owns its whole feature</h3>
+        <h4>Module API 6: a module owns its whole feature</h4>
         <p>For developers of modules and of the server: what a module of API 6 carries, what the server does with it, and how a module&#39;s feature reaches the apps unchanged.</p>
-        <span class="go">Read <span class="muted">· changed 16 Dec 2026</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        <span class="go">Read <span class="muted">· changed Dec 16, 2026</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
       </a>
       <a class="card doc-card" href="/docs/notifications/">
-        <h3>Notifications</h3>
+        <h4>Notifications</h4>
         <p>The bell in the top bar, beside the activity button, tells you what happened on your server while you weren&#39;t looking.</p>
-        <span class="go">Read <span class="muted">· changed 29 Nov 2026</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        <span class="go">Read <span class="muted">· changed Nov 29, 2026</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
       </a>
       <a class="card doc-card" href="/docs/post-update-setup/">
-        <h3>Post-update setup</h3>
+        <h4>Post-update setup</h4>
         <p>After the server starts on a new minor version for the first time (0.8 → 0.9, 0.9 → 0.10), an administrator finishes a short setup before anyone else can use it.</p>
-        <span class="go">Read <span class="muted">· changed 3 Dec 2026</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        <span class="go">Read <span class="muted">· changed Dec 3, 2026</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
       </a>
       <a class="card doc-card" href="/docs/settings-menu/">
-        <h3>The settings menu</h3>
+        <h4>The settings menu</h4>
         <p>One list of settings, drawn the same way by every client: the server&#39;s web pages (computer and phone widths), the web&#39;s TV mode, the desktop app (which shows the web pages), the Android phone and TV app, and the iPhone, iPad and Apple TV app.</p>
-        <span class="go">Read <span class="muted">· changed 29 Nov 2026</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        <span class="go">Read <span class="muted">· changed Nov 29, 2026</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
       </a>
       <a class="card doc-card" href="/docs/setup-flow/">
-        <h3>First-time setup: the flow</h3>
+        <h4>First-time setup: the flow</h4>
         <p>This page says what first-time setup asks, in what order, and why.</p>
-        <span class="go">Read <span class="muted">· changed 29 Nov 2026</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        <span class="go">Read <span class="muted">· changed Nov 29, 2026</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
       </a>
       <a class="card doc-card" href="/docs/translation/">
-        <h3>Translation</h3>
+        <h4>Translation</h4>
         <p>The web app&#39;s own words follow the language the server is set to: Settings or first-time setup&#39;s first screen, &quot;Language and time zone&quot;.</p>
-        <span class="go">Read <span class="muted">· changed 24 Nov 2026</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        <span class="go">Read <span class="muted">· changed Nov 24, 2026</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
       </a>
       <a class="card doc-card" href="/docs/tv-mode/">
-        <h3>TV mode: what a television offers</h3>
+        <h4>TV mode: what a television offers</h4>
         <p>A television is for browsing, watching, listening and playing, with a remote or a controller from across the room.</p>
-        <span class="go">Read <span class="muted">· changed 29 Nov 2026</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        <span class="go">Read <span class="muted">· changed Nov 29, 2026</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
       </a>
       <a class="card doc-card" href="/docs/ui-platforms/">
-        <h3>One fix, every screen</h3>
+        <h4>One fix, every screen</h4>
         <p>How an interface fix reaches the web app, the desktop app, Android, iOS, tvOS, TV and Plasma Bigscreen from one place.</p>
-        <span class="go">Read <span class="muted">· changed 29 Nov 2026</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        <span class="go">Read <span class="muted">· changed Nov 29, 2026</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
       </a>
     </div>
   </section>
   <p class="docs-foot muted">These guides are made from the <a href="https://github.com/wittywilla/WittyMediaServer/tree/alpha/docs" rel="noopener">server’s repository</a> each time the site is built. Spotted something wrong or unclear? <a href="https://github.com/wittywilla/WittyMediaServer/issues" rel="noopener">Tell us on GitHub</a>.</p>
+</div>
+</section>
 </div>
 </main>
 <footer class="footer">
@@ -590,7 +683,7 @@
       <div class="about">
         <a class="brand" href="/" aria-label="WittyMediaServer, home"><img src="/images/icon.svg?v=9cf5c423a5" alt="" width="34" height="34"><span>Witty<b>Media</b>Server</span></a>
         <p>Your media, right at home. Self-hosted, open source and yours.</p>
-        <p class="muted">Latest: <a href="/news/release/WittyMediaServer/v0.9.5-alpha/">WittyMediaServer 0.9.5-alpha</a>, 16 December 2026.</p>
+        <p class="muted">Latest: <a href="/download/alpha/#v-wittymediaserver-v0-9-5-alpha">WittyMediaServer 0.9.5-alpha</a>, December 16, 2026.</p>
         <p class="maker">Made by WittyWilla. More projects and links at <a href="https://wittywilla.online/" rel="noopener">wittywilla.online</a></p>
       </div>
       <div>
@@ -600,7 +693,9 @@
           <li><a href="/client/">WittyMediaClient</a></li>
           <li><a href="/player/">WittyMediaPlayer</a></li>
           <li><a href="/reader/">WittyReader</a></li>
+          <li><a href="/download/#apps">Standalone apps</a></li>
           <li><a href="/modules/">Modules</a></li>
+          <li><a href="/wittytube/">WittyTube</a></li>
         </ul>
       </div>
       <div>
@@ -608,6 +703,7 @@
         <ul>
           <li><a href="/start/">New to media servers?</a></li>
           <li><a href="/try/">Try the looks</a></li>
+          <li><a href="/karaoke/">Karaoke</a></li>
           <li><a href="/docs/">Docs and guides</a></li>
           <li><a href="/faq/">Questions and answers</a></li>
           <li><a href="/download/">Download</a></li>
@@ -639,7 +735,8 @@
     </div>
     <div class="base">
       <p>Alpha software: it changes quickly and can fail or lose data. Keep backups, including your data folder, before you upgrade. No media comes with WittyMediaServer. Copy-protected discs, encrypted broadcasts and encrypted game files are refused with a plain message. Nothing here unlocks them.</p>
-      <p>This site has no cookies, trackers or analytics. Your choice of colours is kept in your own browser. <a href="/privacy/">How this site handles privacy</a>. <span class="js-only"><a href="#themes" data-open-themes>Change the colours</a>.</span></p>
+      <p>Android, Android TV and Google TV are trademarks of Google LLC. Fire TV is a trademark of Amazon.com, Inc. or its affiliates. Meta, Meta Quest and Oculus are trademarks of Meta Platforms, Inc. Steam and SteamVR are trademarks and/or registered trademarks of Valve Corporation. WittyMediaServer is not affiliated with, sponsored by or endorsed by any of them.</p>
+      <p>This site has no cookies, trackers or analytics. Your choice of colors and release channel is kept in your own browser. <a href="/privacy/">How this site handles privacy</a>. <span class="js-only"><a href="#themes" data-open-themes>Change the colors</a>.</span></p>
       <p>WittyMediaServer, its modules and <a href="https://github.com/wittywilla/wittymediaserver.com" rel="noopener">this website</a> are open source under the <a href="https://www.gnu.org/licenses/agpl-3.0.html" rel="noopener">GNU Affero General Public License v3.0 (or later)</a>, and the apps under the <a href="https://www.gnu.org/licenses/gpl-3.0.html" rel="noopener">GNU General Public License v3.0 (or later)</a>. Every picture shows only openly licensed or public-domain media, <a href="/credits/">each credited</a>.</p>
     </div>
   </div>
@@ -648,9 +745,9 @@
 <div class="scrim"></div>
 <div class="drawer" id="drawer" role="dialog" aria-label="More pages">
   <h2>Pages</h2>
-  <nav aria-label="More pages"><a href="/client/"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="2" y="5" width="14" height="10" rx="1.5"/><path d="M6 19h6"/><rect x="17" y="8" width="5" height="12" rx="1"/></svg>Client</a><a href="/karaoke/"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M9 18V6l11-2v12"/><circle cx="6.5" cy="18" r="2.5"/><circle cx="17.5" cy="16" r="2.5"/></svg>Karaoke</a><a href="/remote/"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="9" y="2" width="6" height="5" rx="1"/><rect x="2" y="17" width="6" height="5" rx="1"/><rect x="16" y="17" width="6" height="5" rx="1"/><path d="M12 7v5M5 17v-2.5h14V17"/></svg>Remote</a><a href="/modules/"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M10 3h4v2.5a1.5 1.5 0 1 0 3 0V3h2a2 2 0 0 1 2 2v4h-2.5a1.5 1.5 0 1 0 0 3H21v7a2 2 0 0 1-2 2h-4v-2.5a1.5 1.5 0 1 0-3 0V21H5a2 2 0 0 1-2-2v-5h2.5a1.5 1.5 0 1 0 0-3H3V5a2 2 0 0 1 2-2z"/></svg>Modules</a><a href="/news/"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 8h10M7 12h10M7 16h6"/></svg>News</a><a href="/gallery/"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M21 16l-5-5-9 9"/></svg>Gallery</a><a href="/download/"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>Download</a></nav>
+  <nav aria-label="More pages"><a href="/client/"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="2" y="5" width="14" height="10" rx="1.5"/><path d="M6 19h6"/><rect x="17" y="8" width="5" height="12" rx="1"/></svg>Client apps</a><a href="/karaoke/"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M9 18V6l11-2v12"/><circle cx="6.5" cy="18" r="2.5"/><circle cx="17.5" cy="16" r="2.5"/></svg>Karaoke</a><a href="/wittytube/"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3l9 5-9 5-9-5z"/><path d="M3 13l9 5 9-5"/></svg>WittyTube</a><a href="/remote/"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="9" y="2" width="6" height="5" rx="1"/><rect x="2" y="17" width="6" height="5" rx="1"/><rect x="16" y="17" width="6" height="5" rx="1"/><path d="M12 7v5M5 17v-2.5h14V17"/></svg>Remote</a><a href="/modules/"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M10 3h4v2.5a1.5 1.5 0 1 0 3 0V3h2a2 2 0 0 1 2 2v4h-2.5a1.5 1.5 0 1 0 0 3H21v7a2 2 0 0 1-2 2h-4v-2.5a1.5 1.5 0 1 0-3 0V21H5a2 2 0 0 1-2-2v-5h2.5a1.5 1.5 0 1 0 0-3H3V5a2 2 0 0 1 2-2z"/></svg>Modules</a><a href="/news/"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 8h10M7 12h10M7 16h6"/></svg>News</a><a href="/gallery/"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M21 16l-5-5-9 9"/></svg>Gallery</a><a href="/download/"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>Download</a><a href="/download/#apps"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3l8 4.5v9L12 21l-8-4.5v-9z"/><path d="M4 7.5l8 4.5 8-4.5M12 12v9"/></svg>Standalone apps</a></nav>
   <h2>Learn and take part</h2>
-  <nav aria-label="Learn and take part"><a href="/start/"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z"/><path d="M19 15l.8 2.2L22 18l-2.2.8L19 21l-.8-2.2L16 18l2.2-.8z"/></svg>New to media servers?</a><a href="/faq/"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M9 6h11M9 12h11M9 18h11M4.5 6h.01M4.5 12h.01M4.5 18h.01"/></svg>Questions and answers</a><a href="/roadmap/"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3l9 5-9 5-9-5z"/><path d="M3 13l9 5 9-5"/></svg>Roadmap</a><a href="/support/"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0"/><path d="M16 4.5a3.5 3.5 0 0 1 0 7M18.5 14.5a6.5 6.5 0 0 1 3 5.5"/></svg>Help and taking part</a><a href="/projects/"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3l9 5-9 5-9-5z"/><path d="M3 13l9 5 9-5"/></svg>Every project</a><a href="/player/"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="2.5"/><path d="M7.5 7.5a6.4 6.4 0 0 1 3-1.8"/></svg>WittyMediaPlayer</a><a href="/reader/"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 5a2 2 0 0 1 2-2h13v15H6a2 2 0 0 0-2 2z"/><path d="M4 20a2 2 0 0 0 2 2h13v-4"/><path d="M9 7h6"/></svg>WittyReader</a><a href="https://github.com/wittywilla/WittyMediaServer" rel="noopener"><svg class="i gh-mark" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" stroke="none" d="M10.226 17.284c-2.965-.36-5.054-2.493-5.054-5.256 0-1.123.404-2.336 1.078-3.144-.292-.741-.247-2.314.09-2.965.898-.112 2.111.36 2.83 1.01.853-.269 1.752-.404 2.853-.404 1.1 0 1.999.135 2.807.382.696-.629 1.932-1.1 2.83-.988.315.606.36 2.179.067 2.942.72.854 1.101 2 1.101 3.167 0 2.763-2.089 4.852-5.098 5.234.763.494 1.28 1.572 1.28 2.807v2.336c0 .674.561 1.056 1.235.786 4.066-1.55 7.255-5.615 7.255-10.646C23.5 6.188 18.334 1 11.978 1 5.62 1 .5 6.188.5 12.545c0 4.986 3.167 9.12 7.435 10.669.606.225 1.19-.18 1.19-.786V20.63a2.9 2.9 0 0 1-1.078.224c-1.483 0-2.359-.808-2.987-2.313-.247-.607-.517-.966-1.034-1.033-.27-.023-.359-.135-.359-.27 0-.27.45-.471.898-.471.652 0 1.213.404 1.797 1.235.45.651.921.943 1.483.943.561 0 .92-.202 1.437-.719.382-.381.674-.718.944-.943"/></svg>GitHub</a></nav>
+  <nav aria-label="Learn and take part"><a href="/start/"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z"/><path d="M19 15l.8 2.2L22 18l-2.2.8L19 21l-.8-2.2L16 18l2.2-.8z"/></svg>New to media servers?</a><a href="/faq/"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M9 6h11M9 12h11M9 18h11M4.5 6h.01M4.5 12h.01M4.5 18h.01"/></svg>Questions and answers</a><a href="/roadmap/"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3l9 5-9 5-9-5z"/><path d="M3 13l9 5 9-5"/></svg>Roadmap</a><a href="/support/"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0"/><path d="M16 4.5a3.5 3.5 0 0 1 0 7M18.5 14.5a6.5 6.5 0 0 1 3 5.5"/></svg>Help and taking part</a><a href="/projects/"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3l9 5-9 5-9-5z"/><path d="M3 13l9 5 9-5"/></svg>Every project</a><a href="/player/"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="2.5"/><path d="M7.5 7.5a6.4 6.4 0 0 1 3-1.8"/></svg>WittyMediaPlayer</a><a href="/reader/"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 5a2 2 0 0 1 2-2h13v15H6a2 2 0 0 0-2 2z"/><path d="M4 20a2 2 0 0 0 2 2h13v-4"/><path d="M9 7h6"/></svg>WittyReader</a><a class="drawer-themes" href="#themes" data-open-themes><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3a9 9 0 1 0 0 18c1.1 0 1.7-.8 1.7-1.7 0-.5-.2-.9-.5-1.2-.3-.3-.5-.7-.5-1.2 0-.9.8-1.7 1.7-1.7H16a5 5 0 0 0 5-5c0-4-4-7.2-9-7.2z"/><circle cx="7.5" cy="11" r="1.2"/><circle cx="10.5" cy="7.3" r="1.2"/><circle cx="15" cy="7.8" r="1.2"/></svg>Themes</a><a href="https://github.com/wittywilla/WittyMediaServer" rel="noopener"><svg class="i gh-mark" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" stroke="none" d="M10.226 17.284c-2.965-.36-5.054-2.493-5.054-5.256 0-1.123.404-2.336 1.078-3.144-.292-.741-.247-2.314.09-2.965.898-.112 2.111.36 2.83 1.01.853-.269 1.752-.404 2.853-.404 1.1 0 1.999.135 2.807.382.696-.629 1.932-1.1 2.83-.988.315.606.36 2.179.067 2.942.72.854 1.101 2 1.101 3.167 0 2.763-2.089 4.852-5.098 5.234.763.494 1.28 1.572 1.28 2.807v2.336c0 .674.561 1.056 1.235.786 4.066-1.55 7.255-5.615 7.255-10.646C23.5 6.188 18.334 1 11.978 1 5.62 1 .5 6.188.5 12.545c0 4.986 3.167 9.12 7.435 10.669.606.225 1.19-.18 1.19-.786V20.63a2.9 2.9 0 0 1-1.078.224c-1.483 0-2.359-.808-2.987-2.313-.247-.607-.517-.966-1.034-1.033-.27-.023-.359-.135-.359-.27 0-.27.45-.471.898-.471.652 0 1.213.404 1.797 1.235.45.651.921.943 1.483.943.561 0 .92-.202 1.437-.719.382-.381.674-.718.944-.943"/></svg>GitHub</a></nav>
 </div>
 </body>
 </html>
