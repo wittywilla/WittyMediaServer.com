@@ -23,7 +23,7 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=7208149007">
 <link rel="manifest" href="/site.webmanifest">
 <link rel="alternate" type="application/atom+xml" title="WittyMediaServer news" href="/news/feed.xml">
-<link rel="stylesheet" href="/assets/site.10ff0278c3.css">
+<link rel="stylesheet" href="/assets/site.a9fa20f5f1.css">
 <script>(function(){var t,d=document.documentElement;try{t=localStorage.getItem('wms-site-theme')}catch(e){}if(!t)t=matchMedia('(prefers-color-scheme: light)').matches?'light':'default';d.dataset.theme=t;d.classList.add('js');if(location.pathname==='/download/'&&/^#(server|client|docker|upgrade|checks|channels|get-|app-)/.test(location.hash))location.replace('/download/server-client/'+location.hash);try{var c=localStorage.getItem('wms-site-channel');if(/^(stable|beta|alpha|testing|nightly)$/.test(c)){d.dataset.channel=c;var p=location.pathname,m=p.match(/^\/download\/(server-client|reader|player|renamer|relay)\/$/);if(m)location.replace((m[1]==='server-client'?'/download/':p)+c+'/'+location.search+location.hash)}}catch(e){}var m=document.querySelector('meta[name=theme-color]'),b=getComputedStyle(d).getPropertyValue('--bg').trim();if(m&&b)m.content=b})()</script>
 <script src="/assets/site.7a545f8219.js" defer></script>
 </head>
@@ -73,13 +73,14 @@
     </div>
     <h1>WittyReader, for books on your own device</h1>
     <p class="lead">Read and annotate books, PDFs and comics with no server and nothing uploaded. Its first release has installers for Windows, macOS and Linux.</p>
-    <div class="meta"><time datetime="2026-11-02">November 2, 2026</time></div>
+    <div class="meta"><time datetime="2026-11-02">November 2, 2026</time><span>1 min read</span></div>
   </div>
 </header>
 <section class="section">
   <div class="wrap narrow">
     
-    <div class="prose"><p><a href="/reader/">WittyReader</a> is for reading without a server. It has the same readers as the server’s Books libraries, in an app of its own, and keeps everything on your device. 0.1.1 is its first release as a project of its own.</p>
+    
+    <div class="prose article"><p><a href="/reader/">WittyReader</a> is for reading without a server. It has the same readers as the server’s Books libraries, in an app of its own, and keeps everything on your device. 0.1.1 is its first release as a project of its own.</p>
 <p><strong>Your library.</strong> Add books with the <strong>Add books</strong> button, Ctrl+O, drag and drop, or your system’s <em>Open with</em>. The book you’re in waits at the front with your progress. Search, filter by books, PDFs or comics, and sort. Covers and titles come from the files, and adding the same file twice finds the copy you have.</p>
 <p><strong>Reading.</strong> EPUB books, PDFs, and comics and manga as CBZ. Highlight, take notes, bookmark, cite, have a page read aloud, or write with a pen that knows pressure. Export a book’s notes to take them to another device, or save them as a readable Markdown summary.</p>
 <p><strong>Private.</strong> Your books, places and notes stay on the device. The only thing it asks the internet for is a dictionary look-up, and only once you turn that on. Books can’t run code: EPUBs are sandboxed with scripts blocked, and PDF scripts and forms are off. A copy-protected EPUB is refused with a plain message, and nothing tries to decrypt it.</p>

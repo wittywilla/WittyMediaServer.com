@@ -23,7 +23,7 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=7208149007">
 <link rel="manifest" href="/site.webmanifest">
 <link rel="alternate" type="application/atom+xml" title="WittyMediaServer news" href="/news/feed.xml">
-<link rel="stylesheet" href="/assets/site.10ff0278c3.css">
+<link rel="stylesheet" href="/assets/site.a9fa20f5f1.css">
 <script>(function(){var t,d=document.documentElement;try{t=localStorage.getItem('wms-site-theme')}catch(e){}if(!t)t=matchMedia('(prefers-color-scheme: light)').matches?'light':'default';d.dataset.theme=t;d.classList.add('js');if(location.pathname==='/download/'&&/^#(server|client|docker|upgrade|checks|channels|get-|app-)/.test(location.hash))location.replace('/download/server-client/'+location.hash);try{var c=localStorage.getItem('wms-site-channel');if(/^(stable|beta|alpha|testing|nightly)$/.test(c)){d.dataset.channel=c;var p=location.pathname,m=p.match(/^\/download\/(server-client|reader|player|renamer|relay)\/$/);if(m)location.replace((m[1]==='server-client'?'/download/':p)+c+'/'+location.search+location.hash)}}catch(e){}var m=document.querySelector('meta[name=theme-color]'),b=getComputedStyle(d).getPropertyValue('--bg').trim();if(m&&b)m.content=b})()</script>
 <script src="/assets/site.7a545f8219.js" defer></script>
 </head>
@@ -73,13 +73,14 @@
     </div>
     <h1>Your server from anywhere, with nothing set up on the router</h1>
     <p class="lead">WittyMediaServer 0.8.0-alpha brings peer-to-peer connections. The apps reach your server from anywhere, with no port forwarding, no rented server and no account, encrypted to your server&#39;s key and open only to devices you approved.</p>
-    <div class="meta"><time datetime="2026-11-11">November 11, 2026</time></div>
+    <div class="meta"><time datetime="2026-11-11">November 11, 2026</time><span>1 min read</span></div>
   </div>
 </header>
 <section class="section">
   <div class="wrap narrow">
     
-    <div class="prose"><p>Reaching a media server from outside the home has always meant a choice between an account with a company, a rented server, or opening a port on your router to the whole internet. <strong>Peer-to-peer connections</strong>, new in 0.8.0-alpha, add a fourth way: the app on your phone, TV or laptop finds its own way to your server and connects to it directly.</p>
+    
+    <div class="prose article"><p>Reaching a media server from outside the home has always meant a choice between an account with a company, a rented server, or opening a port on your router to the whole internet. <strong>Peer-to-peer connections</strong>, new in 0.8.0-alpha, add a fourth way: the app on your phone, TV or laptop finds its own way to your server and connects to it directly.</p>
 <p><strong>How it finds a way.</strong> The app tries the best way first and keeps looking for a better one: at home as always; straight there over IPv6; through a port your router opens if it offers that; by hole punching, where both ends connect at the same moment so both routers let it through; and last, through a community relay, another WittyMediaServer whose owner chose to help. A relay can’t read what it carries.</p>
 <p><strong>Who can get in.</strong> Everything is encrypted from end to end to a key only your server holds. Only devices on your server’s own list can connect, and they still sign in with a password. A connection from away always counts as away, so your limits for viewers away from home apply.</p>
 <p><strong>Which apps.</strong> The desktop app, the iPhone, iPad and Apple TV apps, and the Android app. A web browser away from home needs the app. A TV that has never been home joins with a code it shows, typed into your server’s Remote Access page.</p>

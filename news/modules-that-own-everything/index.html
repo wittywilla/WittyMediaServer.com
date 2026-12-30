@@ -23,7 +23,7 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=7208149007">
 <link rel="manifest" href="/site.webmanifest">
 <link rel="alternate" type="application/atom+xml" title="WittyMediaServer news" href="/news/feed.xml">
-<link rel="stylesheet" href="/assets/site.10ff0278c3.css">
+<link rel="stylesheet" href="/assets/site.a9fa20f5f1.css">
 <script>(function(){var t,d=document.documentElement;try{t=localStorage.getItem('wms-site-theme')}catch(e){}if(!t)t=matchMedia('(prefers-color-scheme: light)').matches?'light':'default';d.dataset.theme=t;d.classList.add('js');if(location.pathname==='/download/'&&/^#(server|client|docker|upgrade|checks|channels|get-|app-)/.test(location.hash))location.replace('/download/server-client/'+location.hash);try{var c=localStorage.getItem('wms-site-channel');if(/^(stable|beta|alpha|testing|nightly)$/.test(c)){d.dataset.channel=c;var p=location.pathname,m=p.match(/^\/download\/(server-client|reader|player|renamer|relay)\/$/);if(m)location.replace((m[1]==='server-client'?'/download/':p)+c+'/'+location.search+location.hash)}}catch(e){}var m=document.querySelector('meta[name=theme-color]'),b=getComputedStyle(d).getPropertyValue('--bg').trim();if(m&&b)m.content=b})()</script>
 <script src="/assets/site.7a545f8219.js" defer></script>
 </head>
@@ -73,7 +73,7 @@
     </div>
     <h1>Modules that carry everything they need</h1>
     <p class="lead">The next big piece of work makes modules truly modular. Each module will carry its own pages, settings and data, the server will offer named places for any module to add to, and anyone will be able to build a module the same way we do. WittyTV goes first.</p>
-    <div class="meta"><time datetime="2026-12-09">December 9, 2026</time></div>
+    <div class="meta"><time datetime="2026-12-09">December 9, 2026</time><span>2 min read</span></div>
   </div>
 </header>
 <section class="section">
@@ -83,7 +83,8 @@
   <img src="/images/shots/wittytv-guide.webp" alt="A TV guide of channels made from the library, with what’s on now playing at the top" width="1440" height="900" fetchpriority="high" decoding="async">
   <figcaption><span>WittyTV’s guide</span><span class="credit"><span class="taken">0.8.0-alpha, v0.8.0-alpha branch · Lumen layout, Witty colors · <a href="/credits/#pic-wittytv-guide">Credits<span class="sr-only"> for this picture: WittyTV’s guide</span></a></span></span></figcaption>
 </figure><div class="mt-8"></div>
-    <div class="prose"><p>Modules are how WittyMediaServer grows: discs, games, live TV, books and more are added from the store while the server keeps running. But today, too much of what makes a module work is built into the server itself. <strong>WittyTV</strong> is the largest example: much of its code still lives in the server, so fixing a channel or the guide can mean waiting for a server release. That isn’t how it should be, and it’s the next big piece of work.</p>
+    
+    <div class="prose article"><p>Modules are how WittyMediaServer grows: discs, games, live TV, books and more are added from the store while the server keeps running. But today, too much of what makes a module work is built into the server itself. <strong>WittyTV</strong> is the largest example: much of its code still lives in the server, so fixing a channel or the guide can mean waiting for a server release. That isn’t how it should be, and it’s the next big piece of work.</p>
 <p><strong>A module carries everything.</strong> Its pages, its settings, its data, its background work and its own API all come with the module. The server offers a small set of general services every module can use, such as storage, the library, playback, background jobs and settings, and holds nothing that only one module uses. A module update from the store is all it takes to change or fix a module.</p>
 <p><strong>Places to add to.</strong> The server will offer named places any module can add to: menus and menu items, pages and navigation, settings sections, actions on a title, rows on Home, controls in the player, background jobs and API routes. Each is documented, and a module that needs somewhere new gets a new place everyone can use, rather than something made only for it.</p>
 <p><strong>Features modules share.</strong> A module can offer a feature for other modules to use, such as a channel guide, a picture-in-picture player or a credits finder, under a declared name and version. Another module can depend on it, through the server, without reaching inside the first one.</p>
