@@ -3,6 +3,9 @@ title: Everything moves to Rust
 summary: The server, its modules and the apps are being rebuilt in one language, to start quickly, sit lightly on a modest computer and do more. Here is why, what is coming, and where it stands.
 date: 2026-12-15
 updated: 2026-12-26
+art: rust-and-witty
+artAlt: The Rust logo on the left, joined by a stream of light to the WittyMediaServer logo on the right, above the logos of WittyMediaClient, WittyMediaPlayer and WittyReader.
+artCredit: The Rust logo belongs to the [Rust Foundation](https://rustfoundation.org/policy/rust-trademark-policy) and is used under CC BY, shown here in a light color. The Rust Foundation is not affiliated with WittyMediaServer and doesn't endorse it.
 ---
 
 WittyMediaServer is being rebuilt from the ground up. The server, every module, the tools for making modules and the apps are all moving to **Rust**. It is the biggest piece of work the project has taken on. It isn't finished, and there is **no release date**, but this is what it's for.

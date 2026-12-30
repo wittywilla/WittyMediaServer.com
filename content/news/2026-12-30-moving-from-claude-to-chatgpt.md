@@ -2,6 +2,9 @@
 title: Why we're moving from Claude to ChatGPT
 summary: Anthropic hid a device scanner in its Claude apps, and nobody was asked for consent. It's a personal security and privacy violation, and the third such case this year. WittyMediaServer plans to move its AI work to ChatGPT.
 date: 2026-12-30
+art: claude-to-chatgpt
+artAlt: On the left, the Claude logo sits in a dark red, cracked scene inside a surveillance target. On the right, the ChatGPT logo shines in bright green light. Between them, a switch has been flipped from red to green.
+artCredit: Claude is a trademark of Anthropic. ChatGPT and the OpenAI logo are trademarks of OpenAI. Neither company is affiliated with WittyMediaServer or endorses it.
 ---
 
 WittyMediaServer is built with heavy use of AI tools, and we've [said so openly](/news/about-ampchor/). Until now, the main one has been Claude, made by Anthropic. **We plan to stop using it and move that work to ChatGPT, made by OpenAI.**

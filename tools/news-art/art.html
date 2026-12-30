@@ -1,0 +1,93 @@
+<!doctype html><meta charset="utf-8">
+<!-- SPDX-License-Identifier: AGPL-3.0-or-later
+  Copyright (C) 2026 WittyWilla and contributors
+  Draws the news pictures at 1600 x 900. Serve the site's folder and open
+  /tools/news-art/art.html#claude or #rust in a browser with no window.
+  Every logo is drawn whole, in its own shape; everything else happens around it. -->
+<style>html,body{margin:0;background:#0f1116}canvas{display:block}</style><canvas id="c" width="1600" height="900"></canvas>
+<script type="module">
+const g = document.getElementById('c').getContext('2d')
+let seed = 7; const R = () => ((seed = (seed * 16807) % 2147483647) / 2147483647)
+const N = () => (R() + R() + R() - 1.5) / 1.5
+async function svg(path, size, color) {
+  let t = await (await fetch(path)).text()
+  if (color) t = t.replace(/currentColor/g, color).replace(/<svg /, `<svg fill="${/fill=/.test(t.slice(0, t.indexOf('>'))) ? '' : color}" `).replace(/ fill=""/, '')
+  t = t.replace(/(<svg[^>]*?) width="[^"]*"/, '$1').replace(/(<svg[^>]*?) height="[^"]*"/, '$1').replace('<svg', `<svg width="${size}" height="${size}"`)
+  const i = new Image(); i.src = URL.createObjectURL(new Blob([t], { type: 'image/svg+xml' })); await i.decode(); return i
+}
+const glow = (x, y, r, c, a) => { const f = g.createRadialGradient(x, y, 0, x, y, r); f.addColorStop(0, `rgb(${c} / ${a})`); f.addColorStop(.45, `rgb(${c} / ${a * .35})`); f.addColorStop(1, `rgb(${c} / 0)`); g.fillStyle = f; g.fillRect(0, 0, 1600, 900) }
+const mix = (stops, t) => { const n = stops.length - 1, i = Math.min(n - 1, Math.floor(t * n)), f = t * n - i; return stops[i].map((v, k) => Math.round(v + (stops[i + 1][k] - v) * f)) }
+const put = (img, x, y, s) => g.drawImage(img, x - s / 2, y - s / 2, s, s)
+/** Threads and particles from x0 to x1: wide apart at the ends, drawn together in the middle. */
+function stream(x0, x1, y, h, stops) {
+  const at = (t, lane, turn) => [x0 + (x1 - x0) * t, y + lane * h * (.34 + .66 * Math.abs(2 * t - 1) ** 1.5) + Math.sin(t * Math.PI * 2 + turn) * h * .16 * Math.sin(t * Math.PI)]
+  g.globalCompositeOperation = 'lighter'
+  for (let i = 0; i < 46; i++) {
+    const lane = N(), turn = lane * 1.4, f = g.createLinearGradient(x0, 0, x1, 0)
+    for (let k = 0; k <= 8; k++) f.addColorStop(k / 8, `rgb(${mix(stops, k / 8).join(' ')} / ${(.3 * Math.sin(Math.PI * k / 8) ** .7).toFixed(3)})`)
+    g.strokeStyle = f; g.lineWidth = .8 + R() * 1.4; g.beginPath()
+    for (let k = 0; k <= 60; k++) { const p = at(k / 60, lane, turn); k ? g.lineTo(...p) : g.moveTo(...p) } g.stroke()
+  }
+  for (let i = 0; i < 1500; i++) {
+    const t = R(), lane = N() * 1.12, [px, py] = at(t, lane, lane * 1.4), c = mix(stops, t).join(' '), s = (1.2 + R() ** 4 * 8.5), a = (.35 + R() * .65) * Math.min(1, t * 9, (1 - t) * 9)
+    if (s > 5) { g.fillStyle = `rgb(${c} / ${a * .14})`; g.beginPath(); g.arc(px, py, s * 2.6, 0, 7); g.fill() }
+    g.fillStyle = `rgb(${c} / ${a})`; g.beginPath(); g.arc(px, py, s / 2 + .4, 0, 7); g.fill()
+  }
+  g.globalCompositeOperation = 'source-over'
+}
+function ground(l, r) {
+  g.fillStyle = '#0f1116'; g.fillRect(0, 0, 1600, 900)
+  glow(l.x, 450, 720, l.c, l.a); glow(r.x, 450, 760, r.c, r.a)
+}
+const what = location.hash.slice(1)
+if (what === 'claude') {
+  const [a, b] = await Promise.all([svg('claude.svg', 800), svg('openai.svg', 800, '#ffffff')])
+  g.fillStyle = '#0a0b0e'; g.fillRect(0, 0, 1600, 900)
+  // The left: dark, watched and cracking.
+  glow(350, 450, 620, '190 22 30', .5)
+  g.strokeStyle = 'rgb(255 60 60 / .06)'; g.lineWidth = 1
+  for (let y = 0; y < 900; y += 6) { g.beginPath(); g.moveTo(0, y); g.lineTo(760, y); g.stroke() }
+  const crack = (x, y, ang, len, w) => {
+    g.lineCap = 'round'
+    for (let d = 0; d < len;) {
+      const step = 18 + R() * 34, nx = x + Math.cos(ang) * step, ny = y + Math.sin(ang) * step, fade = 1 - d / len
+      if (nx > 735) return
+      g.strokeStyle = `rgb(0 0 0 / ${.9 * fade})`; g.lineWidth = w * fade + 3; g.beginPath(); g.moveTo(x, y); g.lineTo(nx, ny); g.stroke()
+      g.strokeStyle = `rgb(255 70 58 / ${.75 * fade})`; g.lineWidth = Math.max(.6, w * fade * .45); g.beginPath(); g.moveTo(x, y); g.lineTo(nx, ny); g.stroke()
+      if (R() < .24 && w > 2) crack(nx, ny, ang + (R() < .5 ? -1 : 1) * (.5 + R() * .5), (len - d) * .5, w * .55)
+      x = nx; y = ny; d += step; ang += N() * .75
+    }
+  }
+  for (let i = 0; i < 13; i++) { const t = i / 13 * Math.PI * 2 + N() * .16; crack(350 + Math.cos(t) * 205, 450 + Math.sin(t) * 205, t, 260 + R() * 230, 5 + R() * 3) }
+  for (let i = 0; i < 46; i++) { const y = R() * 900, x = R() * 640; g.fillStyle = `rgb(255 ${40 + R() * 50} 50 / ${.05 + R() * .16})`; g.fillRect(x, y, 20 + R() * 120, 2 + R() * 7) }
+  g.strokeStyle = 'rgb(255 72 66)'; g.lineWidth = 7; g.lineCap = 'square'
+  for (const [sx, sy] of [[-1, -1], [1, -1], [1, 1], [-1, 1]]) { const x = 350 + sx * 228, y = 450 + sy * 228; g.beginPath(); g.moveTo(x - sx * 62, y); g.lineTo(x, y); g.lineTo(x, y - sy * 62); g.stroke() }
+  // The right: bright, open and calm.
+  glow(1250, 450, 800, '16 163 127', .62); glow(1250, 450, 430, '150 255 220', .34)
+  g.save(); g.translate(1250, 450)
+  for (let i = 0; i < 24; i++) { g.rotate(Math.PI / 12); const f = g.createLinearGradient(0, 0, 620, 0); f.addColorStop(.3, 'rgb(190 255 232 / .13)'); f.addColorStop(1, 'rgb(190 255 232 / 0)'); g.fillStyle = f; g.beginPath(); g.moveTo(190, -9); g.lineTo(620, -34); g.lineTo(620, 34); g.lineTo(190, 9); g.fill() }
+  g.restore()
+  for (const [r, o] of [[232, .55], [282, .26], [338, .12]]) { g.strokeStyle = `rgb(170 255 226 / ${o})`; g.lineWidth = 3; g.beginPath(); g.arc(1250, 450, r, 0, 7); g.stroke() }
+  for (let i = 0; i < 90; i++) { const t = R() * 7, r = 240 + R() * 330, x = 1250 + Math.cos(t) * r, y = 450 + Math.sin(t) * r, s = 1.5 + R() ** 3 * 6; if (x < 1010) continue; g.fillStyle = `rgb(205 255 238 / ${.25 + R() * .6})`; g.beginPath(); g.arc(x, y, s, 0, 7); g.fill() }
+  g.globalAlpha = .8; put(a, 350, 450, 340); g.globalAlpha = 1
+  put(b, 1250, 450, 340)
+  // The middle: a switch, flipped from one to the other.
+  const X = 672, Y = 382, Wd = 256, H = 136, r = H / 2
+  g.save(); g.shadowColor = 'rgb(0 0 0 / .8)'; g.shadowBlur = 46; g.shadowOffsetY = 12
+  let f = g.createLinearGradient(X, 0, X + Wd, 0); f.addColorStop(0, '#5c1218'); f.addColorStop(.4, '#4a3a34'); f.addColorStop(.68, '#0f9f7b'); f.addColorStop(1, '#19c79a')
+  g.fillStyle = f; g.beginPath(); g.roundRect(X, Y, Wd, H, r); g.fill(); g.restore()
+  g.strokeStyle = 'rgb(255 255 255 / .28)'; g.lineWidth = 3; g.beginPath(); g.roundRect(X, Y, Wd, H, r); g.stroke()
+  g.lineCap = g.lineJoin = 'round'; g.lineWidth = 10
+  for (let i = 0; i < 2; i++) { const x = X + 52 + i * 34; g.strokeStyle = `rgb(255 255 255 / ${.3 + i * .32})`; g.beginPath(); g.moveTo(x, 428); g.lineTo(x + 21, 450); g.lineTo(x, 472); g.stroke() }
+  g.save(); g.shadowColor = 'rgb(80 255 205 / .9)'; g.shadowBlur = 46; g.fillStyle = '#fff'; g.beginPath(); g.arc(X + Wd - r, 450, r - 11, 0, 7); g.fill(); g.restore()
+  g.strokeStyle = '#0f9f7b'; g.lineWidth = 12; g.beginPath(); g.moveTo(X + Wd - r - 23, 451); g.lineTo(X + Wd - r - 6, 469); g.lineTo(X + Wd - r + 25, 432); g.stroke()
+} else {
+  const B = '/images/brand/'
+  const [a, m, ...k] = await Promise.all([svg('rust.svg', 800, '#f4f1ee'), svg(B + 'icon.svg', 800), ...['client', 'player', 'reader'].map((n) => svg(B + n + '.svg', 400))])
+  ground({ x: 350, c: '206 92 44', a: .46 }, { x: 1235, c: '108 58 255', a: .5 })
+  stream(545, 1040, 420, 205, [[222, 100, 48], [232, 120, 110], [168, 100, 240], [150, 120, 255]])
+  put(a, 350, 420, 360); put(m, 1235, 390, 350)
+  k.forEach((i, n) => put(i, 1235 + (n - 1) * 128, 680, 92))
+}
+document.title = 'ready'
+</script>
