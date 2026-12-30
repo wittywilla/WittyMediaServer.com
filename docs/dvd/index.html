@@ -5,12 +5,12 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-mCLPYdaroqSlRGm1XNLwexQjh1CCT8cTa8EvYfGmjhM='; style-src 'self'; img-src 'self' data:; connect-src 'self' https://api.github.com https://raw.githubusercontent.com; font-src 'self'; base-uri 'self'; form-action 'none'; object-src 'none'; manifest-src 'self'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
-<title>DVDs · WittyMediaServer</title>
+<title>DVDs (WittyDVD) · WittyMediaServer</title>
 <meta name="description" content="Use this guide to add DVD images and folders to your server and play them with their real menus, in a browser. The module that does this is WittyDVD, an…">
 <link rel="canonical" href="https://wittymediaserver.com/docs/dvd/">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="WittyMediaServer">
-<meta property="og:title" content="DVDs">
+<meta property="og:title" content="DVDs (WittyDVD)">
 <meta property="og:description" content="Use this guide to add DVD images and folders to your server and play them with their real menus, in a browser. The module that does this is WittyDVD, an…">
 <meta property="og:url" content="https://wittymediaserver.com/docs/dvd/">
 <meta property="og:image" content="https://wittymediaserver.com/images/brand/social.png">
@@ -23,9 +23,10 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=7208149007">
 <link rel="manifest" href="/site.webmanifest">
 <link rel="alternate" type="application/atom+xml" title="WittyMediaServer news" href="/news/feed.xml">
-<link rel="stylesheet" href="/assets/site.c41f676c84.css">
+<link rel="stylesheet" href="/assets/site.800a641262.css">
 <script>(function(){var t,d=document.documentElement;try{t=localStorage.getItem('wms-site-theme')}catch(e){}if(!t)t=matchMedia('(prefers-color-scheme: light)').matches?'light':'default';d.dataset.theme=t;d.classList.add('js');if(location.pathname==='/download/'&&/^#(server|client|docker|upgrade|checks|channels|get-|app-)/.test(location.hash))location.replace('/download/server-client/'+location.hash);try{var c=localStorage.getItem('wms-site-channel');if(/^(stable|beta|alpha|testing|nightly)$/.test(c)){d.dataset.channel=c;var p=location.pathname,m=p.match(/^\/download\/(server-client|reader|player|renamer|relay)\/$/);if(m)location.replace((m[1]==='server-client'?'/download/':p)+c+'/'+location.search+location.hash)}}catch(e){}var m=document.querySelector('meta[name=theme-color]'),b=getComputedStyle(d).getPropertyValue('--bg').trim();if(m&&b)m.content=b})()</script>
-<script src="/assets/site.7a545f8219.js" defer></script>
+<script src="/assets/site.81b2d0b806.js" defer></script>
+<link rel="stylesheet" href="/docs/apps.css?v=1485a2ef">
 </head>
 <body>
 <a class="skip" href="#main">Skip to the content</a>
@@ -66,115 +67,43 @@
 </div>
 <main id="main">
 
-<div class="wrap docs-layout has-toc">
+<div class="wrap docs-layout app-wittydvd has-toc">
   <nav class="docs-side" aria-label="Guides">
-    <a class="docs-all" href="/docs/#release-guides"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>All guides</a>
-    <div class="docs-nav-group">
-      <h2>Start here</h2>
-      <ul><li><a href="/docs/getting-started/">Getting started</a></li><li><a href="/docs/hardware/">What hardware it needs</a></li><li><a href="/docs/install/">Installing WittyMediaServer</a></li><li><a href="/docs/first-time-setup/">First-time setup, step by step</a></li><li><a href="/docs/apps/">Apps and devices</a></li><li><a href="/docs/accounts/">Accounts and profiles</a></li><li><a href="/docs/profiles/">Profiles and parental controls</a></li><li><a href="/docs/troubleshooting/">Troubleshooting</a></li></ul>
-    </div>
-    <div class="docs-nav-group">
-      <h2>Docker and NAS</h2>
-      <ul><li><a href="/docs/docker/">Docker</a></li><li><a href="/docs/docker-linux/">Docker on a Linux machine</a></li><li><a href="/docs/docker-synology/">Docker on a Synology NAS</a></li><li><a href="/docs/docker-qnap/">Docker on a QNAP NAS</a></li><li><a href="/docs/docker-unraid/">Docker on Unraid</a></li><li><a href="/docs/docker-truenas/">Docker on TrueNAS SCALE</a></li><li><a href="/docs/docker-asustor/">Docker on an Asustor NAS</a></li><li><a href="/docs/docker-ugreen/">Docker on a UGREEN NAS</a></li></ul>
-    </div>
-    <div class="docs-nav-group">
-      <h2>Watching and listening</h2>
-      <ul><li><a href="/docs/playing/">Watching and listening</a></li><li><a href="/docs/syncplay/">Watch parties</a></li><li><a href="/docs/music/">Music, audiobooks and podcasts</a></li><li><a href="/docs/lyrics-karaoke/">Lyrics and karaoke</a></li><li><a href="/docs/books/">Books, PDFs and comics</a></li><li><a href="/docs/photos/">Photos</a></li><li><a href="/docs/creator-videos/">Creator videos, music videos and concerts</a></li><li><a href="/docs/shorts/">Vertical videos</a></li><li><a href="/docs/collections/">Collections, radio and Your year</a></li></ul>
-    </div>
-    <div class="docs-nav-group">
-      <h2>Libraries</h2>
-      <ul><li><a href="/docs/libraries/">Libraries</a></li><li><a href="/docs/media-types/">What each media type supports</a></li><li><a href="/docs/supported-formats/">Supported formats</a></li><li><a href="/docs/metadata/">Where details come from</a></li><li><a href="/docs/fixing-metadata/">Fixing wrong details</a></li><li><a href="/docs/metadata-folder/">The metadata folder</a></li></ul>
-    </div>
-    <div class="docs-nav-group">
-      <h2>Discs</h2>
-      <ul><li><a href="/docs/dvd/" aria-current="page">DVDs</a></li><li><a href="/docs/bluray/">Blu-rays</a></li><li><a href="/docs/diagnoser/">WittyDiagnoser</a></li></ul>
-    </div>
-    <div class="docs-nav-group">
-      <h2>Games</h2>
-      <ul><li><a href="/docs/games/">Games</a></li><li><a href="/docs/game-rigs/">Game PCs</a></li></ul>
-    </div>
-    <div class="docs-nav-group">
-      <h2>TV</h2>
-      <ul><li><a href="/docs/tv/">TV shows</a></li><li><a href="/docs/channels/">Channels and live TV</a></li></ul>
-    </div>
-    <div class="docs-nav-group">
-      <h2>Settings</h2>
-      <ul><li><a href="/docs/settings/">Settings tour</a></li><li><a href="/docs/module-store/">Modules and the store</a></li><li><a href="/docs/themes/">Themes</a></li></ul>
-    </div>
-    <div class="docs-nav-group">
-      <h2>Running a server</h2>
-      <ul><li><a href="/docs/remote/">Remote access</a></li><li><a href="/docs/backup/">Backup and restore</a></li><li><a href="/docs/repair/">Repair</a></li><li><a href="/docs/transcoding/">Live transcoding</a></li><li><a href="/docs/library-transcoding/">Library transcoding</a></li><li><a href="/docs/tdarr/">Using Tdarr</a></li><li><a href="/docs/tasks/">Background tasks</a></li><li><a href="/docs/stats/">Server statistics</a></li><li><a href="/docs/logging/">Logs</a></li><li><a href="/docs/config/">Config file and folders</a></li><li><a href="/docs/reference/">Command line reference</a></li><li><a href="/docs/uninstall/">Uninstalling WittyMediaServer</a></li></ul>
-    </div>
-    <div class="docs-nav-group">
-      <h2>For developers</h2>
-      <ul><li><a href="/docs/pages/">Pages and the menu</a></li><li><a href="/docs/sdui/">Server-Driven UI (SDUI)</a></li><li><a href="/docs/sdui-modules/">Modules in server-driven UI</a></li><li><a href="/docs/remote-protocol/">Remote Protocol</a></li><li><a href="/docs/p2p/">Private connections</a></li><li><a href="/docs/gaming-stream/">Games: one stream for every device</a></li><li><a href="/docs/performance/">Performance</a></li><li><a href="/docs/ffmpeg-benchmark/">Measuring FFmpeg</a></li><li><a href="/docs/macos/">Working on a Mac</a></li><li><a href="/docs/brand/">The family&#39;s logo: orbitw</a></li></ul>
-    </div>
-    <div class="docs-nav-group">
-      <h2>More guides</h2>
-      <ul><li><a href="/docs/data-folder/">The data folder</a></li><li><a href="/docs/live-tv/">Live TV: tuners, IPTV and the guide</a></li><li><a href="/docs/minimum-hardware/">Minimum hardware</a></li><li><a href="/docs/modules-api6/">Module API 6: a module owns its whole feature</a></li><li><a href="/docs/notifications/">Notifications</a></li><li><a href="/docs/post-update-setup/">Post-update setup</a></li><li><a href="/docs/settings-menu/">The settings menu</a></li><li><a href="/docs/setup-flow/">First-time setup: the flow</a></li><li><a href="/docs/translation/">Translation</a></li><li><a href="/docs/tv-mode/">TV mode: what a television offers</a></li><li><a href="/docs/ui-platforms/">One fix, every screen</a></li></ul>
-    </div>
+    <a class="docs-all" href="/docs/"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>All apps</a>
+    <p class="docs-app app-wittydvd"><img class="app-ico" src="/images/modules/wittydvd.png" alt="" width="32" height="32" decoding="async"><span>WittyDVD<small>Alpha</small></span></p>
+    <div class="docs-nav-group"><ul><li><a href="/docs/wittydvd/">Overview</a></li></ul></div>
+    <div class="docs-nav-group"><h2>Guides</h2><ul><li><a href="/docs/dvd/" aria-current="page">DVDs</a></li><li><a href="/docs/diagnoser/">WittyDiagnoser</a></li></ul></div>
   </nav>
   <article class="doc">
     <details class="docs-menu">
-      <summary><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 7h16M4 12h16M4 17h16"/></svg><span>Guides</span><span class="here">Discs</span></summary>
+      <summary><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 7h16M4 12h16M4 17h16"/></svg><span>Guides</span><span class="here">WittyDVD</span></summary>
       <nav aria-label="Guides">
-        <a class="docs-all" href="/docs/#release-guides"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>All guides</a>
-        <div class="docs-nav-group">
-      <h2>Start here</h2>
-      <ul><li><a href="/docs/getting-started/">Getting started</a></li><li><a href="/docs/hardware/">What hardware it needs</a></li><li><a href="/docs/install/">Installing WittyMediaServer</a></li><li><a href="/docs/first-time-setup/">First-time setup, step by step</a></li><li><a href="/docs/apps/">Apps and devices</a></li><li><a href="/docs/accounts/">Accounts and profiles</a></li><li><a href="/docs/profiles/">Profiles and parental controls</a></li><li><a href="/docs/troubleshooting/">Troubleshooting</a></li></ul>
-    </div>
-    <div class="docs-nav-group">
-      <h2>Docker and NAS</h2>
-      <ul><li><a href="/docs/docker/">Docker</a></li><li><a href="/docs/docker-linux/">Docker on a Linux machine</a></li><li><a href="/docs/docker-synology/">Docker on a Synology NAS</a></li><li><a href="/docs/docker-qnap/">Docker on a QNAP NAS</a></li><li><a href="/docs/docker-unraid/">Docker on Unraid</a></li><li><a href="/docs/docker-truenas/">Docker on TrueNAS SCALE</a></li><li><a href="/docs/docker-asustor/">Docker on an Asustor NAS</a></li><li><a href="/docs/docker-ugreen/">Docker on a UGREEN NAS</a></li></ul>
-    </div>
-    <div class="docs-nav-group">
-      <h2>Watching and listening</h2>
-      <ul><li><a href="/docs/playing/">Watching and listening</a></li><li><a href="/docs/syncplay/">Watch parties</a></li><li><a href="/docs/music/">Music, audiobooks and podcasts</a></li><li><a href="/docs/lyrics-karaoke/">Lyrics and karaoke</a></li><li><a href="/docs/books/">Books, PDFs and comics</a></li><li><a href="/docs/photos/">Photos</a></li><li><a href="/docs/creator-videos/">Creator videos, music videos and concerts</a></li><li><a href="/docs/shorts/">Vertical videos</a></li><li><a href="/docs/collections/">Collections, radio and Your year</a></li></ul>
-    </div>
-    <div class="docs-nav-group">
-      <h2>Libraries</h2>
-      <ul><li><a href="/docs/libraries/">Libraries</a></li><li><a href="/docs/media-types/">What each media type supports</a></li><li><a href="/docs/supported-formats/">Supported formats</a></li><li><a href="/docs/metadata/">Where details come from</a></li><li><a href="/docs/fixing-metadata/">Fixing wrong details</a></li><li><a href="/docs/metadata-folder/">The metadata folder</a></li></ul>
-    </div>
-    <div class="docs-nav-group">
-      <h2>Discs</h2>
-      <ul><li><a href="/docs/dvd/" aria-current="page">DVDs</a></li><li><a href="/docs/bluray/">Blu-rays</a></li><li><a href="/docs/diagnoser/">WittyDiagnoser</a></li></ul>
-    </div>
-    <div class="docs-nav-group">
-      <h2>Games</h2>
-      <ul><li><a href="/docs/games/">Games</a></li><li><a href="/docs/game-rigs/">Game PCs</a></li></ul>
-    </div>
-    <div class="docs-nav-group">
-      <h2>TV</h2>
-      <ul><li><a href="/docs/tv/">TV shows</a></li><li><a href="/docs/channels/">Channels and live TV</a></li></ul>
-    </div>
-    <div class="docs-nav-group">
-      <h2>Settings</h2>
-      <ul><li><a href="/docs/settings/">Settings tour</a></li><li><a href="/docs/module-store/">Modules and the store</a></li><li><a href="/docs/themes/">Themes</a></li></ul>
-    </div>
-    <div class="docs-nav-group">
-      <h2>Running a server</h2>
-      <ul><li><a href="/docs/remote/">Remote access</a></li><li><a href="/docs/backup/">Backup and restore</a></li><li><a href="/docs/repair/">Repair</a></li><li><a href="/docs/transcoding/">Live transcoding</a></li><li><a href="/docs/library-transcoding/">Library transcoding</a></li><li><a href="/docs/tdarr/">Using Tdarr</a></li><li><a href="/docs/tasks/">Background tasks</a></li><li><a href="/docs/stats/">Server statistics</a></li><li><a href="/docs/logging/">Logs</a></li><li><a href="/docs/config/">Config file and folders</a></li><li><a href="/docs/reference/">Command line reference</a></li><li><a href="/docs/uninstall/">Uninstalling WittyMediaServer</a></li></ul>
-    </div>
-    <div class="docs-nav-group">
-      <h2>For developers</h2>
-      <ul><li><a href="/docs/pages/">Pages and the menu</a></li><li><a href="/docs/sdui/">Server-Driven UI (SDUI)</a></li><li><a href="/docs/sdui-modules/">Modules in server-driven UI</a></li><li><a href="/docs/remote-protocol/">Remote Protocol</a></li><li><a href="/docs/p2p/">Private connections</a></li><li><a href="/docs/gaming-stream/">Games: one stream for every device</a></li><li><a href="/docs/performance/">Performance</a></li><li><a href="/docs/ffmpeg-benchmark/">Measuring FFmpeg</a></li><li><a href="/docs/macos/">Working on a Mac</a></li><li><a href="/docs/brand/">The family&#39;s logo: orbitw</a></li></ul>
-    </div>
-    <div class="docs-nav-group">
-      <h2>More guides</h2>
-      <ul><li><a href="/docs/data-folder/">The data folder</a></li><li><a href="/docs/live-tv/">Live TV: tuners, IPTV and the guide</a></li><li><a href="/docs/minimum-hardware/">Minimum hardware</a></li><li><a href="/docs/modules-api6/">Module API 6: a module owns its whole feature</a></li><li><a href="/docs/notifications/">Notifications</a></li><li><a href="/docs/post-update-setup/">Post-update setup</a></li><li><a href="/docs/settings-menu/">The settings menu</a></li><li><a href="/docs/setup-flow/">First-time setup: the flow</a></li><li><a href="/docs/translation/">Translation</a></li><li><a href="/docs/tv-mode/">TV mode: what a television offers</a></li><li><a href="/docs/ui-platforms/">One fix, every screen</a></li></ul>
-    </div>
+        <a class="docs-all" href="/docs/"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>All apps</a>
+    <p class="docs-app app-wittydvd"><img class="app-ico" src="/images/modules/wittydvd.png" alt="" width="32" height="32" decoding="async"><span>WittyDVD<small>Alpha</small></span></p>
+    <div class="docs-nav-group"><ul><li><a href="/docs/wittydvd/">Overview</a></li></ul></div>
+    <div class="docs-nav-group"><h2>Guides</h2><ul><li><a href="/docs/dvd/" aria-current="page">DVDs</a></li><li><a href="/docs/diagnoser/">WittyDiagnoser</a></li></ul></div>
       </nav>
     </details>
     <header class="doc-head">
-      <p class="eyebrow"><a href="/docs/">Docs</a><span aria-hidden="true">/</span><a href="/docs/#discs">Discs</a></p>
+      <p class="doc-crumb"><a href="/docs/">Docs</a><span aria-hidden="true">/</span><a href="/docs/wittydvd/" class="app-wittydvd"><img class="app-ico" src="/images/modules/wittydvd.png" alt="" width="22" height="22" decoding="async">WittyDVD</a><span aria-hidden="true">/</span><span class="last">Alpha</span></p>
       <h1 id="dvds">DVDs</h1>
       <p class="lead">Use this guide to add DVD images and folders to your server and play them with their real menus, in a browser. The module that does this is <strong>WittyDVD</strong>, an original implementation of the logic a DVD player runs.</p>
       <div class="meta">
+        <span>11 min read</span>
         <span>Changed <time datetime="2026-11-29">November 29, 2026</time></span>
         <a href="https://github.com/wittywilla/WittyMediaServer/edit/alpha/docs/DVD.md" rel="noopener"><svg class="i gh-mark" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" stroke="none" d="M10.226 17.284c-2.965-.36-5.054-2.493-5.054-5.256 0-1.123.404-2.336 1.078-3.144-.292-.741-.247-2.314.09-2.965.898-.112 2.111.36 2.83 1.01.853-.269 1.752-.404 2.853-.404 1.1 0 1.999.135 2.807.382.696-.629 1.932-1.1 2.83-.988.315.606.36 2.179.067 2.942.72.854 1.101 2 1.101 3.167 0 2.763-2.089 4.852-5.098 5.234.763.494 1.28 1.572 1.28 2.807v2.336c0 .674.561 1.056 1.235.786 4.066-1.55 7.255-5.615 7.255-10.646C23.5 6.188 18.334 1 11.978 1 5.62 1 .5 6.188.5 12.545c0 4.986 3.167 9.12 7.435 10.669.606.225 1.19-.18 1.19-.786V20.63a2.9 2.9 0 0 1-1.078.224c-1.483 0-2.359-.808-2.987-2.313-.247-.607-.517-.966-1.034-1.033-.27-.023-.359-.135-.359-.27 0-.27.45-.471.898-.471.652 0 1.213.404 1.797 1.235.45.651.921.943 1.483.943.561 0 .92-.202 1.437-.719.382-.381.674-.718.944-.943"/></svg>Edit on GitHub</a>
       </div>
-      <div class="docs-ver"><span class="ver-pick"><label class="sr-only" for="docs-ver">Docs version</label><select id="docs-ver" data-docs-pick title="Docs version"><option value="/docs/next/discs/" data-id="testing">Testing guides</option><option value="/docs/dvd/" data-id="release" selected>0.9.5-alpha guides</option></select></span><noscript><a href="/docs/next/discs/">Testing guides</a> <a href="/docs/dvd/" aria-current="true">0.9.5-alpha guides</a></noscript></div>
-      <p class="docs-describes">This guide describes 0.9.5-alpha, the published release.</p>
+      <div class="ver-box" role="group" aria-label="Version of these docs">
+    <div class="ver-step"><span class="ver-label"><b aria-hidden="true">1</b>Branch</span>
+      <ul class="ver-branches"><li><a href="/docs/next/discs/">Testing</a></li><li><span class="off">Nightly<span class="sr-only">, nothing here yet</span></span></li><li><a href="/docs/dvd/" aria-current="true">Alpha</a></li><li><span class="off">Beta<span class="sr-only">, nothing here yet</span></span></li><li><span class="off">Stable<span class="sr-only">, nothing here yet</span></span></li></ul></div>
+    <div class="ver-step"><label class="ver-label" for="ver-release"><b aria-hidden="true">2</b>Release</label>
+      <select id="ver-release" data-ver-release><option value="/docs/dvd/" selected>0.6.0, November 30, 2026 (current)</option><option value="/docs/wittydvd/0.5.3/">0.5.3, November 23, 2026</option><option value="/docs/wittydvd/0.5.2/">0.5.2, November 23, 2026</option><option value="/docs/wittydvd/0.5.1/">0.5.1, November 16, 2026</option><option value="/docs/wittydvd/0.5.0/">0.5.0, November 14, 2026</option><option value="/docs/wittydvd/0.4.0/">0.4.0, November 13, 2026</option></select>
+      <noscript><ul class="ver-all"><li><a href="/docs/dvd/" aria-current="true">0.6.0, November 30, 2026 (current)</a></li><li><a href="/docs/wittydvd/0.5.3/">0.5.3, November 23, 2026</a></li><li><a href="/docs/wittydvd/0.5.2/">0.5.2, November 23, 2026</a></li><li><a href="/docs/wittydvd/0.5.1/">0.5.1, November 16, 2026</a></li><li><a href="/docs/wittydvd/0.5.0/">0.5.0, November 14, 2026</a></li><li><a href="/docs/wittydvd/0.4.0/">0.4.0, November 13, 2026</a></li></ul></noscript></div>
+  </div>
+      <aside class="ab ab-note warning ver-note"><p class="ab-title">This version won’t get fixes</p>
+    <p><strong>WittyDVD 0.6.0</strong> is the newest Alpha release, but it’s written in Go, and the project is being rewritten in Rust. Bugs are expected in it.</p>
+    <p>Problems in this version, and mistakes in its documentation, won’t be fixed. If the same problem is in a current release written in Rust, please report it.</p>
+    <div class="btn-row"><a class="btn" href="/docs/wittydvd/testing/">See the testing version<svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="btn" href="https://github.com/wittywilla/WittyMediaServer/issues" rel="noopener"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg>Report a bug</a></div></aside>
     </header>
     <details class="doc-toc-small">
       <summary><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M9 6h11M9 12h11M9 18h11M4.5 6h.01M4.5 12h.01M4.5 18h.01"/></svg>On this page</summary>
@@ -183,7 +112,7 @@
     <div class="prose doc-body">
 <h2 id="adding-dvds">Adding DVDs<a class="h-anchor" href="#adding-dvds" aria-hidden="true" tabindex="-1">#</a></h2>
 <figure class="doc-fig"><img src="/docs/images/dvd-item.webp" alt="A disc&#39;s page, with buttons to insert it, play the film or go to its menu" width="1920" height="1080" loading="lazy" decoding="async"><figcaption><span><em>A disc’s page. <a href="https://durian.blender.org/" rel="noopener">Sintel</a>, Blender Foundation, <a href="https://creativecommons.org/licenses/by/3.0/" rel="noopener">CC BY 3.0</a>.</em></span></figcaption></figure>
-<ol><li>Go to <strong>Settings → Module store</strong> and add <strong>WittyDVD</strong>. WittyDisc, which reads disc images, comes inside it. See <a href="/docs/module-store/">Modules and the store</a>.</li><li>Go to <strong>Settings → Libraries → Add library</strong>, and choose <strong>DVDs, Blu-rays &amp; CDs</strong>. Images of films can also go in a <strong>Movies</strong> library, and images of a series in a <strong>TV shows</strong> library.</li><li>Choose the folder that holds your discs, and press <strong>Add library</strong>.</li></ol>
+<ol class="doc-steps"><li>Go to <strong>Settings → Module store</strong> and add <strong>WittyDVD</strong>. WittyDisc, which reads disc images, comes inside it. See <a href="/docs/module-store/">Modules and the store</a>.</li><li>Go to <strong>Settings → Libraries → Add library</strong>, and choose <strong>DVDs, Blu-rays &amp; CDs</strong>. Images of films can also go in a <strong>Movies</strong> library, and images of a series in a <strong>TV shows</strong> library.</li><li>Choose the folder that holds your discs, and press <strong>Add library</strong>.</li></ol>
 <p>It takes <code>.iso</code>, <code>.img</code>, <code>.udf</code> and other images, listed in <a href="/docs/supported-formats/">Supported formats</a>, and folders that hold <code>VIDEO_TS</code>, however its name is capitalized. A library can also be the <code>VIDEO_TS</code> folder itself.</p>
 <p>A disc is recognized by its structure, not its name. Without WittyDVD, a disc stays listed with nothing known about what’s in it, and playing it offers to add the module. Adding it scans your disc libraries.</p>
 <p><strong>Encrypted discs are refused.</strong> A CSS-scrambled disc is listed with this message, and can’t be played: “This disc is encrypted, so it can’t be played: encrypted media isn’t supported, and nothing here bypasses copy protection.” An unencrypted disc just plays.</p>
@@ -191,7 +120,7 @@
 <p>On a DVD’s page:</p>
 <figure class="doc-fig"><img src="/docs/images/dvd-tray.webp" alt="A disc sliding into a tray on screen" width="1920" height="1080" loading="lazy" decoding="async"><figcaption><span><em>A disc in the tray. <a href="https://durian.blender.org/" rel="noopener">Sintel</a>, Blender Foundation, <a href="https://creativecommons.org/licenses/by/3.0/" rel="noopener">CC BY 3.0</a>.</em></span></figcaption></figure>
 <figure class="doc-fig"><img src="/docs/images/dvd-menu.webp" alt="A DVD&#39;s own animated menu playing in a browser, with Play highlighted" width="1920" height="1080" loading="lazy" decoding="async"><figcaption><span><em>The disc’s own menu, in a browser. <a href="https://durian.blender.org/" rel="noopener">Sintel</a>, Blender Foundation, <a href="https://creativecommons.org/licenses/by/3.0/" rel="noopener">CC BY 3.0</a>, from its original DVD.</em></span></figcaption></figure>
-<div class="table-wrap" tabindex="0" role="group" aria-label="Table"><table><thead><tr><th>Button</th><th>What happens</th></tr></thead><tbody><tr><td><strong>Insert DVD</strong></td><td>Starts the disc like a player: first-play, warnings, studio intros and trailers the disc plays, then the menu. Optionally with a tray animation and drive sound. Click the animation to skip it</td></tr><tr><td><strong>Play movie</strong>, or <strong>Play from the start</strong> on a series</td><td>Straight into the main feature</td></tr><tr><td><strong>Resume from</strong></td><td>Back to where you stopped</td></tr><tr><td><strong>Main menu</strong></td><td>The disc’s menu, skipping the intros</td></tr></tbody></table></div>
+<div class="table-wrap doc-table" tabindex="0" role="group" aria-label="Table"><table role="table"><thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">Button</th><th role="columnheader" scope="col">What happens</th></tr></thead><tbody role="rowgroup"><tr role="row"><td role="cell"><strong>Insert DVD</strong></td><td role="cell" data-label="What happens">Starts the disc like a player: first-play, warnings, studio intros and trailers the disc plays, then the menu. Optionally with a tray animation and drive sound. Click the animation to skip it</td></tr><tr role="row"><td role="cell"><strong>Play movie</strong>, or <strong>Play from the start</strong> on a series</td><td role="cell" data-label="What happens">Straight into the main feature</td></tr><tr role="row"><td role="cell"><strong>Resume from</strong></td><td role="cell" data-label="What happens">Back to where you stopped</td></tr><tr role="row"><td role="cell"><strong>Main menu</strong></td><td role="cell" data-label="What happens">The disc’s menu, skipping the intros</td></tr></tbody></table></div>
 <p>Below those, <strong>Feature Presentation</strong> has <strong>Play feature</strong> and its <strong>Scenes</strong>, and <strong>Bonus Features</strong> has the disc’s other titles. <strong>Disc Menus</strong> opens a menu directly, and a table lists every title with its length, chapters, sound and subtitles.</p>
 <p><strong>Play movie</strong> also works on discs that guard their feature, as many refuse a direct jump unless their own Play button was used. WittyDVD enters the film anyway, and picks the sound and subtitles from your preferred languages.</p>
 <p>To find the film, <strong>Play movie</strong> ranks every title rather than taking the longest. Titles that repeat or shuffle another’s scenes, point at video that isn’t there, or are made of tiny fragments count as decoys, and the title the disc itself starts gains ground. A disc of several episodes of similar length plays them in order. CSS-scrambled discs are still refused: the ranking reads only what is never encrypted. <a href="https://github.com/wittywilla/WittyMediaServer/blob/alpha/docs/DVD-QUIRKS.md#finding-the-film-among-decoys" rel="noopener">DVD quirks</a> has the details, and the diagnose report shows why each title scored as it did.</p>
@@ -206,11 +135,11 @@
 <h2 id="the-remote">The remote<a class="h-anchor" href="#the-remote" aria-hidden="true" tabindex="-1">#</a></h2>
 <p>Press <strong>Remote</strong>, or <strong>R</strong>, for an on-screen remote. A <strong>Remote</strong> button is in the player’s controls and in the mini player, at every screen size. The remote stays hidden until you ask for it. You can also hover and click on a menu’s buttons with the mouse.</p>
 <p>Every DVD and Blu-ray copy gets the same remote, named after the module it comes from. What its keys can do depends on what the copy still holds:</p>
-<div class="table-wrap" tabindex="0" role="group" aria-label="Table"><table><thead><tr><th>What’s playing</th><th>Remote</th><th>Keys that work</th></tr></thead><tbody><tr><td>A DVD image or <code>VIDEO_TS</code> folder</td><td>WittyDVD</td><td>Every key but the color keys, which DVDs don’t have</td></tr><tr><td>A Blu-ray image or <code>BDMV</code> folder</td><td>WittyBluray</td><td>Every key. The color keys work while a <a href="/docs/bluray/#bd-j-java-menus">Java menu</a> shows</td></tr><tr><td>A disc with no menus, such as a BDAV recording</td><td>WittyDVD or WittyBluray</td><td>Everything but <strong>Top menu</strong>, and <strong>Menu</strong> unless the film has a pop-up menu, with the line “This disc has no menus”</td></tr><tr><td>A loose <code>.vob</code>, <code>.evo</code> or <code>.vro</code> file, or a film copied from a DVD</td><td>WittyDVD</td><td>Play, pause, stop and seeking, previous and next chapter, a chapter by its number, sound and subtitles</td></tr><tr><td>A <code>.m2ts</code>, <code>.mts</code> or <code>.m2t</code> file, or a film copied from a Blu-ray</td><td>WittyBluray</td><td>The same as a copy of a DVD</td></tr><tr><td>Any other video</td><td>WittyMedia</td><td>The same, without chapters by number</td></tr></tbody></table></div>
+<div class="table-wrap doc-table" tabindex="0" role="group" aria-label="Table"><table role="table"><thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">What’s playing</th><th role="columnheader" scope="col">Remote</th><th role="columnheader" scope="col">Keys that work</th></tr></thead><tbody role="rowgroup"><tr role="row"><td role="cell">A DVD image or <code>VIDEO_TS</code> folder</td><td role="cell" data-label="Remote">WittyDVD</td><td role="cell" data-label="Keys that work">Every key but the color keys, which DVDs don’t have</td></tr><tr role="row"><td role="cell">A Blu-ray image or <code>BDMV</code> folder</td><td role="cell" data-label="Remote">WittyBluray</td><td role="cell" data-label="Keys that work">Every key. The color keys work while a <a href="/docs/bluray/#bd-j-java-menus">Java menu</a> shows</td></tr><tr role="row"><td role="cell">A disc with no menus, such as a BDAV recording</td><td role="cell" data-label="Remote">WittyDVD or WittyBluray</td><td role="cell" data-label="Keys that work">Everything but <strong>Top menu</strong>, and <strong>Menu</strong> unless the film has a pop-up menu, with the line “This disc has no menus”</td></tr><tr role="row"><td role="cell">A loose <code>.vob</code>, <code>.evo</code> or <code>.vro</code> file, or a film copied from a DVD</td><td role="cell" data-label="Remote">WittyDVD</td><td role="cell" data-label="Keys that work">Play, pause, stop and seeking, previous and next chapter, a chapter by its number, sound and subtitles</td></tr><tr role="row"><td role="cell">A <code>.m2ts</code>, <code>.mts</code> or <code>.m2t</code> file, or a film copied from a Blu-ray</td><td role="cell" data-label="Remote">WittyBluray</td><td role="cell" data-label="Keys that work">The same as a copy of a DVD</td></tr><tr role="row"><td role="cell">Any other video</td><td role="cell" data-label="Remote">WittyMedia</td><td role="cell" data-label="Keys that work">The same, without chapters by number</td></tr></tbody></table></div>
 <p><strong>Why.</strong> A disc’s menus, buttons and camera angles are in its own program, which only an image or a whole folder carries. A copy of the film alone has none of it, so on a copy the menu keys stay on the remote but grayed out, with the line “This copy has no disc menus”. Everything a film itself carries works: its chapters, sound tracks and subtitles.</p>
 <p><strong>A copy counts as from a disc</strong> when its file type is one only discs use, when its name or its folder’s name says so (<code>DVD</code>, <code>DVDRip</code>, <code>BluRay</code>, <code>BDRip</code>, <code>BRRip</code>, <code>BDRemux</code> and the like), or when it’s named the way MakeMKV names a disc’s titles (<code>title_t00.mkv</code>). Those count as a DVD when the video is MPEG-2 at DVD size, and as a Blu-ray otherwise. <code>.evo</code> files come from HD DVDs, which have no remote of their own yet.</p>
 <p><strong>On a phone,</strong> and on any screen too short for the floating remote, the remote opens as a sheet along the bottom, upright or on its side. Its first page has the menu keys, arrows, sound, subtitles and playback. Its second has the digits and color keys. <strong>Top menu</strong> is always on the first page.</p>
-<div class="table-wrap" tabindex="0" role="group" aria-label="Table"><table><thead><tr><th>Remote</th><th>Key</th><th>What it does</th></tr></thead><tbody><tr><td><strong>Eject</strong></td><td></td><td>Leaves the player</td></tr><tr><td><strong>Top menu</strong></td><td>T</td><td>The disc’s title menu. On a Blu-ray, its top menu</td></tr><tr><td><strong>Menu</strong></td><td>M</td><td>The current title set’s menu, which remembers your exact position. On a Blu-ray during the film, its pop-up menu</td></tr><tr><td>Arrows</td><td>Arrow keys</td><td>Move the highlight along the disc’s own button links</td></tr><tr><td><strong>OK</strong></td><td>Enter</td><td>Presses the highlighted button</td></tr><tr><td><strong>Return</strong></td><td></td><td>Up one menu level, or back to the film</td></tr><tr><td><strong>Audio</strong></td><td>A</td><td>Choose a sound track</td></tr><tr><td><strong>Subtitle</strong></td><td>S</td><td>Choose subtitles</td></tr><tr><td><strong>Angle</strong></td><td></td><td>Choose a camera angle, where the title has them</td></tr><tr><td>Previous, next</td><td>P, N</td><td>Previous or next chapter</td></tr><tr><td>Back, forward</td><td></td><td>Back 10 seconds, or forward 30 seconds</td></tr><tr><td>Play, pause, stop</td><td>Space</td><td>Play and pause</td></tr><tr><td>0 to 9</td><td>0 to 9</td><td>Press menu button <em>n</em>, or during the film, jump to chapter <em>n</em></td></tr><tr><td>Red, green, yellow, blue</td><td>F1 to F4</td><td>Blu-ray Java menus only</td></tr></tbody></table></div>
+<div class="table-wrap doc-table" tabindex="0" role="group" aria-label="Table"><table role="table"><thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">Remote</th><th role="columnheader" scope="col">Key</th><th role="columnheader" scope="col">What it does</th></tr></thead><tbody role="rowgroup"><tr role="row"><td role="cell"><strong>Eject</strong></td><td role="cell" data-label="Key"></td><td role="cell" data-label="What it does">Leaves the player</td></tr><tr role="row"><td role="cell"><strong>Top menu</strong></td><td role="cell" data-label="Key">T</td><td role="cell" data-label="What it does">The disc’s title menu. On a Blu-ray, its top menu</td></tr><tr role="row"><td role="cell"><strong>Menu</strong></td><td role="cell" data-label="Key">M</td><td role="cell" data-label="What it does">The current title set’s menu, which remembers your exact position. On a Blu-ray during the film, its pop-up menu</td></tr><tr role="row"><td role="cell">Arrows</td><td role="cell" data-label="Key">Arrow keys</td><td role="cell" data-label="What it does">Move the highlight along the disc’s own button links</td></tr><tr role="row"><td role="cell"><strong>OK</strong></td><td role="cell" data-label="Key">Enter</td><td role="cell" data-label="What it does">Presses the highlighted button</td></tr><tr role="row"><td role="cell"><strong>Return</strong></td><td role="cell" data-label="Key"></td><td role="cell" data-label="What it does">Up one menu level, or back to the film</td></tr><tr role="row"><td role="cell"><strong>Audio</strong></td><td role="cell" data-label="Key">A</td><td role="cell" data-label="What it does">Choose a sound track</td></tr><tr role="row"><td role="cell"><strong>Subtitle</strong></td><td role="cell" data-label="Key">S</td><td role="cell" data-label="What it does">Choose subtitles</td></tr><tr role="row"><td role="cell"><strong>Angle</strong></td><td role="cell" data-label="Key"></td><td role="cell" data-label="What it does">Choose a camera angle, where the title has them</td></tr><tr role="row"><td role="cell">Previous, next</td><td role="cell" data-label="Key">P, N</td><td role="cell" data-label="What it does">Previous or next chapter</td></tr><tr role="row"><td role="cell">Back, forward</td><td role="cell" data-label="Key"></td><td role="cell" data-label="What it does">Back 10 seconds, or forward 30 seconds</td></tr><tr role="row"><td role="cell">Play, pause, stop</td><td role="cell" data-label="Key">Space</td><td role="cell" data-label="What it does">Play and pause</td></tr><tr role="row"><td role="cell">0 to 9</td><td role="cell" data-label="Key">0 to 9</td><td role="cell" data-label="What it does">Press menu button <em>n</em>, or during the film, jump to chapter <em>n</em></td></tr><tr role="row"><td role="cell">Red, green, yellow, blue</td><td role="cell" data-label="Key">F1 to F4</td><td role="cell" data-label="What it does">Blu-ray Java menus only</td></tr></tbody></table></div>
 <p>A picture the disc holds until you act, with nothing to press, shows <strong>Continue</strong>. A warning or clip with no buttons shows <strong>Skip</strong>.</p>
 <p>The floating remote can be moved by its top bar, resized by its corner, and made see-through. It remembers all three, and fades while you’re not moving the mouse. <strong>Remote style</strong> in the player’s viewing settings puts it in the control bar instead.</p>
 <h2 id="sound-and-subtitles">Sound and subtitles<a class="h-anchor" href="#sound-and-subtitles" aria-hidden="true" tabindex="-1">#</a></h2>
@@ -236,20 +165,20 @@ wittydvd render  MY_DISC.ISO out/        # save the first menu&#39;s highlight i
 wittydvd disc ls MY_DISC.ISO             # the files inside the image</code></pre><button class="icon-btn copy" type="button" data-copy="#code-2" data-done='<svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>' aria-label="Copy" hidden><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></svg></button></div>
 <p><code>walk</code> and <code>crawl</code> give the same output every run, because the disc’s random numbers come from a fixed seed, so two versions can be compared line by line. Their output holds no video or artwork, so it’s safe to attach to a bug report.</p>
 <p><strong>How it works:</strong></p>
-<ol><li>WittyDisc reads the image directly, with no mounting.</li><li>The IFO files, the disc’s program, are parsed: titles, program chains, cells, menus, and sound and subtitle tables (<code>ifo.go</code>).</li><li>A virtual machine runs the disc’s commands, with 16 general and 24 system registers (<code>vm.go</code>).</li><li>A navigator follows first-play, menus and titles as the commands dictate, including resume points, still frames and looping menus (<code>nav.go</code>).</li><li>For each menu or interactive cell, it reads the NAV packs for button positions and links, and decodes the sub-picture for the highlight artwork (<code>navpack.go</code>, <code>menu.go</code>, <code>spu.go</code>).</li><li>On the server, <code>internal/dvdsession</code> converts each cell’s video to HLS with FFmpeg, and the player puts the button and subtitle layers on top. A title is read in runs (<code>runs.go</code>): cells that follow each other on the disc are one recording and are read as one, so nothing happens at their chapters. <code>internal/seamcheck</code> measures this.</li></ol>
+<ol class="doc-steps"><li>WittyDisc reads the image directly, with no mounting.</li><li>The IFO files, the disc’s program, are parsed: titles, program chains, cells, menus, and sound and subtitle tables (<code>ifo.go</code>).</li><li>A virtual machine runs the disc’s commands, with 16 general and 24 system registers (<code>vm.go</code>).</li><li>A navigator follows first-play, menus and titles as the commands dictate, including resume points, still frames and looping menus (<code>nav.go</code>).</li><li>For each menu or interactive cell, it reads the NAV packs for button positions and links, and decodes the sub-picture for the highlight artwork (<code>navpack.go</code>, <code>menu.go</code>, <code>spu.go</code>).</li><li>On the server, <code>internal/dvdsession</code> converts each cell’s video to HLS with FFmpeg, and the player puts the button and subtitle layers on top. A title is read in runs (<code>runs.go</code>): cells that follow each other on the disc are one recording and are read as one, so nothing happens at their chapters. <code>internal/seamcheck</code> measures this.</li></ol>
 <p>Everything is written from the public DVD-Video structure. The engine runs as a helper program, one for each open disc, so it can update without a new server. Refusing encrypted discs stays with the server, on purpose, so a different helper can’t change it.</p>
 <hr>
 <p>&lt;sub&gt;WittyMediaServer documentation&lt;/sub&gt;</p>
     </div>
     <nav class="doc-pager" aria-label="Previous and next guides">
-      <a class="card prev" href="/docs/metadata-folder/" rel="prev"><span class="label"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>Previous</span><strong>The metadata folder</strong></a>
-      <a class="card next" href="/docs/bluray/" rel="next"><span class="label">Next<svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span><strong>Blu-rays</strong></a>
+      <span></span>
+      <a class="card next" href="/docs/diagnoser/" rel="next"><span class="label">Next<svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span><strong>WittyDiagnoser</strong></a>
     </nav>
     <p class="doc-foot muted">Made from <a href="https://github.com/wittywilla/WittyMediaServer/blob/alpha/docs/DVD.md" rel="noopener">docs/DVD.md</a> in the server’s repository. <a href="https://github.com/wittywilla/WittyMediaServer/edit/alpha/docs/DVD.md" rel="noopener">Suggest a change</a> or <a href="https://github.com/wittywilla/WittyMediaServer/issues" rel="noopener">tell us what’s unclear</a>.</p>
   </article>
   <aside class="doc-toc" aria-labelledby="toc-title">
     <h2 id="toc-title">On this page</h2>
-    <nav aria-label="On this page"><ol><li><a href="#adding-dvds">Adding DVDs</a></li><li><a href="#playing-a-disc">Playing a disc</a></li><li><a href="#which-title-is-the-film">Which title is the film</a></li><li><a href="#disc-settings">Disc settings</a></li><li><a href="#the-remote">The remote</a></li><li><a href="#sound-and-subtitles">Sound and subtitles</a></li><li><a href="#interactive-extras-and-games">Interactive extras and games</a></li><li><a href="#on-a-small-machine">On a small machine</a></li><li><a href="#diagnosing-a-disc">Diagnosing a disc</a></li><li><a href="#limits">Limits</a></li><li><a href="#for-developers">For developers</a></li></ol></nav>
+    <nav aria-label="On this page" data-toc><ol><li><a href="#adding-dvds">Adding DVDs</a></li><li><a href="#playing-a-disc">Playing a disc</a></li><li><a href="#which-title-is-the-film">Which title is the film</a></li><li><a href="#disc-settings">Disc settings</a></li><li><a href="#the-remote">The remote</a></li><li><a href="#sound-and-subtitles">Sound and subtitles</a></li><li><a href="#interactive-extras-and-games">Interactive extras and games</a></li><li><a href="#on-a-small-machine">On a small machine</a></li><li><a href="#diagnosing-a-disc">Diagnosing a disc</a></li><li><a href="#limits">Limits</a></li><li><a href="#for-developers">For developers</a></li></ol></nav>
   </aside>
 </div>
 </main>

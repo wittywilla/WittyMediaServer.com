@@ -98,11 +98,59 @@
   <url><loc>https://wittymediaserver.com/docs/next/tv/</loc></url>
   <url><loc>https://wittymediaserver.com/docs/next/upgrade/</loc></url>
   <url><loc>https://wittymediaserver.com/docs/</loc></url>
+  <url><loc>https://wittymediaserver.com/docs/wittymediaserver/</loc></url>
+  <url><loc>https://wittymediaserver.com/docs/wittymediaserver/testing/</loc></url>
+  <url><loc>https://wittymediaserver.com/docs/wittymediaclient/</loc></url>
+  <url><loc>https://wittymediaserver.com/docs/wittymediaclient/testing/</loc></url>
+  <url><loc>https://wittymediaserver.com/docs/wittymediaplayer/</loc></url>
+  <url><loc>https://wittymediaserver.com/docs/wittymediaplayer/testing/</loc></url>
+  <url><loc>https://wittymediaserver.com/docs/wittyreader/</loc></url>
+  <url><loc>https://wittymediaserver.com/docs/wittyreader/testing/</loc></url>
+  <url><loc>https://wittymediaserver.com/docs/wittymediarenamer/</loc></url>
+  <url><loc>https://wittymediaserver.com/docs/wittyrelay/</loc></url>
+  <url><loc>https://wittymediaserver.com/docs/wittyrelay/testing/</loc></url>
+  <url><loc>https://wittymediaserver.com/docs/wittydvd/</loc></url>
+  <url><loc>https://wittymediaserver.com/docs/wittydvd/testing/</loc></url>
+  <url><loc>https://wittymediaserver.com/docs/wittybluray/</loc></url>
+  <url><loc>https://wittymediaserver.com/docs/wittybluray/testing/</loc></url>
+  <url><loc>https://wittymediaserver.com/docs/wittycd/</loc></url>
+  <url><loc>https://wittymediaserver.com/docs/wittycd/testing/</loc></url>
+  <url><loc>https://wittymediaserver.com/docs/wittydisc/</loc></url>
+  <url><loc>https://wittymediaserver.com/docs/wittydisc/testing/</loc></url>
+  <url><loc>https://wittymediaserver.com/docs/wittyebook/</loc></url>
+  <url><loc>https://wittymediaserver.com/docs/wittyebook/testing/</loc></url>
+  <url><loc>https://wittymediaserver.com/docs/wittypdf/</loc></url>
+  <url><loc>https://wittymediaserver.com/docs/wittypdf/testing/</loc></url>
+  <url><loc>https://wittymediaserver.com/docs/wittycomics/</loc></url>
+  <url><loc>https://wittymediaserver.com/docs/wittycomics/testing/</loc></url>
+  <url><loc>https://wittymediaserver.com/docs/wittyink/</loc></url>
+  <url><loc>https://wittymediaserver.com/docs/wittyink/testing/</loc></url>
+  <url><loc>https://wittymediaserver.com/docs/wittyplay/</loc></url>
+  <url><loc>https://wittymediaserver.com/docs/wittyplay/testing/</loc></url>
+  <url><loc>https://wittymediaserver.com/docs/wittyrigs/</loc></url>
+  <url><loc>https://wittymediaserver.com/docs/wittyrigs/testing/</loc></url>
+  <url><loc>https://wittymediaserver.com/docs/wittycouch/</loc></url>
+  <url><loc>https://wittymediaserver.com/docs/wittycouch/testing/</loc></url>
+  <url><loc>https://wittymediaserver.com/docs/wittycouchhost/</loc></url>
+  <url><loc>https://wittymediaserver.com/docs/wittycouchhost/testing/</loc></url>
+  <url><loc>https://wittymediaserver.com/docs/wittytv/</loc></url>
+  <url><loc>https://wittymediaserver.com/docs/wittytv/testing/</loc></url>
+  <url><loc>https://wittymediaserver.com/docs/wittytuner/</loc></url>
+  <url><loc>https://wittymediaserver.com/docs/wittytuner/testing/</loc></url>
+  <url><loc>https://wittymediaserver.com/docs/wittyvisualizer/</loc></url>
+  <url><loc>https://wittymediaserver.com/docs/wittyvisualizer/testing/</loc></url>
+  <url><loc>https://wittymediaserver.com/docs/wittyphotos/</loc></url>
+  <url><loc>https://wittymediaserver.com/docs/wittyphotos/testing/</loc></url>
+  <url><loc>https://wittymediaserver.com/docs/wittystats/</loc></url>
+  <url><loc>https://wittymediaserver.com/docs/wittystats/testing/</loc></url>
+  <url><loc>https://wittymediaserver.com/docs/wittyintegratedfilebrowser/</loc></url>
+  <url><loc>https://wittymediaserver.com/docs/wittyintegratedfilebrowser/testing/</loc></url>
+  <url><loc>https://wittymediaserver.com/docs/wittymodule/</loc></url>
+  <url><loc>https://wittymediaserver.com/docs/wittymediasdk/</loc></url>
   <url><loc>https://wittymediaserver.com/docs/getting-started/</loc></url>
   <url><loc>https://wittymediaserver.com/docs/hardware/</loc></url>
   <url><loc>https://wittymediaserver.com/docs/install/</loc></url>
   <url><loc>https://wittymediaserver.com/docs/first-time-setup/</loc></url>
-  <url><loc>https://wittymediaserver.com/docs/apps/</loc></url>
   <url><loc>https://wittymediaserver.com/docs/accounts/</loc></url>
   <url><loc>https://wittymediaserver.com/docs/profiles/</loc></url>
   <url><loc>https://wittymediaserver.com/docs/troubleshooting/</loc></url>
@@ -118,8 +166,6 @@
   <url><loc>https://wittymediaserver.com/docs/syncplay/</loc></url>
   <url><loc>https://wittymediaserver.com/docs/music/</loc></url>
   <url><loc>https://wittymediaserver.com/docs/lyrics-karaoke/</loc></url>
-  <url><loc>https://wittymediaserver.com/docs/books/</loc></url>
-  <url><loc>https://wittymediaserver.com/docs/photos/</loc></url>
   <url><loc>https://wittymediaserver.com/docs/creator-videos/</loc></url>
   <url><loc>https://wittymediaserver.com/docs/shorts/</loc></url>
   <url><loc>https://wittymediaserver.com/docs/collections/</loc></url>
@@ -129,13 +175,7 @@
   <url><loc>https://wittymediaserver.com/docs/metadata/</loc></url>
   <url><loc>https://wittymediaserver.com/docs/fixing-metadata/</loc></url>
   <url><loc>https://wittymediaserver.com/docs/metadata-folder/</loc></url>
-  <url><loc>https://wittymediaserver.com/docs/dvd/</loc></url>
-  <url><loc>https://wittymediaserver.com/docs/bluray/</loc></url>
-  <url><loc>https://wittymediaserver.com/docs/diagnoser/</loc></url>
-  <url><loc>https://wittymediaserver.com/docs/games/</loc></url>
-  <url><loc>https://wittymediaserver.com/docs/game-rigs/</loc></url>
   <url><loc>https://wittymediaserver.com/docs/tv/</loc></url>
-  <url><loc>https://wittymediaserver.com/docs/channels/</loc></url>
   <url><loc>https://wittymediaserver.com/docs/settings/</loc></url>
   <url><loc>https://wittymediaserver.com/docs/module-store/</loc></url>
   <url><loc>https://wittymediaserver.com/docs/themes/</loc></url>
@@ -146,32 +186,61 @@
   <url><loc>https://wittymediaserver.com/docs/library-transcoding/</loc></url>
   <url><loc>https://wittymediaserver.com/docs/tdarr/</loc></url>
   <url><loc>https://wittymediaserver.com/docs/tasks/</loc></url>
-  <url><loc>https://wittymediaserver.com/docs/stats/</loc></url>
   <url><loc>https://wittymediaserver.com/docs/logging/</loc></url>
   <url><loc>https://wittymediaserver.com/docs/config/</loc></url>
   <url><loc>https://wittymediaserver.com/docs/reference/</loc></url>
   <url><loc>https://wittymediaserver.com/docs/uninstall/</loc></url>
-  <url><loc>https://wittymediaserver.com/docs/pages/</loc></url>
-  <url><loc>https://wittymediaserver.com/docs/sdui/</loc></url>
-  <url><loc>https://wittymediaserver.com/docs/sdui-modules/</loc></url>
   <url><loc>https://wittymediaserver.com/docs/remote-protocol/</loc></url>
   <url><loc>https://wittymediaserver.com/docs/p2p/</loc></url>
-  <url><loc>https://wittymediaserver.com/docs/gaming-stream/</loc></url>
   <url><loc>https://wittymediaserver.com/docs/performance/</loc></url>
   <url><loc>https://wittymediaserver.com/docs/ffmpeg-benchmark/</loc></url>
   <url><loc>https://wittymediaserver.com/docs/macos/</loc></url>
   <url><loc>https://wittymediaserver.com/docs/brand/</loc></url>
   <url><loc>https://wittymediaserver.com/docs/data-folder/</loc></url>
-  <url><loc>https://wittymediaserver.com/docs/live-tv/</loc></url>
   <url><loc>https://wittymediaserver.com/docs/minimum-hardware/</loc></url>
-  <url><loc>https://wittymediaserver.com/docs/modules-api6/</loc></url>
   <url><loc>https://wittymediaserver.com/docs/notifications/</loc></url>
   <url><loc>https://wittymediaserver.com/docs/post-update-setup/</loc></url>
   <url><loc>https://wittymediaserver.com/docs/settings-menu/</loc></url>
   <url><loc>https://wittymediaserver.com/docs/setup-flow/</loc></url>
   <url><loc>https://wittymediaserver.com/docs/translation/</loc></url>
   <url><loc>https://wittymediaserver.com/docs/tv-mode/</loc></url>
+  <url><loc>https://wittymediaserver.com/docs/apps/</loc></url>
   <url><loc>https://wittymediaserver.com/docs/ui-platforms/</loc></url>
+  <url><loc>https://wittymediaserver.com/docs/dvd/</loc></url>
+  <url><loc>https://wittymediaserver.com/docs/bluray/</loc></url>
+  <url><loc>https://wittymediaserver.com/docs/diagnoser/</loc></url>
+  <url><loc>https://wittymediaserver.com/docs/books/</loc></url>
+  <url><loc>https://wittymediaserver.com/docs/games/</loc></url>
+  <url><loc>https://wittymediaserver.com/docs/game-rigs/</loc></url>
+  <url><loc>https://wittymediaserver.com/docs/gaming-stream/</loc></url>
+  <url><loc>https://wittymediaserver.com/docs/channels/</loc></url>
+  <url><loc>https://wittymediaserver.com/docs/live-tv/</loc></url>
+  <url><loc>https://wittymediaserver.com/docs/photos/</loc></url>
+  <url><loc>https://wittymediaserver.com/docs/stats/</loc></url>
+  <url><loc>https://wittymediaserver.com/docs/modules-api6/</loc></url>
+  <url><loc>https://wittymediaserver.com/docs/pages/</loc></url>
+  <url><loc>https://wittymediaserver.com/docs/sdui/</loc></url>
+  <url><loc>https://wittymediaserver.com/docs/sdui-modules/</loc></url>
+  <url><loc>https://wittymediaserver.com/docs/wittymediaclient/installing/</loc></url>
+  <url><loc>https://wittymediaserver.com/docs/wittymediarenamer/getting-started/</loc></url>
+  <url><loc>https://wittymediaserver.com/docs/wittymediarenamer/automatic-conversion/</loc></url>
+  <url><loc>https://wittymediaserver.com/docs/wittyrelay/admin/</loc></url>
+  <url><loc>https://wittymediaserver.com/docs/wittyrelay/hosting/</loc></url>
+  <url><loc>https://wittymediaserver.com/docs/wittyrelay/public/</loc></url>
+  <url><loc>https://wittymediaserver.com/docs/wittyrelay/file/</loc></url>
+  <url><loc>https://wittymediaserver.com/docs/wittyrelay/browser/</loc></url>
+  <url><loc>https://wittymediaserver.com/docs/wittymodule/spec/</loc></url>
+  <url><loc>https://wittymediaserver.com/docs/wittymediasdk/spec/</loc></url>
+  <url><loc>https://wittymediaserver.com/docs/wittymediasdk/extension-points/</loc></url>
+  <url><loc>https://wittymediaserver.com/docs/wittymediasdk/views/</loc></url>
+  <url><loc>https://wittymediaserver.com/docs/wittymediasdk/app/</loc></url>
+  <url><loc>https://wittymediaserver.com/docs/wittymediasdk/sandbox/</loc></url>
+  <url><loc>https://wittymediaserver.com/docs/wittymediasdk/releasing/</loc></url>
+  <url><loc>https://wittymediaserver.com/docs/wittymediasdk/manifest/</loc></url>
+  <url><loc>https://wittymediaserver.com/docs/wittymediasdk/host-api/</loc></url>
+  <url><loc>https://wittymediaserver.com/docs/wittymediasdk/module-api/</loc></url>
+  <url><loc>https://wittymediaserver.com/docs/wittymediasdk/capabilities/</loc></url>
+  <url><loc>https://wittymediaserver.com/docs/wittymediasdk/errors/</loc></url>
   <url><loc>https://wittymediaserver.com/wittytube/</loc></url>
   <url><loc>https://wittymediaserver.com/remote/</loc></url>
   <url><loc>https://wittymediaserver.com/start/</loc></url>

@@ -1,0 +1,61 @@
+.app-wittymediaserver{--app:#7955ff}
+.app-wittymediaclient{--app:#6ea4ff}
+.app-wittymediaplayer{--app:#d6559b}
+.app-wittyreader{--app:#3fb8b0}
+.app-wittymediarenamer{--app:#c2410c}
+.app-wittyrelay{--app:#6438e8}
+.app-wittydvd{--app:#6f6af0}
+.app-wittybluray{--app:#6f6af0}
+.app-wittycd{--app:#6f6af0}
+.app-wittydisc{--app:#7b8496}
+.app-wittyebook{--app:#a8420a}
+.app-wittypdf{--app:#b3261e}
+.app-wittycomics{--app:#c01a4b}
+.app-wittyink{--app:#3f4a5c}
+.app-wittyplay{--app:#5b35e0}
+.app-wittyrigs{--app:#28508f}
+.app-wittycouch{--app:#0f7556}
+.app-wittycouchhost{--app:#22a05a}
+.app-wittyplayapp{--app:#15803d}
+.app-wittytv{--app:#0f766e}
+.app-wittytuner{--app:#ea6a24}
+.app-wittyvisualizer{--app:#b01f8a}
+.app-wittyphotos{--app:#0b6e8f}
+.app-wittyradio{--app:#8a3a9c}
+.app-wittytube{--app:#be185d}
+.app-wittystats{--app:#1f6b2e}
+.app-wittyintegratedfilebrowser{--app:#8a5a00}
+.app-wittymodule{--app:#64748b}
+.app-wittymediasdk{--app:#334155}
+.app-wittymediaremotemedia{--app:#0369a1}
+@media (prefers-reduced-motion:no-preference){@view-transition{navigation:auto}
+.app-wittymediaserver :is(.dk-ico,.hero-ico) img{view-transition-name:ico-wittymediaserver}
+.app-wittymediaclient :is(.dk-ico,.hero-ico) img{view-transition-name:ico-wittymediaclient}
+.app-wittymediaplayer :is(.dk-ico,.hero-ico) img{view-transition-name:ico-wittymediaplayer}
+.app-wittyreader :is(.dk-ico,.hero-ico) img{view-transition-name:ico-wittyreader}
+.app-wittymediarenamer :is(.dk-ico,.hero-ico) img{view-transition-name:ico-wittymediarenamer}
+.app-wittyrelay :is(.dk-ico,.hero-ico) img{view-transition-name:ico-wittyrelay}
+.app-wittydvd :is(.dk-ico,.hero-ico) img{view-transition-name:ico-wittydvd}
+.app-wittybluray :is(.dk-ico,.hero-ico) img{view-transition-name:ico-wittybluray}
+.app-wittycd :is(.dk-ico,.hero-ico) img{view-transition-name:ico-wittycd}
+.app-wittydisc :is(.dk-ico,.hero-ico) img{view-transition-name:ico-wittydisc}
+.app-wittyebook :is(.dk-ico,.hero-ico) img{view-transition-name:ico-wittyebook}
+.app-wittypdf :is(.dk-ico,.hero-ico) img{view-transition-name:ico-wittypdf}
+.app-wittycomics :is(.dk-ico,.hero-ico) img{view-transition-name:ico-wittycomics}
+.app-wittyink :is(.dk-ico,.hero-ico) img{view-transition-name:ico-wittyink}
+.app-wittyplay :is(.dk-ico,.hero-ico) img{view-transition-name:ico-wittyplay}
+.app-wittyrigs :is(.dk-ico,.hero-ico) img{view-transition-name:ico-wittyrigs}
+.app-wittycouch :is(.dk-ico,.hero-ico) img{view-transition-name:ico-wittycouch}
+.app-wittycouchhost :is(.dk-ico,.hero-ico) img{view-transition-name:ico-wittycouchhost}
+.app-wittyplayapp :is(.dk-ico,.hero-ico) img{view-transition-name:ico-wittyplayapp}
+.app-wittytv :is(.dk-ico,.hero-ico) img{view-transition-name:ico-wittytv}
+.app-wittytuner :is(.dk-ico,.hero-ico) img{view-transition-name:ico-wittytuner}
+.app-wittyvisualizer :is(.dk-ico,.hero-ico) img{view-transition-name:ico-wittyvisualizer}
+.app-wittyphotos :is(.dk-ico,.hero-ico) img{view-transition-name:ico-wittyphotos}
+.app-wittyradio :is(.dk-ico,.hero-ico) img{view-transition-name:ico-wittyradio}
+.app-wittytube :is(.dk-ico,.hero-ico) img{view-transition-name:ico-wittytube}
+.app-wittystats :is(.dk-ico,.hero-ico) img{view-transition-name:ico-wittystats}
+.app-wittyintegratedfilebrowser :is(.dk-ico,.hero-ico) img{view-transition-name:ico-wittyintegratedfilebrowser}
+.app-wittymodule :is(.dk-ico,.hero-ico) img{view-transition-name:ico-wittymodule}
+.app-wittymediasdk :is(.dk-ico,.hero-ico) img{view-transition-name:ico-wittymediasdk}
+.app-wittymediaremotemedia :is(.dk-ico,.hero-ico) img{view-transition-name:ico-wittymediaremotemedia}}

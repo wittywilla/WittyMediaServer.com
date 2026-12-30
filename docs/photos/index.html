@@ -5,12 +5,12 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-mCLPYdaroqSlRGm1XNLwexQjh1CCT8cTa8EvYfGmjhM='; style-src 'self'; img-src 'self' data:; connect-src 'self' https://api.github.com https://raw.githubusercontent.com; font-src 'self'; base-uri 'self'; form-action 'none'; object-src 'none'; manifest-src 'self'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
-<title>Photos · WittyMediaServer</title>
+<title>Photos (WittyPhotos) · WittyMediaServer</title>
 <meta name="description" content="Use this guide to set up a gallery of your own pictures and clips, then browse it by timeline, albums, folders and map, upload to it and share from it.…">
 <link rel="canonical" href="https://wittymediaserver.com/docs/photos/">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="WittyMediaServer">
-<meta property="og:title" content="Photos">
+<meta property="og:title" content="Photos (WittyPhotos)">
 <meta property="og:description" content="Use this guide to set up a gallery of your own pictures and clips, then browse it by timeline, albums, folders and map, upload to it and share from it.…">
 <meta property="og:url" content="https://wittymediaserver.com/docs/photos/">
 <meta property="og:image" content="https://wittymediaserver.com/images/brand/social.png">
@@ -23,9 +23,10 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=7208149007">
 <link rel="manifest" href="/site.webmanifest">
 <link rel="alternate" type="application/atom+xml" title="WittyMediaServer news" href="/news/feed.xml">
-<link rel="stylesheet" href="/assets/site.c41f676c84.css">
+<link rel="stylesheet" href="/assets/site.800a641262.css">
 <script>(function(){var t,d=document.documentElement;try{t=localStorage.getItem('wms-site-theme')}catch(e){}if(!t)t=matchMedia('(prefers-color-scheme: light)').matches?'light':'default';d.dataset.theme=t;d.classList.add('js');if(location.pathname==='/download/'&&/^#(server|client|docker|upgrade|checks|channels|get-|app-)/.test(location.hash))location.replace('/download/server-client/'+location.hash);try{var c=localStorage.getItem('wms-site-channel');if(/^(stable|beta|alpha|testing|nightly)$/.test(c)){d.dataset.channel=c;var p=location.pathname,m=p.match(/^\/download\/(server-client|reader|player|renamer|relay)\/$/);if(m)location.replace((m[1]==='server-client'?'/download/':p)+c+'/'+location.search+location.hash)}}catch(e){}var m=document.querySelector('meta[name=theme-color]'),b=getComputedStyle(d).getPropertyValue('--bg').trim();if(m&&b)m.content=b})()</script>
-<script src="/assets/site.7a545f8219.js" defer></script>
+<script src="/assets/site.81b2d0b806.js" defer></script>
+<link rel="stylesheet" href="/docs/apps.css?v=1485a2ef">
 </head>
 <body>
 <a class="skip" href="#main">Skip to the content</a>
@@ -66,115 +67,43 @@
 </div>
 <main id="main">
 
-<div class="wrap docs-layout has-toc">
+<div class="wrap docs-layout app-wittyphotos has-toc">
   <nav class="docs-side" aria-label="Guides">
-    <a class="docs-all" href="/docs/#release-guides"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>All guides</a>
-    <div class="docs-nav-group">
-      <h2>Start here</h2>
-      <ul><li><a href="/docs/getting-started/">Getting started</a></li><li><a href="/docs/hardware/">What hardware it needs</a></li><li><a href="/docs/install/">Installing WittyMediaServer</a></li><li><a href="/docs/first-time-setup/">First-time setup, step by step</a></li><li><a href="/docs/apps/">Apps and devices</a></li><li><a href="/docs/accounts/">Accounts and profiles</a></li><li><a href="/docs/profiles/">Profiles and parental controls</a></li><li><a href="/docs/troubleshooting/">Troubleshooting</a></li></ul>
-    </div>
-    <div class="docs-nav-group">
-      <h2>Docker and NAS</h2>
-      <ul><li><a href="/docs/docker/">Docker</a></li><li><a href="/docs/docker-linux/">Docker on a Linux machine</a></li><li><a href="/docs/docker-synology/">Docker on a Synology NAS</a></li><li><a href="/docs/docker-qnap/">Docker on a QNAP NAS</a></li><li><a href="/docs/docker-unraid/">Docker on Unraid</a></li><li><a href="/docs/docker-truenas/">Docker on TrueNAS SCALE</a></li><li><a href="/docs/docker-asustor/">Docker on an Asustor NAS</a></li><li><a href="/docs/docker-ugreen/">Docker on a UGREEN NAS</a></li></ul>
-    </div>
-    <div class="docs-nav-group">
-      <h2>Watching and listening</h2>
-      <ul><li><a href="/docs/playing/">Watching and listening</a></li><li><a href="/docs/syncplay/">Watch parties</a></li><li><a href="/docs/music/">Music, audiobooks and podcasts</a></li><li><a href="/docs/lyrics-karaoke/">Lyrics and karaoke</a></li><li><a href="/docs/books/">Books, PDFs and comics</a></li><li><a href="/docs/photos/" aria-current="page">Photos</a></li><li><a href="/docs/creator-videos/">Creator videos, music videos and concerts</a></li><li><a href="/docs/shorts/">Vertical videos</a></li><li><a href="/docs/collections/">Collections, radio and Your year</a></li></ul>
-    </div>
-    <div class="docs-nav-group">
-      <h2>Libraries</h2>
-      <ul><li><a href="/docs/libraries/">Libraries</a></li><li><a href="/docs/media-types/">What each media type supports</a></li><li><a href="/docs/supported-formats/">Supported formats</a></li><li><a href="/docs/metadata/">Where details come from</a></li><li><a href="/docs/fixing-metadata/">Fixing wrong details</a></li><li><a href="/docs/metadata-folder/">The metadata folder</a></li></ul>
-    </div>
-    <div class="docs-nav-group">
-      <h2>Discs</h2>
-      <ul><li><a href="/docs/dvd/">DVDs</a></li><li><a href="/docs/bluray/">Blu-rays</a></li><li><a href="/docs/diagnoser/">WittyDiagnoser</a></li></ul>
-    </div>
-    <div class="docs-nav-group">
-      <h2>Games</h2>
-      <ul><li><a href="/docs/games/">Games</a></li><li><a href="/docs/game-rigs/">Game PCs</a></li></ul>
-    </div>
-    <div class="docs-nav-group">
-      <h2>TV</h2>
-      <ul><li><a href="/docs/tv/">TV shows</a></li><li><a href="/docs/channels/">Channels and live TV</a></li></ul>
-    </div>
-    <div class="docs-nav-group">
-      <h2>Settings</h2>
-      <ul><li><a href="/docs/settings/">Settings tour</a></li><li><a href="/docs/module-store/">Modules and the store</a></li><li><a href="/docs/themes/">Themes</a></li></ul>
-    </div>
-    <div class="docs-nav-group">
-      <h2>Running a server</h2>
-      <ul><li><a href="/docs/remote/">Remote access</a></li><li><a href="/docs/backup/">Backup and restore</a></li><li><a href="/docs/repair/">Repair</a></li><li><a href="/docs/transcoding/">Live transcoding</a></li><li><a href="/docs/library-transcoding/">Library transcoding</a></li><li><a href="/docs/tdarr/">Using Tdarr</a></li><li><a href="/docs/tasks/">Background tasks</a></li><li><a href="/docs/stats/">Server statistics</a></li><li><a href="/docs/logging/">Logs</a></li><li><a href="/docs/config/">Config file and folders</a></li><li><a href="/docs/reference/">Command line reference</a></li><li><a href="/docs/uninstall/">Uninstalling WittyMediaServer</a></li></ul>
-    </div>
-    <div class="docs-nav-group">
-      <h2>For developers</h2>
-      <ul><li><a href="/docs/pages/">Pages and the menu</a></li><li><a href="/docs/sdui/">Server-Driven UI (SDUI)</a></li><li><a href="/docs/sdui-modules/">Modules in server-driven UI</a></li><li><a href="/docs/remote-protocol/">Remote Protocol</a></li><li><a href="/docs/p2p/">Private connections</a></li><li><a href="/docs/gaming-stream/">Games: one stream for every device</a></li><li><a href="/docs/performance/">Performance</a></li><li><a href="/docs/ffmpeg-benchmark/">Measuring FFmpeg</a></li><li><a href="/docs/macos/">Working on a Mac</a></li><li><a href="/docs/brand/">The family&#39;s logo: orbitw</a></li></ul>
-    </div>
-    <div class="docs-nav-group">
-      <h2>More guides</h2>
-      <ul><li><a href="/docs/data-folder/">The data folder</a></li><li><a href="/docs/live-tv/">Live TV: tuners, IPTV and the guide</a></li><li><a href="/docs/minimum-hardware/">Minimum hardware</a></li><li><a href="/docs/modules-api6/">Module API 6: a module owns its whole feature</a></li><li><a href="/docs/notifications/">Notifications</a></li><li><a href="/docs/post-update-setup/">Post-update setup</a></li><li><a href="/docs/settings-menu/">The settings menu</a></li><li><a href="/docs/setup-flow/">First-time setup: the flow</a></li><li><a href="/docs/translation/">Translation</a></li><li><a href="/docs/tv-mode/">TV mode: what a television offers</a></li><li><a href="/docs/ui-platforms/">One fix, every screen</a></li></ul>
-    </div>
+    <a class="docs-all" href="/docs/"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>All apps</a>
+    <p class="docs-app app-wittyphotos"><img class="app-ico" src="/images/modules/wittyphotos.svg" alt="" width="32" height="32" decoding="async"><span>WittyPhotos<small>Alpha</small></span></p>
+    <div class="docs-nav-group"><ul><li><a href="/docs/wittyphotos/">Overview</a></li></ul></div>
+    <div class="docs-nav-group"><h2>Guides</h2><ul><li><a href="/docs/photos/" aria-current="page">Photos</a></li></ul></div>
   </nav>
   <article class="doc">
     <details class="docs-menu">
-      <summary><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 7h16M4 12h16M4 17h16"/></svg><span>Guides</span><span class="here">Watching and listening</span></summary>
+      <summary><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 7h16M4 12h16M4 17h16"/></svg><span>Guides</span><span class="here">WittyPhotos</span></summary>
       <nav aria-label="Guides">
-        <a class="docs-all" href="/docs/#release-guides"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>All guides</a>
-        <div class="docs-nav-group">
-      <h2>Start here</h2>
-      <ul><li><a href="/docs/getting-started/">Getting started</a></li><li><a href="/docs/hardware/">What hardware it needs</a></li><li><a href="/docs/install/">Installing WittyMediaServer</a></li><li><a href="/docs/first-time-setup/">First-time setup, step by step</a></li><li><a href="/docs/apps/">Apps and devices</a></li><li><a href="/docs/accounts/">Accounts and profiles</a></li><li><a href="/docs/profiles/">Profiles and parental controls</a></li><li><a href="/docs/troubleshooting/">Troubleshooting</a></li></ul>
-    </div>
-    <div class="docs-nav-group">
-      <h2>Docker and NAS</h2>
-      <ul><li><a href="/docs/docker/">Docker</a></li><li><a href="/docs/docker-linux/">Docker on a Linux machine</a></li><li><a href="/docs/docker-synology/">Docker on a Synology NAS</a></li><li><a href="/docs/docker-qnap/">Docker on a QNAP NAS</a></li><li><a href="/docs/docker-unraid/">Docker on Unraid</a></li><li><a href="/docs/docker-truenas/">Docker on TrueNAS SCALE</a></li><li><a href="/docs/docker-asustor/">Docker on an Asustor NAS</a></li><li><a href="/docs/docker-ugreen/">Docker on a UGREEN NAS</a></li></ul>
-    </div>
-    <div class="docs-nav-group">
-      <h2>Watching and listening</h2>
-      <ul><li><a href="/docs/playing/">Watching and listening</a></li><li><a href="/docs/syncplay/">Watch parties</a></li><li><a href="/docs/music/">Music, audiobooks and podcasts</a></li><li><a href="/docs/lyrics-karaoke/">Lyrics and karaoke</a></li><li><a href="/docs/books/">Books, PDFs and comics</a></li><li><a href="/docs/photos/" aria-current="page">Photos</a></li><li><a href="/docs/creator-videos/">Creator videos, music videos and concerts</a></li><li><a href="/docs/shorts/">Vertical videos</a></li><li><a href="/docs/collections/">Collections, radio and Your year</a></li></ul>
-    </div>
-    <div class="docs-nav-group">
-      <h2>Libraries</h2>
-      <ul><li><a href="/docs/libraries/">Libraries</a></li><li><a href="/docs/media-types/">What each media type supports</a></li><li><a href="/docs/supported-formats/">Supported formats</a></li><li><a href="/docs/metadata/">Where details come from</a></li><li><a href="/docs/fixing-metadata/">Fixing wrong details</a></li><li><a href="/docs/metadata-folder/">The metadata folder</a></li></ul>
-    </div>
-    <div class="docs-nav-group">
-      <h2>Discs</h2>
-      <ul><li><a href="/docs/dvd/">DVDs</a></li><li><a href="/docs/bluray/">Blu-rays</a></li><li><a href="/docs/diagnoser/">WittyDiagnoser</a></li></ul>
-    </div>
-    <div class="docs-nav-group">
-      <h2>Games</h2>
-      <ul><li><a href="/docs/games/">Games</a></li><li><a href="/docs/game-rigs/">Game PCs</a></li></ul>
-    </div>
-    <div class="docs-nav-group">
-      <h2>TV</h2>
-      <ul><li><a href="/docs/tv/">TV shows</a></li><li><a href="/docs/channels/">Channels and live TV</a></li></ul>
-    </div>
-    <div class="docs-nav-group">
-      <h2>Settings</h2>
-      <ul><li><a href="/docs/settings/">Settings tour</a></li><li><a href="/docs/module-store/">Modules and the store</a></li><li><a href="/docs/themes/">Themes</a></li></ul>
-    </div>
-    <div class="docs-nav-group">
-      <h2>Running a server</h2>
-      <ul><li><a href="/docs/remote/">Remote access</a></li><li><a href="/docs/backup/">Backup and restore</a></li><li><a href="/docs/repair/">Repair</a></li><li><a href="/docs/transcoding/">Live transcoding</a></li><li><a href="/docs/library-transcoding/">Library transcoding</a></li><li><a href="/docs/tdarr/">Using Tdarr</a></li><li><a href="/docs/tasks/">Background tasks</a></li><li><a href="/docs/stats/">Server statistics</a></li><li><a href="/docs/logging/">Logs</a></li><li><a href="/docs/config/">Config file and folders</a></li><li><a href="/docs/reference/">Command line reference</a></li><li><a href="/docs/uninstall/">Uninstalling WittyMediaServer</a></li></ul>
-    </div>
-    <div class="docs-nav-group">
-      <h2>For developers</h2>
-      <ul><li><a href="/docs/pages/">Pages and the menu</a></li><li><a href="/docs/sdui/">Server-Driven UI (SDUI)</a></li><li><a href="/docs/sdui-modules/">Modules in server-driven UI</a></li><li><a href="/docs/remote-protocol/">Remote Protocol</a></li><li><a href="/docs/p2p/">Private connections</a></li><li><a href="/docs/gaming-stream/">Games: one stream for every device</a></li><li><a href="/docs/performance/">Performance</a></li><li><a href="/docs/ffmpeg-benchmark/">Measuring FFmpeg</a></li><li><a href="/docs/macos/">Working on a Mac</a></li><li><a href="/docs/brand/">The family&#39;s logo: orbitw</a></li></ul>
-    </div>
-    <div class="docs-nav-group">
-      <h2>More guides</h2>
-      <ul><li><a href="/docs/data-folder/">The data folder</a></li><li><a href="/docs/live-tv/">Live TV: tuners, IPTV and the guide</a></li><li><a href="/docs/minimum-hardware/">Minimum hardware</a></li><li><a href="/docs/modules-api6/">Module API 6: a module owns its whole feature</a></li><li><a href="/docs/notifications/">Notifications</a></li><li><a href="/docs/post-update-setup/">Post-update setup</a></li><li><a href="/docs/settings-menu/">The settings menu</a></li><li><a href="/docs/setup-flow/">First-time setup: the flow</a></li><li><a href="/docs/translation/">Translation</a></li><li><a href="/docs/tv-mode/">TV mode: what a television offers</a></li><li><a href="/docs/ui-platforms/">One fix, every screen</a></li></ul>
-    </div>
+        <a class="docs-all" href="/docs/"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>All apps</a>
+    <p class="docs-app app-wittyphotos"><img class="app-ico" src="/images/modules/wittyphotos.svg" alt="" width="32" height="32" decoding="async"><span>WittyPhotos<small>Alpha</small></span></p>
+    <div class="docs-nav-group"><ul><li><a href="/docs/wittyphotos/">Overview</a></li></ul></div>
+    <div class="docs-nav-group"><h2>Guides</h2><ul><li><a href="/docs/photos/" aria-current="page">Photos</a></li></ul></div>
       </nav>
     </details>
     <header class="doc-head">
-      <p class="eyebrow"><a href="/docs/">Docs</a><span aria-hidden="true">/</span><a href="/docs/#watch">Watching and listening</a></p>
+      <p class="doc-crumb"><a href="/docs/">Docs</a><span aria-hidden="true">/</span><a href="/docs/wittyphotos/" class="app-wittyphotos"><img class="app-ico" src="/images/modules/wittyphotos.svg" alt="" width="22" height="22" decoding="async">WittyPhotos</a><span aria-hidden="true">/</span><span class="last">Alpha</span></p>
       <h1 id="photos">Photos</h1>
       <p class="lead">Use this guide to set up a gallery of your own pictures and clips, then browse it by timeline, albums, folders and map, upload to it and share from it. Nothing is looked up online, and your files are never changed.</p>
       <div class="meta">
+        <span>8 min read</span>
         <span>Changed <time datetime="2026-11-29">November 29, 2026</time></span>
         <a href="https://github.com/wittywilla/WittyMediaServer/edit/alpha/docs/PHOTOS.md" rel="noopener"><svg class="i gh-mark" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" stroke="none" d="M10.226 17.284c-2.965-.36-5.054-2.493-5.054-5.256 0-1.123.404-2.336 1.078-3.144-.292-.741-.247-2.314.09-2.965.898-.112 2.111.36 2.83 1.01.853-.269 1.752-.404 2.853-.404 1.1 0 1.999.135 2.807.382.696-.629 1.932-1.1 2.83-.988.315.606.36 2.179.067 2.942.72.854 1.101 2 1.101 3.167 0 2.763-2.089 4.852-5.098 5.234.763.494 1.28 1.572 1.28 2.807v2.336c0 .674.561 1.056 1.235.786 4.066-1.55 7.255-5.615 7.255-10.646C23.5 6.188 18.334 1 11.978 1 5.62 1 .5 6.188.5 12.545c0 4.986 3.167 9.12 7.435 10.669.606.225 1.19-.18 1.19-.786V20.63a2.9 2.9 0 0 1-1.078.224c-1.483 0-2.359-.808-2.987-2.313-.247-.607-.517-.966-1.034-1.033-.27-.023-.359-.135-.359-.27 0-.27.45-.471.898-.471.652 0 1.213.404 1.797 1.235.45.651.921.943 1.483.943.561 0 .92-.202 1.437-.719.382-.381.674-.718.944-.943"/></svg>Edit on GitHub</a>
       </div>
-      <div class="docs-ver"><span class="ver-pick"><label class="sr-only" for="docs-ver">Docs version</label><select id="docs-ver" data-docs-pick title="Docs version"><option value="/docs/next/" data-id="testing">Testing guides</option><option value="/docs/photos/" data-id="release" selected>0.9.5-alpha guides</option></select></span><noscript><a href="/docs/next/">Testing guides</a> <a href="/docs/photos/" aria-current="true">0.9.5-alpha guides</a></noscript></div>
-      <p class="docs-describes">This guide describes 0.9.5-alpha, the published release. It has no testing version: <a href="/docs/next/" data-docs-version="testing">see all testing guides</a>.</p>
+      <div class="ver-box" role="group" aria-label="Version of these docs">
+    <div class="ver-step"><span class="ver-label"><b aria-hidden="true">1</b>Branch</span>
+      <ul class="ver-branches"><li><a href="/docs/wittyphotos/testing/">Testing</a></li><li><span class="off">Nightly<span class="sr-only">, nothing here yet</span></span></li><li><a href="/docs/photos/" aria-current="true">Alpha</a></li><li><span class="off">Beta<span class="sr-only">, nothing here yet</span></span></li><li><span class="off">Stable<span class="sr-only">, nothing here yet</span></span></li></ul></div>
+    <div class="ver-step"><label class="ver-label" for="ver-release"><b aria-hidden="true">2</b>Release</label>
+      <select id="ver-release" data-ver-release><option value="/docs/photos/" selected>0.6.0, November 30, 2026 (current)</option><option value="/docs/wittyphotos/0.5.6/">0.5.6, November 25, 2026</option><option value="/docs/wittyphotos/0.5.5/">0.5.5, November 24, 2026</option><option value="/docs/wittyphotos/0.5.4/">0.5.4, November 24, 2026</option><option value="/docs/wittyphotos/0.5.3/">0.5.3, November 23, 2026</option><option value="/docs/wittyphotos/0.5.1/">0.5.1, November 14, 2026</option><option value="/docs/wittyphotos/0.4.0/">0.4.0, November 13, 2026</option></select>
+      <noscript><ul class="ver-all"><li><a href="/docs/photos/" aria-current="true">0.6.0, November 30, 2026 (current)</a></li><li><a href="/docs/wittyphotos/0.5.6/">0.5.6, November 25, 2026</a></li><li><a href="/docs/wittyphotos/0.5.5/">0.5.5, November 24, 2026</a></li><li><a href="/docs/wittyphotos/0.5.4/">0.5.4, November 24, 2026</a></li><li><a href="/docs/wittyphotos/0.5.3/">0.5.3, November 23, 2026</a></li><li><a href="/docs/wittyphotos/0.5.1/">0.5.1, November 14, 2026</a></li><li><a href="/docs/wittyphotos/0.4.0/">0.4.0, November 13, 2026</a></li></ul></noscript></div>
+  </div>
+      <aside class="ab ab-note warning ver-note"><p class="ab-title">This version won’t get fixes</p>
+    <p><strong>WittyPhotos 0.6.0</strong> is the newest Alpha release, but it’s written in Go, and the project is being rewritten in Rust. Bugs are expected in it.</p>
+    <p>Problems in this version, and mistakes in its documentation, won’t be fixed. If the same problem is in a current release written in Rust, please report it.</p>
+    <div class="btn-row"><a class="btn" href="/docs/wittyphotos/testing/">See the testing version<svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="btn" href="https://github.com/wittywilla/WittyMediaServer/issues" rel="noopener"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg>Report a bug</a></div></aside>
     </header>
     <details class="doc-toc-small">
       <summary><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M9 6h11M9 12h11M9 18h11M4.5 6h.01M4.5 12h.01M4.5 18h.01"/></svg>On this page</summary>
@@ -183,9 +112,9 @@
     <div class="prose doc-body">
 <p>The Android and Apple apps can’t open photo libraries yet, so use a browser or the desktop app.</p>
 <h2 id="setting-it-up">Setting it up<a class="h-anchor" href="#setting-it-up" aria-hidden="true" tabindex="-1">#</a></h2>
-<ol><li>Go to <strong>Settings → Libraries</strong>, or use first-time setup, and choose <strong>Photos</strong>. If it’s listed under <strong>Add a module to use these</strong>, press <strong>Add WittyPhotos</strong> first.</li><li>Choose the folders your pictures are in. Everything below them is picked up, in any layout.</li></ol>
+<ol class="doc-steps"><li>Go to <strong>Settings → Libraries</strong>, or use first-time setup, and choose <strong>Photos</strong>. If it’s listed under <strong>Add a module to use these</strong>, press <strong>Add WittyPhotos</strong> first.</li><li>Choose the folders your pictures are in. Everything below them is picked up, in any layout.</li></ol>
 <p>Scanning reads only the start of each file, so a large collection scans quickly. Thumbnails are made the first time a picture is looked at, a few at a time, and kept. They live in the <code>thumbs</code> folder of the server’s cache, and it’s safe to delete it: they’re made again as needed.</p>
-<div class="table-wrap" tabindex="0" role="group" aria-label="Table"><table><thead><tr><th>Kind</th><th>Formats</th></tr></thead><tbody><tr><td>Pictures</td><td>JPEG, PNG, GIF, WebP, BMP, TIFF, HEIC and HEIF, AVIF, JPEG XL, and the others in <a href="/docs/supported-formats/#photos">Supported formats</a></td></tr><tr><td>Camera RAW</td><td>CR2, CR3, CRW, NEF, NRW, ARW, SRF, SR2, DNG, ORF, RW2, RAF, PEF, SRW, 3FR, FFF, ERF, KDC, DCR, MEF, MOS, MRW, IIQ, X3F, RWL</td></tr><tr><td>Clips</td><td>MP4, MOV, MKV, WebM, AVI and the other video formats the server plays</td></tr></tbody></table></div>
+<div class="table-wrap doc-table" tabindex="0" role="group" aria-label="Table"><table role="table"><thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">Kind</th><th role="columnheader" scope="col">Formats</th></tr></thead><tbody role="rowgroup"><tr role="row"><td role="cell">Pictures</td><td role="cell" data-label="Formats">JPEG, PNG, GIF, WebP, BMP, TIFF, HEIC and HEIF, AVIF, JPEG XL, and the others in <a href="/docs/supported-formats/#photos">Supported formats</a></td></tr><tr role="row"><td role="cell">Camera RAW</td><td role="cell" data-label="Formats">CR2, CR3, CRW, NEF, NRW, ARW, SRF, SR2, DNG, ORF, RW2, RAF, PEF, SRW, 3FR, FFF, ERF, KDC, DCR, MEF, MOS, MRW, IIQ, X3F, RWL</td></tr><tr role="row"><td role="cell">Clips</td><td role="cell" data-label="Formats">MP4, MOV, MKV, WebM, AVI and the other video formats the server plays</td></tr></tbody></table></div>
 <p>HEIC and JPEG XL depend on the FFmpeg the server uses. A picture that can’t be read shows its name instead of a thumbnail.</p>
 <p><strong>RAW files show the preview the camera stored inside them.</strong> They aren’t developed: this gallery is for looking through pictures, not editing them.</p>
 <p>Two things are grouped for you:</p>
@@ -198,12 +127,12 @@
 <ul><li><strong>Timeline:</strong> by month and day, newest first. A month loads when it comes into view, and the years down the side jump. Search looks through names, folders and cameras.</li><li><strong>Albums:</strong> yours, and those others have shared. An album belongs to whoever made it. Tick <strong>Share with other profiles who can open this library</strong> and every such profile can see it, each within their own limits. <strong>Select</strong>, in the timeline, adds many pictures at once.</li><li><strong>Favorites:</strong> the heart on a picture. Favorites are per profile.</li><li><strong>Folders:</strong> your folders, as they are on disk.</li><li><strong>Map:</strong> pictures with a place, grouped as you zoom so groups never cover each other. Choosing a group zooms in, or lists its pictures. Beside the map (below it on a phone) is the list of places in view, biggest first, which is also how a screen reader reads the map. See <a href="#the-map">The map</a>.</li><li><strong>People &amp; places:</strong> marked <strong>Planned</strong>. It’s waiting on a local AI that doesn’t exist yet, so nothing looks at your pictures today.</li></ul>
 <h2 id="the-picture-viewer">The picture viewer<a class="h-anchor" href="#the-picture-viewer" aria-hidden="true" tabindex="-1">#</a></h2>
 <p>Press a picture to open it. <strong>Details</strong> shows its date, file, camera, exposure and place, with <strong>Download the original</strong>. <strong>Slideshow</strong> runs at 2, 3, 5, 8 or 15 seconds a picture. A clip plays to its end before the slideshow moves on.</p>
-<div class="table-wrap" tabindex="0" role="group" aria-label="Table"><table><thead><tr><th>Key</th><th>What it does</th></tr></thead><tbody><tr><td>← →</td><td>Previous or next picture. When zoomed in, these move the picture</td></tr><tr><td>+ −</td><td>Zoom in or out. The wheel and a double-click do too</td></tr><tr><td>I</td><td>Details</td></tr><tr><td>F</td><td>Favorite</td></tr><tr><td>Enter or Space</td><td>Start or stop a slideshow at 5 seconds a picture</td></tr><tr><td>Esc</td><td>Close</td></tr></tbody></table></div>
+<div class="table-wrap doc-table" tabindex="0" role="group" aria-label="Table"><table role="table"><thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">Key</th><th role="columnheader" scope="col">What it does</th></tr></thead><tbody role="rowgroup"><tr role="row"><td role="cell">← →</td><td role="cell" data-label="What it does">Previous or next picture. When zoomed in, these move the picture</td></tr><tr role="row"><td role="cell">+ −</td><td role="cell" data-label="What it does">Zoom in or out. The wheel and a double-click do too</td></tr><tr role="row"><td role="cell">I</td><td role="cell" data-label="What it does">Details</td></tr><tr role="row"><td role="cell">F</td><td role="cell" data-label="What it does">Favorite</td></tr><tr role="row"><td role="cell">Enter or Space</td><td role="cell" data-label="What it does">Start or stop a slideshow at 5 seconds a picture</td></tr><tr role="row"><td role="cell">Esc</td><td role="cell" data-label="What it does">Close</td></tr></tbody></table></div>
 <p><strong>With a TV remote:</strong> ← and → step, OK starts or stops the slideshow, ↓ reaches the buttons, and Back closes.</p>
 <p>On a touch screen, swipe to step.</p>
 <h2 id="the-map">The map<a class="h-anchor" href="#the-map" aria-hidden="true" tabindex="-1">#</a></h2>
 <p>Drag the map, or use the arrow buttons; the world goes round sideways, so the Pacific is one piece. Zoom with the wheel, a pinch, a double-click or a double tap, or <strong>+</strong> and <strong>−</strong>. The house button shows every picture again.</p>
-<div class="table-wrap" tabindex="0" role="group" aria-label="Table"><table><thead><tr><th>Key</th><th>What it does</th></tr></thead><tbody><tr><td>Tab, or the arrows</td><td>From group to group, left to right and top to bottom, then the list of places</td></tr><tr><td>Enter on a group</td><td>Zooms in on it, or lists its pictures when it’s all in one spot</td></tr><tr><td>Enter on the map</td><td>Moves the map with the arrows, until Enter, Esc or Back</td></tr><tr><td>+ −</td><td>Zoom in or out (Page Up and Page Down while moving the map)</td></tr></tbody></table></div>
+<div class="table-wrap doc-table" tabindex="0" role="group" aria-label="Table"><table role="table"><thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">Key</th><th role="columnheader" scope="col">What it does</th></tr></thead><tbody role="rowgroup"><tr role="row"><td role="cell">Tab, or the arrows</td><td role="cell" data-label="What it does">From group to group, left to right and top to bottom, then the list of places</td></tr><tr role="row"><td role="cell">Enter on a group</td><td role="cell" data-label="What it does">Zooms in on it, or lists its pictures when it’s all in one spot</td></tr><tr role="row"><td role="cell">Enter on the map</td><td role="cell" data-label="What it does">Moves the map with the arrows, until Enter, Esc or Back</td></tr><tr role="row"><td role="cell">+ −</td><td role="cell" data-label="What it does">Zoom in or out (Page Up and Page Down while moving the map)</td></tr></tbody></table></div>
 <p><strong>With a TV remote:</strong> the arrows go from group to group and on to the list beside the map. To move the map itself, highlight the map and press OK; press OK or Back when done.</p>
 <h2 id="the-map-and-the-internet">The map and the internet<a class="h-anchor" href="#the-map-and-the-internet" aria-hidden="true" tabindex="-1">#</a></h2>
 <p>The map needs nothing online. A small outline of the world’s land comes with the app, from Natural Earth, which is public domain, and the groups of pictures come from your server.</p>
@@ -215,7 +144,7 @@
 <p>Files are saved in <code>&lt;the library&#39;s first folder&gt;/Uploads/&lt;profile&gt;/&lt;year-month&gt;/</code> and appear at once. Uploads:</p>
 <ul><li>never replace a file: a name already taken gets a number;</li><li>are checked by their first bytes as well as their name, so a web page called <code>photo.jpg</code> is refused;</li><li>stop when under 2 GB is left on the disk.</li></ul>
 <p>An admin can change these in <strong>Settings → Sharing &amp; photos</strong>, under <strong>Uploads</strong>:</p>
-<div class="table-wrap" tabindex="0" role="group" aria-label="Table"><table><thead><tr><th>Setting</th><th>Choices</th><th>Starts at</th></tr></thead><tbody><tr><td><strong>Allow uploads</strong></td><td>On or off</td><td>On</td></tr><tr><td><strong>Largest upload</strong></td><td>512 MB to 64 GB, for one file</td><td>4 GB</td></tr><tr><td><strong>Room for each person</strong></td><td>10 GB, 100 GB, 1 TB or no limit. Admins have no limit</td><td>100 GB</td></tr></tbody></table></div>
+<div class="table-wrap doc-table" tabindex="0" role="group" aria-label="Table"><table role="table"><thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">Setting</th><th role="columnheader" scope="col">Choices</th><th role="columnheader" scope="col">Starts at</th></tr></thead><tbody role="rowgroup"><tr role="row"><td role="cell"><strong>Allow uploads</strong></td><td role="cell" data-label="Choices">On or off</td><td role="cell" data-label="Starts at">On</td></tr><tr role="row"><td role="cell"><strong>Largest upload</strong></td><td role="cell" data-label="Choices">512 MB to 64 GB, for one file</td><td role="cell" data-label="Starts at">4 GB</td></tr><tr role="row"><td role="cell"><strong>Room for each person</strong></td><td role="cell" data-label="Choices">10 GB, 100 GB, 1 TB or no limit. Admins have no limit</td><td role="cell" data-label="Starts at">100 GB</td></tr></tbody></table></div>
 <h2 id="sharing">Sharing<a class="h-anchor" href="#sharing" aria-hidden="true" tabindex="-1">#</a></h2>
 <figure class="doc-fig"><img src="/docs/images/settings-sharing.webp" alt="The Sharing and photos page in Settings" width="1920" height="1080" loading="lazy" decoding="async"><figcaption><span><em>Settings, Sharing &amp; photos.</em></span></figcaption></figure>
 <p><strong>Share</strong> on a picture, clip or album gives two ways. Adults and admins can use it.</p>
@@ -227,19 +156,16 @@
 <p>Each library can be limited per account, as everywhere. Pictures have no age rating, so <strong>Kids and Guest profiles see no photos</strong> unless you allow titles without a rating, or that library, in their limits under <strong>Settings → Profiles</strong>. Kids can favorite but can’t upload or share. A Guest can only look.</p>
 <h2 id="for-developers">For developers<a class="h-anchor" href="#for-developers" aria-hidden="true" tabindex="-1">#</a></h2>
 <p>Every route is in <a href="https://github.com/wittywilla/WittyMediaServer/blob/alpha/docs/CLIENT-API.md#every-route" rel="noopener">Client API</a>, and everything is on the server as JSON. Clips are ordinary video items, played with <code>GET /api/items/{id}/play</code>, direct or HLS.</p>
-<div class="table-wrap" tabindex="0" role="group" aria-label="Table"><table><thead><tr><th>Route</th><th>What it gives</th></tr></thead><tbody><tr><td><code>GET /api/photos/months?library=</code></td><td>Months with pictures, for a timeline</td></tr><tr><td><code>GET /api/photos/list?library=&amp;ym=&amp;ids=&amp;folder=&amp;favorites=&amp;kind=&amp;search=&amp;bbox=&amp;limit=&amp;cursor=</code></td><td>One page, newest first, with <code>nextCursor</code>. <code>ids</code> (up to 5000) keeps to some pictures: an album’s</td></tr><tr><td><code>GET /api/photos/{id}</code></td><td>One picture’s details, including EXIF and place</td></tr><tr><td><code>GET /api/photos/folders?library=</code></td><td>Folders</td></tr><tr><td><code>GET /api/photos/map?library=&amp;zoom=&amp;bbox=&amp;fit=1</code></td><td>Groups of pictures for a map zoom (Web Mercator, 256 pixels across the world at zoom 0), in the box <code>south,west,north,east</code> (west greater than east crosses the date line). Each group has its place, count, newest picture, box and dates. <code>fit=1</code> adds <code>bounds</code>, the box around every placed picture. Takes the list’s filters too</td></tr><tr><td><code>GET /api/items/{id}/image?w=</code></td><td>A JPEG at 160, 320, 480, 640, 1280, 1920 or 2560 pixels. Without <code>w</code>, the original if it’s a web format, otherwise a large JPEG</td></tr><tr><td><code>GET /api/items/{id}/original</code></td><td>The file, to download</td></tr><tr><td><code>GET /api/items/{id}/motion</code></td><td>A live photo’s clip</td></tr><tr><td><code>PUT /api/items/{id}/reaction</code> <code>{value}</code></td><td>Favorite (1) or not (0)</td></tr><tr><td><code>POST /api/libraries/{id}/upload</code></td><td>Multipart upload, field <code>file</code></td></tr><tr><td><code>POST /api/shares</code></td><td>Make a link: <code>{kind: &quot;item&quot;, id}</code> or a set of pictures <code>{kind: &quot;photos&quot;, ids, title}</code>, with <code>days</code> and <code>allowDownload</code></td></tr><tr><td><code>GET /api/share/{token}</code></td><td>What a link opens, without an account. <code>…/image/{id}</code>, <code>…/play/{id}</code> and <code>…/original/{id}</code> serve its contents</td></tr><tr><td><code>/api/modules/wittyphotos/…</code></td><td>WittyPhotos’ own: albums (<code>/albums</code>, <code>/albums/{id}</code>, <code>/albums/{id}/items</code>) and the online map (<code>/map</code>), in <a href="https://github.com/wittywilla/WittyMediaServer/blob/alpha/docs/CLIENT-API.md#photos" rel="noopener">Client API</a></td></tr></tbody></table></div>
+<div class="table-wrap doc-table" tabindex="0" role="group" aria-label="Table"><table role="table"><thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">Route</th><th role="columnheader" scope="col">What it gives</th></tr></thead><tbody role="rowgroup"><tr role="row"><td role="cell"><code>GET /api/photos/months?library=</code></td><td role="cell" data-label="What it gives">Months with pictures, for a timeline</td></tr><tr role="row"><td role="cell"><code>GET /api/photos/list?library=&amp;ym=&amp;ids=&amp;folder=&amp;favorites=&amp;kind=&amp;search=&amp;bbox=&amp;limit=&amp;cursor=</code></td><td role="cell" data-label="What it gives">One page, newest first, with <code>nextCursor</code>. <code>ids</code> (up to 5000) keeps to some pictures: an album’s</td></tr><tr role="row"><td role="cell"><code>GET /api/photos/{id}</code></td><td role="cell" data-label="What it gives">One picture’s details, including EXIF and place</td></tr><tr role="row"><td role="cell"><code>GET /api/photos/folders?library=</code></td><td role="cell" data-label="What it gives">Folders</td></tr><tr role="row"><td role="cell"><code>GET /api/photos/map?library=&amp;zoom=&amp;bbox=&amp;fit=1</code></td><td role="cell" data-label="What it gives">Groups of pictures for a map zoom (Web Mercator, 256 pixels across the world at zoom 0), in the box <code>south,west,north,east</code> (west greater than east crosses the date line). Each group has its place, count, newest picture, box and dates. <code>fit=1</code> adds <code>bounds</code>, the box around every placed picture. Takes the list’s filters too</td></tr><tr role="row"><td role="cell"><code>GET /api/items/{id}/image?w=</code></td><td role="cell" data-label="What it gives">A JPEG at 160, 320, 480, 640, 1280, 1920 or 2560 pixels. Without <code>w</code>, the original if it’s a web format, otherwise a large JPEG</td></tr><tr role="row"><td role="cell"><code>GET /api/items/{id}/original</code></td><td role="cell" data-label="What it gives">The file, to download</td></tr><tr role="row"><td role="cell"><code>GET /api/items/{id}/motion</code></td><td role="cell" data-label="What it gives">A live photo’s clip</td></tr><tr role="row"><td role="cell"><code>PUT /api/items/{id}/reaction</code> <code>{value}</code></td><td role="cell" data-label="What it gives">Favorite (1) or not (0)</td></tr><tr role="row"><td role="cell"><code>POST /api/libraries/{id}/upload</code></td><td role="cell" data-label="What it gives">Multipart upload, field <code>file</code></td></tr><tr role="row"><td role="cell"><code>POST /api/shares</code></td><td role="cell" data-label="What it gives">Make a link: <code>{kind: &quot;item&quot;, id}</code> or a set of pictures <code>{kind: &quot;photos&quot;, ids, title}</code>, with <code>days</code> and <code>allowDownload</code></td></tr><tr role="row"><td role="cell"><code>GET /api/share/{token}</code></td><td role="cell" data-label="What it gives">What a link opens, without an account. <code>…/image/{id}</code>, <code>…/play/{id}</code> and <code>…/original/{id}</code> serve its contents</td></tr><tr role="row"><td role="cell"><code>/api/modules/wittyphotos/…</code></td><td role="cell" data-label="What it gives">WittyPhotos’ own: albums (<code>/albums</code>, <code>/albums/{id}</code>, <code>/albums/{id}/items</code>) and the online map (<code>/map</code>), in <a href="https://github.com/wittywilla/WittyMediaServer/blob/alpha/docs/CLIENT-API.md#photos" rel="noopener">Client API</a></td></tr></tbody></table></div>
 <hr>
 <p>&lt;sub&gt;WittyMediaServer documentation&lt;/sub&gt;</p>
     </div>
-    <nav class="doc-pager" aria-label="Previous and next guides">
-      <a class="card prev" href="/docs/books/" rel="prev"><span class="label"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>Previous</span><strong>Books, PDFs and comics</strong></a>
-      <a class="card next" href="/docs/creator-videos/" rel="next"><span class="label">Next<svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span><strong>Creator videos, music videos and concerts</strong></a>
-    </nav>
+    
     <p class="doc-foot muted">Made from <a href="https://github.com/wittywilla/WittyMediaServer/blob/alpha/docs/PHOTOS.md" rel="noopener">docs/PHOTOS.md</a> in the server’s repository. <a href="https://github.com/wittywilla/WittyMediaServer/edit/alpha/docs/PHOTOS.md" rel="noopener">Suggest a change</a> or <a href="https://github.com/wittywilla/WittyMediaServer/issues" rel="noopener">tell us what’s unclear</a>.</p>
   </article>
   <aside class="doc-toc" aria-labelledby="toc-title">
     <h2 id="toc-title">On this page</h2>
-    <nav aria-label="On this page"><ol><li><a href="#setting-it-up">Setting it up</a></li><li><a href="#dates-and-places">Dates and places</a></li><li><a href="#the-screens">The screens</a></li><li><a href="#the-picture-viewer">The picture viewer</a></li><li><a href="#the-map">The map</a></li><li><a href="#the-map-and-the-internet">The map and the internet</a></li><li><a href="#uploads">Uploads</a></li><li><a href="#sharing">Sharing</a></li><li><a href="#profiles">Profiles</a></li><li><a href="#for-developers">For developers</a></li></ol></nav>
+    <nav aria-label="On this page" data-toc><ol><li><a href="#setting-it-up">Setting it up</a></li><li><a href="#dates-and-places">Dates and places</a></li><li><a href="#the-screens">The screens</a></li><li><a href="#the-picture-viewer">The picture viewer</a></li><li><a href="#the-map">The map</a></li><li><a href="#the-map-and-the-internet">The map and the internet</a></li><li><a href="#uploads">Uploads</a></li><li><a href="#sharing">Sharing</a></li><li><a href="#profiles">Profiles</a></li><li><a href="#for-developers">For developers</a></li></ol></nav>
   </aside>
 </div>
 </main>

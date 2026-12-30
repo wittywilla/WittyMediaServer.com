@@ -5,12 +5,12 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-mCLPYdaroqSlRGm1XNLwexQjh1CCT8cTa8EvYfGmjhM='; style-src 'self'; img-src 'self' data:; connect-src 'self' https://api.github.com https://raw.githubusercontent.com; font-src 'self'; base-uri 'self'; form-action 'none'; object-src 'none'; manifest-src 'self'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
-<title>One fix, every screen · WittyMediaServer</title>
+<title>One fix, every screen (WittyMediaClient) · WittyMediaServer</title>
 <meta name="description" content="How an interface fix reaches the web app, the desktop app, Android, iOS, tvOS, TV and Plasma Bigscreen from one place. For the client apps&#39; maintainers as…">
 <link rel="canonical" href="https://wittymediaserver.com/docs/ui-platforms/">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="WittyMediaServer">
-<meta property="og:title" content="One fix, every screen">
+<meta property="og:title" content="One fix, every screen (WittyMediaClient)">
 <meta property="og:description" content="How an interface fix reaches the web app, the desktop app, Android, iOS, tvOS, TV and Plasma Bigscreen from one place. For the client apps&#39; maintainers as…">
 <meta property="og:url" content="https://wittymediaserver.com/docs/ui-platforms/">
 <meta property="og:image" content="https://wittymediaserver.com/images/brand/social.png">
@@ -23,9 +23,10 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=7208149007">
 <link rel="manifest" href="/site.webmanifest">
 <link rel="alternate" type="application/atom+xml" title="WittyMediaServer news" href="/news/feed.xml">
-<link rel="stylesheet" href="/assets/site.c41f676c84.css">
+<link rel="stylesheet" href="/assets/site.800a641262.css">
 <script>(function(){var t,d=document.documentElement;try{t=localStorage.getItem('wms-site-theme')}catch(e){}if(!t)t=matchMedia('(prefers-color-scheme: light)').matches?'light':'default';d.dataset.theme=t;d.classList.add('js');if(location.pathname==='/download/'&&/^#(server|client|docker|upgrade|checks|channels|get-|app-)/.test(location.hash))location.replace('/download/server-client/'+location.hash);try{var c=localStorage.getItem('wms-site-channel');if(/^(stable|beta|alpha|testing|nightly)$/.test(c)){d.dataset.channel=c;var p=location.pathname,m=p.match(/^\/download\/(server-client|reader|player|renamer|relay)\/$/);if(m)location.replace((m[1]==='server-client'?'/download/':p)+c+'/'+location.search+location.hash)}}catch(e){}var m=document.querySelector('meta[name=theme-color]'),b=getComputedStyle(d).getPropertyValue('--bg').trim();if(m&&b)m.content=b})()</script>
-<script src="/assets/site.7a545f8219.js" defer></script>
+<script src="/assets/site.81b2d0b806.js" defer></script>
+<link rel="stylesheet" href="/docs/apps.css?v=1485a2ef">
 </head>
 <body>
 <a class="skip" href="#main">Skip to the content</a>
@@ -66,115 +67,40 @@
 </div>
 <main id="main">
 
-<div class="wrap docs-layout has-toc">
+<div class="wrap docs-layout app-wittymediaclient has-toc">
   <nav class="docs-side" aria-label="Guides">
-    <a class="docs-all" href="/docs/#release-guides"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>All guides</a>
-    <div class="docs-nav-group">
-      <h2>Start here</h2>
-      <ul><li><a href="/docs/getting-started/">Getting started</a></li><li><a href="/docs/hardware/">What hardware it needs</a></li><li><a href="/docs/install/">Installing WittyMediaServer</a></li><li><a href="/docs/first-time-setup/">First-time setup, step by step</a></li><li><a href="/docs/apps/">Apps and devices</a></li><li><a href="/docs/accounts/">Accounts and profiles</a></li><li><a href="/docs/profiles/">Profiles and parental controls</a></li><li><a href="/docs/troubleshooting/">Troubleshooting</a></li></ul>
-    </div>
-    <div class="docs-nav-group">
-      <h2>Docker and NAS</h2>
-      <ul><li><a href="/docs/docker/">Docker</a></li><li><a href="/docs/docker-linux/">Docker on a Linux machine</a></li><li><a href="/docs/docker-synology/">Docker on a Synology NAS</a></li><li><a href="/docs/docker-qnap/">Docker on a QNAP NAS</a></li><li><a href="/docs/docker-unraid/">Docker on Unraid</a></li><li><a href="/docs/docker-truenas/">Docker on TrueNAS SCALE</a></li><li><a href="/docs/docker-asustor/">Docker on an Asustor NAS</a></li><li><a href="/docs/docker-ugreen/">Docker on a UGREEN NAS</a></li></ul>
-    </div>
-    <div class="docs-nav-group">
-      <h2>Watching and listening</h2>
-      <ul><li><a href="/docs/playing/">Watching and listening</a></li><li><a href="/docs/syncplay/">Watch parties</a></li><li><a href="/docs/music/">Music, audiobooks and podcasts</a></li><li><a href="/docs/lyrics-karaoke/">Lyrics and karaoke</a></li><li><a href="/docs/books/">Books, PDFs and comics</a></li><li><a href="/docs/photos/">Photos</a></li><li><a href="/docs/creator-videos/">Creator videos, music videos and concerts</a></li><li><a href="/docs/shorts/">Vertical videos</a></li><li><a href="/docs/collections/">Collections, radio and Your year</a></li></ul>
-    </div>
-    <div class="docs-nav-group">
-      <h2>Libraries</h2>
-      <ul><li><a href="/docs/libraries/">Libraries</a></li><li><a href="/docs/media-types/">What each media type supports</a></li><li><a href="/docs/supported-formats/">Supported formats</a></li><li><a href="/docs/metadata/">Where details come from</a></li><li><a href="/docs/fixing-metadata/">Fixing wrong details</a></li><li><a href="/docs/metadata-folder/">The metadata folder</a></li></ul>
-    </div>
-    <div class="docs-nav-group">
-      <h2>Discs</h2>
-      <ul><li><a href="/docs/dvd/">DVDs</a></li><li><a href="/docs/bluray/">Blu-rays</a></li><li><a href="/docs/diagnoser/">WittyDiagnoser</a></li></ul>
-    </div>
-    <div class="docs-nav-group">
-      <h2>Games</h2>
-      <ul><li><a href="/docs/games/">Games</a></li><li><a href="/docs/game-rigs/">Game PCs</a></li></ul>
-    </div>
-    <div class="docs-nav-group">
-      <h2>TV</h2>
-      <ul><li><a href="/docs/tv/">TV shows</a></li><li><a href="/docs/channels/">Channels and live TV</a></li></ul>
-    </div>
-    <div class="docs-nav-group">
-      <h2>Settings</h2>
-      <ul><li><a href="/docs/settings/">Settings tour</a></li><li><a href="/docs/module-store/">Modules and the store</a></li><li><a href="/docs/themes/">Themes</a></li></ul>
-    </div>
-    <div class="docs-nav-group">
-      <h2>Running a server</h2>
-      <ul><li><a href="/docs/remote/">Remote access</a></li><li><a href="/docs/backup/">Backup and restore</a></li><li><a href="/docs/repair/">Repair</a></li><li><a href="/docs/transcoding/">Live transcoding</a></li><li><a href="/docs/library-transcoding/">Library transcoding</a></li><li><a href="/docs/tdarr/">Using Tdarr</a></li><li><a href="/docs/tasks/">Background tasks</a></li><li><a href="/docs/stats/">Server statistics</a></li><li><a href="/docs/logging/">Logs</a></li><li><a href="/docs/config/">Config file and folders</a></li><li><a href="/docs/reference/">Command line reference</a></li><li><a href="/docs/uninstall/">Uninstalling WittyMediaServer</a></li></ul>
-    </div>
-    <div class="docs-nav-group">
-      <h2>For developers</h2>
-      <ul><li><a href="/docs/pages/">Pages and the menu</a></li><li><a href="/docs/sdui/">Server-Driven UI (SDUI)</a></li><li><a href="/docs/sdui-modules/">Modules in server-driven UI</a></li><li><a href="/docs/remote-protocol/">Remote Protocol</a></li><li><a href="/docs/p2p/">Private connections</a></li><li><a href="/docs/gaming-stream/">Games: one stream for every device</a></li><li><a href="/docs/performance/">Performance</a></li><li><a href="/docs/ffmpeg-benchmark/">Measuring FFmpeg</a></li><li><a href="/docs/macos/">Working on a Mac</a></li><li><a href="/docs/brand/">The family&#39;s logo: orbitw</a></li></ul>
-    </div>
-    <div class="docs-nav-group">
-      <h2>More guides</h2>
-      <ul><li><a href="/docs/data-folder/">The data folder</a></li><li><a href="/docs/live-tv/">Live TV: tuners, IPTV and the guide</a></li><li><a href="/docs/minimum-hardware/">Minimum hardware</a></li><li><a href="/docs/modules-api6/">Module API 6: a module owns its whole feature</a></li><li><a href="/docs/notifications/">Notifications</a></li><li><a href="/docs/post-update-setup/">Post-update setup</a></li><li><a href="/docs/settings-menu/">The settings menu</a></li><li><a href="/docs/setup-flow/">First-time setup: the flow</a></li><li><a href="/docs/translation/">Translation</a></li><li><a href="/docs/tv-mode/">TV mode: what a television offers</a></li><li><a href="/docs/ui-platforms/" aria-current="page">One fix, every screen</a></li></ul>
-    </div>
+    <a class="docs-all" href="/docs/"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>All apps</a>
+    <p class="docs-app app-wittymediaclient"><img class="app-ico" src="/images/brand/client.svg" alt="" width="32" height="32" decoding="async"><span>WittyMediaClient<small>Alpha</small></span></p>
+    <div class="docs-nav-group"><ul><li><a href="/docs/wittymediaclient/">Overview</a></li></ul></div>
+    <div class="docs-nav-group"><h2>Guides</h2><ul><li><a href="/docs/apps/">Apps and devices</a></li><li><a href="/docs/ui-platforms/" aria-current="page">One fix, every screen</a></li><li><a href="/docs/wittymediaclient/installing/">Installing and removing the desktop app</a></li></ul></div>
   </nav>
   <article class="doc">
     <details class="docs-menu">
-      <summary><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 7h16M4 12h16M4 17h16"/></svg><span>Guides</span><span class="here">More guides</span></summary>
+      <summary><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 7h16M4 12h16M4 17h16"/></svg><span>Guides</span><span class="here">WittyMediaClient</span></summary>
       <nav aria-label="Guides">
-        <a class="docs-all" href="/docs/#release-guides"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>All guides</a>
-        <div class="docs-nav-group">
-      <h2>Start here</h2>
-      <ul><li><a href="/docs/getting-started/">Getting started</a></li><li><a href="/docs/hardware/">What hardware it needs</a></li><li><a href="/docs/install/">Installing WittyMediaServer</a></li><li><a href="/docs/first-time-setup/">First-time setup, step by step</a></li><li><a href="/docs/apps/">Apps and devices</a></li><li><a href="/docs/accounts/">Accounts and profiles</a></li><li><a href="/docs/profiles/">Profiles and parental controls</a></li><li><a href="/docs/troubleshooting/">Troubleshooting</a></li></ul>
-    </div>
-    <div class="docs-nav-group">
-      <h2>Docker and NAS</h2>
-      <ul><li><a href="/docs/docker/">Docker</a></li><li><a href="/docs/docker-linux/">Docker on a Linux machine</a></li><li><a href="/docs/docker-synology/">Docker on a Synology NAS</a></li><li><a href="/docs/docker-qnap/">Docker on a QNAP NAS</a></li><li><a href="/docs/docker-unraid/">Docker on Unraid</a></li><li><a href="/docs/docker-truenas/">Docker on TrueNAS SCALE</a></li><li><a href="/docs/docker-asustor/">Docker on an Asustor NAS</a></li><li><a href="/docs/docker-ugreen/">Docker on a UGREEN NAS</a></li></ul>
-    </div>
-    <div class="docs-nav-group">
-      <h2>Watching and listening</h2>
-      <ul><li><a href="/docs/playing/">Watching and listening</a></li><li><a href="/docs/syncplay/">Watch parties</a></li><li><a href="/docs/music/">Music, audiobooks and podcasts</a></li><li><a href="/docs/lyrics-karaoke/">Lyrics and karaoke</a></li><li><a href="/docs/books/">Books, PDFs and comics</a></li><li><a href="/docs/photos/">Photos</a></li><li><a href="/docs/creator-videos/">Creator videos, music videos and concerts</a></li><li><a href="/docs/shorts/">Vertical videos</a></li><li><a href="/docs/collections/">Collections, radio and Your year</a></li></ul>
-    </div>
-    <div class="docs-nav-group">
-      <h2>Libraries</h2>
-      <ul><li><a href="/docs/libraries/">Libraries</a></li><li><a href="/docs/media-types/">What each media type supports</a></li><li><a href="/docs/supported-formats/">Supported formats</a></li><li><a href="/docs/metadata/">Where details come from</a></li><li><a href="/docs/fixing-metadata/">Fixing wrong details</a></li><li><a href="/docs/metadata-folder/">The metadata folder</a></li></ul>
-    </div>
-    <div class="docs-nav-group">
-      <h2>Discs</h2>
-      <ul><li><a href="/docs/dvd/">DVDs</a></li><li><a href="/docs/bluray/">Blu-rays</a></li><li><a href="/docs/diagnoser/">WittyDiagnoser</a></li></ul>
-    </div>
-    <div class="docs-nav-group">
-      <h2>Games</h2>
-      <ul><li><a href="/docs/games/">Games</a></li><li><a href="/docs/game-rigs/">Game PCs</a></li></ul>
-    </div>
-    <div class="docs-nav-group">
-      <h2>TV</h2>
-      <ul><li><a href="/docs/tv/">TV shows</a></li><li><a href="/docs/channels/">Channels and live TV</a></li></ul>
-    </div>
-    <div class="docs-nav-group">
-      <h2>Settings</h2>
-      <ul><li><a href="/docs/settings/">Settings tour</a></li><li><a href="/docs/module-store/">Modules and the store</a></li><li><a href="/docs/themes/">Themes</a></li></ul>
-    </div>
-    <div class="docs-nav-group">
-      <h2>Running a server</h2>
-      <ul><li><a href="/docs/remote/">Remote access</a></li><li><a href="/docs/backup/">Backup and restore</a></li><li><a href="/docs/repair/">Repair</a></li><li><a href="/docs/transcoding/">Live transcoding</a></li><li><a href="/docs/library-transcoding/">Library transcoding</a></li><li><a href="/docs/tdarr/">Using Tdarr</a></li><li><a href="/docs/tasks/">Background tasks</a></li><li><a href="/docs/stats/">Server statistics</a></li><li><a href="/docs/logging/">Logs</a></li><li><a href="/docs/config/">Config file and folders</a></li><li><a href="/docs/reference/">Command line reference</a></li><li><a href="/docs/uninstall/">Uninstalling WittyMediaServer</a></li></ul>
-    </div>
-    <div class="docs-nav-group">
-      <h2>For developers</h2>
-      <ul><li><a href="/docs/pages/">Pages and the menu</a></li><li><a href="/docs/sdui/">Server-Driven UI (SDUI)</a></li><li><a href="/docs/sdui-modules/">Modules in server-driven UI</a></li><li><a href="/docs/remote-protocol/">Remote Protocol</a></li><li><a href="/docs/p2p/">Private connections</a></li><li><a href="/docs/gaming-stream/">Games: one stream for every device</a></li><li><a href="/docs/performance/">Performance</a></li><li><a href="/docs/ffmpeg-benchmark/">Measuring FFmpeg</a></li><li><a href="/docs/macos/">Working on a Mac</a></li><li><a href="/docs/brand/">The family&#39;s logo: orbitw</a></li></ul>
-    </div>
-    <div class="docs-nav-group">
-      <h2>More guides</h2>
-      <ul><li><a href="/docs/data-folder/">The data folder</a></li><li><a href="/docs/live-tv/">Live TV: tuners, IPTV and the guide</a></li><li><a href="/docs/minimum-hardware/">Minimum hardware</a></li><li><a href="/docs/modules-api6/">Module API 6: a module owns its whole feature</a></li><li><a href="/docs/notifications/">Notifications</a></li><li><a href="/docs/post-update-setup/">Post-update setup</a></li><li><a href="/docs/settings-menu/">The settings menu</a></li><li><a href="/docs/setup-flow/">First-time setup: the flow</a></li><li><a href="/docs/translation/">Translation</a></li><li><a href="/docs/tv-mode/">TV mode: what a television offers</a></li><li><a href="/docs/ui-platforms/" aria-current="page">One fix, every screen</a></li></ul>
-    </div>
+        <a class="docs-all" href="/docs/"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>All apps</a>
+    <p class="docs-app app-wittymediaclient"><img class="app-ico" src="/images/brand/client.svg" alt="" width="32" height="32" decoding="async"><span>WittyMediaClient<small>Alpha</small></span></p>
+    <div class="docs-nav-group"><ul><li><a href="/docs/wittymediaclient/">Overview</a></li></ul></div>
+    <div class="docs-nav-group"><h2>Guides</h2><ul><li><a href="/docs/apps/">Apps and devices</a></li><li><a href="/docs/ui-platforms/" aria-current="page">One fix, every screen</a></li><li><a href="/docs/wittymediaclient/installing/">Installing and removing the desktop app</a></li></ul></div>
       </nav>
     </details>
     <header class="doc-head">
-      <p class="eyebrow"><a href="/docs/">Docs</a><span aria-hidden="true">/</span><a href="/docs/#more">More guides</a></p>
+      <p class="doc-crumb"><a href="/docs/">Docs</a><span aria-hidden="true">/</span><a href="/docs/wittymediaclient/" class="app-wittymediaclient"><img class="app-ico" src="/images/brand/client.svg" alt="" width="22" height="22" decoding="async">WittyMediaClient</a><span aria-hidden="true">/</span><span class="last">Alpha</span></p>
       <h1 id="one-fix-every-screen">One fix, every screen</h1>
       <p class="lead">How an interface fix reaches the web app, the desktop app, Android, iOS, tvOS, TV and Plasma Bigscreen from one place. For the client apps’ maintainers as much as for this repository.</p>
       <div class="meta">
+        <span>4 min read</span>
         <span>Changed <time datetime="2026-11-29">November 29, 2026</time></span>
         <a href="https://github.com/wittywilla/WittyMediaServer/edit/alpha/docs/UI-PLATFORMS.md" rel="noopener"><svg class="i gh-mark" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" stroke="none" d="M10.226 17.284c-2.965-.36-5.054-2.493-5.054-5.256 0-1.123.404-2.336 1.078-3.144-.292-.741-.247-2.314.09-2.965.898-.112 2.111.36 2.83 1.01.853-.269 1.752-.404 2.853-.404 1.1 0 1.999.135 2.807.382.696-.629 1.932-1.1 2.83-.988.315.606.36 2.179.067 2.942.72.854 1.101 2 1.101 3.167 0 2.763-2.089 4.852-5.098 5.234.763.494 1.28 1.572 1.28 2.807v2.336c0 .674.561 1.056 1.235.786 4.066-1.55 7.255-5.615 7.255-10.646C23.5 6.188 18.334 1 11.978 1 5.62 1 .5 6.188.5 12.545c0 4.986 3.167 9.12 7.435 10.669.606.225 1.19-.18 1.19-.786V20.63a2.9 2.9 0 0 1-1.078.224c-1.483 0-2.359-.808-2.987-2.313-.247-.607-.517-.966-1.034-1.033-.27-.023-.359-.135-.359-.27 0-.27.45-.471.898-.471.652 0 1.213.404 1.797 1.235.45.651.921.943 1.483.943.561 0 .92-.202 1.437-.719.382-.381.674-.718.944-.943"/></svg>Edit on GitHub</a>
       </div>
-      <div class="docs-ver"><span class="ver-pick"><label class="sr-only" for="docs-ver">Docs version</label><select id="docs-ver" data-docs-pick title="Docs version"><option value="/docs/next/" data-id="testing">Testing guides</option><option value="/docs/ui-platforms/" data-id="release" selected>0.9.5-alpha guides</option></select></span><noscript><a href="/docs/next/">Testing guides</a> <a href="/docs/ui-platforms/" aria-current="true">0.9.5-alpha guides</a></noscript></div>
-      <p class="docs-describes">This guide describes 0.9.5-alpha, the published release. It has no testing version: <a href="/docs/next/" data-docs-version="testing">see all testing guides</a>.</p>
+      <div class="ver-box" role="group" aria-label="Version of these docs">
+    <div class="ver-step"><span class="ver-label"><b aria-hidden="true">1</b>Branch</span>
+      <ul class="ver-branches"><li><a href="/docs/wittymediaclient/testing/">Testing</a></li><li><span class="off">Nightly<span class="sr-only">, nothing here yet</span></span></li><li><a href="/docs/ui-platforms/" aria-current="true">Alpha</a></li><li><span class="off">Beta<span class="sr-only">, nothing here yet</span></span></li><li><span class="off">Stable<span class="sr-only">, nothing here yet</span></span></li></ul></div>
+    <div class="ver-step"><label class="ver-label" for="ver-release"><b aria-hidden="true">2</b>Release</label>
+      <select id="ver-release" data-ver-release><option value="/docs/ui-platforms/" selected>0.7.0, November 30, 2026 (current)</option><option value="/docs/wittymediaclient/0.6.4/">0.6.4, November 25, 2026</option><option value="/docs/wittymediaclient/0.6.3/">0.6.3, November 25, 2026</option><option value="/docs/wittymediaclient/0.6.2/">0.6.2, November 24, 2026</option><option value="/docs/wittymediaclient/0.6.1/">0.6.1, November 24, 2026</option><option value="/docs/wittymediaclient/0.6.0/">0.6.0, November 23, 2026</option><option value="/docs/wittymediaclient/0.5.2/">0.5.2, November 17, 2026</option><option value="/docs/wittymediaclient/0.5.1/">0.5.1, November 16, 2026</option></select>
+      <noscript><ul class="ver-all"><li><a href="/docs/ui-platforms/" aria-current="true">0.7.0, November 30, 2026 (current)</a></li><li><a href="/docs/wittymediaclient/0.6.4/">0.6.4, November 25, 2026</a></li><li><a href="/docs/wittymediaclient/0.6.3/">0.6.3, November 25, 2026</a></li><li><a href="/docs/wittymediaclient/0.6.2/">0.6.2, November 24, 2026</a></li><li><a href="/docs/wittymediaclient/0.6.1/">0.6.1, November 24, 2026</a></li><li><a href="/docs/wittymediaclient/0.6.0/">0.6.0, November 23, 2026</a></li><li><a href="/docs/wittymediaclient/0.5.2/">0.5.2, November 17, 2026</a></li><li><a href="/docs/wittymediaclient/0.5.1/">0.5.1, November 16, 2026</a></li></ul></noscript></div>
+  </div>
+      <p class="ver-mild">Bugs and changes are expected in Alpha. <a href="https://github.com/wittywilla/WittyMediaServer/issues" rel="noopener">Report what you find</a>.</p>
     </header>
     <details class="doc-toc-small">
       <summary><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M9 6h11M9 12h11M9 18h11M4.5 6h.01M4.5 12h.01M4.5 18h.01"/></svg>On this page</summary>
@@ -182,10 +108,10 @@
     </details>
     <div class="prose doc-body">
 <h2 id="the-layers-from-the-most-shared-down">The layers, from the most shared down<a class="h-anchor" href="#the-layers-from-the-most-shared-down" aria-hidden="true" tabindex="-1">#</a></h2>
-<div class="table-wrap" tabindex="0" role="group" aria-label="Table"><table><thead><tr><th>Layer</th><th>Lives in</th><th>Reaches</th></tr></thead><tbody><tr><td>Tokens: color, type, space, shape, depth, motion, bar sizes</td><td><code>web/src/styles.css</code>, written out by <code>scripts/design-tokens.py</code> to <code>themes/tokens.json</code> and <code>themes/*/theme.json</code></td><td>every client, as data</td></tr><tr><td>Page specs: what a page contains and how it is arranged</td><td><code>pkg/sdui</code> (the server sends them)</td><td>every client that renders SDUI</td></tr><tr><td>Shared parts: the page shell, header and hero, cards, rows, menus, dialogs, empty/loading/error states</td><td><code>web/src/ui/</code>, <code>web/src/sdui/render/</code></td><td>the web app and the desktop app; native clients implement the same part names</td></tr><tr><td>A page’s own CSS</td><td><code>web/src/**/*.css</code></td><td>that page in the web only</td></tr></tbody></table></div>
+<div class="table-wrap doc-table" tabindex="0" role="group" aria-label="Table"><table role="table"><thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">Layer</th><th role="columnheader" scope="col">Lives in</th><th role="columnheader" scope="col">Reaches</th></tr></thead><tbody role="rowgroup"><tr role="row"><td role="cell">Tokens: color, type, space, shape, depth, motion, bar sizes</td><td role="cell" data-label="Lives in"><code>web/src/styles.css</code>, written out by <code>scripts/design-tokens.py</code> to <code>themes/tokens.json</code> and <code>themes/*/theme.json</code></td><td role="cell" data-label="Reaches">every client, as data</td></tr><tr role="row"><td role="cell">Page specs: what a page contains and how it is arranged</td><td role="cell" data-label="Lives in"><code>pkg/sdui</code> (the server sends them)</td><td role="cell" data-label="Reaches">every client that renders SDUI</td></tr><tr role="row"><td role="cell">Shared parts: the page shell, header and hero, cards, rows, menus, dialogs, empty/loading/error states</td><td role="cell" data-label="Lives in"><code>web/src/ui/</code>, <code>web/src/sdui/render/</code></td><td role="cell" data-label="Reaches">the web app and the desktop app; native clients implement the same part names</td></tr><tr role="row"><td role="cell">A page’s own CSS</td><td role="cell" data-label="Lives in"><code>web/src/**/*.css</code></td><td role="cell" data-label="Reaches">that page in the web only</td></tr></tbody></table></div>
 <p>A fix belongs in the highest layer that can hold it. If you are writing a pixel value in a page’s CSS, ask whether it is really a token (a bar’s height, a gutter, a scrim) or a part (a row, a header) that other pages and the apps also need.</p>
 <h2 id="rules">Rules<a class="h-anchor" href="#rules" aria-hidden="true" tabindex="-1">#</a></h2>
-<ol><li><strong>Spacing is the grid.</strong> <code>--sp-1</code> to <code>--sp-16</code> (4px steps) and <code>--gutter</code>, <code>--section-gap</code>. Hairlines and optical nudges of 1 to 3px are fine. Any other pixel value for padding, margin, gap or inset is a problem.</li><li><strong>Bar offsets are tokens.</strong> Content clears the top bar with <code>--topbar-h</code> (and the TV’s <code>--tv-topbar-*</code>), the phone’s bottom bar with <code>--tabbar-h</code> and <code>--tabbar-space</code>, the player and audio bar with <code>--dock-space</code>. Writing 64px, 88px or 96px for “under the bar” is how content ends up beneath it on one screen and 30px too low on another.</li><li><strong>Loading looks like what is coming.</strong> A loading page is rows of cards, a loading list is rows, never one block. Loading, empty and error use <code>PageSkeleton</code>, <code>EmptyState</code> and <code>LoadError</code>, so every page and every look shows them the same way, and the SDUI renderer’s <code>PageLoading</code> uses the same shapes.</li><li><strong>Rows are rows.</strong> A list of destinations (Settings, You) uses one row part: icon tile, title, one line of description, chevron. Anything that has no description of its own says where it comes from. Rows are the same height whatever supplies them.</li><li><strong>One element, one place.</strong> A page’s help link, notices and back link share the top of the page: the back link at the left, the help link in the corner on the same row, notices below.</li><li><strong>The bar and the page share one column.</strong> <code>--page-max</code> (1600px, exported as <code>layout.pageMax</code> in <code>themes/tokens.json</code>) is the widest a page gets, and <code>--page-inset</code> is that column’s edge as padding or margin on anything full width. The top bar’s contents use it, so on a wide screen the logo, the title and the grid start at the same x. Native clients: cap the page at <code>pageMax</code> and inset the bar the same way.</li><li><strong>Touch targets are 44px or more</strong> on a touch screen (<code>--control-h</code>), and 48px in the players’ bars, 24px on a pointer, with the touch size reached by padding, not by drawing a larger control.</li><li><strong>Every screen has a TV level.</strong> <code>full</code>, <code>view</code> or <code>desktopOnly</code>, in <code>pkg/sdui/data/tvlevels.json</code> (or a page’s own <code>tv</code>). An editor that needs typing, files, drag handles or many fields is <code>desktopOnly</code>: on a television it is the card that says to use the WittyMediaClient app on a computer, or a web browser. Console and controller settings stay <code>full</code>. See <a href="/docs/tv-mode/">TV mode: what a television offers</a>.</li></ol>
+<ol class="doc-steps"><li><strong>Spacing is the grid.</strong> <code>--sp-1</code> to <code>--sp-16</code> (4px steps) and <code>--gutter</code>, <code>--section-gap</code>. Hairlines and optical nudges of 1 to 3px are fine. Any other pixel value for padding, margin, gap or inset is a problem.</li><li><strong>Bar offsets are tokens.</strong> Content clears the top bar with <code>--topbar-h</code> (and the TV’s <code>--tv-topbar-*</code>), the phone’s bottom bar with <code>--tabbar-h</code> and <code>--tabbar-space</code>, the player and audio bar with <code>--dock-space</code>. Writing 64px, 88px or 96px for “under the bar” is how content ends up beneath it on one screen and 30px too low on another.</li><li><strong>Loading looks like what is coming.</strong> A loading page is rows of cards, a loading list is rows, never one block. Loading, empty and error use <code>PageSkeleton</code>, <code>EmptyState</code> and <code>LoadError</code>, so every page and every look shows them the same way, and the SDUI renderer’s <code>PageLoading</code> uses the same shapes.</li><li><strong>Rows are rows.</strong> A list of destinations (Settings, You) uses one row part: icon tile, title, one line of description, chevron. Anything that has no description of its own says where it comes from. Rows are the same height whatever supplies them.</li><li><strong>One element, one place.</strong> A page’s help link, notices and back link share the top of the page: the back link at the left, the help link in the corner on the same row, notices below.</li><li><strong>The bar and the page share one column.</strong> <code>--page-max</code> (1600px, exported as <code>layout.pageMax</code> in <code>themes/tokens.json</code>) is the widest a page gets, and <code>--page-inset</code> is that column’s edge as padding or margin on anything full width. The top bar’s contents use it, so on a wide screen the logo, the title and the grid start at the same x. Native clients: cap the page at <code>pageMax</code> and inset the bar the same way.</li><li><strong>Touch targets are 44px or more</strong> on a touch screen (<code>--control-h</code>), and 48px in the players’ bars, 24px on a pointer, with the touch size reached by padding, not by drawing a larger control.</li><li><strong>Every screen has a TV level.</strong> <code>full</code>, <code>view</code> or <code>desktopOnly</code>, in <code>pkg/sdui/data/tvlevels.json</code> (or a page’s own <code>tv</code>). An editor that needs typing, files, drag handles or many fields is <code>desktopOnly</code>: on a television it is the card that says to use the WittyMediaClient app on a computer, or a web browser. Console and controller settings stay <code>full</code>. See <a href="/docs/tv-mode/">TV mode: what a television offers</a>.</li></ol>
 <h2 id="checked-automatically">Checked automatically<a class="h-anchor" href="#checked-automatically" aria-hidden="true" tabindex="-1">#</a></h2>
 <ul><li><code>python scripts/design-check.py</code> fails on raw colors, font sizes, radii, z-indexes, blur and now <code>spacing</code> and <code>bar-offset</code> (see the top of the script). Existing code is listed in <code>scripts/design-check-baseline.json</code>; the count can only go down.</li><li><code>python scripts/theme-contrast.py</code> checks every theme’s text against its surfaces.</li><li><code>node web/scripts/ui-audit.mjs &lt;folder&gt;</code> opens every page of a running test server at each size and theme, takes a picture and runs detectors (sideways scroll, text under a bar, contrast, small targets, clipped text, overlapping buttons, broken pictures, empty pages). Pictures are named <code>&lt;page&gt;--&lt;size&gt;--&lt;theme&gt;.png</code>, so two runs (before and after a change) can be compared side by side. It needs only Node and an installed Chromium browser.</li></ul>
 <div class="codebox"><pre id="code-1" class="code" tabindex="0"><code>WMS_SERVER=http://audit.localhost:19516 WMS_PASSWORD=... node web/scripts/ui-audit.mjs out
@@ -197,14 +123,14 @@ WMS_SIZES=phone,desktop WMS_THEMES=default,light WMS_ROUTES=/,/settings node web
 <p>&lt;sub&gt;WittyMediaServer documentation&lt;/sub&gt;</p>
     </div>
     <nav class="doc-pager" aria-label="Previous and next guides">
-      <a class="card prev" href="/docs/tv-mode/" rel="prev"><span class="label"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>Previous</span><strong>TV mode: what a television offers</strong></a>
-      
+      <a class="card prev" href="/docs/apps/" rel="prev"><span class="label"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>Previous</span><strong>Apps and devices</strong></a>
+      <a class="card next" href="/docs/wittymediaclient/installing/" rel="next"><span class="label">Next<svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span><strong>Installing and removing the desktop app</strong></a>
     </nav>
     <p class="doc-foot muted">Made from <a href="https://github.com/wittywilla/WittyMediaServer/blob/alpha/docs/UI-PLATFORMS.md" rel="noopener">docs/UI-PLATFORMS.md</a> in the server’s repository. <a href="https://github.com/wittywilla/WittyMediaServer/edit/alpha/docs/UI-PLATFORMS.md" rel="noopener">Suggest a change</a> or <a href="https://github.com/wittywilla/WittyMediaServer/issues" rel="noopener">tell us what’s unclear</a>.</p>
   </article>
   <aside class="doc-toc" aria-labelledby="toc-title">
     <h2 id="toc-title">On this page</h2>
-    <nav aria-label="On this page"><ol><li><a href="#the-layers-from-the-most-shared-down">The layers, from the most shared down</a></li><li><a href="#rules">Rules</a></li><li><a href="#checked-automatically">Checked automatically</a></li><li><a href="#for-the-client-apps">For the client apps</a></li></ol></nav>
+    <nav aria-label="On this page" data-toc><ol><li><a href="#the-layers-from-the-most-shared-down">The layers, from the most shared down</a></li><li><a href="#rules">Rules</a></li><li><a href="#checked-automatically">Checked automatically</a></li><li><a href="#for-the-client-apps">For the client apps</a></li></ol></nav>
   </aside>
 </div>
 </main>

@@ -23,9 +23,10 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=7208149007">
 <link rel="manifest" href="/site.webmanifest">
 <link rel="alternate" type="application/atom+xml" title="WittyMediaServer news" href="/news/feed.xml">
-<link rel="stylesheet" href="/assets/site.c41f676c84.css">
+<link rel="stylesheet" href="/assets/site.800a641262.css">
 <script>(function(){var t,d=document.documentElement;try{t=localStorage.getItem('wms-site-theme')}catch(e){}if(!t)t=matchMedia('(prefers-color-scheme: light)').matches?'light':'default';d.dataset.theme=t;d.classList.add('js');if(location.pathname==='/download/'&&/^#(server|client|docker|upgrade|checks|channels|get-|app-)/.test(location.hash))location.replace('/download/server-client/'+location.hash);try{var c=localStorage.getItem('wms-site-channel');if(/^(stable|beta|alpha|testing|nightly)$/.test(c)){d.dataset.channel=c;var p=location.pathname,m=p.match(/^\/download\/(server-client|reader|player|renamer|relay)\/$/);if(m)location.replace((m[1]==='server-client'?'/download/':p)+c+'/'+location.search+location.hash)}}catch(e){}var m=document.querySelector('meta[name=theme-color]'),b=getComputedStyle(d).getPropertyValue('--bg').trim();if(m&&b)m.content=b})()</script>
-<script src="/assets/site.7a545f8219.js" defer></script>
+<script src="/assets/site.81b2d0b806.js" defer></script>
+<link rel="stylesheet" href="/docs/apps.css?v=1485a2ef">
 </head>
 <body>
 <a class="skip" href="#main">Skip to the content</a>
@@ -66,35 +67,46 @@
 </div>
 <main id="main">
 
-<div class="wrap docs-layout">
+<div class="wrap docs-layout app-wittymediaserver">
   <nav class="docs-side" aria-label="Guides">
-    <a class="docs-all" href="/docs/#testing-guides"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>All guides</a>
-    <div class="docs-nav-group"><h2>Start here</h2><ul><li><a href="/docs/next/install/">Install</a></li><li><a href="/docs/next/first-setup/" aria-current="page">First setup</a></li><li><a href="/docs/next/add-media/">Add your media</a></li><li><a href="/docs/next/upgrade/">Upgrade from an earlier beta</a></li></ul></div>
-    <div class="docs-nav-group"><h2>Watching and playing</h2><ul><li><a href="/docs/next/tv/">Watch on a TV</a></li><li><a href="/docs/next/live-tv/">Live TV</a></li><li><a href="/docs/next/discs/">Discs</a></li><li><a href="/docs/next/games/">Games</a></li></ul></div>
-    <div class="docs-nav-group"><h2>Running and building</h2><ul><li><a href="/docs/next/away-from-home/">Away from home</a></li><li><a href="/docs/next/backups/">Backups</a></li><li><a href="/docs/next/troubleshooting/">When something goes wrong</a></li><li><a href="/docs/next/modules-reference/">Modules reference</a></li></ul></div>
+    <a class="docs-all" href="/docs/"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>All apps</a>
+    <p class="docs-app app-wittymediaserver"><img class="app-ico" src="/images/brand/server.svg" alt="" width="32" height="32" decoding="async"><span>WittyMediaServer<small>Testing</small></span></p>
+    <div class="docs-nav-group"><ul><li><a href="/docs/wittymediaserver/testing/">Overview</a></li></ul></div>
+    <div class="docs-nav-group"><h2>Guides</h2><ul><li><a href="/docs/next/install/">Install</a></li><li><a href="/docs/next/first-setup/" aria-current="page">First setup</a></li><li><a href="/docs/next/add-media/">Add your media</a></li><li><a href="/docs/next/tv/">Watch on a TV</a></li><li><a href="/docs/next/away-from-home/">Away from home</a></li><li><a href="/docs/next/backups/">Backups</a></li><li><a href="/docs/next/upgrade/">Upgrade from an earlier beta</a></li><li><a href="/docs/next/troubleshooting/">When something goes wrong</a></li></ul></div>
   </nav>
   <article class="doc">
     <details class="docs-menu">
-      <summary><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 7h16M4 12h16M4 17h16"/></svg><span>Guides</span></summary>
+      <summary><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 7h16M4 12h16M4 17h16"/></svg><span>Guides</span><span class="here">WittyMediaServer</span></summary>
       <nav aria-label="Guides">
-        <a class="docs-all" href="/docs/#testing-guides"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>All guides</a>
-    <div class="docs-nav-group"><h2>Start here</h2><ul><li><a href="/docs/next/install/">Install</a></li><li><a href="/docs/next/first-setup/" aria-current="page">First setup</a></li><li><a href="/docs/next/add-media/">Add your media</a></li><li><a href="/docs/next/upgrade/">Upgrade from an earlier beta</a></li></ul></div>
-    <div class="docs-nav-group"><h2>Watching and playing</h2><ul><li><a href="/docs/next/tv/">Watch on a TV</a></li><li><a href="/docs/next/live-tv/">Live TV</a></li><li><a href="/docs/next/discs/">Discs</a></li><li><a href="/docs/next/games/">Games</a></li></ul></div>
-    <div class="docs-nav-group"><h2>Running and building</h2><ul><li><a href="/docs/next/away-from-home/">Away from home</a></li><li><a href="/docs/next/backups/">Backups</a></li><li><a href="/docs/next/troubleshooting/">When something goes wrong</a></li><li><a href="/docs/next/modules-reference/">Modules reference</a></li></ul></div>
+        <a class="docs-all" href="/docs/"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>All apps</a>
+    <p class="docs-app app-wittymediaserver"><img class="app-ico" src="/images/brand/server.svg" alt="" width="32" height="32" decoding="async"><span>WittyMediaServer<small>Testing</small></span></p>
+    <div class="docs-nav-group"><ul><li><a href="/docs/wittymediaserver/testing/">Overview</a></li></ul></div>
+    <div class="docs-nav-group"><h2>Guides</h2><ul><li><a href="/docs/next/install/">Install</a></li><li><a href="/docs/next/first-setup/" aria-current="page">First setup</a></li><li><a href="/docs/next/add-media/">Add your media</a></li><li><a href="/docs/next/tv/">Watch on a TV</a></li><li><a href="/docs/next/away-from-home/">Away from home</a></li><li><a href="/docs/next/backups/">Backups</a></li><li><a href="/docs/next/upgrade/">Upgrade from an earlier beta</a></li><li><a href="/docs/next/troubleshooting/">When something goes wrong</a></li></ul></div>
       </nav>
     </details>
     <header class="doc-head">
-      <p class="eyebrow"><a href="/docs/#testing-guides">Docs</a><span aria-hidden="true">/</span>Testing version</p>
+      <p class="doc-crumb"><a href="/docs/">Docs</a><span aria-hidden="true">/</span><a href="/docs/wittymediaserver/testing/" class="app-wittymediaserver"><img class="app-ico" src="/images/brand/server.svg" alt="" width="22" height="22" decoding="async">WittyMediaServer</a><span aria-hidden="true">/</span><span class="last">Testing</span></p>
       <h1>First setup</h1>
-      <p class="lead">This guide describes the testing version, which isn’t released yet.</p>
-      <div class="docs-ver"><span class="ver-pick"><label class="sr-only" for="docs-ver">Docs version</label><select id="docs-ver" data-docs-pick title="Docs version"><option value="/docs/next/first-setup/" data-id="testing" selected>Testing guides</option><option value="/docs/first-time-setup/" data-id="release">0.9.5-alpha guides</option></select></span><noscript><a href="/docs/next/first-setup/" aria-current="true">Testing guides</a> <a href="/docs/first-time-setup/">0.9.5-alpha guides</a></noscript></div>
+      <div class="meta"><span>1 min read</span></div>
+      <div class="ver-box" role="group" aria-label="Version of these docs">
+    <div class="ver-step"><span class="ver-label"><b aria-hidden="true">1</b>Branch</span>
+      <ul class="ver-branches"><li><a href="/docs/next/first-setup/" aria-current="true">Testing</a></li><li><span class="off">Nightly<span class="sr-only">, nothing here yet</span></span></li><li><a href="/docs/first-time-setup/">Alpha</a></li><li><span class="off">Beta<span class="sr-only">, nothing here yet</span></span></li><li><span class="off">Stable<span class="sr-only">, nothing here yet</span></span></li></ul></div>
+    <div class="ver-step"><span class="ver-label"><b aria-hidden="true">2</b>Release</span>
+      <span class="ver-one" id="ver-release">The newest work, no release yet</span></div>
+  </div>
+      <p class="ver-mild">Bugs and changes are expected in Testing. <a href="https://github.com/wittywilla/WittyMediaServer/issues" rel="noopener">Report what you find</a>.</p>
     </header>
+    
     <div class="prose doc-body"><p>Setup happens in a web browser, in six steps: welcome, your account, modules, your media, look and finish.</p>
-<ol><li>Pick your language, then <strong>Get started</strong> (quick) or <strong>Advanced setup</strong>.</li><li>Choose a name, a password of at least 8 characters and, if you like, a name for the server.</li><li>Choose what else the server does. Add your folders, pick a layout and finish.</li></ol>
+<ol class="doc-steps"><li>Pick your language, then <strong>Get started</strong> (quick) or <strong>Advanced setup</strong>.</li><li>Choose a name, a password of at least 8 characters and, if you like, a name for the server.</li><li>Choose what else the server does. Add your folders, pick a layout and finish.</li></ol>
 <p>You can go back at any step, and change everything later in <strong>Settings</strong>.</p>
 <ul><li><strong>Asked for a setup code?</strong> You’re on another device. The code is shown on the server’s console and saved in <code>setup-code.txt</code> in its data folder.</li><li><strong>Moving from another computer?</strong> Choose <strong>Restore from a backup</strong> on the first page.</li><li><strong>Coming from an earlier beta?</strong> Setup offers to bring your things over: read <a href="/docs/next/upgrade/">Upgrade from an earlier beta</a> first.</li></ul></div>
-    <p><a class="more" href="/docs/next/"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>All testing guides</a> <a class="more" href="/docs/#release-guides">Guides for the released version</a></p>
+    <nav class="doc-pager" aria-label="Previous and next guides">
+      <a class="card prev" href="/docs/next/install/" rel="prev"><span class="label"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>Previous</span><strong>Install</strong></a>
+      <a class="card next" href="/docs/next/add-media/" rel="next"><span class="label">Next<svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span><strong>Add your media</strong></a>
+    </nav>
   </article>
+  
 </div>
 </main>
 <footer class="footer">

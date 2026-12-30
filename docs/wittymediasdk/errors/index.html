@@ -1,0 +1,880 @@
+<!doctype html>
+<html lang="en-US" data-theme="default" data-recommended="alpha">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-mCLPYdaroqSlRGm1XNLwexQjh1CCT8cTa8EvYfGmjhM='; style-src 'self'; img-src 'self' data:; connect-src 'self' https://api.github.com https://raw.githubusercontent.com; font-src 'self'; base-uri 'self'; form-action 'none'; object-src 'none'; manifest-src 'self'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Error codes (WittyMediaSDK) · WittyMediaServer</title>
+<meta name="description" content="Every tool of WittySDK reports these. witty explain prints the same.">
+<link rel="canonical" href="https://wittymediaserver.com/docs/wittymediasdk/errors/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="WittyMediaServer">
+<meta property="og:title" content="Error codes (WittyMediaSDK)">
+<meta property="og:description" content="Every tool of WittySDK reports these. witty explain prints the same.">
+<meta property="og:url" content="https://wittymediaserver.com/docs/wittymediasdk/errors/">
+<meta property="og:image" content="https://wittymediaserver.com/images/brand/social.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0f1115">
+<meta name="color-scheme" content="dark light">
+<link rel="preload" href="/fonts/InterVariable.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="icon" href="/images/icon.svg?v=9cf5c423a5" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png?v=7208149007">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="alternate" type="application/atom+xml" title="WittyMediaServer news" href="/news/feed.xml">
+<link rel="stylesheet" href="/assets/site.800a641262.css">
+<script>(function(){var t,d=document.documentElement;try{t=localStorage.getItem('wms-site-theme')}catch(e){}if(!t)t=matchMedia('(prefers-color-scheme: light)').matches?'light':'default';d.dataset.theme=t;d.classList.add('js');if(location.pathname==='/download/'&&/^#(server|client|docker|upgrade|checks|channels|get-|app-)/.test(location.hash))location.replace('/download/server-client/'+location.hash);try{var c=localStorage.getItem('wms-site-channel');if(/^(stable|beta|alpha|testing|nightly)$/.test(c)){d.dataset.channel=c;var p=location.pathname,m=p.match(/^\/download\/(server-client|reader|player|renamer|relay)\/$/);if(m)location.replace((m[1]==='server-client'?'/download/':p)+c+'/'+location.search+location.hash)}}catch(e){}var m=document.querySelector('meta[name=theme-color]'),b=getComputedStyle(d).getPropertyValue('--bg').trim();if(m&&b)m.content=b})()</script>
+<script src="/assets/site.81b2d0b806.js" defer></script>
+<link rel="stylesheet" href="/docs/apps.css?v=1485a2ef">
+</head>
+<body>
+<a class="skip" href="#main">Skip to the content</a>
+<aside class="ai-line" aria-label="Made with AI"><a href="/made-with-ai/"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z"/><path d="M19 15l.8 2.2L22 18l-2.2.8L19 21l-.8-2.2L16 18l2.2-.8z"/></svg><strong>Built with heavy use of AI</strong><span class="go">What that means</span></a></aside>
+<header class="topbar">
+  <div class="wrap">
+    <a class="brand" href="/" aria-label="WittyMediaServer, home"><img src="/images/icon.svg?v=9cf5c423a5" alt="" width="34" height="34"><span>Witty<b>Media</b>Server</span></a>
+    <nav class="nav" aria-label="Main"><a href="/server/"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="4" width="18" height="7" rx="2"/><rect x="3" y="13" width="18" height="7" rx="2"/><path d="M7 7.5h.01M7 16.5h.01"/></svg>Server</a><a href="/client/"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="2" y="5" width="14" height="10" rx="1.5"/><path d="M6 19h6"/><rect x="17" y="8" width="5" height="12" rx="1"/></svg>Client apps</a><a href="/remote/"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="9" y="2" width="6" height="5" rx="1"/><rect x="2" y="17" width="6" height="5" rx="1"/><rect x="16" y="17" width="6" height="5" rx="1"/><path d="M12 7v5M5 17v-2.5h14V17"/></svg>Remote</a><a href="/modules/"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M10 3h4v2.5a1.5 1.5 0 1 0 3 0V3h2a2 2 0 0 1 2 2v4h-2.5a1.5 1.5 0 1 0 0 3H21v7a2 2 0 0 1-2 2h-4v-2.5a1.5 1.5 0 1 0-3 0V21H5a2 2 0 0 1-2-2v-5h2.5a1.5 1.5 0 1 0 0-3H3V5a2 2 0 0 1 2-2z"/></svg>Modules</a><a href="/try/"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="4" width="18" height="16" rx="2.5"/><path d="M3 9h18M9 9v11"/></svg>Try it</a><a href="/docs/" aria-current="page"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 5a2 2 0 0 1 2-2h13v15H6a2 2 0 0 0-2 2z"/><path d="M4 20a2 2 0 0 0 2 2h13v-4"/><path d="M9 7h6"/></svg>Docs</a><a href="/news/"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 8h10M7 12h10M7 16h6"/></svg>News</a></nav>
+    <div class="tools">
+      <span class="ver-pick"><label class="sr-only" for="ver">Your version</label><select id="ver" data-version title="Your version"><optgroup label="Next version, no download yet"><option value="nightly">Nightly</option><option value="testing" selected>Testing</option></optgroup><optgroup label="Today, 0.9.5 alpha"><option value="stable">Stable (empty)</option><option value="beta">Beta (empty)</option><option value="alpha">Alpha</option></optgroup></select></span>
+      <button class="icon-btn" type="button" data-theme-btn aria-haspopup="dialog" aria-expanded="false" aria-controls="themes" aria-label="Choose a theme" title="Choose a theme"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3a9 9 0 1 0 0 18c1.1 0 1.7-.8 1.7-1.7 0-.5-.2-.9-.5-1.2-.3-.3-.5-.7-.5-1.2 0-.9.8-1.7 1.7-1.7H16a5 5 0 0 0 5-5c0-4-4-7.2-9-7.2z"/><circle cx="7.5" cy="11" r="1.2"/><circle cx="10.5" cy="7.3" r="1.2"/><circle cx="15" cy="7.8" r="1.2"/></svg></button>
+      <a class="icon-btn gh" href="https://github.com/wittywilla/WittyMediaServer" rel="noopener" aria-label="WittyMediaServer on GitHub" title="WittyMediaServer on GitHub"><svg class="i gh-mark" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" stroke="none" d="M10.226 17.284c-2.965-.36-5.054-2.493-5.054-5.256 0-1.123.404-2.336 1.078-3.144-.292-.741-.247-2.314.09-2.965.898-.112 2.111.36 2.83 1.01.853-.269 1.752-.404 2.853-.404 1.1 0 1.999.135 2.807.382.696-.629 1.932-1.1 2.83-.988.315.606.36 2.179.067 2.942.72.854 1.101 2 1.101 3.167 0 2.763-2.089 4.852-5.098 5.234.763.494 1.28 1.572 1.28 2.807v2.336c0 .674.561 1.056 1.235.786 4.066-1.55 7.255-5.615 7.255-10.646C23.5 6.188 18.334 1 11.978 1 5.62 1 .5 6.188.5 12.545c0 4.986 3.167 9.12 7.435 10.669.606.225 1.19-.18 1.19-.786V20.63a2.9 2.9 0 0 1-1.078.224c-1.483 0-2.359-.808-2.987-2.313-.247-.607-.517-.966-1.034-1.033-.27-.023-.359-.135-.359-.27 0-.27.45-.471.898-.471.652 0 1.213.404 1.797 1.235.45.651.921.943 1.483.943.561 0 .92-.202 1.437-.719.382-.381.674-.718.944-.943"/></svg></a>
+      <a class="btn small primary gh-dl" href="/download/"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg><span>Download</span></a>
+    </div>
+  </div>
+</header>
+<div class="themes-pop" id="themes" role="dialog" aria-labelledby="themes-title">
+  <h2 id="themes-title">Colors</h2>
+  <p>The server’s own 15 themes, for this site. <a href="/try/">Try each one with every layout</a>.</p>
+  <div class="swatches" role="radiogroup" aria-label="Themes">
+    <button type="button" class="swatch" role="radio" aria-checked="false" data-theme="default" data-pv="default"><span class="pv"><i></i><u></u><b></b></span><span class="nm"><span>Witty</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span></button>
+    <button type="button" class="swatch" role="radio" aria-checked="false" data-theme="light" data-pv="light"><span class="pv"><i></i><u></u><b></b></span><span class="nm"><span>Light</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span></button>
+    <button type="button" class="swatch" role="radio" aria-checked="false" data-theme="midnight" data-pv="midnight"><span class="pv"><i></i><u></u><b></b></span><span class="nm"><span>Midnight</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span></button>
+    <button type="button" class="swatch" role="radio" aria-checked="false" data-theme="oled" data-pv="oled"><span class="pv"><i></i><u></u><b></b></span><span class="nm"><span>True black</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span></button>
+    <button type="button" class="swatch" role="radio" aria-checked="false" data-theme="cinema" data-pv="cinema"><span class="pv"><i></i><u></u><b></b></span><span class="nm"><span>Cinema</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span></button>
+    <button type="button" class="swatch" role="radio" aria-checked="false" data-theme="evergreen" data-pv="evergreen"><span class="pv"><i></i><u></u><b></b></span><span class="nm"><span>Evergreen</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span></button>
+    <button type="button" class="swatch" role="radio" aria-checked="false" data-theme="paper" data-pv="paper"><span class="pv"><i></i><u></u><b></b></span><span class="nm"><span>Paper</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span></button>
+    <button type="button" class="swatch" role="radio" aria-checked="false" data-theme="cable" data-pv="cable"><span class="pv"><i></i><u></u><b></b></span><span class="nm"><span>Cable blue</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span></button>
+    <button type="button" class="swatch" role="radio" aria-checked="false" data-theme="satellite" data-pv="satellite"><span class="pv"><i></i><u></u><b></b></span><span class="nm"><span>Satellite</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span></button>
+    <button type="button" class="swatch" role="radio" aria-checked="false" data-theme="teletext" data-pv="teletext"><span class="pv"><i></i><u></u><b></b></span><span class="nm"><span>Teletext</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span></button>
+    <button type="button" class="swatch" role="radio" aria-checked="false" data-theme="contrast" data-pv="contrast"><span class="pv"><i></i><u></u><b></b></span><span class="nm"><span>High contrast</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span></button>
+    <button type="button" class="swatch" role="radio" aria-checked="false" data-theme="aeroaurora" data-pv="aeroaurora"><span class="pv"><i></i><u></u><b></b></span><span class="nm"><span>Aero Aurora</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span></button>
+    <button type="button" class="swatch" role="radio" aria-checked="false" data-theme="aeroday" data-pv="aeroday"><span class="pv"><i></i><u></u><b></b></span><span class="nm"><span>Aero Day</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span></button>
+    <button type="button" class="swatch" role="radio" aria-checked="false" data-theme="aeromeadow" data-pv="aeromeadow"><span class="pv"><i></i><u></u><b></b></span><span class="nm"><span>Aero Meadow</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span></button>
+    <button type="button" class="swatch" role="radio" aria-checked="false" data-theme="aerosunset" data-pv="aerosunset"><span class="pv"><i></i><u></u><b></b></span><span class="nm"><span>Aero Sunset</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span></button>
+  </div>
+  <button type="button" class="btn small ghost auto" aria-pressed="false"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg><span>Match my device<span class="auto-now"></span></span></button>
+</div>
+<main id="main">
+
+<div class="wrap docs-layout app-wittymediasdk has-toc">
+  <nav class="docs-side" aria-label="Guides">
+    <a class="docs-all" href="/docs/"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>All apps</a>
+    <p class="docs-app app-wittymediasdk"><img class="app-ico" src="/images/docs-apps/wittymediasdk.svg" alt="" width="32" height="32" decoding="async"><span>WittyMediaSDK<small>Testing</small></span></p>
+    <div class="docs-nav-group"><ul><li><a href="/docs/wittymediasdk/">Overview</a></li></ul></div>
+    <div class="docs-nav-group"><h2>Guides</h2><ul><li><a href="/docs/next/modules-reference/">Modules reference</a></li><li><a href="/docs/wittymediasdk/spec/">The WittyMediaServer module specification</a></li><li><a href="/docs/wittymediasdk/extension-points/">Extension points and shared features (module API 7)</a></li><li><a href="/docs/wittymediasdk/views/">Custom views</a></li><li><a href="/docs/wittymediasdk/app/">A module in an app, without a server</a></li><li><a href="/docs/wittymediasdk/sandbox/">What a host&#39;s sandbox does for ports and native code</a></li><li><a href="/docs/wittymediasdk/releasing/">Releasing a module</a></li><li><a href="/docs/wittymediasdk/manifest/">witty.json</a></li><li><a href="/docs/wittymediasdk/host-api/">What a module calls on its host</a></li><li><a href="/docs/wittymediasdk/module-api/">What a host calls on a module</a></li><li><a href="/docs/wittymediasdk/capabilities/">Capabilities</a></li><li><a href="/docs/wittymediasdk/errors/" aria-current="page">Error codes</a></li></ul></div>
+  </nav>
+  <article class="doc">
+    <details class="docs-menu">
+      <summary><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 7h16M4 12h16M4 17h16"/></svg><span>Guides</span><span class="here">WittyMediaSDK</span></summary>
+      <nav aria-label="Guides">
+        <a class="docs-all" href="/docs/"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>All apps</a>
+    <p class="docs-app app-wittymediasdk"><img class="app-ico" src="/images/docs-apps/wittymediasdk.svg" alt="" width="32" height="32" decoding="async"><span>WittyMediaSDK<small>Testing</small></span></p>
+    <div class="docs-nav-group"><ul><li><a href="/docs/wittymediasdk/">Overview</a></li></ul></div>
+    <div class="docs-nav-group"><h2>Guides</h2><ul><li><a href="/docs/next/modules-reference/">Modules reference</a></li><li><a href="/docs/wittymediasdk/spec/">The WittyMediaServer module specification</a></li><li><a href="/docs/wittymediasdk/extension-points/">Extension points and shared features (module API 7)</a></li><li><a href="/docs/wittymediasdk/views/">Custom views</a></li><li><a href="/docs/wittymediasdk/app/">A module in an app, without a server</a></li><li><a href="/docs/wittymediasdk/sandbox/">What a host&#39;s sandbox does for ports and native code</a></li><li><a href="/docs/wittymediasdk/releasing/">Releasing a module</a></li><li><a href="/docs/wittymediasdk/manifest/">witty.json</a></li><li><a href="/docs/wittymediasdk/host-api/">What a module calls on its host</a></li><li><a href="/docs/wittymediasdk/module-api/">What a host calls on a module</a></li><li><a href="/docs/wittymediasdk/capabilities/">Capabilities</a></li><li><a href="/docs/wittymediasdk/errors/" aria-current="page">Error codes</a></li></ul></div>
+      </nav>
+    </details>
+    <header class="doc-head">
+      <p class="doc-crumb"><a href="/docs/">Docs</a><span aria-hidden="true">/</span><a href="/docs/wittymediasdk/" class="app-wittymediasdk"><img class="app-ico" src="/images/docs-apps/wittymediasdk.svg" alt="" width="22" height="22" decoding="async">WittyMediaSDK</a><span aria-hidden="true">/</span><span class="last">Testing</span></p>
+      <h1 id="error-codes">Error codes</h1>
+      <p class="lead">Every tool of WittySDK reports these. <code>witty explain &lt;code&gt;</code> prints the same.</p>
+      <div class="meta">
+        <span>59 min read</span>
+        <span>Changed <time datetime="2026-12-26">December 26, 2026</time></span>
+        <a href="https://github.com/wittywilla/WittyMediaSDK/edit/testing/docs/reference/errors.md" rel="noopener"><svg class="i gh-mark" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" stroke="none" d="M10.226 17.284c-2.965-.36-5.054-2.493-5.054-5.256 0-1.123.404-2.336 1.078-3.144-.292-.741-.247-2.314.09-2.965.898-.112 2.111.36 2.83 1.01.853-.269 1.752-.404 2.853-.404 1.1 0 1.999.135 2.807.382.696-.629 1.932-1.1 2.83-.988.315.606.36 2.179.067 2.942.72.854 1.101 2 1.101 3.167 0 2.763-2.089 4.852-5.098 5.234.763.494 1.28 1.572 1.28 2.807v2.336c0 .674.561 1.056 1.235.786 4.066-1.55 7.255-5.615 7.255-10.646C23.5 6.188 18.334 1 11.978 1 5.62 1 .5 6.188.5 12.545c0 4.986 3.167 9.12 7.435 10.669.606.225 1.19-.18 1.19-.786V20.63a2.9 2.9 0 0 1-1.078.224c-1.483 0-2.359-.808-2.987-2.313-.247-.607-.517-.966-1.034-1.033-.27-.023-.359-.135-.359-.27 0-.27.45-.471.898-.471.652 0 1.213.404 1.797 1.235.45.651.921.943 1.483.943.561 0 .92-.202 1.437-.719.382-.381.674-.718.944-.943"/></svg>Edit on GitHub</a>
+      </div>
+      <div class="ver-box" role="group" aria-label="Version of these docs">
+    <div class="ver-step"><span class="ver-label"><b aria-hidden="true">1</b>Branch</span>
+      <ul class="ver-branches"><li><a href="/docs/wittymediasdk/errors/" aria-current="true">Testing</a></li><li><span class="off">Nightly<span class="sr-only">, nothing here yet</span></span></li><li><span class="off">Alpha<span class="sr-only">, nothing here yet</span></span></li><li><span class="off">Beta<span class="sr-only">, nothing here yet</span></span></li><li><span class="off">Stable<span class="sr-only">, nothing here yet</span></span></li></ul></div>
+    <div class="ver-step"><span class="ver-label"><b aria-hidden="true">2</b>Release</span>
+      <span class="ver-one" id="ver-release">The newest work, no release yet</span></div>
+  </div>
+      <p class="ver-mild">Bugs and changes are expected in Testing. <a href="https://github.com/wittywilla/WittyMediaServer/issues" rel="noopener">Report what you find</a>.</p>
+    </header>
+    <details class="doc-toc-small">
+      <summary><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M9 6h11M9 12h11M9 18h11M4.5 6h.01M4.5 12h.01M4.5 18h.01"/></svg>On this page</summary>
+      <nav aria-label="On this page"><ol><li><a href="#sd1001">SD1001</a></li><li><a href="#sd1002">SD1002</a></li><li><a href="#sd1003">SD1003</a></li><li><a href="#sd1004">SD1004</a></li><li><a href="#sd1010">SD1010</a></li><li><a href="#sd1011">SD1011</a></li><li><a href="#sd1012">SD1012</a></li><li><a href="#sd1013">SD1013</a></li><li><a href="#sd1019">SD1019</a></li><li><a href="#sd1020">SD1020</a></li><li><a href="#sd1100">SD1100</a></li><li><a href="#sd1101">SD1101</a></li><li><a href="#sd1200">SD1200</a></li><li><a href="#sd2001">SD2001</a></li><li><a href="#sd2002">SD2002</a></li><li><a href="#sd2003">SD2003</a></li><li><a href="#sd2004">SD2004</a></li><li><a href="#sd2005">SD2005</a></li><li><a href="#sd2006">SD2006</a></li><li><a href="#sd3001">SD3001</a></li><li><a href="#sd3002">SD3002</a></li><li><a href="#sd3003">SD3003</a></li><li><a href="#sd3004">SD3004</a></li><li><a href="#sd3005">SD3005</a></li><li><a href="#sd3006">SD3006</a></li><li><a href="#sd3007">SD3007</a></li><li><a href="#sd4001">SD4001</a></li><li><a href="#sd4002">SD4002</a></li><li><a href="#sd4003">SD4003</a></li><li><a href="#sd4004">SD4004</a></li><li><a href="#sd4005">SD4005</a></li><li><a href="#sd4006">SD4006</a></li><li><a href="#sd4007">SD4007</a></li><li><a href="#sd4008">SD4008</a></li><li><a href="#sd4009">SD4009</a></li><li><a href="#sd5001">SD5001</a></li><li><a href="#wm1001">WM1001</a></li><li><a href="#wm1002">WM1002</a></li><li><a href="#wm1003">WM1003</a></li><li><a href="#wm1004">WM1004</a></li><li><a href="#wm1005">WM1005</a></li><li><a href="#wm1006">WM1006</a></li><li><a href="#wm1007">WM1007</a></li><li><a href="#wm1008">WM1008</a></li><li><a href="#wm1009">WM1009</a></li><li><a href="#wm1010">WM1010</a></li><li><a href="#wm1011">WM1011</a></li><li><a href="#wm1012">WM1012</a></li><li><a href="#wm1013">WM1013</a></li><li><a href="#wm1014">WM1014</a></li><li><a href="#wm1015">WM1015</a></li><li><a href="#wm1016">WM1016</a></li><li><a href="#wm1017">WM1017</a></li><li><a href="#wm1018">WM1018</a></li><li><a href="#wm1019">WM1019</a></li><li><a href="#wm1020">WM1020</a></li><li><a href="#wm1021">WM1021</a></li><li><a href="#wm1022">WM1022</a></li><li><a href="#wm1023">WM1023</a></li><li><a href="#wm1024">WM1024</a></li><li><a href="#wm1025">WM1025</a></li><li><a href="#wm1026">WM1026</a></li><li><a href="#wm1030">WM1030</a></li><li><a href="#wm1031">WM1031</a></li><li><a href="#wm1032">WM1032</a></li><li><a href="#wm1033">WM1033</a></li><li><a href="#wm1034">WM1034</a></li><li><a href="#wm1035">WM1035</a></li><li><a href="#wm1036">WM1036</a></li><li><a href="#wm1037">WM1037</a></li><li><a href="#wm1038">WM1038</a></li><li><a href="#wm1039">WM1039</a></li><li><a href="#wm1040">WM1040</a></li><li><a href="#wm1041">WM1041</a></li><li><a href="#wm1042">WM1042</a></li><li><a href="#wm1043">WM1043</a></li><li><a href="#wm1044">WM1044</a></li><li><a href="#wm1050">WM1050</a></li><li><a href="#wm1051">WM1051</a></li><li><a href="#wm1071">WM1071</a></li><li><a href="#wm1072">WM1072</a></li><li><a href="#wm1073">WM1073</a></li><li><a href="#wm1074">WM1074</a></li><li><a href="#wm1075">WM1075</a></li><li><a href="#wm1076">WM1076</a></li><li><a href="#wm1077">WM1077</a></li><li><a href="#wm1078">WM1078</a></li><li><a href="#wm1079">WM1079</a></li><li><a href="#wm1080">WM1080</a></li><li><a href="#wm1081">WM1081</a></li><li><a href="#wm1082">WM1082</a></li><li><a href="#wm1083">WM1083</a></li><li><a href="#wm1084">WM1084</a></li><li><a href="#wm1085">WM1085</a></li><li><a href="#wm1086">WM1086</a></li><li><a href="#wm1090">WM1090</a></li><li><a href="#wm1091">WM1091</a></li><li><a href="#wm1092">WM1092</a></li><li><a href="#wm1093">WM1093</a></li><li><a href="#wm1094">WM1094</a></li><li><a href="#wm1095">WM1095</a></li><li><a href="#wm1096">WM1096</a></li><li><a href="#wm1097">WM1097</a></li><li><a href="#wm1098">WM1098</a></li><li><a href="#wm1099">WM1099</a></li><li><a href="#wm1100">WM1100</a></li><li><a href="#wm2001">WM2001</a></li><li><a href="#wm2002">WM2002</a></li><li><a href="#wm2003">WM2003</a></li><li><a href="#wm2004">WM2004</a></li><li><a href="#wm2005">WM2005</a></li><li><a href="#wm2006">WM2006</a></li><li><a href="#wm2007">WM2007</a></li><li><a href="#wm2008">WM2008</a></li><li><a href="#wm2009">WM2009</a></li><li><a href="#wm2010">WM2010</a></li><li><a href="#wm2011">WM2011</a></li><li><a href="#wm2012">WM2012</a></li><li><a href="#wm2013">WM2013</a></li><li><a href="#wm3000">WM3000</a></li><li><a href="#wm3001">WM3001</a></li><li><a href="#wm3002">WM3002</a></li><li><a href="#wm3003">WM3003</a></li><li><a href="#wm3004">WM3004</a></li><li><a href="#wm3005">WM3005</a></li><li><a href="#wm3006">WM3006</a></li><li><a href="#wm3007">WM3007</a></li><li><a href="#wm3010">WM3010</a></li><li><a href="#wm3011">WM3011</a></li><li><a href="#wm3012">WM3012</a></li><li><a href="#wm4004">WM4004</a></li><li><a href="#wm4005">WM4005</a></li><li><a href="#wm4006">WM4006</a></li><li><a href="#wm4007">WM4007</a></li><li><a href="#wm4008">WM4008</a></li><li><a href="#wm4009">WM4009</a></li><li><a href="#wm4010">WM4010</a></li><li><a href="#wm4011">WM4011</a></li><li><a href="#wm4012">WM4012</a></li><li><a href="#wm4013">WM4013</a></li><li><a href="#wm4014">WM4014</a></li><li><a href="#wm4015">WM4015</a></li><li><a href="#wm4016">WM4016</a></li><li><a href="#wm4019">WM4019</a></li><li><a href="#wm4020">WM4020</a></li><li><a href="#wm4021">WM4021</a></li><li><a href="#wm4022">WM4022</a></li><li><a href="#wm4023">WM4023</a></li><li><a href="#wm4024">WM4024</a></li><li><a href="#wm4025">WM4025</a></li><li><a href="#wm4030">WM4030</a></li><li><a href="#wm4031">WM4031</a></li><li><a href="#wm4032">WM4032</a></li><li><a href="#wm4033">WM4033</a></li><li><a href="#wm4034">WM4034</a></li><li><a href="#wm4035">WM4035</a></li><li><a href="#wm4043">WM4043</a></li><li><a href="#wm4044">WM4044</a></li><li><a href="#wm4045">WM4045</a></li><li><a href="#wm4046">WM4046</a></li><li><a href="#wm4047">WM4047</a></li><li><a href="#wm4048">WM4048</a></li><li><a href="#wm4050">WM4050</a></li><li><a href="#wm4051">WM4051</a></li><li><a href="#wm4052">WM4052</a></li><li><a href="#wm4053">WM4053</a></li><li><a href="#wm4054">WM4054</a></li><li><a href="#wm4055">WM4055</a></li><li><a href="#wm4056">WM4056</a></li><li><a href="#wm4057">WM4057</a></li><li><a href="#wm4058">WM4058</a></li><li><a href="#wm4059">WM4059</a></li><li><a href="#wm4060">WM4060</a></li><li><a href="#wm4061">WM4061</a></li><li><a href="#wm4062">WM4062</a></li><li><a href="#wm4063">WM4063</a></li><li><a href="#wm4064">WM4064</a></li><li><a href="#wm4065">WM4065</a></li><li><a href="#wm4066">WM4066</a></li><li><a href="#wm4067">WM4067</a></li><li><a href="#wm4068">WM4068</a></li><li><a href="#wm4069">WM4069</a></li><li><a href="#wm5001">WM5001</a></li><li><a href="#wm5002">WM5002</a></li><li><a href="#wm5003">WM5003</a></li><li><a href="#wm5004">WM5004</a></li><li><a href="#wm5005">WM5005</a></li><li><a href="#wm5006">WM5006</a></li><li><a href="#wm5007">WM5007</a></li><li><a href="#wm5008">WM5008</a></li><li><a href="#wm5009">WM5009</a></li><li><a href="#wm5010">WM5010</a></li><li><a href="#wm5011">WM5011</a></li><li><a href="#wm5012">WM5012</a></li><li><a href="#wm5013">WM5013</a></li><li><a href="#wm5014">WM5014</a></li><li><a href="#wm5015">WM5015</a></li><li><a href="#wm6001">WM6001</a></li><li><a href="#wm6002">WM6002</a></li><li><a href="#wm6003">WM6003</a></li><li><a href="#wm6004">WM6004</a></li><li><a href="#wm6005">WM6005</a></li><li><a href="#wm6006">WM6006</a></li><li><a href="#wm6007">WM6007</a></li><li><a href="#wm6008">WM6008</a></li><li><a href="#wm6009">WM6009</a></li><li><a href="#wm6010">WM6010</a></li><li><a href="#wm6011">WM6011</a></li><li><a href="#wm6012">WM6012</a></li><li><a href="#wm6013">WM6013</a></li><li><a href="#wm6014">WM6014</a></li><li><a href="#wm6015">WM6015</a></li><li><a href="#wm6016">WM6016</a></li><li><a href="#wm6017">WM6017</a></li><li><a href="#wm6018">WM6018</a></li><li><a href="#wm6019">WM6019</a></li><li><a href="#wm6020">WM6020</a></li><li><a href="#wm6021">WM6021</a></li><li><a href="#wm6022">WM6022</a></li><li><a href="#wm6023">WM6023</a></li><li><a href="#wm6024">WM6024</a></li><li><a href="#wm6025">WM6025</a></li><li><a href="#wm6030">WM6030</a></li><li><a href="#wm6031">WM6031</a></li><li><a href="#wm7001">WM7001</a></li><li><a href="#wm7002">WM7002</a></li><li><a href="#wm8001">WM8001</a></li><li><a href="#wm8002">WM8002</a></li></ol></nav>
+    </details>
+    <div class="prose doc-body">
+<h2 id="sd1001">SD1001<a class="h-anchor" href="#sd1001" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><strong>File can’t be read.</strong> The SDUI file named isn’t there, or can’t be opened.</p>
+<p>What to do: Check the path, and that the file is in the module’s folder.</p>
+<h2 id="sd1002">SD1002<a class="h-anchor" href="#sd1002" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><strong>Not JSON.</strong> An SDUI file is JSON. This one stops being JSON at the place shown.</p>
+<p>What to do: Look just before the place shown for a missing comma, quote or bracket.</p>
+<h2 id="sd1003">SD1003<a class="h-anchor" href="#sd1003" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><strong>Not an SDUI file.</strong> The file is JSON, but not one of the three kinds: a module’s screens file (it names a module), one page (it has sections), or a rendered document (it has a root).</p>
+<p>What to do: Start a module’s file with “sdui”: 9 and “module”.</p>
+<h2 id="sd1004">SD1004<a class="h-anchor" href="#sd1004" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><strong>Another version of SDUI.</strong> The file is written for another version of SDUI. There is one version, and a server takes only its own.</p>
+<p>What to do: Change “sdui” to the version named, and fix what the check then finds.</p>
+<h2 id="sd1010">SD1010<a class="h-anchor" href="#sd1010" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><strong>Unknown property.</strong> The schema is closed: a property it doesn’t list does nothing in any app, and is nearly always a spelling mistake.</p>
+<p>What to do: Correct the name, or take it out. <code>witty screens docs</code> lists each component’s properties.</p>
+<h2 id="sd1011">SD1011<a class="h-anchor" href="#sd1011" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><strong>Wrong type of value.</strong> The value isn’t of the type every app reads there, such as a number written as text.</p>
+<p>What to do: Write the value as the type named.</p>
+<h2 id="sd1012">SD1012<a class="h-anchor" href="#sd1012" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><strong>Value not allowed.</strong> The property takes one of a fixed list of values, or a number in a range, and this isn’t one.</p>
+<p>What to do: Use one of the values listed in the catalog.</p>
+<h2 id="sd1013">SD1013<a class="h-anchor" href="#sd1013" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><strong>Something required is missing.</strong> Apps can’t draw this without the property named.</p>
+<p>What to do: Add the property.</p>
+<h2 id="sd1019">SD1019<a class="h-anchor" href="#sd1019" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><strong>Doesn’t fit the schema.</strong> The file breaks a rule of the published JSON Schema.</p>
+<p>What to do: Compare it with the schema at the place shown.</p>
+<h2 id="sd1020">SD1020<a class="h-anchor" href="#sd1020" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><strong>Screens file too large.</strong> A module’s screens file is at most 1 MB. A server refuses a larger one at install, whatever is in it.</p>
+<p>What to do: Take out what is written twice: use a component of the module’s own for a section many pages have, and keep pictures and long texts in files of their own.</p>
+<h2 id="sd1100">SD1100<a class="h-anchor" href="#sd1100" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><strong>Refused by the catalog.</strong> The file fits the schema but not the catalog’s rules: a name that doesn’t exist, a source on the wrong kind of page, an ID used twice. A server refuses it at install.</p>
+<p>What to do: Follow the fix given with the problem.</p>
+<h2 id="sd1101">SD1101<a class="h-anchor" href="#sd1101" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><strong>Probably not what was meant.</strong> The server takes the file, but this part of it does nothing, or not what it looks like.</p>
+<p>What to do: Follow the fix given with the problem.</p>
+<h2 id="sd1200">SD1200<a class="h-anchor" href="#sd1200" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><strong>Page can’t be drawn.</strong> The page was drawn with sample data, as a server draws it, and that failed.</p>
+<p>What to do: Fix the problems reported before this one, then check again.</p>
+<h2 id="sd2001">SD2001<a class="h-anchor" href="#sd2001" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><strong>Nothing to read out.</strong> A person using VoiceOver, TalkBack or a screen reader lands on this and hears nothing, because it has no title or label.</p>
+<p>What to do: Give it a title or label.</p>
+<h2 id="sd2002">SD2002<a class="h-anchor" href="#sd2002" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><strong>Picture without a description.</strong> A picture that says something needs words for people who can’t see it. A picture that is only decoration has an empty alt, written out, so the choice is clear.</p>
+<p>What to do: Set alt to what the picture shows, or to “” if it is decoration.</p>
+<h2 id="sd2003">SD2003<a class="h-anchor" href="#sd2003" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><strong>Row without a name.</strong> Rows, grids and tabs are announced by their title. Without one a person hears “list” and has to open it to find out what it is.</p>
+<p>What to do: Give the section a title.</p>
+<h2 id="sd2004">SD2004<a class="h-anchor" href="#sd2004" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><strong>Colors too close to read.</strong> Text needs a contrast of at least 4.5 to 1 with what is behind it (WCAG 2.2, level AA). These two colors of the module’s theme are closer than that.</p>
+<p>What to do: Make one lighter or the other darker.</p>
+<h2 id="sd2005">SD2005<a class="h-anchor" href="#sd2005" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><strong>Two buttons with one name.</strong> Two buttons of one section have the same words and do different things, so by ear they can’t be told apart.</p>
+<p>What to do: Name each for what it does.</p>
+<h2 id="sd2006">SD2006<a class="h-anchor" href="#sd2006" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><strong>Title is cut short.</strong> The title is longer than a device shows, so it ends in an ellipsis there. Translations are often a third longer still.</p>
+<p>What to do: Shorten the title, and put the rest in a subtitle or a Text section.</p>
+<h2 id="sd3001">SD3001<a class="h-anchor" href="#sd3001" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><strong>Nothing to select on a television.</strong> A television is driven by a remote, which can only go where something takes focus. This page has nothing that does, so it can’t even be scrolled.</p>
+<p>What to do: Give it a button, a row with items or a list whose rows take focus (focusable).</p>
+<h2 id="sd3002">SD3002<a class="h-anchor" href="#sd3002" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><strong>Broken focus order.</strong> Focus order counts from 1 with no gap and no number twice. With either, a remote skips something or gets stuck.</p>
+<p>What to do: Number the nodes that take focus in reading order. A server does this itself: a document with this problem was made by hand.</p>
+<h2 id="sd3003">SD3003<a class="h-anchor" href="#sd3003" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><strong>No single starting place.</strong> Exactly one node is where focus starts. With none or several, each app starts somewhere else.</p>
+<p>What to do: Mark one node default.</p>
+<h2 id="sd3004">SD3004<a class="h-anchor" href="#sd3004" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><strong>Web link on a television.</strong> Televisions have no browser, so a button that opens a web address does nothing there.</p>
+<p>What to do: Show a QR section on televisions instead, or limit the section to other devices with when.</p>
+<h2 id="sd3005">SD3005<a class="h-anchor" href="#sd3005" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><strong>View with nothing in its place.</strong> A module’s own view is drawn only by apps that have it. Everywhere else the NativeView shows the sections inside it, and this one has none, so people see an empty space.</p>
+<p>What to do: Put sections inside the NativeView for the apps that don’t have the view.</p>
+<h2 id="sd3006">SD3006<a class="h-anchor" href="#sd3006" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><strong>A remote can’t get there.</strong> From where focus starts, no press of left, right, up or down leads to this. A person with a remote can’t select it.</p>
+<p>What to do: Move the section, or make its neighbors selectable.</p>
+<h2 id="sd3007">SD3007<a class="h-anchor" href="#sd3007" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><strong>Module view with nothing in its place.</strong> A module’s web view is drawn only by apps that can host web views, such as a browser or a phone. A television app without a web view shows the sections inside the NativeView instead, and this one has none, so people there see an empty space.</p>
+<p>What to do: Put sections inside the NativeView for the apps that can’t draw web views.</p>
+<h2 id="sd4001">SD4001<a class="h-anchor" href="#sd4001" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><strong>Never shown.</strong> The section was on no device when the page was drawn with sample data for a grown-up, a child and an administrator.</p>
+<p>What to do: Check its condition and where its component is available.</p>
+<h2 id="sd4002">SD4002<a class="h-anchor" href="#sd4002" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><strong>Blank when there is nothing yet.</strong> When every data source is empty, as on the day a module is installed, the page shows nothing at all.</p>
+<p>What to do: Give a section emptyText, or add a Notice or Text that explains how to start.</p>
+<h2 id="sd4003">SD4003<a class="h-anchor" href="#sd4003" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><strong>Page is too large.</strong> The drawn page is larger than apps accept, or close to it, so it is slow to open on a phone.</p>
+<p>What to do: Use fewer sections, or lower the limits of their sources.</p>
+<h2 id="sd4004">SD4004<a class="h-anchor" href="#sd4004" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><strong>Sections left out.</strong> The page has more sections than a device is sent, so the last ones are missing there.</p>
+<p>What to do: Split the page, or use Tabs.</p>
+<h2 id="sd4005">SD4005<a class="h-anchor" href="#sd4005" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><strong>Too many pictures at once.</strong> A slow computer or an old television has to fetch, decode and hold every picture near the window. This page asks for more than such a device keeps in memory.</p>
+<p>What to do: Use smaller cards, fewer rows near the top, or a style without pictures.</p>
+<h2 id="sd4006">SD4006<a class="h-anchor" href="#sd4006" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><strong>Heavy page.</strong> The page has more parts than a slow computer reads and draws without a pause.</p>
+<p>What to do: Lower the limits of its sources: a long row asks for the rest when someone scrolls there.</p>
+<h2 id="sd4007">SD4007<a class="h-anchor" href="#sd4007" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><strong>Everything is fetched at once.</strong> Many sections ask for their data before the page shows anything, so on a slow computer it opens late.</p>
+<p>What to do: Put what people look at first at the top. Sections past the first few are fetched when they come near.</p>
+<h2 id="sd4008">SD4008<a class="h-anchor" href="#sd4008" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><strong>Refreshes too often.</strong> The page asks the server again every few seconds. That keeps a small computer, and the server, from ever being idle.</p>
+<p>What to do: Ask less often: 30 seconds or more, or not at all.</p>
+<h2 id="sd4009">SD4009<a class="h-anchor" href="#sd4009" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><strong>A command no one serves.</strong> Something on the page, written or from the sample data, runs a command that is neither one of the catalog’s nor this module’s own. Pressing it gets an answer of 404.</p>
+<p>What to do: Use a command from the catalog, such as settings.save, or declare it in the module’s commands as &amp;lt;module&gt;:&amp;lt;op&gt;.</p>
+<h2 id="sd5001">SD5001<a class="h-anchor" href="#sd5001" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><strong>Renderer draws it differently.</strong> What this build makes of the case isn’t what the case says, so screens would look different from the ones that were agreed.</p>
+<p>What to do: Compare the two at the place shown. When the change is meant, write the cases again with --bless and look at the difference.</p>
+<h2 id="wm1001">WM1001<a class="h-anchor" href="#wm1001" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><strong>No manifest.</strong> Every module has a witty.json at its root. It tells a host everything it needs to know before any of the module’s code runs.</p>
+<p>What to do: Run the command in the module’s folder, or make a module with: witty new</p>
+<h2 id="wm1002">WM1002<a class="h-anchor" href="#wm1002" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><strong>Unreadable JSON.</strong> The file isn’t valid JSON, so nothing in it could be checked.</p>
+<p>What to do: Fix the syntax at the line shown. JSON has no comments and no trailing commas.</p>
+<h2 id="wm1003">WM1003<a class="h-anchor" href="#wm1003" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><strong>Doesn’t match the schema.</strong> The manifest has a field that isn’t in its schema, or a value the schema doesn’t allow. A host refuses such a module.</p>
+<p>What to do: Compare the field with the schema: witty schema manifest. An editor that reads $schema shows the allowed values as you type.</p>
+<h2 id="wm1004">WM1004<a class="h-anchor" href="#wm1004" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><strong>Missing file.</strong> The manifest names a file or folder that isn’t in the module, or that leads out of it.</p>
+<p>What to do: Add the file, or correct the path. Paths are relative to witty.json and use forward slashes.</p>
+<h2 id="wm1005">WM1005<a class="h-anchor" href="#wm1005" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><strong>Unknown process.</strong> A job, check, scan hook, feature or migration names a process that isn’t in processes.</p>
+<p>What to do: Name one of the module’s processes, or add it.</p>
+<h2 id="wm1006">WM1006<a class="h-anchor" href="#wm1006" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><strong>Unknown view.</strong> An entry opens a view that isn’t in views.</p>
+<p>What to do: Name one of the module’s views, or add it.</p>
+<h2 id="wm1007">WM1007<a class="h-anchor" href="#wm1007" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><strong>Unknown operation.</strong> An entry calls an operation that isn’t in the module’s routes document, so picking it would always fail.</p>
+<p>What to do: Use an operationId from the routes document, or add the operation.</p>
+<h2 id="wm1008">WM1008<a class="h-anchor" href="#wm1008" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><strong>Duplicate id.</strong> Two entries of the same extension point have the same id. Hosts and apps tell entries apart by it.</p>
+<p>What to do: Give each entry an id of its own.</p>
+<h2 id="wm1009">WM1009<a class="h-anchor" href="#wm1009" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><strong>Nothing runs it.</strong> The manifest declares something only a process can answer, and the module has no process for it.</p>
+<p>What to do: Add a process named main, or remove what needs one.</p>
+<h2 id="wm1010">WM1010<a class="h-anchor" href="#wm1010" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><strong>A job that never runs.</strong> The job has no schedule, doesn’t run at start and can’t be started by hand.</p>
+<p>What to do: Give it every, at, after, atStart or byHand.</p>
+<h2 id="wm1011">WM1011<a class="h-anchor" href="#wm1011" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><strong>Extensions that nothing sends.</strong> The scan hook lists file name endings but doesn’t set identify, so the host would never send those files to the module.</p>
+<p>What to do: Set identify to true, or take extensions out.</p>
+<h2 id="wm1012">WM1012<a class="h-anchor" href="#wm1012" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><strong>Facets that nothing fills.</strong> The scan hook declares facets but doesn’t set describe, so nothing would fill them in and they would always be empty.</p>
+<p>What to do: Set describe to true and put each facet’s id in the fields of the answer, or take facets out.</p>
+<h2 id="wm1013">WM1013<a class="h-anchor" href="#wm1013" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><strong>Unknown settings scope.</strong> A property of the settings schema has an x-witty-scope the host doesn’t know. A host would treat the setting as the server’s, and people would never see it.</p>
+<p>What to do: Use “person” for a setting each person sets for themselves, “server” for one an admin sets, or leave x-witty-scope out.</p>
+<h2 id="wm1014">WM1014<a class="h-anchor" href="#wm1014" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><strong>A setting each person sets can’t be secret or required.</strong> A property with “x-witty-scope”: “person” is marked secret (x-witty-secret or writeOnly) or listed in required. People’s own settings are shown to them and can be left unset, so they can’t hold secrets or have to be there.</p>
+<p>What to do: Take x-witty-secret, writeOnly or the property’s name in required away, or make it a server setting: an admin enters secrets and values that must be there.</p>
+<h2 id="wm1015">WM1015<a class="h-anchor" href="#wm1015" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><strong>A picture host that isn’t an https origin.</strong> views.&amp;lt;name&gt;.images lists the outside hosts a view may load pictures from. Each must be an origin: https://, a host name in lower case and perhaps a port, with no path, query, user name or wildcard, because it is put into the view’s content rules as it is. At most 8.</p>
+<p>What to do: Write each as <a href="https://host" rel="noopener">https://host</a> or <a href="https://host:port" rel="noopener">https://host:port</a>, such as <a href="https://tiles.example.org" rel="noopener">https://tiles.example.org</a>. A host without https can’t be listed.</p>
+<h2 id="wm1016">WM1016<a class="h-anchor" href="#wm1016" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><strong>A view gives something but isn’t a dialog.</strong> views.&amp;lt;name&gt;.gives says what a view hands back to whoever opened it, which only a dialog does: the app opens it over what the person was doing and takes its result when it closes.</p>
+<p>What to do: Set display to “dialog” on the view, or take gives out.</p>
+<h2 id="wm1017">WM1017<a class="h-anchor" href="#wm1017" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><strong>A socket route that can’t be one.</strong> A route says x-witty-socket, which makes it a WebSocket a view opens with the bridge’s socket. A socket is opened with GET, and only for a person or a ticket, so the route has to be GET with x-witty-auth user or ticket (host is for the host’s own reads, never a person), and x-witty-socket has to be true.</p>
+<p>What to do: Make the operation GET with x-witty-auth user or ticket, or take x-witty-socket out.</p>
+<h2 id="wm1018">WM1018<a class="h-anchor" href="#wm1018" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><strong>Ports that can’t be bound.</strong> A permission lists ports the module may bind on the home network, and a range runs backwards, overlaps another of the same protocol, or the module asks for more than 4 ranges or 1024 ports in all. A host can’t give the module that.</p>
+<p>What to do: Give each range from at most to, keep them apart, and ask for no more than 4 ranges and 1024 ports. A module that needs many ports may use a smaller range and let an administrator move it.</p>
+<h2 id="wm1019">WM1019<a class="h-anchor" href="#wm1019" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><strong>A native list that isn’t sound.</strong> native.json lists the same file (name, os and arch) twice, or the module asks for native.run but names no native list, so nothing it downloads could ever be made runnable.</p>
+<p>What to do: List each file once for each os and arch, and name the list in witty.json’s native. A module that runs no native code doesn’t ask for native.run.</p>
+<h2 id="wm1020">WM1020<a class="h-anchor" href="#wm1020" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><strong>A player’s stream that can’t be played.</strong> A player’s stream names a route the app’s own player plays, so playback goes on when the view closes. It has to be a GET route that says x-witty-auth user or ticket and takes a parameter named item, in its path or its query, so a person or a ticket can ask for it with an item and a Range.</p>
+<p>What to do: Name a GET operation with x-witty-auth user or ticket whose item parameter is named item, or take stream out of the player.</p>
+<h2 id="wm1021">WM1021<a class="h-anchor" href="#wm1021" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><strong>A request body that is too big to take.</strong> x-witty-max-body says how many bytes a route takes in its request body, from 1 to 4294967296 (4 GB). A route that says none takes 1 MB. A body of bytes with no cap says x-witty-body: stream in place of it: the host passes it on as it comes, and the module reads it piece by piece.</p>
+<p>What to do: Give a whole number of bytes from 1 to 4294967296, or x-witty-body: stream (and no x-witty-max-body) for a body of bytes with no cap.</p>
+<h2 id="wm1022">WM1022<a class="h-anchor" href="#wm1022" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><strong>A setup step after nothing.</strong> A setup step says after, the id of the step it comes after, and there is no such step in extends.setup (or it is the step itself).</p>
+<p>What to do: Give the id of another entry of extends.setup, or take after out.</p>
+<h2 id="wm1023">WM1023<a class="h-anchor" href="#wm1023" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><strong>A setting on a page that isn’t there.</strong> A settings property says x-witty-page, and the manifest’s settingsPages has no page with that id. The server would not know where to draw it.</p>
+<p>What to do: Use the id of a page listed in settingsPages, or add the page.</p>
+<h2 id="wm1024">WM1024<a class="h-anchor" href="#wm1024" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><strong>An address setting that can’t be one.</strong> A settings property says x-witty-egress, which lets the module reach the host of the address an administrator saves there. It has to be a string of format uri that the server sets (not x-witty-scope person: a person’s setting could point the module anywhere), and the module needs the network capability.</p>
+<p>What to do: Make it {“type”: “string”, “format”: “uri”, “x-witty-egress”: true}, for the server, and ask for network.</p>
+<h2 id="wm1025">WM1025<a class="h-anchor" href="#wm1025" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><strong>A settings group that isn’t a title.</strong> A settings property says x-witty-group, which is the title of the group the server draws the setting in. It has to be a text of 1 to 60 characters.</p>
+<p>What to do: Write the group’s title, such as “Playback”.</p>
+<h2 id="wm1026">WM1026<a class="h-anchor" href="#wm1026" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><strong>A feature event the module doesn’t use.</strong> A subscription to &amp;lt;feature&gt;.&amp;lt;type&gt;, such as tv.tuner.channels-changed, is an event of a shared feature: its provider emits the type its contract lists, and the host delivers it to the modules that use the feature. The module neither lists the feature in uses nor provides it, so the host would never send it.</p>
+<p>What to do: Add the feature to uses (and the permission features.use), or take the subscription out. A module that provides the feature may subscribe to its own events.</p>
+<h2 id="wm1030">WM1030<a class="h-anchor" href="#wm1030" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><strong>A folder setting that isn’t one.</strong> A settings property with format folder is a folder an administrator picks for the module, which it reads or writes. It must be a string the server sets, with x-witty-access read or write.</p>
+<p>What to do: Make it {“type”: “string”, “format”: “folder”, “x-witty-access”: “read” or “write”}, without x-witty-scope person, and ask for files.read or files.write.</p>
+<h2 id="wm1031">WM1031<a class="h-anchor" href="#wm1031" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><strong>A process that waits for a permission it can’t wait for.</strong> A process says optIn, the optional permission an administrator has to grant for it to run, and the host never starts it otherwise. The name has to be a permission of the module that says optional, the process has to list it in its own permissions, and it can’t run always.</p>
+<p>What to do: Name an optional permission of the module, list it in the process’s permissions, and take run: always off.</p>
+<h2 id="wm1032">WM1032<a class="h-anchor" href="#wm1032" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><strong>A route where the server’s own pages are.</strong> Under /api/v2/modules/&amp;lt;id&gt;/ the server itself answers files/ (the files witty.json declares), settings/ (the module’s settings pages), views/ (the module’s views) and storage/ (what its views keep), so a route of the module can’t start with any of them.</p>
+<p>What to do: Give the route another path.</p>
+<h2 id="wm1033">WM1033<a class="h-anchor" href="#wm1033" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><strong>A reader that takes books apart without the routes for it.</strong> A reader entry says book: true, so the host asks the module for the book half of the reader bridge, and the module’s routes document has to answer it with four operations, each with x-witty-auth host: readerInfo GET /reader/{item}/info, readerPage GET /reader/{item}/pages/{n}, readerChapter GET /reader/{item}/chapter with a query parameter path, and readerSearch GET /reader/{item}/search with a query parameter q.</p>
+<p>What to do: Add the operation the message names, with that operationId, method, path and x-witty-auth host, or take book out of the reader.</p>
+<h2 id="wm1034">WM1034<a class="h-anchor" href="#wm1034" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><strong>Batches that nothing sends.</strong> The scan hook says batch, so the host would send each folder’s files to scanIdentifyBatch, but it doesn’t set identify, so no file is ever sent to the module.</p>
+<p>What to do: Set identify to true, or take batch out. A module that says batch answers scanIdentifyBatch (Module::scan_identify_batch) and needs no scanIdentify.</p>
+<h2 id="wm1035">WM1035<a class="h-anchor" href="#wm1035" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><strong>Hashes that nothing receives.</strong> The scan hook lists hashes to send in Identify.hashes, but it doesn’t set identify, so no file is ever sent to the module and nothing would be hashed.</p>
+<p>What to do: Set identify to true, or take hashes out. A hash is one of crc32, md5 and sha1, each at most once.</p>
+<h2 id="wm1036">WM1036<a class="h-anchor" href="#wm1036" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><strong>A native file that nothing credits.</strong> Every shared library (.dll, .so, .so.N, .dylib) in the package, and every file under bundled/, has to be listed in the files of an entry of bundled in witty.json, so it is credited with its license. An entry that ends in / lists every file of that folder tree, and the folder has to hold one. A helper’s own program under bundled/&amp;lt;os&gt;-&amp;lt;arch&gt;/ is the only exception. An entry also can’t list a file that isn’t there, or one outside bundled/&amp;lt;os&gt;-&amp;lt;arch&gt;/ of the platform it is listed for.</p>
+<p>What to do: Add the file to the files of its entry in bundled, under the platform it is for, or take it out of the module. Correct a path that names nothing.</p>
+<h2 id="wm1037">WM1037<a class="h-anchor" href="#wm1037" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><strong>A bundled part without its credit.</strong> An entry of bundled has to say the part’s name, version, license (an SPDX expression), source (where its source is) and text (its license text, a file in the module), so the package’s CREDITS.md and credits.json can credit it. A text or offer it names has to be in the module.</p>
+<p>What to do: Fill in what is missing, and add the license text as a file of the module, such as licenses/&amp;lt;name&gt;.txt.</p>
+<h2 id="wm1038">WM1038<a class="h-anchor" href="#wm1038" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><strong>A GPL part without its source.</strong> A bundled part under a GPL, LGPL or AGPL license is distributed with the module, so its source must be had: source has to be an https address of the source of this very version, or offer has to name a written offer of the source in the module.</p>
+<p>What to do: Set source to an https address with the version in it, such as the release’s tarball, or add a written source offer and name it in offer.</p>
+<h2 id="wm1039">WM1039<a class="h-anchor" href="#wm1039" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><strong>A linked crate without a license text.</strong> A Rust crate a program of the module links ships no license file, and its license isn’t one whose standard text the SDK has, so its credit would have no text.</p>
+<p>What to do: Add the crate to bundled with its license text in the module, ask its makers to publish their license file, or use another crate.</p>
+<h2 id="wm1040">WM1040<a class="h-anchor" href="#wm1040" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><strong>A helper or user library that can’t work.</strong> A helper process (helper: true) needs its program under bundled/&amp;lt;os&gt;-&amp;lt;arch&gt;/ for every platform the module is packed for. Its entry may be a path of folders inside that folder (jre/bin/java), never absolute, never with .. or an empty part. It takes at most 64 args of 1 to 1024 characters each, and only a helper takes args. A settings property that says x-witty-user-library holds the one library file an administrator supplies: it has to be a string the server sets, there can be only one, the module has to ask for native.userLibrary, and a helper has to be there to load it.</p>
+<p>What to do: Make the helper’s program buildable for that platform (a build entry, or the module’s Cargo.toml), or put it under bundled/&amp;lt;os&gt;-&amp;lt;arch&gt;/. Ask for native.userLibrary as optional, add a helper process, and make the setting {“type”: “string”, “x-witty-user-library”: true} without x-witty-scope person.</p>
+<h2 id="wm1041">WM1041<a class="h-anchor" href="#wm1041" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><strong>A file that can’t be in a package.</strong> A file whose path names dvdcss, aacs or bdplus, in any case and anywhere in the path, is never packed. It can’t be waived. A library an administrator supplies (native.userLibrary) is outside the package and isn’t affected.</p>
+<p>What to do: Take the file out of the module.</p>
+<h2 id="wm1042">WM1042<a class="h-anchor" href="#wm1042" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><strong>A Windows program that needs the Visual C++ runtime.</strong> A .exe or .dll in the package imports the Visual C++ runtime (vcruntime*.dll or msvcp*.dll) and doesn’t have that very DLL in its own folder of the package, so it doesn’t start on a computer without the Visual C++ Redistributable, and people install nothing. ucrtbase.dll and api-ms-win-crt-*.dll are part of Windows 10 and later, the oldest Windows a server runs on, so they need no copy. witty pack builds Windows programs with the C runtime linked in (-C target-feature=+crt-static); a program built another way, or a bundled third-party DLL, must be too.</p>
+<p>What to do: Build it with the C runtime linked statically: for Rust, RUSTFLAGS=”-C target-feature=+crt-static” (witty pack does it); for C and C++, /MT. Rebuild a third-party DLL so, bundle the DLLs it names in the same folder, or leave it out.</p>
+<h2 id="wm1043">WM1043<a class="h-anchor" href="#wm1043" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><strong>files.writeBeside and beside go together.</strong> The capability files.writeBeside lets a module write files beside an item, and only under the names its beside list gives, so a permission for it has to list at least one, and beside is for no other capability. Without a list nothing could be written, and a list on another permission would show people names that mean nothing.</p>
+<p>What to do: List the names in the files.writeBeside permission’s beside, or take the capability out. Take beside off any other permission.</p>
+<h2 id="wm1044">WM1044<a class="h-anchor" href="#wm1044" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><strong>A beside pattern that isn’t one.</strong> An entry of beside is an exact file name with no separator (cover.jpg), or <em>. and 1 to 16 letters or digits (</em>.nfo), and the list has at most 16 entries with none twice, without regard to ASCII case. Anything else, such as <em>, </em>.*, a path, .., or a pattern that is wider than a file name, is refused, because a module could then write over what isn’t its own.</p>
+<p>What to do: Write each entry as *.ext or as one plain file name, and list a name once.</p>
+<h2 id="wm1050">WM1050<a class="h-anchor" href="#wm1050" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><strong>A library setting that isn’t one.</strong> A settings property with format library is a library an administrator picks for the module, which it writes new files into (putLibraryFile). It must be a string the server sets, with x-witty-access write: a module doesn’t read a library this way, and a person can’t pick one for the server.</p>
+<p>What to do: Make it {“type”: “string”, “format”: “library”, “x-witty-access”: “write”}, without x-witty-scope person, and ask for library.files.write.</p>
+<h2 id="wm1051">WM1051<a class="h-anchor" href="#wm1051" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><strong>A job that waits too long, or not at all.</strong> A job’s after says how long after the module starts it first runs. It is a duration such as 90s, 10m or 2h, from 1ms to 24h: a job that waits longer than a day, or none, is a mistake, since a host that restarts often would never run it.</p>
+<p>What to do: Write a duration of at most 24h, such as 15m. For a job that runs when the module starts, say atStart.</p>
+<h2 id="wm1071">WM1071<a class="h-anchor" href="#wm1071" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><strong>A workflow that brings back the Go tool.</strong> A workflow in .github/workflows sets up Go or runs the wittymodule tool of module API 6. Modules of API 7 are made with the witty CLI alone, and the old tool can’t check, pack or sign them.</p>
+<p>What to do: Delete the workflow, and run witty workflows --force for ci.yml, release.yml and withdraw.yml, which install only witty.</p>
+<h2 id="wm1072">WM1072<a class="h-anchor" href="#wm1072" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><strong>A diagnose that can’t be answered.</strong> extends.diagnose has the host send POST /v1/diagnose of the module API (Module::diagnose) to the process it names, which reports with patchTask and stops when told task.cancelled. That process needs the capability diagnose among its own permissions, the module subscribes to task.cancelled, and options, when given, is a settings-like JSON Schema: an object with properties.</p>
+<p>What to do: Give the process the diagnose permission, subscribe to task.cancelled, and make options {“type”: “object”, “properties”: {...}}, or take options out.</p>
+<h2 id="wm1073">WM1073<a class="h-anchor" href="#wm1073" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><strong>Diagnose kinds that can’t be offered.</strong> extends.diagnose.kinds lists 1 to 32 kinds of folder or file an administrator may pick. A marker is the plain name of a folder or file directly inside a picked folder, such as VIDEO_TS or BDMV: not empty, with no / or \, and not . or ..; an extension is a dot and 1 to 10 lower case letters or digits, such as .iso.</p>
+<p>What to do: List 1 to 32 kinds, with plain names as markers and endings such as .iso as extensions.</p>
+<h2 id="wm1074">WM1074<a class="h-anchor" href="#wm1074" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><strong>Limits for a program it doesn’t start.</strong> programLimits says what one run of a program may use, by the program’s name as programs lists it. This name isn’t there.</p>
+<p>What to do: Write the name as programs has it, or take the limits out.</p>
+<h2 id="wm1075">WM1075<a class="h-anchor" href="#wm1075" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><strong>A test setup that can’t be.</strong> x-witty-test-setup names the operation witty test calls before this one, for a route that has nothing to give until then. witty test first expects one of the 4xx answers the route lists, then calls the setup with its example, then expects the good answer.</p>
+<p>What to do: Name another operation that changes something (not a GET) by its operationId, and list the 4xx this route answers before.</p>
+<h2 id="wm1076">WM1076<a class="h-anchor" href="#wm1076" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><strong>Kinds for an event that has none.</strong> A subscription’s kinds let through only events about items (or a library) of those kinds. This event says no kind, so with kinds none of them would ever come.</p>
+<p>What to do: Take kinds out, or subscribe to library.items.changed, library.item.added, library.item.changed, library.item.removed or library.removed.</p>
+<h2 id="wm1077">WM1077<a class="h-anchor" href="#wm1077" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><strong>Labels that don’t fit a setting.</strong> x-witty-enum-labels is what people read for each value of a setting’s enum, in place of the value itself. Each value needs one, and nothing else may have one.</p>
+<p>What to do: Write {“enum”: [“single”, “double”], “x-witty-enum-labels”: {“single”: “One page”, “double”: “Two pages”}}.</p>
+<h2 id="wm1078">WM1078<a class="h-anchor" href="#wm1078" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><strong>A route limit that can’t be kept.</strong> A route may say x-witty-timeout (such as 45s or 10m), x-witty-max-answer (such as 4MB), x-witty-csp: sandboxed-page (a ticket route only) and x-witty-confirm: true (a route for a person or an administrator only, which the server asks the person’s password for).</p>
+<p>What to do: Write a time such as 45s, a size such as 4MB, or take the line out.</p>
+<h2 id="wm1079">WM1079<a class="h-anchor" href="#wm1079" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><strong>A setup step that saves nothing there.</strong> extends.setup[].saves names properties of the module’s settings schema, the only things the step may change.</p>
+<p>What to do: Name a property of the settings, or take it out of saves.</p>
+<h2 id="wm1080">WM1080<a class="h-anchor" href="#wm1080" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><strong>A hidden section with nothing in its place.</strong> A settings page with hidden: true takes the server’s own section with that id out of the menu, so it has to say in launch which page of the module opens instead.</p>
+<p>What to do: Add launch, or take hidden out.</p>
+<h2 id="wm1081">WM1081<a class="h-anchor" href="#wm1081" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><strong>A description that is too long.</strong> The Markdown file description names is what a store shows about a module, and what a release changes and what stays with it go there too. It may have at most 8000 characters.</p>
+<p>What to do: Shorten it, and link to the rest.</p>
+<h2 id="wm1082">WM1082<a class="h-anchor" href="#wm1082" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><strong>An unfinished version.</strong> status says experimental or incomplete. A server says so and installs it only when an administrator agrees. This is a note, and never fails a check.</p>
+<p>What to do: Set status to stable or beta when the version is finished.</p>
+<h2 id="wm1083">WM1083<a class="h-anchor" href="#wm1083" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><strong>The release line isn’t as it should be.</strong> A testing or nightly build has a date for a version, so it says in line which release it leads to: ranges are checked against that. A numbered version says it itself, and never has a line.</p>
+<p>What to do: Leave line out of the module’s own witty.json, and give version a number. witty pack --channel testing writes a date and its line into the package.</p>
+<h2 id="wm1084">WM1084<a class="h-anchor" href="#wm1084" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><strong>Not a version.</strong> A version is 1.2.3, or 1.2.3-alpha, 1.2.3-alpha.2, 1.2.3-beta or 1.2.3-beta.2 for one before it. A testing or nightly build has a real date and its number that day, such as 2026.12.22-testing.1. No other suffix is known, and no number starts with a zero.</p>
+<p>What to do: Give the module a numbered version. witty pack --channel writes a date into the package.</p>
+<h2 id="wm1085">WM1085<a class="h-anchor" href="#wm1085" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><strong>Data from a later format.</strong> data.migratesFrom is the oldest format this version can bring up to data.format, so it can’t be a later one.</p>
+<p>What to do: Set it to data.format or lower, or leave it out when every earlier format can be brought up.</p>
+<h2 id="wm1086">WM1086<a class="h-anchor" href="#wm1086" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><strong>A picture a store can’t show.</strong> The icon or a screenshot isn’t a picture a store takes: an SVG or PNG icon of at most 1 MB, and PNG, JPEG or WebP screenshots of at most 4 MB each, all of 1 to 8192 pixels a side. An SVG needs a width and height, or a viewBox.</p>
+<p>What to do: Save the picture again in one of those forms, or smaller.</p>
+<h2 id="wm1090">WM1090<a class="h-anchor" href="#wm1090" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><strong>A player that plays nothing.</strong> An extends.players entry has no view, no stream and not open, so nothing would happen when a person plays an item; or it has both stream and open, which are two answers to one question.</p>
+<p>What to do: Give the entry a view, a stream (a GET route with item), or open: true, for which the module answers playOpen.</p>
+<h2 id="wm1091">WM1091<a class="h-anchor" href="#wm1091" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><strong>A setting that can’t hold a view’s picture host.</strong> views.&amp;lt;name&gt;.imageSettings names the settings whose address the view may load pictures from. Each must be in settings.json as a string of format uri or address-template that the server sets and that isn’t secret, and its default, if it has one, an https address of a host on the internet. Another would let a person, or an address in the home network, into the view’s content rules.</p>
+<p>What to do: Make the setting {“type”: “string”, “format”: “uri”} for the server, with an https default or an empty one, or take it out of imageSettings.</p>
+<h2 id="wm1092">WM1092<a class="h-anchor" href="#wm1092" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><strong>A container image that can change unseen.</strong> The permission containers lists an image with no tag, or with latest. The administrator agrees to what is listed, and such a name stands for another image tomorrow.</p>
+<p>What to do: Name a tag that says the version, such as :1.4.2, or the image’s digest (@sha256:...).</p>
+<h2 id="wm1093">WM1093<a class="h-anchor" href="#wm1093" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><strong>An address template that isn’t one.</strong> A settings property with format address-template holds the address of a map’s tiles or the like: https://, a host name on the internet, and {z}, {x} and {y} once each after it. The first part of the host may be a list, {s:a,b,c}, of 1 to 8 names to spread the calls over. It is a string the server sets, for an administrator chooses the host.</p>
+<p>What to do: Make it {“type”: “string”, “format”: “address-template”} without x-witty-scope person, with an empty default or one such as <a href="https://{s:a,b,c}.tiles.example.org/{z}/{x}/{y}.png" rel="noopener">https://{s:a,b,c}.tiles.example.org/{z}/{x}/{y}.png</a>.</p>
+<h2 id="wm1094">WM1094<a class="h-anchor" href="#wm1094" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><strong>A command and its route don’t agree on the password.</strong> A page command says reauth and the route it calls doesn’t say x-witty-confirm, so the route would run without the password for anyone who asks it by itself; or the route says so and the command doesn’t, so the app wouldn’t ask and the route would refuse.</p>
+<p>What to do: Give the command “reauth”: true and its route “x-witty-confirm”: true, or neither.</p>
+<h2 id="wm1095">WM1095<a class="h-anchor" href="#wm1095" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><strong>Unknown parental switch.</strong> A parental in witty.json or the screens file, or an x-witty-parental on a route, names no switch of declares.parental. Nobody could turn it off, so a host treats it as off for everyone and the part is never shown.</p>
+<p>What to do: Use the id of a switch in declares.parental, add the switch there, or take the field out.</p>
+<h2 id="wm1096">WM1096<a class="h-anchor" href="#wm1096" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><strong>A switch that guards nothing.</strong> declares.parental has a switch that no parental or x-witty-parental names, so a host hides and refuses nothing when it is off. Only the module’s own checks, if it has any, act on it.</p>
+<p>What to do: Put parental on what the switch is for, or take the switch out. A switch the module only checks itself may stay.</p>
+<h2 id="wm1097">WM1097<a class="h-anchor" href="#wm1097" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><strong>Guarded in one place, open in another.</strong> A source, command or route is used only by parts a parental switch guards, and isn’t guarded itself. It can still be asked for by itself while the switch is off.</p>
+<p>What to do: Give the source or command parental, or the route x-witty-parental, with the same switch.</p>
+<h2 id="wm1098">WM1098<a class="h-anchor" href="#wm1098" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><strong>An app the module doesn’t list.</strong> A launch action in a screens file opens a package that launches doesn’t list, so a host takes it out and nobody sees it.</p>
+<p>What to do: List the package in launches, with why the module opens it.</p>
+<h2 id="wm1099">WM1099<a class="h-anchor" href="#wm1099" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><strong>Unknown kind.</strong> The kinds of an entry of players, readers, menus or actions name neither a library or media kind of the server’s nor one the module declares, so who it is for can’t be told.</p>
+<p>What to do: Use one of the server’s kinds, such as games or movie, or declare it in declares.libraryKinds or declares.mediaKinds.</p>
+<h2 id="wm1100">WM1100<a class="h-anchor" href="#wm1100" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><strong>A room that can’t be started.</strong> rooms.&amp;lt;name&gt; in witty.json is a program the host starts in a closed room. The native.json of the module lists no program by the name it gives, or the module asks for rooms.run and lists no rooms, so nothing could ever be started.</p>
+<p>What to do: Name a file of native.json whose kind is program, or a program of the package, and take rooms.run out when there are no rooms.</p>
+<h2 id="wm2001">WM2001<a class="h-anchor" href="#wm2001" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><strong>Not signed in to the host.</strong> A call came without a token this host made, or with one that has run out or was taken back. Nothing is answered without one.</p>
+<p>What to do: Use the SDK’s host client, which carries and renews the token.</p>
+<h2 id="wm2002">WM2002<a class="h-anchor" href="#wm2002" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><strong>Capability not asked for.</strong> The manifest uses something that needs a capability the module doesn’t ask for. The host would refuse it.</p>
+<p>What to do: Add the capability to permissions, with the reason an administrator will read.</p>
+<h2 id="wm2003">WM2003<a class="h-anchor" href="#wm2003" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><strong>Capability not granted.</strong> The call needs a capability this process doesn’t have: the manifest doesn’t ask for it, the process leaves it out, or an administrator refused it.</p>
+<p>What to do: Ask for it in witty.json, or check GET /v1/grants and do without.</p>
+<h2 id="wm2004">WM2004<a class="h-anchor" href="#wm2004" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><strong>Process asks for more than the module.</strong> A process lists a capability that isn’t in the module’s permissions, so no administrator was asked for it.</p>
+<p>What to do: Add it to the module’s permissions, or take it off the process.</p>
+<h2 id="wm2005">WM2005<a class="h-anchor" href="#wm2005" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><strong>Capability asked for twice.</strong> The same capability is in permissions more than once, so it isn’t clear which reason and limits count.</p>
+<p>What to do: Keep one entry for each capability.</p>
+<h2 id="wm2006">WM2006<a class="h-anchor" href="#wm2006" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><strong>Nobody is signed in.</strong> The route is for people with an account, and the request came from nobody.</p>
+<p>What to do: Sign in. A route that must work without an account, such as a file a player fetches, uses a ticket.</p>
+<h2 id="wm2007">WM2007<a class="h-anchor" href="#wm2007" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><strong>Not for this account.</strong> The route’s x-witty-auth asks for more than this person has.</p>
+<p>What to do: Use an administrator’s account, or change who the route is for.</p>
+<h2 id="wm2008">WM2008<a class="h-anchor" href="#wm2008" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><strong>Ports without the home network.</strong> A network permission lists ports, but it only reaches the listed hosts. Ports to bind belong to a module that reaches the home network: network.listen.lan, or network with any.</p>
+<p>What to do: Put the ports on a network.listen.lan permission, or ask for network with any.</p>
+<h2 id="wm2009">WM2009<a class="h-anchor" href="#wm2009" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><strong>This address doesn’t open that socket.</strong> A view connected to a socket with an address that has run out (it works for a minute), was changed, was made for another route, module or person, or isn’t one the host made.</p>
+<p>What to do: Ask the bridge for a new address with socket(), and connect at once.</p>
+<h2 id="wm2010">WM2010<a class="h-anchor" href="#wm2010" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><strong>Not a name the module may write.</strong> writeBeside and deleteBeside take a file name that matches one of the patterns in the beside list of the module’s files.writeBeside permission: an exact name, or *. and an extension, matched without regard to ASCII case. This name matches none, so the module may not write it or delete it.</p>
+<p>What to do: Write a name the list allows, or list the name in the permission’s beside in witty.json (the administrator sees the list at install).</p>
+<h2 id="wm2011">WM2011<a class="h-anchor" href="#wm2011" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><strong>That password isn’t right.</strong> A route that says x-witty-confirm asks for the person’s password with the request, and the one given is wrong. The module isn’t called.</p>
+<p>What to do: Give the password of the account that is signed in.</p>
+<h2 id="wm2012">WM2012<a class="h-anchor" href="#wm2012" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><strong>Turned off for this profile.</strong> A parental switch of the module’s (declares.parental) is off for the person, and the route or socket is one the switch guards (x-witty-parental). The module isn’t asked.</p>
+<p>What to do: Turn the switch on in the profile’s limits, or don’t offer the person what calls this: everything guarded is already left out of the lists.</p>
+<h2 id="wm2013">WM2013<a class="h-anchor" href="#wm2013" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><strong>Too many tries.</strong> The password that confirms something was wrong too often. Each further try has to wait longer, and until then a right one is refused too. The module isn’t called.</p>
+<p>What to do: Wait for as long as Retry-After says.</p>
+<h2 id="wm3000">WM3000<a class="h-anchor" href="#wm3000" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><strong>It failed without saying why.</strong> The other side answered with an error that isn’t a problem document.</p>
+<p>What to do: Answer errors with the SDK’s Problem, which has a code and says what to do.</p>
+<h2 id="wm3001">WM3001<a class="h-anchor" href="#wm3001" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><strong>Nothing answers this.</strong> The operation, job, source, event or feature call has no handler.</p>
+<p>What to do: Add a handler to the Module in main.rs, with the same name as in witty.json.</p>
+<h2 id="wm3002">WM3002<a class="h-anchor" href="#wm3002" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><strong>The request doesn’t match the contract.</strong> A parameter or the body isn’t what the API document says.</p>
+<p>What to do: Compare the call with the document: witty schema host-api</p>
+<h2 id="wm3003">WM3003<a class="h-anchor" href="#wm3003" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><strong>The body is too large.</strong> JSON bodies are at most 8 MB, so one call can’t fill the memory.</p>
+<p>What to do: Page a long list, and send files as streams.</p>
+<h2 id="wm3004">WM3004<a class="h-anchor" href="#wm3004" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><strong>Something went wrong inside.</strong> The handler panicked, or its answer couldn’t be written.</p>
+<p>What to do: Read the module’s log.</p>
+<h2 id="wm3005">WM3005<a class="h-anchor" href="#wm3005" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><strong>No answer.</strong> The other side isn’t running, or took too long.</p>
+<p>What to do: Read the log for a crash. Do long work in a job.</p>
+<h2 id="wm3006">WM3006<a class="h-anchor" href="#wm3006" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><strong>The answer doesn’t match the contract.</strong> The answer isn’t what the API document says, so it couldn’t be read.</p>
+<p>What to do: Return the type the document names.</p>
+<h2 id="wm3007">WM3007<a class="h-anchor" href="#wm3007" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><strong>No such operation.</strong> The address or method isn’t in the API document.</p>
+<p>What to do: Check the path and method, or add the operation to the document.</p>
+<h2 id="wm3010">WM3010<a class="h-anchor" href="#wm3010" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><strong>Bad API document.</strong> A routes document isn’t an OpenAPI 3.1 document, or a feature’s contract isn’t in the form of schemas/7/feature.json (witty schema feature), so no client can be made from it.</p>
+<p>What to do: Correct what the message names. The routes of a module made with witty new show the form.</p>
+<h2 id="wm3011">WM3011<a class="h-anchor" href="#wm3011" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><strong>Route without access rules.</strong> Every route says who may call it, in x-witty-auth. Without it the host wouldn’t know whom to let in.</p>
+<p>What to do: Add “x-witty-auth”: “user”, “admin”, “ticket” or “host” to the operation.</p>
+<h2 id="wm3012">WM3012<a class="h-anchor" href="#wm3012" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><strong>Unknown event.</strong> The module subscribes to an event the host doesn’t send, or keeps data about people without hearing when one is deleted.</p>
+<p>What to do: Use an event from the Host API’s webhooks (witty schema host-api), or &amp;lt;module&gt;.&amp;lt;event&gt; for another module’s.</p>
+<h2 id="wm4004">WM4004<a class="h-anchor" href="#wm4004" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><strong>Only for administrators.</strong> listPlaces and listFolder show the server’s own folders, and getStatsHistory and getStatsDrives show the whole machine, so they are only answered for a call made on behalf of an administrator. A person who isn’t one, or a job or event that acts for nobody, is refused with 403.</p>
+<p>What to do: Make the call from a route marked x-witty-auth admin, so it carries an administrator’s token.</p>
+<h2 id="wm4005">WM4005<a class="h-anchor" href="#wm4005" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><strong>A network path.</strong> listFolder lists folders of the computer the server runs on. A path that starts with two slashes or backslashes, or with \\?\UNC\, is on the network, and the server doesn’t reach out to those.</p>
+<p>What to do: Mount the share on the server’s computer and give the path it has there.</p>
+<h2 id="wm4006">WM4006<a class="h-anchor" href="#wm4006" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><strong>Not a folder.</strong> listFolder lists a folder, and the path names something else, such as a file.</p>
+<p>What to do: List the folder that holds it: the path without its last name.</p>
+<h2 id="wm4007">WM4007<a class="h-anchor" href="#wm4007" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><strong>Statistics aren’t for this call.</strong> The statistics calls (stats.read) answer for a person, and only one the server’s owner lets see statistics (the setting statsViewers: administrators, adults or everyone; administrators always may). A call that acts for nobody, such as a job or an event, or for a person who may not, is refused with 403.</p>
+<p>What to do: Call it from a route a person called, and ask the owner to let that person see statistics.</p>
+<h2 id="wm4008">WM4008<a class="h-anchor" href="#wm4008" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><strong>The item has no motion clip.</strong> A view asked the bridge’s image for kind motion, the short video of a live photo, and the item has none. The host answers with this instead of an address that would fail when the view used it.</p>
+<p>What to do: Ask only for items that have a clip (a live photo’s item says so), and show the still picture when the answer is this error.</p>
+<h2 id="wm4009">WM4009<a class="h-anchor" href="#wm4009" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><strong>The module doesn’t hold it.</strong> A module changes, fills, empties and removes only the libraries it made with createLibrary, and the items in them. A library or item of the server’s own, or of another module, is refused with 403. A module may also set and remove the pictures of the items its scan hook identified.</p>
+<p>What to do: Make the library with createLibrary and change that one.</p>
+<h2 id="wm4010">WM4010<a class="h-anchor" href="#wm4010" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><strong>A path leaves its folder.</strong> A path that is meant to be inside a folder, such as an item’s file, a slate in the data folder or a file to write there, has a leading slash, a drive, a backslash or .. in it.</p>
+<p>What to do: Use a relative path with / between names, such as BDMV/PLAYLIST/00001.mpls.</p>
+<h2 id="wm4011">WM4011<a class="h-anchor" href="#wm4011" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><strong>The host won’t take in that stream.</strong> transcode takes a network stream only from an http or https address the module may reach: a host its network permission lists, or any host if it asks for that. localhost and addresses on this network need network.listen.lan or network for any host. An address with a name and password in it is refused.</p>
+<p>What to do: List the stream’s host in the network permission, or ask for network.listen.lan.</p>
+<h2 id="wm4012">WM4012<a class="h-anchor" href="#wm4012" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><strong>Screen time is used up.</strong> startSession is refused because the person has no screen time left today.</p>
+<p>What to do: Tell the person, and let them ask an administrator for more time.</p>
+<h2 id="wm4013">WM4013<a class="h-anchor" href="#wm4013" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><strong>That kind of play is off.</strong> startSession is refused because the person’s profile has this kind (game, video, music or read) turned off.</p>
+<p>What to do: Don’t offer that kind to this person.</p>
+<h2 id="wm4014">WM4014<a class="h-anchor" href="#wm4014" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><strong>The person is signed out.</strong> startSession is refused because the person is signed out, so nobody is playing for them.</p>
+<p>What to do: Start the session when the person is signed in again.</p>
+<h2 id="wm4015">WM4015<a class="h-anchor" href="#wm4015" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><strong>Not a reader view.</strong> A view called one of the bridge’s reader.* calls, and it isn’t a reader view for a book: its manifest doesn’t name it in extends.readers, or the host opened it without an item. The reader calls are only for a view the host opened for a book, and only about that book.</p>
+<p>What to do: Name the view in extends.readers with the formats it reads, and open it through the app’s own Open for a book.</p>
+<h2 id="wm4016">WM4016<a class="h-anchor" href="#wm4016" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><strong>Not for this kind of book.</strong> A reader view asked for something its book’s format doesn’t have: a page picture of an EPUB, a chapter of a comic, or the file of a book the host serves as pages.</p>
+<p>What to do: Ask reader.info what the book has, or look at the format in the view’s hello params.</p>
+<h2 id="wm4019">WM4019<a class="h-anchor" href="#wm4019" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><strong>Not a book this reader reads.</strong> A reader view was opened for an item that isn’t a book, or whose format the reader’s entry in extends.readers doesn’t list, so the host has nothing for it to read.</p>
+<p>What to do: List the format in extends.readers[].formats, or open the item with a reader that claims it.</p>
+<h2 id="wm4020">WM4020<a class="h-anchor" href="#wm4020" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><strong>That folder can’t be written to.</strong> A setting with format folder and x-witty-access write is a folder the module writes to, and the server refuses to save one that is a system folder (such as /, /etc, /usr, C:\Windows or C:\Program Files), the server’s own folder (where it keeps the module’s data, or the module’s package), a library’s folder, or one with any of those inside it. An empty value means the module’s data folder, and is fine. Saving the settings (putSettings, or an administrator) is refused with 400 and nothing changes.</p>
+<p>What to do: Pick a folder of its own, away from the system, the server and the libraries.</p>
+<h2 id="wm4021">WM4021<a class="h-anchor" href="#wm4021" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><strong>The module’s storage is full.</strong> witty.storage keeps at most 1 MiB for each person and module, shared by all the module’s views and synchronised between the person’s devices, counting every key and value written out as JSON, and at most 64 KiB a value. A set that would go over is refused and changes nothing. A key is 1 to 128 characters.</p>
+<p>What to do: Remove what the module’s views no longer need with storage.remove, or keep less.</p>
+<h2 id="wm4022">WM4022<a class="h-anchor" href="#wm4022" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><strong>Too many wakes.</strong> A module may have at most 64 wakes (putWake) at once. A call that would make a 65th is refused with 409 and changes nothing. Putting a key that is already there moves that wake and is fine.</p>
+<p>What to do: Remove a wake with deleteWake, or give an existing key a new time.</p>
+<h2 id="wm4023">WM4023<a class="h-anchor" href="#wm4023" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><strong>Too many activities.</strong> A module may show at most 16 activities (putActivity) on the host’s Tasks page at once. A call that would make a 17th is refused with 409 and changes nothing. Putting a key that is already there changes that activity and is fine.</p>
+<p>What to do: Remove an activity that is over with deleteActivity, or show one line for several things.</p>
+<h2 id="wm4024">WM4024<a class="h-anchor" href="#wm4024" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><strong>Library not installed.</strong> findLibrary: the module lists the library in its libraries permission, but the host found no installed copy in the system’s library locations.</p>
+<p>What to do: Install the library on the server’s computer, or let the module do without it.</p>
+<h2 id="wm4025">WM4025<a class="h-anchor" href="#wm4025" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><strong>An administrator’s picture stays.</strong> An administrator set this picture of the item by hand, and a picture set by hand wins over a module’s. putItemPicture and deleteItemPicture for it are refused with 409, and nothing changes.</p>
+<p>What to do: Leave the picture alone, or ask the administrator to remove theirs.</p>
+<h2 id="wm4030">WM4030<a class="h-anchor" href="#wm4030" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><strong>Not in the module’s native list.</strong> The module asked to make a file runnable (verifyNative), and its signed native.json has no entry with that name for this computer’s os and arch. Only what the signed package lists can ever be run.</p>
+<p>What to do: Add the file to native.json before the package is signed, for each os and arch it is for.</p>
+<h2 id="wm4031">WM4031<a class="h-anchor" href="#wm4031" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><strong>The file isn’t what native.json says.</strong> The file’s size or SHA-256 differs from its entry in native.json, so it isn’t the file the publisher signed for. Nothing was deleted, and the file stays in the data folder, unrunnable.</p>
+<p>What to do: Download the file again from where the publisher put it, and check that native.json has its current hash.</p>
+<h2 id="wm4032">WM4032<a class="h-anchor" href="#wm4032" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><strong>Not a file of the data folder.</strong> verifyNative takes the path of a file inside the module’s data folder, with forward slashes. This one is empty, absolute, leaves the folder (..), is a link, or isn’t a file that exists.</p>
+<p>What to do: Download into the data folder (WITTY_DATA), and pass the path from there.</p>
+<h2 id="wm4033">WM4033<a class="h-anchor" href="#wm4033" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><strong>Too many tasks.</strong> A module may have at most 16 tasks open (running) on the host’s Tasks page at once (createTask). A call that would make a 17th is refused with 429 and changes nothing. A task that has ended with done or failed no longer counts.</p>
+<p>What to do: End a task with patchTask (state done or failed) first, or show one task for several things.</p>
+<h2 id="wm4034">WM4034<a class="h-anchor" href="#wm4034" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><strong>Not a plain file name.</strong> A file beside an item is named by a plain file name: not empty, not . or .., at most 255 bytes, with no /, \ or : and no control character. The name in the request is another thing, such as a path.</p>
+<p>What to do: Give the file’s name alone. A module writes beside an item, never in another folder.</p>
+<h2 id="wm4035">WM4035<a class="h-anchor" href="#wm4035" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><strong>Not a file the module wrote.</strong> A module may overwrite or delete only a file it wrote itself with writeBeside, which the host records. A file of that name is already there and the module didn’t write it (a person’s own file, or one another program made), or is no longer a plain file, so it stays as it is.</p>
+<p>What to do: Pick another name, or let the person move their file away.</p>
+<h2 id="wm4043">WM4043<a class="h-anchor" href="#wm4043" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><strong>The file is there already.</strong> putLibraryFile never replaces a file: the path names a file or folder that is there, or has a file where a folder would go. Nothing was written.</p>
+<p>What to do: Write the file under another name, or take the old one away first with deleteLibraryFile, which only takes away files this module wrote.</p>
+<h2 id="wm4044">WM4044<a class="h-anchor" href="#wm4044" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><strong>The library takes no files.</strong> putLibraryFile writes into the folder of a library, and this one is read-only or has no folder: a held library has one only when it was made with folder: true. Nothing was written.</p>
+<p>What to do: Make the library with createLibrary and folder: true, or ask the administrator for a library that isn’t read-only.</p>
+<h2 id="wm4045">WM4045<a class="h-anchor" href="#wm4045" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><strong>No room for the file.</strong> The disk the library’s folder is on has no room for the file. It is answered with 507, and what was written is taken away.</p>
+<p>What to do: Free some space, or write to a library on another disk.</p>
+<h2 id="wm4046">WM4046<a class="h-anchor" href="#wm4046" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><strong>The file is over the module’s limit.</strong> The Content-Length of a putLibraryFile is more than libraryFiles.maxBytes of the manifest, which is 4 GiB when it says nothing and at most 64 GiB. It is refused before a byte of the body is read.</p>
+<p>What to do: Raise libraryFiles.maxBytes in witty.json, up to 64 GiB, or write a smaller file.</p>
+<h2 id="wm4047">WM4047<a class="h-anchor" href="#wm4047" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><strong>A file with no length.</strong> putLibraryFile needs Content-Length, so the host can say no to a file that is too big or won’t fit before it takes any of it. A body sent in chunks, with no length, is refused with 411.</p>
+<p>What to do: Send the file’s size in Content-Length. The SDK’s client does.</p>
+<h2 id="wm4048">WM4048<a class="h-anchor" href="#wm4048" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><strong>The module may not write there.</strong> putLibraryFile writes only into a library the module holds (one it made with createLibrary) or one an administrator picked for it in a setting of format library with x-witty-access write. This library is neither.</p>
+<p>What to do: Write to a library of the module’s own, or ask the administrator to pick this one in the module’s settings.</p>
+<h2 id="wm4050">WM4050<a class="h-anchor" href="#wm4050" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><strong>A reaction needs a person.</strong> putItemReaction sets the reaction of the person the call acts for, and the reaction filter of listItems reads it, so a call that acts for nobody (a job or an event) can’t use them. It is refused with 400 and changes nothing.</p>
+<p>What to do: Call it from a route a person called, with their token. A job that must react for someone can’t: keep that in the module’s own store.</p>
+<h2 id="wm4051">WM4051<a class="h-anchor" href="#wm4051" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><strong>A reaction is -1, 0 or 1.</strong> A reaction is 1 (likes the item), -1 (dislikes it) or 0 (none, which takes it away). The reaction filter of listItems is 1 or -1. Another value is refused with 400 and changes nothing.</p>
+<p>What to do: Send -1, 0 or 1, and ask for 1 or -1 when filtering.</p>
+<h2 id="wm4052">WM4052<a class="h-anchor" href="#wm4052" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><strong>No such facet.</strong> listFacets counts items by a facet, and the where of listItems filters by one: genre, studio, network, certificate, year, decade, kind, library, tag, or a module’s own field as &amp;lt;module&gt;.&amp;lt;name&gt;. Another name is refused with 400.</p>
+<p>What to do: Use one of those names. A field of an item needs its module’s id in front, such as wittyplay.console.</p>
+<h2 id="wm4053">WM4053<a class="h-anchor" href="#wm4053" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><strong>It is busy.</strong> The module can’t do it now because it is doing something else. retryAfter, and the header Retry-After, say after how many seconds it is worth trying again. Nothing is wrong: a host tells the person to wait, runs a job again after that time, and keeps an event for it.</p>
+<p>What to do: Try again after the time it says.</p>
+<h2 id="wm4054">WM4054<a class="h-anchor" href="#wm4054" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><strong>It is turned off.</strong> The part of the module that was asked is turned off, in its settings or for this person.</p>
+<p>What to do: Turn it on in the module’s settings, or leave it out of the page.</p>
+<h2 id="wm4055">WM4055<a class="h-anchor" href="#wm4055" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><strong>It isn’t set up.</strong> The module needs something from an administrator first, such as an address, a key or a folder.</p>
+<p>What to do: Finish the module’s setup in its settings.</p>
+<h2 id="wm4056">WM4056<a class="h-anchor" href="#wm4056" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><strong>Something it needs isn’t there.</strong> The module needs something this computer or this server doesn’t have, such as a program, a container engine or a device; the detail names it. The host never installs it by itself.</p>
+<p>What to do: Install or connect what the detail names, and try again.</p>
+<h2 id="wm4057">WM4057<a class="h-anchor" href="#wm4057" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><strong>Pictures can’t come from there.</strong> A setting that says where a view loads pictures from (views.&amp;lt;name&gt;.imageSettings) takes only an https address of a host on the internet, by its name: no other scheme, no user name, no address in numbers, and no name that is or leads to the home network or the server itself.</p>
+<p>What to do: Give the https address of a host on the internet.</p>
+<h2 id="wm4058">WM4058<a class="h-anchor" href="#wm4058" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><strong>There is nothing the player can play.</strong> The module answered playOpen with something the app’s own player can’t be given: a stream or picture that isn’t a GET route of the module’s with x-witty-auth ticket, a title that is missing or too long, or a next or previous that names neither or both of item and key.</p>
+<p>What to do: Answer with a route of the routes document, and with exactly one of item and key in next and previous.</p>
+<h2 id="wm4059">WM4059<a class="h-anchor" href="#wm4059" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><strong>The module wrote no such file.</strong> An entry given to putLibraryItems names a file that this module didn’t write into that library with putLibraryFile, or that it has taken away since.</p>
+<p>What to do: Write the file with putLibraryFile first, and name it by the same path.</p>
+<h2 id="wm4060">WM4060<a class="h-anchor" href="#wm4060" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><strong>A diagnose went quiet.</strong> The host made a task for a diagnose (extends.diagnose), and the module said nothing of it with patchTask for 60 seconds, or didn’t end it within 10 seconds of task.cancelled. The host failed the task, and a later patch of it is refused with 409.</p>
+<p>What to do: Report progress with patchTask (Cx::task_progress) at least every minute, and stop and patch {state: canceled} within 10 seconds of task.cancelled. The witty runtime does the second by itself.</p>
+<h2 id="wm4061">WM4061<a class="h-anchor" href="#wm4061" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><strong>This host doesn’t offer that.</strong> The host can’t do this part of a transcode: mixing in a second sound (secondAudio), showing a second picture (secondVideo) or mapping high dynamic range (hdr). It says so, and never leaves the part out in silence.</p>
+<p>What to do: Ask again without that part, and tell the person what is missing.</p>
+<h2 id="wm4062">WM4062<a class="h-anchor" href="#wm4062" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><strong>It needs your password.</strong> The route says x-witty-confirm, or the page command says reauth, so it runs only when the person has just given their password, and the request came without one. The module wasn’t called. A host that has no passwords, such as an app on its own, always answers this.</p>
+<p>What to do: In an app: ask the person for their password, and send the request again with it. A view does nothing: the app asks.</p>
+<h2 id="wm4063">WM4063<a class="h-anchor" href="#wm4063" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><strong>The route’s bytes can’t be read in ranges.</strong> The media of a transcode comes from a route of the module (media with route), which the host reads with Range. The route has to answer 206 with the exact Content-Range asked for, and every time with the same length and the same strong ETag. It answered something else, a redirect included, or changed while the session ran, which ended it with the reason source.</p>
+<p>What to do: Answer each Range request with 206, Content-Range and an ETag that changes only with the bytes.</p>
+<h2 id="wm4064">WM4064<a class="h-anchor" href="#wm4064" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><strong>The module didn’t declare that kind.</strong> updateItem gave an item a kind that extends.scan.itemKinds of the manifest doesn’t list.</p>
+<p>What to do: List the kinds the module gives items in extends.scan.itemKinds.</p>
+<h2 id="wm4065">WM4065<a class="h-anchor" href="#wm4065" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><strong>An administrator chose the kind.</strong> updateItem gave another kind to an item whose kind an administrator set by hand. That one stays.</p>
+<p>What to do: Leave the item as it is.</p>
+<h2 id="wm4066">WM4066<a class="h-anchor" href="#wm4066" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><strong>This system can’t close a room.</strong> startRoom starts a program only in a closed room, and this system lacks something a room needs, or can’t give it what the start asks for, such as shared memory of its own. The detail says what. Nothing was started, and no setting starts it without.</p>
+<p>What to do: Do without what the detail names, or run the server on a system that has it.</p>
+<h2 id="wm4067">WM4067<a class="h-anchor" href="#wm4067" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><strong>A room can’t have that file.</strong> startRoom named a file or folder the module may not reach itself, one that isn’t there, one that is a link or lies behind one, or a native file whose bytes aren’t those native.json lists.</p>
+<p>What to do: Name a file in the module’s data or package, a file of an item it may read, or a native file verifyNative accepted, by its own path and not a link’s.</p>
+<h2 id="wm4068">WM4068<a class="h-anchor" href="#wm4068" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><strong>More than the manifest says.</strong> startRoom asked for more memory, more time or something else than rooms.&amp;lt;name&gt; of witty.json lists, or as many of these rooms run already as atOnce says.</p>
+<p>What to do: Ask for no more than the manifest says, or stop a room first.</p>
+<h2 id="wm4069">WM4069<a class="h-anchor" href="#wm4069" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><strong>An administrator chose the rating.</strong> updateItem gave a rating to an item whose rating an administrator set by hand. That one stays.</p>
+<p>What to do: Leave the item as it is.</p>
+<h2 id="wm5001">WM5001<a class="h-anchor" href="#wm5001" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><strong>The process didn’t start.</strong> The program ended, or didn’t answer that it was ready, before its time was up.</p>
+<p>What to do: Read the module’s log, where what it printed is kept. Raise startTimeout if it needs longer.</p>
+<h2 id="wm5002">WM5002<a class="h-anchor" href="#wm5002" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><strong>The process stopped by itself.</strong> The program ended while the host wanted it running. The host starts it again after a pause that grows each time.</p>
+<p>What to do: Read the module’s log for what it printed last.</p>
+<h2 id="wm5003">WM5003<a class="h-anchor" href="#wm5003" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><strong>Turned off after crashing.</strong> The process crashed five times in ten minutes, so the host stopped starting it.</p>
+<p>What to do: Fix the crash, then turn the module on again.</p>
+<h2 id="wm5004">WM5004<a class="h-anchor" href="#wm5004" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><strong>The module is off.</strong> Someone turned the module off, or it is being stopped, so nothing in it runs.</p>
+<p>What to do: Turn the module on.</p>
+<h2 id="wm5005">WM5005<a class="h-anchor" href="#wm5005" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><strong>Over its memory budget.</strong> The process, with everything it started, held more memory than witty.json says it needs. The host ended it, so the rest of the computer keeps working.</p>
+<p>What to do: Stream large files in place of reading them whole, and bound every cache. witty test shows what the module uses. Raise limits.memory only for what it truly needs.</p>
+<h2 id="wm5006">WM5006<a class="h-anchor" href="#wm5006" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><strong>Over its CPU budget.</strong> The process used more than its share of a core for a minute. The host lets it go on, with only what nothing else wants.</p>
+<p>What to do: Do long work in a job, and less of it at once. Raise limits.cpu only for what it truly needs.</p>
+<h2 id="wm5007">WM5007<a class="h-anchor" href="#wm5007" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><strong>Too many open sockets.</strong> The module already has as many WebSockets open as a host allows (64), so another can’t be opened.</p>
+<p>What to do: Close the sockets a view no longer uses, and open one socket for many things in place of one for each.</p>
+<h2 id="wm5008">WM5008<a class="h-anchor" href="#wm5008" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><strong>A socket message is too large.</strong> A message over a socket was more than 1 MB. The host closed the socket (code 1009) and says this code in the reason.</p>
+<p>What to do: Send large things in pieces, or by an address the view fetches, not in one message.</p>
+<h2 id="wm5009">WM5009<a class="h-anchor" href="#wm5009" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><strong>A socket went quiet.</strong> Nothing came over the socket for 30 seconds, not even an answer to the host’s pings, so the host closed it (code 1001).</p>
+<p>What to do: A view in a browser answers pings by itself. Check that the connection to the person is still there, and open the socket again.</p>
+<h2 id="wm5010">WM5010<a class="h-anchor" href="#wm5010" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><strong>WittyHost couldn’t start.</strong> The host that runs the module on this computer couldn’t open its folder or its sockets.</p>
+<p>What to do: Read the message for what it couldn’t open. witty doctor checks this computer.</p>
+<h2 id="wm5011">WM5011<a class="h-anchor" href="#wm5011" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><strong>A request body is more than the route takes.</strong> A route says how much it takes in a request body: x-witty-max-body, in bytes, at most 4 GB, and 1 MB when it says none. The request said it is longer, or it sent more than that, so the host stopped it before the module read it all.</p>
+<p>What to do: Send less, or in pieces. A module that needs bigger bodies raises x-witty-max-body on the route.</p>
+<h2 id="wm5012">WM5012<a class="h-anchor" href="#wm5012" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><strong>A program is over its memory budget.</strong> A run of a program the module starts, with everything it started, held more memory than its programLimits in witty.json allow. The host ended that run alone: the process that started it goes on, and sees the program end.</p>
+<p>What to do: Raise the program’s memory in programLimits with a reason, or start it with less to do. The process that started it should say what happened, and offer to try again.</p>
+<h2 id="wm5013">WM5013<a class="h-anchor" href="#wm5013" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><strong>A route took longer than it may.</strong> The route says x-witty-timeout, and the module didn’t answer, or didn’t finish its answer, within it.</p>
+<p>What to do: Do long work in a job and answer at once, or raise x-witty-timeout on the route.</p>
+<h2 id="wm5014">WM5014<a class="h-anchor" href="#wm5014" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><strong>A route answered more than it may.</strong> The route says x-witty-max-answer, and the answer is larger.</p>
+<p>What to do: Page the answer, or raise x-witty-max-answer on the route.</p>
+<h2 id="wm5015">WM5015<a class="h-anchor" href="#wm5015" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><strong>The screens file is too large.</strong> A module’s screens file (ui.documents in witty.json) is at most 1 MB. WittyHost doesn’t start a module with a larger one, as a server doesn’t install it.</p>
+<p>What to do: Take out what is written twice: use a component of the module’s own for a section many pages have, and keep pictures and long texts in files of their own.</p>
+<h2 id="wm6001">WM6001<a class="h-anchor" href="#wm6001" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><strong>The build failed.</strong> A process of the module couldn’t be built, so there is nothing to run.</p>
+<p>What to do: Read the compiler’s message above.</p>
+<h2 id="wm6002">WM6002<a class="h-anchor" href="#wm6002" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><strong>No way to build it.</strong> The module has a process, and neither a build entry for it nor a Cargo.toml to build it from.</p>
+<p>What to do: Add the process to build in witty.json, with kind rust or command.</p>
+<h2 id="wm6003">WM6003<a class="h-anchor" href="#wm6003" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><strong>Can’t build for that platform here.</strong> This computer has no toolchain for the platform asked for.</p>
+<p>What to do: Install the target with rustup, and a linker for it, or build there: the witty GitHub Action builds each platform on its own machine.</p>
+<h2 id="wm6004">WM6004<a class="h-anchor" href="#wm6004" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><strong>The folder isn’t empty.</strong> A new module is only made in a new or empty folder, so nothing of yours is overwritten.</p>
+<p>What to do: Choose another folder.</p>
+<h2 id="wm6005">WM6005<a class="h-anchor" href="#wm6005" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><strong>The package isn’t sound.</strong> A file in the package doesn’t match its digest, isn’t listed, or has a name that can’t be used, so the package was changed or badly made.</p>
+<p>What to do: Make the package again with witty pack, or get it again from its publisher.</p>
+<h2 id="wm6006">WM6006<a class="h-anchor" href="#wm6006" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><strong>The signature isn’t good.</strong> The package, the list of withdrawn versions or the catalog isn’t signed, or its signature doesn’t match its bytes, or it isn’t signed with the key it must be signed with.</p>
+<p>What to do: Sign a package with witty sign, a list with witty withdraw or witty restore, and a catalog with witty catalog sign. Check with the publisher that the key is theirs.</p>
+<h2 id="wm6007">WM6007<a class="h-anchor" href="#wm6007" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><strong>The key can’t be read.</strong> The file isn’t an Ed25519 private key as witty keygen makes it.</p>
+<p>What to do: Make a key with: witty keygen</p>
+<h2 id="wm6008">WM6008<a class="h-anchor" href="#wm6008" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><strong>The file can’t be read or written.</strong> The computer refused to read or write a file the tool needs.</p>
+<p>What to do: Check that the file is there, that you may change it, and that the disk isn’t full.</p>
+<h2 id="wm6009">WM6009<a class="h-anchor" href="#wm6009" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><strong>A heavy dependency.</strong> The module builds in something that takes much memory, disk or time to start. On a small computer that slows down everything else.</p>
+<p>What to do: Use what the fix names, or ask the host for it: it makes HTTP requests, keeps data and shows pages for modules already.</p>
+<h2 id="wm6010">WM6010<a class="h-anchor" href="#wm6010" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><strong>Not for this server.</strong> The package needs another module API or server version, or has no program for this computer.</p>
+<p>What to do: Get the package for this platform, or update the server.</p>
+<h2 id="wm6011">WM6011<a class="h-anchor" href="#wm6011" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><strong>Not newer than what is installed.</strong> The same version with other contents is already installed, or the channel the module follows already gave a newer one. On one channel a module only goes forward.</p>
+<p>What to do: Install a newer version, or choose another channel. While making a module, raise its version, or use witty dev.</p>
+<h2 id="wm6012">WM6012<a class="h-anchor" href="#wm6012" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><strong>Withdrawn for security.</strong> The module’s publisher withdrew this version for security, in the signed list of withdrawn versions, so it isn’t installed, and a host stops using it where it is.</p>
+<p>What to do: Install a newer version. The reason is in the list.</p>
+<h2 id="wm6013">WM6013<a class="h-anchor" href="#wm6013" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><strong>The list of withdrawn versions isn’t sound.</strong> The list isn’t what schemas/7/withdrawals.json says, is another module’s, is a format this tool doesn’t read, or an entry to add isn’t right: a version that isn’t one, or a reason that is empty, longer than 500 characters or on more lines than one.</p>
+<p>What to do: Change the list only with witty withdraw and witty restore, which write it as it must be, and sign it again.</p>
+<h2 id="wm6014">WM6014<a class="h-anchor" href="#wm6014" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><strong>The catalog isn’t sound.</strong> The catalog isn’t what schemas/7/catalog.json says, is larger than 8 MB, isn’t sorted (modules by id, and versions by kind, newest first), lists something twice, or has an entry whose channel or line isn’t its version’s, so a server can’t trust what it offers.</p>
+<p>What to do: Make it with witty catalog add, which keeps it sorted, and look for what is wrong with witty catalog check.</p>
+<h2 id="wm6015">WM6015<a class="h-anchor" href="#wm6015" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><strong>The catalog is newer than this reads.</strong> The catalog’s format is newer than the one this server or tool reads, so it can’t know what the fields mean. Nothing of it is used.</p>
+<p>What to do: Update the server or the SDK.</p>
+<h2 id="wm6016">WM6016<a class="h-anchor" href="#wm6016" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><strong>The version wasn’t raised.</strong> The module’s files changed since the tag of its version, and witty.json still says that version. A tag never moves, because people have installed from it, so what changed could never reach anyone.</p>
+<p>What to do: Raise it with witty bump, and release that.</p>
+<h2 id="wm6017">WM6017<a class="h-anchor" href="#wm6017" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><strong>The version can’t be changed.</strong> The version couldn’t be raised: it isn’t one, it isn’t newer than the current one (a published version never comes back), it is past the upper bound a consumer allows, or a file that must say it can’t be changed.</p>
+<p>What to do: Give a version that is newer, such as patch, minor, major or 0.5.0. A consumer whose range ends below it is changed by hand.</p>
+<h2 id="wm6018">WM6018<a class="h-anchor" href="#wm6018" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><strong>git can’t tell.</strong> The folder isn’t in a git repository, or the git program isn’t there, so what changed since the last release can’t be found.</p>
+<p>What to do: Install git, and run this in the module’s repository, with its tags fetched (in CI, fetch-depth: 0).</p>
+<h2 id="wm6019">WM6019<a class="h-anchor" href="#wm6019" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><strong>Not on the list.</strong> The version isn’t in the list of withdrawn versions, so there is nothing to restore.</p>
+<p>What to do: Look at the list: it is the file withdrawals.json, beside the module.</p>
+<h2 id="wm6020">WM6020<a class="h-anchor" href="#wm6020" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><strong>Can’t list that package.</strong> The package can’t be added to the catalog: it is signed with another key than the module’s publisher, its manifest lacks the summary or the repository a catalog entry needs, it has programs for no platform or for several, its icon or a screenshot isn’t a picture a store shows, or it would share a version with a package for every platform and one for a single platform.</p>
+<p>What to do: Sign with the module’s own key. Give witty.json a summary and a repo. Add one package for each platform, each as witty pack made it.</p>
+<h2 id="wm6021">WM6021<a class="h-anchor" href="#wm6021" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><strong>Not for that server.</strong> The server range in witty.json doesn’t include the server version that was asked about, so that server would refuse to install the module.</p>
+<p>What to do: Widen server in witty.json, or release a version of the module that runs on that server.</p>
+<h2 id="wm6022">WM6022<a class="h-anchor" href="#wm6022" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><strong>The package would be too large.</strong> A host installs a package of at most 20,000 files and 4 GB opened up, so a larger one would be refused wherever it went.</p>
+<p>What to do: Leave out what the module doesn’t need on that platform: files under bundled/ for other systems, debug symbols, test data.</p>
+<h2 id="wm6023">WM6023<a class="h-anchor" href="#wm6023" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><strong>It can’t open the data.</strong> The module’s data was kept by a later build than this one, or it is older than this one can bring up to date. Installing it could lose what people have saved.</p>
+<p>What to do: Stay on the version there is. The change of channel can be made once the channel has a build that opens the data.</p>
+<h2 id="wm6024">WM6024<a class="h-anchor" href="#wm6024" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><strong>Not on that channel.</strong> The package is on another channel than the module follows, and that channel doesn’t offer it. Nightly and testing have only their own builds. Alpha, beta and stable have theirs and what is steadier.</p>
+<p>What to do: Choose the package’s channel for the module, or get a package of the channel it follows.</p>
+<h2 id="wm6025">WM6025<a class="h-anchor" href="#wm6025" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><strong>No version for that build.</strong> A testing or nightly package gets a date for a version, and the line of the release it leads to, which is taken from the number in the module’s witty.json. One of these can’t be: the channel isn’t testing or nightly, the day isn’t one, the builds of a day are counted from 1, or witty.json has no numbered version.</p>
+<p>What to do: Give the module a numbered version such as 0.5.0-alpha, and pack with --channel testing or nightly, a day such as 2026-12-22 and a build from 1.</p>
+<h2 id="wm6030">WM6030<a class="h-anchor" href="#wm6030" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><strong>Built for size, not speed.</strong> The module’s release profile sets opt-level “s” or “z”, which makes a smaller program that runs slower. A small computer needs it fast more than small.</p>
+<p>What to do: Take opt-level out of [profile.release], or set it to 3. Keep lto = true and codegen-units = 1.</p>
+<h2 id="wm6031">WM6031<a class="h-anchor" href="#wm6031" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><strong>It says who built it.</strong> A file of the package holds the path of your home folder, which has the name of your account in it. Everyone who gets the package could read it.</p>
+<p>What to do: Programs that witty builds with cargo have such folders taken out. For a program of a build command, a bundled file or a page’s source map, tell its own tool to leave them out: --remap-path-prefix for Rust, -ffile-prefix-map for C and C++, no source maps for pages.</p>
+<h2 id="wm7001">WM7001<a class="h-anchor" href="#wm7001" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><strong>View reaches outside its package.</strong> The view’s page loads a script, style or frame from another address, or by a path that starts with /. Views run with a policy that blocks other addresses, and the app opens a view at a signed address of its own files, where a path from / leads nowhere, so that part would be missing.</p>
+<p>What to do: Put the file in the view’s folder and refer to it with a relative path (witty.js, not /witty.js).</p>
+<h2 id="wm7002">WM7002<a class="h-anchor" href="#wm7002" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><strong>Nothing to show on some TVs.</strong> The view is a web page, and Apple TV can’t show one. People there would find an entry that opens nothing.</p>
+<p>What to do: Name an SDUI page in fallback. If the view is of no use on a TV, set fallback to false, and the apps there leave it out.</p>
+<h2 id="wm8001">WM8001<a class="h-anchor" href="#wm8001" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><strong>A conformance test failed.</strong> The module doesn’t do something every host counts on.</p>
+<p>What to do: Read what the test found. Each is described in the SDK’s documentation.</p>
+<h2 id="wm8002">WM8002<a class="h-anchor" href="#wm8002" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><strong>Over the low-end profile.</strong> With nothing to do, a process uses more than next to nothing (an error), or while it works the module uses more than a small computer can spare (a warning, never a failure: a feature that needs more keeps it).</p>
+<p>What to do: Idle: stop timers and threads that run for nothing, and start on demand. Busy: stream in place of reading whole files, bound caches and use few threads, or declare what the feature needs.</p>
+    </div>
+    <nav class="doc-pager" aria-label="Previous and next guides">
+      <a class="card prev" href="/docs/wittymediasdk/capabilities/" rel="prev"><span class="label"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>Previous</span><strong>Capabilities</strong></a>
+      
+    </nav>
+    <p class="doc-foot muted">Made from <a href="https://github.com/wittywilla/WittyMediaSDK/blob/testing/docs/reference/errors.md" rel="noopener">docs/reference/errors.md</a> in its repository. <a href="https://github.com/wittywilla/WittyMediaSDK/edit/testing/docs/reference/errors.md" rel="noopener">Suggest a change</a> or <a href="https://github.com/wittywilla/WittyMediaServer/issues" rel="noopener">tell us what’s unclear</a>.</p>
+  </article>
+  <aside class="doc-toc" aria-labelledby="toc-title">
+    <h2 id="toc-title">On this page</h2>
+    <nav aria-label="On this page" data-toc><ol><li><a href="#sd1001">SD1001</a></li><li><a href="#sd1002">SD1002</a></li><li><a href="#sd1003">SD1003</a></li><li><a href="#sd1004">SD1004</a></li><li><a href="#sd1010">SD1010</a></li><li><a href="#sd1011">SD1011</a></li><li><a href="#sd1012">SD1012</a></li><li><a href="#sd1013">SD1013</a></li><li><a href="#sd1019">SD1019</a></li><li><a href="#sd1020">SD1020</a></li><li><a href="#sd1100">SD1100</a></li><li><a href="#sd1101">SD1101</a></li><li><a href="#sd1200">SD1200</a></li><li><a href="#sd2001">SD2001</a></li><li><a href="#sd2002">SD2002</a></li><li><a href="#sd2003">SD2003</a></li><li><a href="#sd2004">SD2004</a></li><li><a href="#sd2005">SD2005</a></li><li><a href="#sd2006">SD2006</a></li><li><a href="#sd3001">SD3001</a></li><li><a href="#sd3002">SD3002</a></li><li><a href="#sd3003">SD3003</a></li><li><a href="#sd3004">SD3004</a></li><li><a href="#sd3005">SD3005</a></li><li><a href="#sd3006">SD3006</a></li><li><a href="#sd3007">SD3007</a></li><li><a href="#sd4001">SD4001</a></li><li><a href="#sd4002">SD4002</a></li><li><a href="#sd4003">SD4003</a></li><li><a href="#sd4004">SD4004</a></li><li><a href="#sd4005">SD4005</a></li><li><a href="#sd4006">SD4006</a></li><li><a href="#sd4007">SD4007</a></li><li><a href="#sd4008">SD4008</a></li><li><a href="#sd4009">SD4009</a></li><li><a href="#sd5001">SD5001</a></li><li><a href="#wm1001">WM1001</a></li><li><a href="#wm1002">WM1002</a></li><li><a href="#wm1003">WM1003</a></li><li><a href="#wm1004">WM1004</a></li><li><a href="#wm1005">WM1005</a></li><li><a href="#wm1006">WM1006</a></li><li><a href="#wm1007">WM1007</a></li><li><a href="#wm1008">WM1008</a></li><li><a href="#wm1009">WM1009</a></li><li><a href="#wm1010">WM1010</a></li><li><a href="#wm1011">WM1011</a></li><li><a href="#wm1012">WM1012</a></li><li><a href="#wm1013">WM1013</a></li><li><a href="#wm1014">WM1014</a></li><li><a href="#wm1015">WM1015</a></li><li><a href="#wm1016">WM1016</a></li><li><a href="#wm1017">WM1017</a></li><li><a href="#wm1018">WM1018</a></li><li><a href="#wm1019">WM1019</a></li><li><a href="#wm1020">WM1020</a></li><li><a href="#wm1021">WM1021</a></li><li><a href="#wm1022">WM1022</a></li><li><a href="#wm1023">WM1023</a></li><li><a href="#wm1024">WM1024</a></li><li><a href="#wm1025">WM1025</a></li><li><a href="#wm1026">WM1026</a></li><li><a href="#wm1030">WM1030</a></li><li><a href="#wm1031">WM1031</a></li><li><a href="#wm1032">WM1032</a></li><li><a href="#wm1033">WM1033</a></li><li><a href="#wm1034">WM1034</a></li><li><a href="#wm1035">WM1035</a></li><li><a href="#wm1036">WM1036</a></li><li><a href="#wm1037">WM1037</a></li><li><a href="#wm1038">WM1038</a></li><li><a href="#wm1039">WM1039</a></li><li><a href="#wm1040">WM1040</a></li><li><a href="#wm1041">WM1041</a></li><li><a href="#wm1042">WM1042</a></li><li><a href="#wm1043">WM1043</a></li><li><a href="#wm1044">WM1044</a></li><li><a href="#wm1050">WM1050</a></li><li><a href="#wm1051">WM1051</a></li><li><a href="#wm1071">WM1071</a></li><li><a href="#wm1072">WM1072</a></li><li><a href="#wm1073">WM1073</a></li><li><a href="#wm1074">WM1074</a></li><li><a href="#wm1075">WM1075</a></li><li><a href="#wm1076">WM1076</a></li><li><a href="#wm1077">WM1077</a></li><li><a href="#wm1078">WM1078</a></li><li><a href="#wm1079">WM1079</a></li><li><a href="#wm1080">WM1080</a></li><li><a href="#wm1081">WM1081</a></li><li><a href="#wm1082">WM1082</a></li><li><a href="#wm1083">WM1083</a></li><li><a href="#wm1084">WM1084</a></li><li><a href="#wm1085">WM1085</a></li><li><a href="#wm1086">WM1086</a></li><li><a href="#wm1090">WM1090</a></li><li><a href="#wm1091">WM1091</a></li><li><a href="#wm1092">WM1092</a></li><li><a href="#wm1093">WM1093</a></li><li><a href="#wm1094">WM1094</a></li><li><a href="#wm1095">WM1095</a></li><li><a href="#wm1096">WM1096</a></li><li><a href="#wm1097">WM1097</a></li><li><a href="#wm1098">WM1098</a></li><li><a href="#wm1099">WM1099</a></li><li><a href="#wm1100">WM1100</a></li><li><a href="#wm2001">WM2001</a></li><li><a href="#wm2002">WM2002</a></li><li><a href="#wm2003">WM2003</a></li><li><a href="#wm2004">WM2004</a></li><li><a href="#wm2005">WM2005</a></li><li><a href="#wm2006">WM2006</a></li><li><a href="#wm2007">WM2007</a></li><li><a href="#wm2008">WM2008</a></li><li><a href="#wm2009">WM2009</a></li><li><a href="#wm2010">WM2010</a></li><li><a href="#wm2011">WM2011</a></li><li><a href="#wm2012">WM2012</a></li><li><a href="#wm2013">WM2013</a></li><li><a href="#wm3000">WM3000</a></li><li><a href="#wm3001">WM3001</a></li><li><a href="#wm3002">WM3002</a></li><li><a href="#wm3003">WM3003</a></li><li><a href="#wm3004">WM3004</a></li><li><a href="#wm3005">WM3005</a></li><li><a href="#wm3006">WM3006</a></li><li><a href="#wm3007">WM3007</a></li><li><a href="#wm3010">WM3010</a></li><li><a href="#wm3011">WM3011</a></li><li><a href="#wm3012">WM3012</a></li><li><a href="#wm4004">WM4004</a></li><li><a href="#wm4005">WM4005</a></li><li><a href="#wm4006">WM4006</a></li><li><a href="#wm4007">WM4007</a></li><li><a href="#wm4008">WM4008</a></li><li><a href="#wm4009">WM4009</a></li><li><a href="#wm4010">WM4010</a></li><li><a href="#wm4011">WM4011</a></li><li><a href="#wm4012">WM4012</a></li><li><a href="#wm4013">WM4013</a></li><li><a href="#wm4014">WM4014</a></li><li><a href="#wm4015">WM4015</a></li><li><a href="#wm4016">WM4016</a></li><li><a href="#wm4019">WM4019</a></li><li><a href="#wm4020">WM4020</a></li><li><a href="#wm4021">WM4021</a></li><li><a href="#wm4022">WM4022</a></li><li><a href="#wm4023">WM4023</a></li><li><a href="#wm4024">WM4024</a></li><li><a href="#wm4025">WM4025</a></li><li><a href="#wm4030">WM4030</a></li><li><a href="#wm4031">WM4031</a></li><li><a href="#wm4032">WM4032</a></li><li><a href="#wm4033">WM4033</a></li><li><a href="#wm4034">WM4034</a></li><li><a href="#wm4035">WM4035</a></li><li><a href="#wm4043">WM4043</a></li><li><a href="#wm4044">WM4044</a></li><li><a href="#wm4045">WM4045</a></li><li><a href="#wm4046">WM4046</a></li><li><a href="#wm4047">WM4047</a></li><li><a href="#wm4048">WM4048</a></li><li><a href="#wm4050">WM4050</a></li><li><a href="#wm4051">WM4051</a></li><li><a href="#wm4052">WM4052</a></li><li><a href="#wm4053">WM4053</a></li><li><a href="#wm4054">WM4054</a></li><li><a href="#wm4055">WM4055</a></li><li><a href="#wm4056">WM4056</a></li><li><a href="#wm4057">WM4057</a></li><li><a href="#wm4058">WM4058</a></li><li><a href="#wm4059">WM4059</a></li><li><a href="#wm4060">WM4060</a></li><li><a href="#wm4061">WM4061</a></li><li><a href="#wm4062">WM4062</a></li><li><a href="#wm4063">WM4063</a></li><li><a href="#wm4064">WM4064</a></li><li><a href="#wm4065">WM4065</a></li><li><a href="#wm4066">WM4066</a></li><li><a href="#wm4067">WM4067</a></li><li><a href="#wm4068">WM4068</a></li><li><a href="#wm4069">WM4069</a></li><li><a href="#wm5001">WM5001</a></li><li><a href="#wm5002">WM5002</a></li><li><a href="#wm5003">WM5003</a></li><li><a href="#wm5004">WM5004</a></li><li><a href="#wm5005">WM5005</a></li><li><a href="#wm5006">WM5006</a></li><li><a href="#wm5007">WM5007</a></li><li><a href="#wm5008">WM5008</a></li><li><a href="#wm5009">WM5009</a></li><li><a href="#wm5010">WM5010</a></li><li><a href="#wm5011">WM5011</a></li><li><a href="#wm5012">WM5012</a></li><li><a href="#wm5013">WM5013</a></li><li><a href="#wm5014">WM5014</a></li><li><a href="#wm5015">WM5015</a></li><li><a href="#wm6001">WM6001</a></li><li><a href="#wm6002">WM6002</a></li><li><a href="#wm6003">WM6003</a></li><li><a href="#wm6004">WM6004</a></li><li><a href="#wm6005">WM6005</a></li><li><a href="#wm6006">WM6006</a></li><li><a href="#wm6007">WM6007</a></li><li><a href="#wm6008">WM6008</a></li><li><a href="#wm6009">WM6009</a></li><li><a href="#wm6010">WM6010</a></li><li><a href="#wm6011">WM6011</a></li><li><a href="#wm6012">WM6012</a></li><li><a href="#wm6013">WM6013</a></li><li><a href="#wm6014">WM6014</a></li><li><a href="#wm6015">WM6015</a></li><li><a href="#wm6016">WM6016</a></li><li><a href="#wm6017">WM6017</a></li><li><a href="#wm6018">WM6018</a></li><li><a href="#wm6019">WM6019</a></li><li><a href="#wm6020">WM6020</a></li><li><a href="#wm6021">WM6021</a></li><li><a href="#wm6022">WM6022</a></li><li><a href="#wm6023">WM6023</a></li><li><a href="#wm6024">WM6024</a></li><li><a href="#wm6025">WM6025</a></li><li><a href="#wm6030">WM6030</a></li><li><a href="#wm6031">WM6031</a></li><li><a href="#wm7001">WM7001</a></li><li><a href="#wm7002">WM7002</a></li><li><a href="#wm8001">WM8001</a></li><li><a href="#wm8002">WM8002</a></li></ol></nav>
+  </aside>
+</div>
+</main>
+<footer class="footer">
+  <div class="wrap">
+    <div class="cols">
+      <div class="about">
+        <a class="brand" href="/" aria-label="WittyMediaServer, home"><img src="/images/icon.svg?v=9cf5c423a5" alt="" width="34" height="34"><span>Witty<b>Media</b>Server</span></a>
+        <p>Your media, right at home. Self-hosted, open source and yours.</p>
+        <p class="muted">Latest: <a href="/download/alpha/#v-wittymediaserver-v0-9-5-alpha">WittyMediaServer 0.9.5-alpha</a>, December 16, 2026.</p>
+        <p class="maker">Made by Wilhelmina “Willow” Poortenga (WittyWilla) with <a href="/made-with-ai/">heavy use of AI</a>. More projects and links at <a href="https://wittywilla.online/" rel="noopener">wittywilla.online</a></p>
+      </div>
+      <div>
+        <h2>Products</h2>
+        <ul>
+          <li><a href="/server/">WittyMediaServer</a></li>
+          <li><a href="/client/">WittyMediaClient</a></li>
+          <li><a href="/player/">WittyMediaPlayer</a></li>
+          <li><a href="/reader/">WittyReader</a></li>
+          <li><a href="/download/#apps">Standalone apps</a></li>
+          <li><a href="/modules/">Modules</a></li>
+          <li><a href="/wittytube/">WittyTube</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Learn</h2>
+        <ul>
+          <li><a href="/start/">New to media servers?</a></li>
+          <li><a href="/try/">Try the looks</a></li>
+          <li><a href="/karaoke/">Karaoke</a></li>
+          <li><a href="/docs/">Docs and guides</a></li>
+          <li><a href="/faq/">Questions and answers</a></li>
+          <li><a href="/download/">Download</a></li>
+          <li><a href="/gallery/">Gallery</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Project</h2>
+        <ul>
+          <li><a href="/news/">News and releases</a></li>
+          <li><a href="/roadmap/">Roadmap</a></li>
+          <li><a href="/projects/">Every project</a></li>
+          <li><a href="/support/">Help and taking part</a></li>
+          <li><a href="https://github.com/wittywilla/WittyMediaServer" rel="noopener">Source code<svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></a></li>
+          <li><a href="/news/feed.xml">News feed<svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 11a8 8 0 0 1 8 8M5 5a14 14 0 0 1 14 14"/><circle cx="6" cy="18" r="1.3"/></svg></a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>About</h2>
+        <ul>
+          <li><a href="/made-with-ai/">Made with AI</a></li>
+          <li><a href="/privacy/">Privacy</a></li>
+          <li><a href="/legal/">Legal notes</a></li>
+          <li><a href="/credits/">Picture credits</a></li>
+          <li><a href="/docs/branding/">Logo and branding</a></li>
+          <li><a href="https://github.com/wittywilla/WittyMediaServer/blob/master/SECURITY.md" rel="noopener">Security<svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></a></li>
+          <li><a href="https://wittywilla.online/" rel="noopener">wittywilla.online<svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="base">
+      <p>Alpha software: it changes quickly and can fail or lose data. Keep backups, including your data folder, before you upgrade. No media comes with WittyMediaServer. Copy-protected discs, encrypted broadcasts and encrypted game files are refused with a plain message. Nothing here unlocks them.</p>
+      <p>Android, Android TV and Google TV are trademarks of Google LLC. Fire TV is a trademark of Amazon.com, Inc. or its affiliates. Meta, Meta Quest and Oculus are trademarks of Meta Platforms, Inc. Steam and SteamVR are trademarks and/or registered trademarks of Valve Corporation. WittyMediaServer is not affiliated with, sponsored by or endorsed by any of them.</p>
+      <p>This site has no cookies, trackers or analytics. Your choices, such as colors and release channel, are kept in your own browser. <a href="/privacy/">How this site handles privacy</a>. <span class="js-only"><a href="#themes" data-open-themes>Change the colors</a>.</span></p>
+      <p>WittyMediaServer, its modules and <a href="https://github.com/wittywilla/wittymediaserver.com" rel="noopener">this website</a> are open source under the <a href="https://www.gnu.org/licenses/agpl-3.0.html" rel="noopener">GNU Affero General Public License v3.0 (or later)</a>, and the apps under the <a href="https://www.gnu.org/licenses/gpl-3.0.html" rel="noopener">GNU General Public License v3.0 (or later)</a>. Every picture shows only openly licensed or public-domain media, <a href="/credits/">each credited</a>.</p>
+    </div>
+  </div>
+</footer>
+<nav class="tabbar" aria-label="Main"><a href="/"><span class="ic"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/></svg></span>Home</a><a href="/server/"><span class="ic"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="4" width="18" height="7" rx="2"/><rect x="3" y="13" width="18" height="7" rx="2"/><path d="M7 7.5h.01M7 16.5h.01"/></svg></span>Server</a><a href="/try/"><span class="ic"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="4" width="18" height="16" rx="2.5"/><path d="M3 9h18M9 9v11"/></svg></span>Try it</a><a href="/docs/" aria-current="page"><span class="ic"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 5a2 2 0 0 1 2-2h13v15H6a2 2 0 0 0-2 2z"/><path d="M4 20a2 2 0 0 0 2 2h13v-4"/><path d="M9 7h6"/></svg></span>Docs</a><button class="menu-btn" type="button" aria-expanded="false" aria-controls="drawer"><span class="ic"><svg class="i when-shut" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="5" cy="12" r="1.3"/><circle cx="12" cy="12" r="1.3"/><circle cx="19" cy="12" r="1.3"/></svg><svg class="i when-open" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 6l12 12M18 6L6 18"/></svg></span>More</button></nav>
+<div class="scrim"></div>
+<div class="drawer" id="drawer" role="dialog" aria-label="More pages">
+  <h2>Pages</h2>
+  <nav aria-label="More pages"><a href="/client/"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="2" y="5" width="14" height="10" rx="1.5"/><path d="M6 19h6"/><rect x="17" y="8" width="5" height="12" rx="1"/></svg>Client apps</a><a href="/karaoke/"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M9 18V6l11-2v12"/><circle cx="6.5" cy="18" r="2.5"/><circle cx="17.5" cy="16" r="2.5"/></svg>Karaoke</a><a href="/wittytube/"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3l9 5-9 5-9-5z"/><path d="M3 13l9 5 9-5"/></svg>WittyTube</a><a href="/remote/"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="9" y="2" width="6" height="5" rx="1"/><rect x="2" y="17" width="6" height="5" rx="1"/><rect x="16" y="17" width="6" height="5" rx="1"/><path d="M12 7v5M5 17v-2.5h14V17"/></svg>Remote</a><a href="/modules/"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M10 3h4v2.5a1.5 1.5 0 1 0 3 0V3h2a2 2 0 0 1 2 2v4h-2.5a1.5 1.5 0 1 0 0 3H21v7a2 2 0 0 1-2 2h-4v-2.5a1.5 1.5 0 1 0-3 0V21H5a2 2 0 0 1-2-2v-5h2.5a1.5 1.5 0 1 0 0-3H3V5a2 2 0 0 1 2-2z"/></svg>Modules</a><a href="/news/"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 8h10M7 12h10M7 16h6"/></svg>News</a><a href="/gallery/"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M21 16l-5-5-9 9"/></svg>Gallery</a><a href="/download/"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>Download</a><a href="/download/#apps"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3l8 4.5v9L12 21l-8-4.5v-9z"/><path d="M4 7.5l8 4.5 8-4.5M12 12v9"/></svg>Standalone apps</a></nav>
+  <h2>Learn and take part</h2>
+  <nav aria-label="Learn and take part"><a href="/start/"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z"/><path d="M19 15l.8 2.2L22 18l-2.2.8L19 21l-.8-2.2L16 18l2.2-.8z"/></svg>New to media servers?</a><a href="/made-with-ai/"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z"/><path d="M19 15l.8 2.2L22 18l-2.2.8L19 21l-.8-2.2L16 18l2.2-.8z"/></svg>Made with AI</a><a href="/faq/"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M9 6h11M9 12h11M9 18h11M4.5 6h.01M4.5 12h.01M4.5 18h.01"/></svg>Questions and answers</a><a href="/roadmap/"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3l9 5-9 5-9-5z"/><path d="M3 13l9 5 9-5"/></svg>Roadmap</a><a href="/support/"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0"/><path d="M16 4.5a3.5 3.5 0 0 1 0 7M18.5 14.5a6.5 6.5 0 0 1 3 5.5"/></svg>Help and taking part</a><a href="/projects/"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3l9 5-9 5-9-5z"/><path d="M3 13l9 5 9-5"/></svg>Every project</a><a href="/player/"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="2.5"/><path d="M7.5 7.5a6.4 6.4 0 0 1 3-1.8"/></svg>WittyMediaPlayer</a><a href="/reader/"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 5a2 2 0 0 1 2-2h13v15H6a2 2 0 0 0-2 2z"/><path d="M4 20a2 2 0 0 0 2 2h13v-4"/><path d="M9 7h6"/></svg>WittyReader</a><a class="drawer-themes" href="#themes" data-open-themes><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3a9 9 0 1 0 0 18c1.1 0 1.7-.8 1.7-1.7 0-.5-.2-.9-.5-1.2-.3-.3-.5-.7-.5-1.2 0-.9.8-1.7 1.7-1.7H16a5 5 0 0 0 5-5c0-4-4-7.2-9-7.2z"/><circle cx="7.5" cy="11" r="1.2"/><circle cx="10.5" cy="7.3" r="1.2"/><circle cx="15" cy="7.8" r="1.2"/></svg>Themes</a><a href="https://github.com/wittywilla/WittyMediaServer" rel="noopener"><svg class="i gh-mark" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" stroke="none" d="M10.226 17.284c-2.965-.36-5.054-2.493-5.054-5.256 0-1.123.404-2.336 1.078-3.144-.292-.741-.247-2.314.09-2.965.898-.112 2.111.36 2.83 1.01.853-.269 1.752-.404 2.853-.404 1.1 0 1.999.135 2.807.382.696-.629 1.932-1.1 2.83-.988.315.606.36 2.179.067 2.942.72.854 1.101 2 1.101 3.167 0 2.763-2.089 4.852-5.098 5.234.763.494 1.28 1.572 1.28 2.807v2.336c0 .674.561 1.056 1.235.786 4.066-1.55 7.255-5.615 7.255-10.646C23.5 6.188 18.334 1 11.978 1 5.62 1 .5 6.188.5 12.545c0 4.986 3.167 9.12 7.435 10.669.606.225 1.19-.18 1.19-.786V20.63a2.9 2.9 0 0 1-1.078.224c-1.483 0-2.359-.808-2.987-2.313-.247-.607-.517-.966-1.034-1.033-.27-.023-.359-.135-.359-.27 0-.27.45-.471.898-.471.652 0 1.213.404 1.797 1.235.45.651.921.943 1.483.943.561 0 .92-.202 1.437-.719.382-.381.674-.718.944-.943"/></svg>GitHub</a></nav>
+</div>
+</body>
+</html>

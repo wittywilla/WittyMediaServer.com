@@ -23,9 +23,10 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=7208149007">
 <link rel="manifest" href="/site.webmanifest">
 <link rel="alternate" type="application/atom+xml" title="WittyMediaServer news" href="/news/feed.xml">
-<link rel="stylesheet" href="/assets/site.c41f676c84.css">
+<link rel="stylesheet" href="/assets/site.800a641262.css">
 <script>(function(){var t,d=document.documentElement;try{t=localStorage.getItem('wms-site-theme')}catch(e){}if(!t)t=matchMedia('(prefers-color-scheme: light)').matches?'light':'default';d.dataset.theme=t;d.classList.add('js');if(location.pathname==='/download/'&&/^#(server|client|docker|upgrade|checks|channels|get-|app-)/.test(location.hash))location.replace('/download/server-client/'+location.hash);try{var c=localStorage.getItem('wms-site-channel');if(/^(stable|beta|alpha|testing|nightly)$/.test(c)){d.dataset.channel=c;var p=location.pathname,m=p.match(/^\/download\/(server-client|reader|player|renamer|relay)\/$/);if(m)location.replace((m[1]==='server-client'?'/download/':p)+c+'/'+location.search+location.hash)}}catch(e){}var m=document.querySelector('meta[name=theme-color]'),b=getComputedStyle(d).getPropertyValue('--bg').trim();if(m&&b)m.content=b})()</script>
-<script src="/assets/site.7a545f8219.js" defer></script>
+<script src="/assets/site.81b2d0b806.js" defer></script>
+<link rel="stylesheet" href="/docs/apps.css?v=1485a2ef">
 </head>
 <body>
 <a class="skip" href="#main">Skip to the content</a>
@@ -66,37 +67,47 @@
 </div>
 <main id="main">
 
-<div class="wrap docs-layout">
+<div class="wrap docs-layout app-wittymediaserver has-toc">
   <nav class="docs-side" aria-label="Guides">
-    <a class="docs-all" href="/docs/#testing-guides"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>All guides</a>
-    <div class="docs-nav-group"><h2>Start here</h2><ul><li><a href="/docs/next/install/">Install</a></li><li><a href="/docs/next/first-setup/">First setup</a></li><li><a href="/docs/next/add-media/">Add your media</a></li><li><a href="/docs/next/upgrade/">Upgrade from an earlier beta</a></li></ul></div>
-    <div class="docs-nav-group"><h2>Watching and playing</h2><ul><li><a href="/docs/next/tv/">Watch on a TV</a></li><li><a href="/docs/next/live-tv/">Live TV</a></li><li><a href="/docs/next/discs/">Discs</a></li><li><a href="/docs/next/games/">Games</a></li></ul></div>
-    <div class="docs-nav-group"><h2>Running and building</h2><ul><li><a href="/docs/next/away-from-home/" aria-current="page">Away from home</a></li><li><a href="/docs/next/backups/">Backups</a></li><li><a href="/docs/next/troubleshooting/">When something goes wrong</a></li><li><a href="/docs/next/modules-reference/">Modules reference</a></li></ul></div>
+    <a class="docs-all" href="/docs/"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>All apps</a>
+    <p class="docs-app app-wittymediaserver"><img class="app-ico" src="/images/brand/server.svg" alt="" width="32" height="32" decoding="async"><span>WittyMediaServer<small>Testing</small></span></p>
+    <div class="docs-nav-group"><ul><li><a href="/docs/wittymediaserver/testing/">Overview</a></li></ul></div>
+    <div class="docs-nav-group"><h2>Guides</h2><ul><li><a href="/docs/next/install/">Install</a></li><li><a href="/docs/next/first-setup/">First setup</a></li><li><a href="/docs/next/add-media/">Add your media</a></li><li><a href="/docs/next/tv/">Watch on a TV</a></li><li><a href="/docs/next/away-from-home/" aria-current="page">Away from home</a></li><li><a href="/docs/next/backups/">Backups</a></li><li><a href="/docs/next/upgrade/">Upgrade from an earlier beta</a></li><li><a href="/docs/next/troubleshooting/">When something goes wrong</a></li></ul></div>
   </nav>
   <article class="doc">
     <details class="docs-menu">
-      <summary><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 7h16M4 12h16M4 17h16"/></svg><span>Guides</span></summary>
+      <summary><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 7h16M4 12h16M4 17h16"/></svg><span>Guides</span><span class="here">WittyMediaServer</span></summary>
       <nav aria-label="Guides">
-        <a class="docs-all" href="/docs/#testing-guides"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>All guides</a>
-    <div class="docs-nav-group"><h2>Start here</h2><ul><li><a href="/docs/next/install/">Install</a></li><li><a href="/docs/next/first-setup/">First setup</a></li><li><a href="/docs/next/add-media/">Add your media</a></li><li><a href="/docs/next/upgrade/">Upgrade from an earlier beta</a></li></ul></div>
-    <div class="docs-nav-group"><h2>Watching and playing</h2><ul><li><a href="/docs/next/tv/">Watch on a TV</a></li><li><a href="/docs/next/live-tv/">Live TV</a></li><li><a href="/docs/next/discs/">Discs</a></li><li><a href="/docs/next/games/">Games</a></li></ul></div>
-    <div class="docs-nav-group"><h2>Running and building</h2><ul><li><a href="/docs/next/away-from-home/" aria-current="page">Away from home</a></li><li><a href="/docs/next/backups/">Backups</a></li><li><a href="/docs/next/troubleshooting/">When something goes wrong</a></li><li><a href="/docs/next/modules-reference/">Modules reference</a></li></ul></div>
+        <a class="docs-all" href="/docs/"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>All apps</a>
+    <p class="docs-app app-wittymediaserver"><img class="app-ico" src="/images/brand/server.svg" alt="" width="32" height="32" decoding="async"><span>WittyMediaServer<small>Testing</small></span></p>
+    <div class="docs-nav-group"><ul><li><a href="/docs/wittymediaserver/testing/">Overview</a></li></ul></div>
+    <div class="docs-nav-group"><h2>Guides</h2><ul><li><a href="/docs/next/install/">Install</a></li><li><a href="/docs/next/first-setup/">First setup</a></li><li><a href="/docs/next/add-media/">Add your media</a></li><li><a href="/docs/next/tv/">Watch on a TV</a></li><li><a href="/docs/next/away-from-home/" aria-current="page">Away from home</a></li><li><a href="/docs/next/backups/">Backups</a></li><li><a href="/docs/next/upgrade/">Upgrade from an earlier beta</a></li><li><a href="/docs/next/troubleshooting/">When something goes wrong</a></li></ul></div>
       </nav>
     </details>
     <header class="doc-head">
-      <p class="eyebrow"><a href="/docs/#testing-guides">Docs</a><span aria-hidden="true">/</span>Testing version</p>
+      <p class="doc-crumb"><a href="/docs/">Docs</a><span aria-hidden="true">/</span><a href="/docs/wittymediaserver/testing/" class="app-wittymediaserver"><img class="app-ico" src="/images/brand/server.svg" alt="" width="22" height="22" decoding="async">WittyMediaServer</a><span aria-hidden="true">/</span><span class="last">Testing</span></p>
       <h1>Away from home</h1>
-      <p class="lead">This guide describes the testing version, which isn’t released yet.</p>
-      <div class="docs-ver"><span class="ver-pick"><label class="sr-only" for="docs-ver">Docs version</label><select id="docs-ver" data-docs-pick title="Docs version"><option value="/docs/next/away-from-home/" data-id="testing" selected>Testing guides</option><option value="/docs/remote/" data-id="release">0.9.5-alpha guides</option></select></span><noscript><a href="/docs/next/away-from-home/" aria-current="true">Testing guides</a> <a href="/docs/remote/">0.9.5-alpha guides</a></noscript></div>
+      <div class="meta"><span>3 min read</span></div>
+      <div class="ver-box" role="group" aria-label="Version of these docs">
+    <div class="ver-step"><span class="ver-label"><b aria-hidden="true">1</b>Branch</span>
+      <ul class="ver-branches"><li><a href="/docs/next/away-from-home/" aria-current="true">Testing</a></li><li><span class="off">Nightly<span class="sr-only">, nothing here yet</span></span></li><li><a href="/docs/remote/">Alpha</a></li><li><span class="off">Beta<span class="sr-only">, nothing here yet</span></span></li><li><span class="off">Stable<span class="sr-only">, nothing here yet</span></span></li></ul></div>
+    <div class="ver-step"><span class="ver-label"><b aria-hidden="true">2</b>Release</span>
+      <span class="ver-one" id="ver-release">The newest work, no release yet</span></div>
+  </div>
+      <p class="ver-mild">Bugs and changes are expected in Testing. <a href="https://github.com/wittywilla/WittyMediaServer/issues" rel="noopener">Report what you find</a>.</p>
     </header>
+    <details class="doc-toc-small">
+      <summary><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M9 6h11M9 12h11M9 18h11M4.5 6h.01M4.5 12h.01M4.5 18h.01"/></svg>On this page</summary>
+      <nav aria-label="On this page"><ol><li><a href="#turn-it-on">Turn it on</a></li><li><a href="#let-a-device-in">Let a device in</a></li><li><a href="#if-the-way-is-blocked">If the way is blocked</a></li><li><a href="#help-a-friend">Help a friend</a></li><li><a href="#when-something-is-wrong">When something is wrong</a></li></ol></nav>
+    </details>
     <div class="prose doc-body"><p>Use your server from your phone, TV or laptop when you are somewhere else. It is off until you turn it on.</p>
 <p>This works <strong>peer to peer</strong>: your device talks to your own server, with no company holding your movies in between. You do two things: turn it on, and let each device in once (called <strong>pairing</strong>).</p>
 <p>WittyMediaServer is alpha software and has had no independent security check. You run it, so what you open is your responsibility.</p>
 <h2 id="turn-it-on">Turn it on</h2>
-<ol><li>On the server, an administrator opens <strong>Settings → Away from home</strong>.</li><li>Choose <strong>Reach my server from outside</strong>. Read who is contacted, tick the box, and choose <strong>Turn on</strong>.</li><li>The page now says how it stands, in one line, and what would help. <strong>Check now</strong> tries it the way a phone away from home would. It takes up to a minute and a half.</li></ol>
+<ol class="doc-steps"><li>On the server, an administrator opens <strong>Settings → Away from home</strong>.</li><li>Choose <strong>Reach my server from outside</strong>. Read who is contacted, tick the box, and choose <strong>Turn on</strong>.</li><li>The page now says how it stands, in one line, and what would help. <strong>Check now</strong> tries it the way a phone away from home would. It takes up to a minute and a half.</li></ol>
 <h2 id="let-a-device-in">Let a device in</h2>
 <p>Under <strong>Connect a device</strong>:</p>
-<div class="table-wrap" tabindex="0" role="group" aria-label="Table"><table><thead><tr><th>Way</th><th>Good for</th></tr></thead><tbody><tr><td>QR code</td><td>A phone or tablet beside you. Works once, for fifteen minutes</td></tr><tr><td>Invitation file</td><td>Someone far away, or a USB stick. You choose how long it works and for how many devices</td></tr><tr><td>Code</td><td>A device that can’t scan. It shows a code, and you type it here</td></tr><tr><td>Set up a TV</td><td>Start it in the app on your phone. Both show the same picture; confirm on the phone</td></tr></tbody></table></div>
+<div class="table-wrap doc-table" tabindex="0" role="group" aria-label="Table"><table role="table"><thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">Way</th><th role="columnheader" scope="col">Good for</th></tr></thead><tbody role="rowgroup"><tr role="row"><td role="cell">QR code</td><td role="cell" data-label="Good for">A phone or tablet beside you. Works once, for fifteen minutes</td></tr><tr role="row"><td role="cell">Invitation file</td><td role="cell" data-label="Good for">Someone far away, or a USB stick. You choose how long it works and for how many devices</td></tr><tr role="row"><td role="cell">Code</td><td role="cell" data-label="Good for">A device that can’t scan. It shows a code, and you type it here</td></tr><tr role="row"><td role="cell">Set up a TV</td><td role="cell" data-label="Good for">Start it in the app on your phone. Both show the same picture; confirm on the phone</td></tr></tbody></table></div>
 <p><strong>About the file’s password.</strong> A password is made for you. It is shown once and can’t be recovered. Send it another way than the file, for example by phone. If the file or its password gets lost, take the invitation back and make a new one.</p>
 <p><strong>If a device waits for a yes,</strong> it shows six digits. Ask whoever holds it to read them to you, and type them under <strong>Away from home</strong>.</p>
 <p>Every invitation and device is listed on the same page. <strong>Take back</strong> and <strong>Remove</strong> work at once.</p>
@@ -110,8 +121,15 @@
 <h2 id="when-something-is-wrong">When something is wrong</h2>
 <p>Press <strong>Check now</strong> and follow what it says. <strong>Details for fixing a problem</strong> has a report you can copy; it holds no address, name or code.</p>
 <p><strong>Not tried yet:</strong> two real home networks. It has been tried on simulated ones of many kinds.</p></div>
-    <p><a class="more" href="/docs/next/"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>All testing guides</a> <a class="more" href="/docs/#release-guides">Guides for the released version</a></p>
+    <nav class="doc-pager" aria-label="Previous and next guides">
+      <a class="card prev" href="/docs/next/tv/" rel="prev"><span class="label"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>Previous</span><strong>Watch on a TV</strong></a>
+      <a class="card next" href="/docs/next/backups/" rel="next"><span class="label">Next<svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span><strong>Backups</strong></a>
+    </nav>
   </article>
+  <aside class="doc-toc" aria-labelledby="toc-title">
+    <h2 id="toc-title">On this page</h2>
+    <nav aria-label="On this page" data-toc><ol><li><a href="#turn-it-on">Turn it on</a></li><li><a href="#let-a-device-in">Let a device in</a></li><li><a href="#if-the-way-is-blocked">If the way is blocked</a></li><li><a href="#help-a-friend">Help a friend</a></li><li><a href="#when-something-is-wrong">When something is wrong</a></li></ol></nav>
+  </aside>
 </div>
 </main>
 <footer class="footer">

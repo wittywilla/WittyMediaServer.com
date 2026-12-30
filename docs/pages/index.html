@@ -5,12 +5,12 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-mCLPYdaroqSlRGm1XNLwexQjh1CCT8cTa8EvYfGmjhM='; style-src 'self'; img-src 'self' data:; connect-src 'self' https://api.github.com https://raw.githubusercontent.com; font-src 'self'; base-uri 'self'; form-action 'none'; object-src 'none'; manifest-src 'self'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
-<title>Pages and the menu · WittyMediaServer</title>
+<title>Pages and the menu (WittyModule) · WittyMediaServer</title>
 <meta name="description" content="Home, each library, a title&#39;s page, Search and the main menu are described by the server, and every app draws them from that description. Two things follow.…">
 <link rel="canonical" href="https://wittymediaserver.com/docs/pages/">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="WittyMediaServer">
-<meta property="og:title" content="Pages and the menu">
+<meta property="og:title" content="Pages and the menu (WittyModule)">
 <meta property="og:description" content="Home, each library, a title&#39;s page, Search and the main menu are described by the server, and every app draws them from that description. Two things follow.…">
 <meta property="og:url" content="https://wittymediaserver.com/docs/pages/">
 <meta property="og:image" content="https://wittymediaserver.com/images/brand/social.png">
@@ -23,9 +23,10 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=7208149007">
 <link rel="manifest" href="/site.webmanifest">
 <link rel="alternate" type="application/atom+xml" title="WittyMediaServer news" href="/news/feed.xml">
-<link rel="stylesheet" href="/assets/site.c41f676c84.css">
+<link rel="stylesheet" href="/assets/site.800a641262.css">
 <script>(function(){var t,d=document.documentElement;try{t=localStorage.getItem('wms-site-theme')}catch(e){}if(!t)t=matchMedia('(prefers-color-scheme: light)').matches?'light':'default';d.dataset.theme=t;d.classList.add('js');if(location.pathname==='/download/'&&/^#(server|client|docker|upgrade|checks|channels|get-|app-)/.test(location.hash))location.replace('/download/server-client/'+location.hash);try{var c=localStorage.getItem('wms-site-channel');if(/^(stable|beta|alpha|testing|nightly)$/.test(c)){d.dataset.channel=c;var p=location.pathname,m=p.match(/^\/download\/(server-client|reader|player|renamer|relay)\/$/);if(m)location.replace((m[1]==='server-client'?'/download/':p)+c+'/'+location.search+location.hash)}}catch(e){}var m=document.querySelector('meta[name=theme-color]'),b=getComputedStyle(d).getPropertyValue('--bg').trim();if(m&&b)m.content=b})()</script>
-<script src="/assets/site.7a545f8219.js" defer></script>
+<script src="/assets/site.81b2d0b806.js" defer></script>
+<link rel="stylesheet" href="/docs/apps.css?v=1485a2ef">
 </head>
 <body>
 <a class="skip" href="#main">Skip to the content</a>
@@ -66,115 +67,43 @@
 </div>
 <main id="main">
 
-<div class="wrap docs-layout has-toc">
+<div class="wrap docs-layout app-wittymodule has-toc">
   <nav class="docs-side" aria-label="Guides">
-    <a class="docs-all" href="/docs/#release-guides"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>All guides</a>
-    <div class="docs-nav-group">
-      <h2>Start here</h2>
-      <ul><li><a href="/docs/getting-started/">Getting started</a></li><li><a href="/docs/hardware/">What hardware it needs</a></li><li><a href="/docs/install/">Installing WittyMediaServer</a></li><li><a href="/docs/first-time-setup/">First-time setup, step by step</a></li><li><a href="/docs/apps/">Apps and devices</a></li><li><a href="/docs/accounts/">Accounts and profiles</a></li><li><a href="/docs/profiles/">Profiles and parental controls</a></li><li><a href="/docs/troubleshooting/">Troubleshooting</a></li></ul>
-    </div>
-    <div class="docs-nav-group">
-      <h2>Docker and NAS</h2>
-      <ul><li><a href="/docs/docker/">Docker</a></li><li><a href="/docs/docker-linux/">Docker on a Linux machine</a></li><li><a href="/docs/docker-synology/">Docker on a Synology NAS</a></li><li><a href="/docs/docker-qnap/">Docker on a QNAP NAS</a></li><li><a href="/docs/docker-unraid/">Docker on Unraid</a></li><li><a href="/docs/docker-truenas/">Docker on TrueNAS SCALE</a></li><li><a href="/docs/docker-asustor/">Docker on an Asustor NAS</a></li><li><a href="/docs/docker-ugreen/">Docker on a UGREEN NAS</a></li></ul>
-    </div>
-    <div class="docs-nav-group">
-      <h2>Watching and listening</h2>
-      <ul><li><a href="/docs/playing/">Watching and listening</a></li><li><a href="/docs/syncplay/">Watch parties</a></li><li><a href="/docs/music/">Music, audiobooks and podcasts</a></li><li><a href="/docs/lyrics-karaoke/">Lyrics and karaoke</a></li><li><a href="/docs/books/">Books, PDFs and comics</a></li><li><a href="/docs/photos/">Photos</a></li><li><a href="/docs/creator-videos/">Creator videos, music videos and concerts</a></li><li><a href="/docs/shorts/">Vertical videos</a></li><li><a href="/docs/collections/">Collections, radio and Your year</a></li></ul>
-    </div>
-    <div class="docs-nav-group">
-      <h2>Libraries</h2>
-      <ul><li><a href="/docs/libraries/">Libraries</a></li><li><a href="/docs/media-types/">What each media type supports</a></li><li><a href="/docs/supported-formats/">Supported formats</a></li><li><a href="/docs/metadata/">Where details come from</a></li><li><a href="/docs/fixing-metadata/">Fixing wrong details</a></li><li><a href="/docs/metadata-folder/">The metadata folder</a></li></ul>
-    </div>
-    <div class="docs-nav-group">
-      <h2>Discs</h2>
-      <ul><li><a href="/docs/dvd/">DVDs</a></li><li><a href="/docs/bluray/">Blu-rays</a></li><li><a href="/docs/diagnoser/">WittyDiagnoser</a></li></ul>
-    </div>
-    <div class="docs-nav-group">
-      <h2>Games</h2>
-      <ul><li><a href="/docs/games/">Games</a></li><li><a href="/docs/game-rigs/">Game PCs</a></li></ul>
-    </div>
-    <div class="docs-nav-group">
-      <h2>TV</h2>
-      <ul><li><a href="/docs/tv/">TV shows</a></li><li><a href="/docs/channels/">Channels and live TV</a></li></ul>
-    </div>
-    <div class="docs-nav-group">
-      <h2>Settings</h2>
-      <ul><li><a href="/docs/settings/">Settings tour</a></li><li><a href="/docs/module-store/">Modules and the store</a></li><li><a href="/docs/themes/">Themes</a></li></ul>
-    </div>
-    <div class="docs-nav-group">
-      <h2>Running a server</h2>
-      <ul><li><a href="/docs/remote/">Remote access</a></li><li><a href="/docs/backup/">Backup and restore</a></li><li><a href="/docs/repair/">Repair</a></li><li><a href="/docs/transcoding/">Live transcoding</a></li><li><a href="/docs/library-transcoding/">Library transcoding</a></li><li><a href="/docs/tdarr/">Using Tdarr</a></li><li><a href="/docs/tasks/">Background tasks</a></li><li><a href="/docs/stats/">Server statistics</a></li><li><a href="/docs/logging/">Logs</a></li><li><a href="/docs/config/">Config file and folders</a></li><li><a href="/docs/reference/">Command line reference</a></li><li><a href="/docs/uninstall/">Uninstalling WittyMediaServer</a></li></ul>
-    </div>
-    <div class="docs-nav-group">
-      <h2>For developers</h2>
-      <ul><li><a href="/docs/pages/" aria-current="page">Pages and the menu</a></li><li><a href="/docs/sdui/">Server-Driven UI (SDUI)</a></li><li><a href="/docs/sdui-modules/">Modules in server-driven UI</a></li><li><a href="/docs/remote-protocol/">Remote Protocol</a></li><li><a href="/docs/p2p/">Private connections</a></li><li><a href="/docs/gaming-stream/">Games: one stream for every device</a></li><li><a href="/docs/performance/">Performance</a></li><li><a href="/docs/ffmpeg-benchmark/">Measuring FFmpeg</a></li><li><a href="/docs/macos/">Working on a Mac</a></li><li><a href="/docs/brand/">The family&#39;s logo: orbitw</a></li></ul>
-    </div>
-    <div class="docs-nav-group">
-      <h2>More guides</h2>
-      <ul><li><a href="/docs/data-folder/">The data folder</a></li><li><a href="/docs/live-tv/">Live TV: tuners, IPTV and the guide</a></li><li><a href="/docs/minimum-hardware/">Minimum hardware</a></li><li><a href="/docs/modules-api6/">Module API 6: a module owns its whole feature</a></li><li><a href="/docs/notifications/">Notifications</a></li><li><a href="/docs/post-update-setup/">Post-update setup</a></li><li><a href="/docs/settings-menu/">The settings menu</a></li><li><a href="/docs/setup-flow/">First-time setup: the flow</a></li><li><a href="/docs/translation/">Translation</a></li><li><a href="/docs/tv-mode/">TV mode: what a television offers</a></li><li><a href="/docs/ui-platforms/">One fix, every screen</a></li></ul>
-    </div>
+    <a class="docs-all" href="/docs/"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>All apps</a>
+    <p class="docs-app app-wittymodule"><img class="app-ico" src="/images/modules/wittymodule.png" alt="" width="32" height="32" decoding="async"><span>WittyModule<small>Alpha</small></span></p>
+    <div class="docs-nav-group"><ul><li><a href="/docs/wittymodule/">Overview</a></li></ul></div>
+    <div class="docs-nav-group"><h2>Guides</h2><ul><li><a href="/docs/modules-api6/">Module API 6: a module owns its whole feature</a></li><li><a href="/docs/pages/" aria-current="page">Pages and the menu</a></li><li><a href="/docs/sdui/">Server-Driven UI (SDUI)</a></li><li><a href="/docs/sdui-modules/">Modules in server-driven UI</a></li><li><a href="/docs/wittymodule/spec/">The WittyMediaServer module specification</a></li></ul></div>
   </nav>
   <article class="doc">
     <details class="docs-menu">
-      <summary><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 7h16M4 12h16M4 17h16"/></svg><span>Guides</span><span class="here">For developers</span></summary>
+      <summary><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 7h16M4 12h16M4 17h16"/></svg><span>Guides</span><span class="here">WittyModule</span></summary>
       <nav aria-label="Guides">
-        <a class="docs-all" href="/docs/#release-guides"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>All guides</a>
-        <div class="docs-nav-group">
-      <h2>Start here</h2>
-      <ul><li><a href="/docs/getting-started/">Getting started</a></li><li><a href="/docs/hardware/">What hardware it needs</a></li><li><a href="/docs/install/">Installing WittyMediaServer</a></li><li><a href="/docs/first-time-setup/">First-time setup, step by step</a></li><li><a href="/docs/apps/">Apps and devices</a></li><li><a href="/docs/accounts/">Accounts and profiles</a></li><li><a href="/docs/profiles/">Profiles and parental controls</a></li><li><a href="/docs/troubleshooting/">Troubleshooting</a></li></ul>
-    </div>
-    <div class="docs-nav-group">
-      <h2>Docker and NAS</h2>
-      <ul><li><a href="/docs/docker/">Docker</a></li><li><a href="/docs/docker-linux/">Docker on a Linux machine</a></li><li><a href="/docs/docker-synology/">Docker on a Synology NAS</a></li><li><a href="/docs/docker-qnap/">Docker on a QNAP NAS</a></li><li><a href="/docs/docker-unraid/">Docker on Unraid</a></li><li><a href="/docs/docker-truenas/">Docker on TrueNAS SCALE</a></li><li><a href="/docs/docker-asustor/">Docker on an Asustor NAS</a></li><li><a href="/docs/docker-ugreen/">Docker on a UGREEN NAS</a></li></ul>
-    </div>
-    <div class="docs-nav-group">
-      <h2>Watching and listening</h2>
-      <ul><li><a href="/docs/playing/">Watching and listening</a></li><li><a href="/docs/syncplay/">Watch parties</a></li><li><a href="/docs/music/">Music, audiobooks and podcasts</a></li><li><a href="/docs/lyrics-karaoke/">Lyrics and karaoke</a></li><li><a href="/docs/books/">Books, PDFs and comics</a></li><li><a href="/docs/photos/">Photos</a></li><li><a href="/docs/creator-videos/">Creator videos, music videos and concerts</a></li><li><a href="/docs/shorts/">Vertical videos</a></li><li><a href="/docs/collections/">Collections, radio and Your year</a></li></ul>
-    </div>
-    <div class="docs-nav-group">
-      <h2>Libraries</h2>
-      <ul><li><a href="/docs/libraries/">Libraries</a></li><li><a href="/docs/media-types/">What each media type supports</a></li><li><a href="/docs/supported-formats/">Supported formats</a></li><li><a href="/docs/metadata/">Where details come from</a></li><li><a href="/docs/fixing-metadata/">Fixing wrong details</a></li><li><a href="/docs/metadata-folder/">The metadata folder</a></li></ul>
-    </div>
-    <div class="docs-nav-group">
-      <h2>Discs</h2>
-      <ul><li><a href="/docs/dvd/">DVDs</a></li><li><a href="/docs/bluray/">Blu-rays</a></li><li><a href="/docs/diagnoser/">WittyDiagnoser</a></li></ul>
-    </div>
-    <div class="docs-nav-group">
-      <h2>Games</h2>
-      <ul><li><a href="/docs/games/">Games</a></li><li><a href="/docs/game-rigs/">Game PCs</a></li></ul>
-    </div>
-    <div class="docs-nav-group">
-      <h2>TV</h2>
-      <ul><li><a href="/docs/tv/">TV shows</a></li><li><a href="/docs/channels/">Channels and live TV</a></li></ul>
-    </div>
-    <div class="docs-nav-group">
-      <h2>Settings</h2>
-      <ul><li><a href="/docs/settings/">Settings tour</a></li><li><a href="/docs/module-store/">Modules and the store</a></li><li><a href="/docs/themes/">Themes</a></li></ul>
-    </div>
-    <div class="docs-nav-group">
-      <h2>Running a server</h2>
-      <ul><li><a href="/docs/remote/">Remote access</a></li><li><a href="/docs/backup/">Backup and restore</a></li><li><a href="/docs/repair/">Repair</a></li><li><a href="/docs/transcoding/">Live transcoding</a></li><li><a href="/docs/library-transcoding/">Library transcoding</a></li><li><a href="/docs/tdarr/">Using Tdarr</a></li><li><a href="/docs/tasks/">Background tasks</a></li><li><a href="/docs/stats/">Server statistics</a></li><li><a href="/docs/logging/">Logs</a></li><li><a href="/docs/config/">Config file and folders</a></li><li><a href="/docs/reference/">Command line reference</a></li><li><a href="/docs/uninstall/">Uninstalling WittyMediaServer</a></li></ul>
-    </div>
-    <div class="docs-nav-group">
-      <h2>For developers</h2>
-      <ul><li><a href="/docs/pages/" aria-current="page">Pages and the menu</a></li><li><a href="/docs/sdui/">Server-Driven UI (SDUI)</a></li><li><a href="/docs/sdui-modules/">Modules in server-driven UI</a></li><li><a href="/docs/remote-protocol/">Remote Protocol</a></li><li><a href="/docs/p2p/">Private connections</a></li><li><a href="/docs/gaming-stream/">Games: one stream for every device</a></li><li><a href="/docs/performance/">Performance</a></li><li><a href="/docs/ffmpeg-benchmark/">Measuring FFmpeg</a></li><li><a href="/docs/macos/">Working on a Mac</a></li><li><a href="/docs/brand/">The family&#39;s logo: orbitw</a></li></ul>
-    </div>
-    <div class="docs-nav-group">
-      <h2>More guides</h2>
-      <ul><li><a href="/docs/data-folder/">The data folder</a></li><li><a href="/docs/live-tv/">Live TV: tuners, IPTV and the guide</a></li><li><a href="/docs/minimum-hardware/">Minimum hardware</a></li><li><a href="/docs/modules-api6/">Module API 6: a module owns its whole feature</a></li><li><a href="/docs/notifications/">Notifications</a></li><li><a href="/docs/post-update-setup/">Post-update setup</a></li><li><a href="/docs/settings-menu/">The settings menu</a></li><li><a href="/docs/setup-flow/">First-time setup: the flow</a></li><li><a href="/docs/translation/">Translation</a></li><li><a href="/docs/tv-mode/">TV mode: what a television offers</a></li><li><a href="/docs/ui-platforms/">One fix, every screen</a></li></ul>
-    </div>
+        <a class="docs-all" href="/docs/"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>All apps</a>
+    <p class="docs-app app-wittymodule"><img class="app-ico" src="/images/modules/wittymodule.png" alt="" width="32" height="32" decoding="async"><span>WittyModule<small>Alpha</small></span></p>
+    <div class="docs-nav-group"><ul><li><a href="/docs/wittymodule/">Overview</a></li></ul></div>
+    <div class="docs-nav-group"><h2>Guides</h2><ul><li><a href="/docs/modules-api6/">Module API 6: a module owns its whole feature</a></li><li><a href="/docs/pages/" aria-current="page">Pages and the menu</a></li><li><a href="/docs/sdui/">Server-Driven UI (SDUI)</a></li><li><a href="/docs/sdui-modules/">Modules in server-driven UI</a></li><li><a href="/docs/wittymodule/spec/">The WittyMediaServer module specification</a></li></ul></div>
       </nav>
     </details>
     <header class="doc-head">
-      <p class="eyebrow"><a href="/docs/">Docs</a><span aria-hidden="true">/</span><a href="/docs/#dev">For developers</a></p>
+      <p class="doc-crumb"><a href="/docs/">Docs</a><span aria-hidden="true">/</span><a href="/docs/wittymodule/" class="app-wittymodule"><img class="app-ico" src="/images/modules/wittymodule.png" alt="" width="22" height="22" decoding="async">WittyModule</a><span aria-hidden="true">/</span><span class="last">Alpha</span></p>
       <h1 id="pages-and-the-menu">Pages and the menu</h1>
       <p class="lead">Home, each library, a title’s page, Search and the main menu are described by the server, and every app draws them from that description. Two things follow. Anyone can arrange a page for themselves (<strong>Customize this page</strong>), and an administrator can change what the pages and the menu hold for everyone (<strong>Settings → Pages &amp; menu</strong>). Settings itself is not one of these pages: it stays as it is.</p>
       <div class="meta">
+        <span>4 min read</span>
         <span>Changed <time datetime="2026-11-12">November 12, 2026</time></span>
         <a href="https://github.com/wittywilla/WittyMediaServer/edit/alpha/docs/PAGES.md" rel="noopener"><svg class="i gh-mark" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" stroke="none" d="M10.226 17.284c-2.965-.36-5.054-2.493-5.054-5.256 0-1.123.404-2.336 1.078-3.144-.292-.741-.247-2.314.09-2.965.898-.112 2.111.36 2.83 1.01.853-.269 1.752-.404 2.853-.404 1.1 0 1.999.135 2.807.382.696-.629 1.932-1.1 2.83-.988.315.606.36 2.179.067 2.942.72.854 1.101 2 1.101 3.167 0 2.763-2.089 4.852-5.098 5.234.763.494 1.28 1.572 1.28 2.807v2.336c0 .674.561 1.056 1.235.786 4.066-1.55 7.255-5.615 7.255-10.646C23.5 6.188 18.334 1 11.978 1 5.62 1 .5 6.188.5 12.545c0 4.986 3.167 9.12 7.435 10.669.606.225 1.19-.18 1.19-.786V20.63a2.9 2.9 0 0 1-1.078.224c-1.483 0-2.359-.808-2.987-2.313-.247-.607-.517-.966-1.034-1.033-.27-.023-.359-.135-.359-.27 0-.27.45-.471.898-.471.652 0 1.213.404 1.797 1.235.45.651.921.943 1.483.943.561 0 .92-.202 1.437-.719.382-.381.674-.718.944-.943"/></svg>Edit on GitHub</a>
       </div>
-      <div class="docs-ver"><span class="ver-pick"><label class="sr-only" for="docs-ver">Docs version</label><select id="docs-ver" data-docs-pick title="Docs version"><option value="/docs/next/" data-id="testing">Testing guides</option><option value="/docs/pages/" data-id="release" selected>0.9.5-alpha guides</option></select></span><noscript><a href="/docs/next/">Testing guides</a> <a href="/docs/pages/" aria-current="true">0.9.5-alpha guides</a></noscript></div>
-      <p class="docs-describes">This guide describes 0.9.5-alpha, the published release. It has no testing version: <a href="/docs/next/" data-docs-version="testing">see all testing guides</a>.</p>
+      <div class="ver-box" role="group" aria-label="Version of these docs">
+    <div class="ver-step"><span class="ver-label"><b aria-hidden="true">1</b>Branch</span>
+      <ul class="ver-branches"><li><span class="off">Testing<span class="sr-only">, nothing here yet</span></span></li><li><span class="off">Nightly<span class="sr-only">, nothing here yet</span></span></li><li><a href="/docs/pages/" aria-current="true">Alpha</a></li><li><span class="off">Beta<span class="sr-only">, nothing here yet</span></span></li><li><span class="off">Stable<span class="sr-only">, nothing here yet</span></span></li></ul></div>
+    <div class="ver-step"><label class="ver-label" for="ver-release"><b aria-hidden="true">2</b>Release</label>
+      <select id="ver-release" data-ver-release><option value="/docs/pages/" selected>0.6.0, November 29, 2026 (current)</option><option value="/docs/wittymodule/0.5.6/">0.5.6, November 23, 2026</option><option value="/docs/wittymodule/0.5.5/">0.5.5, November 23, 2026</option><option value="/docs/wittymodule/0.5.4/">0.5.4, November 14, 2026</option><option value="/docs/wittymodule/0.5.3/">0.5.3, November 14, 2026</option><option value="/docs/wittymodule/0.5.2/">0.5.2, November 14, 2026</option><option value="/docs/wittymodule/0.5.1/">0.5.1, November 14, 2026</option><option value="/docs/wittymodule/0.5.0/">0.5.0, November 14, 2026</option><option value="/docs/wittymodule/0.4.0/">0.4.0, November 13, 2026</option></select>
+      <noscript><ul class="ver-all"><li><a href="/docs/pages/" aria-current="true">0.6.0, November 29, 2026 (current)</a></li><li><a href="/docs/wittymodule/0.5.6/">0.5.6, November 23, 2026</a></li><li><a href="/docs/wittymodule/0.5.5/">0.5.5, November 23, 2026</a></li><li><a href="/docs/wittymodule/0.5.4/">0.5.4, November 14, 2026</a></li><li><a href="/docs/wittymodule/0.5.3/">0.5.3, November 14, 2026</a></li><li><a href="/docs/wittymodule/0.5.2/">0.5.2, November 14, 2026</a></li><li><a href="/docs/wittymodule/0.5.1/">0.5.1, November 14, 2026</a></li><li><a href="/docs/wittymodule/0.5.0/">0.5.0, November 14, 2026</a></li><li><a href="/docs/wittymodule/0.4.0/">0.4.0, November 13, 2026</a></li></ul></noscript></div>
+  </div>
+      <aside class="ab ab-note warning ver-note"><p class="ab-title">This version won’t get fixes</p>
+    <p><strong>WittyModule 0.6.0</strong> is the newest Alpha release, but it’s written in Go, and the project is being rewritten in Rust. Bugs are expected in it.</p>
+    <p>Problems in this version, and mistakes in its documentation, won’t be fixed. If the same problem is in a current release written in Rust, please report it.</p>
+    <div class="btn-row"><a class="btn" href="https://github.com/wittywilla/WittyMediaServer/issues" rel="noopener"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg>Report a bug</a></div></aside>
     </header>
     <details class="doc-toc-small">
       <summary><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M9 6h11M9 12h11M9 18h11M4.5 6h.01M4.5 12h.01M4.5 18h.01"/></svg>On this page</summary>
@@ -190,7 +119,7 @@
 <p><strong>Not offered it?</strong> Whoever manages your profile can turn rearranging off (<strong>Settings → Profiles → Limits → What they can do → Rearrange pages for themselves</strong>), an administrator can turn it off for a page, or for the whole server. What you had arranged is kept, and comes back if it is turned on again.</p>
 <h2 id="change-pages-for-everyone">Change pages for everyone<a class="h-anchor" href="#change-pages-for-everyone" aria-hidden="true" tabindex="-1">#</a></h2>
 <p><strong>Settings → Pages &amp; menu</strong>, for administrators. Nothing you do here reaches anyone until you publish it.</p>
-<ol><li><strong>Pages</strong> lists every page: the built-in ones, the ones you changed and the ones you made. Open one to edit it, or choose <strong>New page</strong>.</li><li>In a page, the list at the left is its sections, top to bottom. <strong>Add</strong> offers every kind of section with a line about what it is; <strong>Ready-made</strong> offers finished ones (Continue watching, a Top 10, a row for one genre). Drag sections to reorder them, or use the arrow keys or the Move buttons.</li><li>Select a section to set it up. Every field says what it does. <strong>Shows</strong> is where its items come from (recently added in a library, a genre, a collection); <strong>Only when</strong> limits it to some profiles, devices or times of day.</li><li>Problems are listed as you go, each beside the field it is about, with what to do; where the fix is mechanical, a button beside it does it (<strong>Remove it</strong>, <strong>Move it to the end</strong>, <strong>Use the default</strong> and the like). Changes stay in the editor until <strong>Save to draft</strong>; <strong>Undo</strong> and <strong>Redo</strong> step through them.</li><li><strong>Preview</strong> shows the page as a phone, a tablet, a desktop window and a television draw it. <strong>Open the draft in the app</strong> shows you, and only you, the whole app with your draft in place.</li><li><strong>Publish</strong> makes the draft what everyone gets. <strong>Discard draft</strong> throws it away.</li></ol>
+<ol class="doc-steps"><li><strong>Pages</strong> lists every page: the built-in ones, the ones you changed and the ones you made. Open one to edit it, or choose <strong>New page</strong>.</li><li>In a page, the list at the left is its sections, top to bottom. <strong>Add</strong> offers every kind of section with a line about what it is; <strong>Ready-made</strong> offers finished ones (Continue watching, a Top 10, a row for one genre). Drag sections to reorder them, or use the arrow keys or the Move buttons.</li><li>Select a section to set it up. Every field says what it does. <strong>Shows</strong> is where its items come from (recently added in a library, a genre, a collection); <strong>Only when</strong> limits it to some profiles, devices or times of day.</li><li>Problems are listed as you go, each beside the field it is about, with what to do; where the fix is mechanical, a button beside it does it (<strong>Remove it</strong>, <strong>Move it to the end</strong>, <strong>Use the default</strong> and the like). Changes stay in the editor until <strong>Save to draft</strong>; <strong>Undo</strong> and <strong>Redo</strong> step through them.</li><li><strong>Preview</strong> shows the page as a phone, a tablet, a desktop window and a television draw it. <strong>Open the draft in the app</strong> shows you, and only you, the whole app with your draft in place.</li><li><strong>Publish</strong> makes the draft what everyone gets. <strong>Discard draft</strong> throws it away.</li></ol>
 <p>Also there:</p>
 <ul><li><strong>The menu</strong>: which entries the main menu has, in what order, and where each sits on a phone, a tablet, a desktop and a television. Settings can be moved, never removed.</li><li><strong>Variants</strong>: a page for some people only. <strong>Add a variant, starting from the page’s sections</strong> (or <strong>Add an empty variant</strong>), give it a condition (for Kids profiles, for televisions), and <strong>Edit its sections</strong>; it replaces the page’s sections when the condition holds.</li><li><strong>Reset to default</strong> on a built-in page you changed brings the built-in one back, including whatever a later version of the server improves in it.</li><li><strong>History</strong> keeps the last ten published versions, says what changed between two, and can go back to one.</li><li><strong>Export</strong> saves a page, or everything, as a file; <strong>Import</strong> reads one, showing what would change before anything does.</li><li><strong>JSON</strong>, for people who want it: the page as text, checked before it is applied.</li></ul>
 <p>If someone else publishes while you are editing, you are told when you save, and can read their version and make your change again.</p>
@@ -201,14 +130,14 @@
 <p>&lt;sub&gt;WittyMediaServer documentation&lt;/sub&gt;</p>
     </div>
     <nav class="doc-pager" aria-label="Previous and next guides">
-      <a class="card prev" href="/docs/uninstall/" rel="prev"><span class="label"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>Previous</span><strong>Uninstalling WittyMediaServer</strong></a>
+      <a class="card prev" href="/docs/modules-api6/" rel="prev"><span class="label"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>Previous</span><strong>Module API 6: a module owns its whole feature</strong></a>
       <a class="card next" href="/docs/sdui/" rel="next"><span class="label">Next<svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span><strong>Server-Driven UI (SDUI)</strong></a>
     </nav>
     <p class="doc-foot muted">Made from <a href="https://github.com/wittywilla/WittyMediaServer/blob/alpha/docs/PAGES.md" rel="noopener">docs/PAGES.md</a> in the server’s repository. <a href="https://github.com/wittywilla/WittyMediaServer/edit/alpha/docs/PAGES.md" rel="noopener">Suggest a change</a> or <a href="https://github.com/wittywilla/WittyMediaServer/issues" rel="noopener">tell us what’s unclear</a>.</p>
   </article>
   <aside class="doc-toc" aria-labelledby="toc-title">
     <h2 id="toc-title">On this page</h2>
-    <nav aria-label="On this page"><ol><li><a href="#customise-a-page-for-yourself">Customize a page for yourself</a></li><li><a href="#change-pages-for-everyone">Change pages for everyone</a></li><li><a href="#what-the-pages-are-made-of">What the pages are made of</a></li></ol></nav>
+    <nav aria-label="On this page" data-toc><ol><li><a href="#customise-a-page-for-yourself">Customize a page for yourself</a></li><li><a href="#change-pages-for-everyone">Change pages for everyone</a></li><li><a href="#what-the-pages-are-made-of">What the pages are made of</a></li></ol></nav>
   </aside>
 </div>
 </main>

@@ -6,12 +6,12 @@
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-mCLPYdaroqSlRGm1XNLwexQjh1CCT8cTa8EvYfGmjhM='; style-src 'self'; img-src 'self' data:; connect-src 'self' https://api.github.com https://raw.githubusercontent.com; font-src 'self'; base-uri 'self'; form-action 'none'; object-src 'none'; manifest-src 'self'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Docs · WittyMediaServer</title>
-<meta name="description" content="Guides to installing, setting up and running WittyMediaServer, from your first film to remote access, backups and the command line.">
+<meta name="description" content="Documentation for every WittyMediaServer app and module: the server, the client apps, discs, games, books, TV and more.">
 <link rel="canonical" href="https://wittymediaserver.com/docs/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="WittyMediaServer">
 <meta property="og:title" content="Docs">
-<meta property="og:description" content="Guides to installing, setting up and running WittyMediaServer, from your first film to remote access, backups and the command line.">
+<meta property="og:description" content="Documentation for every WittyMediaServer app and module: the server, the client apps, discs, games, books, TV and more.">
 <meta property="og:url" content="https://wittymediaserver.com/docs/">
 <meta property="og:image" content="https://wittymediaserver.com/images/brand/social.png">
 <meta name="twitter:card" content="summary_large_image">
@@ -23,9 +23,10 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=7208149007">
 <link rel="manifest" href="/site.webmanifest">
 <link rel="alternate" type="application/atom+xml" title="WittyMediaServer news" href="/news/feed.xml">
-<link rel="stylesheet" href="/assets/site.c41f676c84.css">
+<link rel="stylesheet" href="/assets/site.800a641262.css">
 <script>(function(){var t,d=document.documentElement;try{t=localStorage.getItem('wms-site-theme')}catch(e){}if(!t)t=matchMedia('(prefers-color-scheme: light)').matches?'light':'default';d.dataset.theme=t;d.classList.add('js');if(location.pathname==='/download/'&&/^#(server|client|docker|upgrade|checks|channels|get-|app-)/.test(location.hash))location.replace('/download/server-client/'+location.hash);try{var c=localStorage.getItem('wms-site-channel');if(/^(stable|beta|alpha|testing|nightly)$/.test(c)){d.dataset.channel=c;var p=location.pathname,m=p.match(/^\/download\/(server-client|reader|player|renamer|relay)\/$/);if(m)location.replace((m[1]==='server-client'?'/download/':p)+c+'/'+location.search+location.hash)}}catch(e){}var m=document.querySelector('meta[name=theme-color]'),b=getComputedStyle(d).getPropertyValue('--bg').trim();if(m&&b)m.content=b})()</script>
-<script src="/assets/site.7a545f8219.js" defer></script>
+<script src="/assets/site.81b2d0b806.js" defer></script>
+<link rel="stylesheet" href="/docs/apps.css?v=1485a2ef">
 </head>
 <body>
 <a class="skip" href="#main">Skip to the content</a>
@@ -66,617 +67,219 @@
 </div>
 <main id="main">
 
-<div class="docs-panels">
+<div class="dk-room" data-docks>
+<div class="dk-glow" aria-hidden="true"></div>
 <header class="page-head docs-head">
   <div class="wrap">
-    
     <p class="eyebrow">Docs</p>
-    <h1>Guides to WittyMediaServer</h1>
-    <p class="lead">Choose the version you have. Each guide says which one it describes.</p>
-    
-    <div class="btn-row"><div class="docs-ver"><span class="ver-pick"><label class="sr-only" for="docs-ver">Docs version</label><select id="docs-ver" data-docs-pick title="Docs version"><option value="#testing-guides" data-id="testing" selected>Testing guides</option><option value="#release-guides" data-id="release">0.9.5-alpha guides</option></select></span><noscript><a href="#testing-guides" aria-current="true">Testing guides</a> <a href="#release-guides">0.9.5-alpha guides</a></noscript></div></div>
+    <h1>Pick an app</h1>
+    <p class="lead">Each app and module has guides of its own. Gray ones are still to come.</p>
+    <div class="dk-find" data-find hidden>
+      <label class="search"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="6.5"/><path d="M20 20l-4.2-4.2"/></svg><span class="sr-only">Search every app and guide</span><input type="search" placeholder="Search every app and guide" autocomplete="off" spellcheck="false"></label>
+      <p class="sr-only" role="status" data-found></p>
+    </div>
   </div>
 </header>
-<section data-docs-panel="testing" id="testing-guides" aria-labelledby="testing-title">
-<div class="wrap docs-hub">
-  <div class="docs-panel-head">
-    <h2 id="testing-title">Testing version</h2>
-    <p>These guides describe the testing version, which isn’t released yet. They haven’t all been tried.</p>
+<div class="wrap dk-all">
+  <section class="dk-group" aria-labelledby="g-apps">
+    <h2 id="g-apps">Apps</h2>
+    <ul class="dk-row">
+      <li class="dk app-wittymediaserver" data-words="wittymediaserver the server: installing it, setting it up, and running it."><a href="/docs/wittymediaserver/"><span class="dk-ico"><img class="app-ico" src="/images/brand/server.svg" alt="" width="88" height="88" decoding="async"><span class="dk-shine" aria-hidden="true"></span></span><span class="dk-name">Witty<wbr>Media<wbr>Server</span><span class="dk-n">65 guides</span><span class="sr-only">: The server: installing it, setting it up, and running it.</span></a></li>
+      <li class="dk app-wittymediaclient" data-words="wittymediaclient the apps for phones, tablets, tvs and computers."><a href="/docs/wittymediaclient/"><span class="dk-ico"><img class="app-ico" src="/images/brand/client.svg" alt="" width="88" height="88" decoding="async"><span class="dk-shine" aria-hidden="true"></span></span><span class="dk-name">Witty<wbr>Media<wbr>Client</span><span class="dk-n">5 guides</span><span class="sr-only">: The apps for phones, tablets, TVs and computers.</span></a></li>
+      <li class="dk app-wittymediaplayer" data-words="wittymediaplayer the desktop player for discs and files."><a href="/docs/wittymediaplayer/"><span class="dk-ico"><img class="app-ico" src="/images/brand/player.svg" alt="" width="88" height="88" decoding="async"><span class="dk-shine" aria-hidden="true"></span></span><span class="dk-name">Witty<wbr>Media<wbr>Player</span><span class="dk-n">2 guides</span><span class="sr-only">: The desktop player for discs and files.</span></a></li>
+      <li class="dk app-wittyreader" data-words="wittyreader the desktop reader for books, pdfs and comics."><a href="/docs/wittyreader/"><span class="dk-ico"><img class="app-ico" src="/images/brand/reader.svg" alt="" width="88" height="88" decoding="async"><span class="dk-shine" aria-hidden="true"></span></span><span class="dk-name">Witty<wbr>Reader</span><span class="dk-n">2 guides</span><span class="sr-only">: The desktop reader for books, PDFs and comics.</span></a></li>
+      <li class="dk app-wittymediarenamer" data-words="wittymediarenamer proper names and details for your files."><a href="/docs/wittymediarenamer/"><span class="dk-ico"><img class="app-ico" src="/images/docs-apps/wittymediarenamer.svg" alt="" width="88" height="88" decoding="async"><span class="dk-shine" aria-hidden="true"></span></span><span class="dk-name">Witty<wbr>Media<wbr>Renamer</span><span class="dk-n">3 guides</span><span class="sr-only">: Proper names and details for your files.</span></a></li>
+      <li class="dk app-wittyrelay" data-words="wittyrelay a relay of your own, for reaching your server from away."><a href="/docs/wittyrelay/"><span class="dk-ico"><img class="app-ico" src="/images/docs-apps/wittyrelay.svg" alt="" width="88" height="88" decoding="async"><span class="dk-shine" aria-hidden="true"></span></span><span class="dk-name">Witty<wbr>Relay</span><span class="dk-n">7 guides</span><span class="sr-only">: A relay of your own, for reaching your server from away.</span></a></li>
+    </ul>
+  </section>
+  <section class="dk-group" aria-labelledby="g-discs">
+    <h2 id="g-discs">Discs</h2>
+    <ul class="dk-row">
+      <li class="dk app-wittydvd" data-words="wittydvd dvds with their real menus."><a href="/docs/wittydvd/"><span class="dk-ico"><img class="app-ico" src="/images/modules/wittydvd.png" alt="" width="88" height="88" decoding="async"><span class="dk-shine" aria-hidden="true"></span></span><span class="dk-name">Witty<wbr>DVD</span><span class="dk-n">5 guides</span><span class="sr-only">: DVDs with their real menus.</span></a></li>
+      <li class="dk app-wittybluray" data-words="wittybluray blu-rays with their real menus."><a href="/docs/wittybluray/"><span class="dk-ico"><img class="app-ico" src="/images/modules/wittybluray.png" alt="" width="88" height="88" decoding="async"><span class="dk-shine" aria-hidden="true"></span></span><span class="dk-name">Witty<wbr>Bluray</span><span class="dk-n">5 guides</span><span class="sr-only">: Blu-rays with their real menus.</span></a></li>
+      <li class="dk app-wittycd" data-words="wittycd audio cds, played the way a cd player does."><a href="/docs/wittycd/"><span class="dk-ico"><img class="app-ico" src="/images/modules/wittycd.png" alt="" width="88" height="88" decoding="async"><span class="dk-shine" aria-hidden="true"></span></span><span class="dk-name">Witty<wbr>CD</span><span class="dk-n">2 guides</span><span class="sr-only">: Audio CDs, played the way a CD player does.</span></a></li>
+      <li class="dk app-wittydisc" data-words="wittydisc the disc player and reader the disc modules share."><a href="/docs/wittydisc/"><span class="dk-ico"><img class="app-ico" src="/images/modules/wittydisc.png" alt="" width="88" height="88" decoding="async"><span class="dk-shine" aria-hidden="true"></span></span><span class="dk-name">Witty<wbr>Disc</span><span class="dk-n">5 guides</span><span class="sr-only">: The disc player and reader the disc modules share.</span></a></li>
+    </ul>
+  </section>
+  <section class="dk-group" aria-labelledby="g-reading">
+    <h2 id="g-reading">Reading</h2>
+    <ul class="dk-row">
+      <li class="dk app-wittyebook" data-words="wittyebook books, with your notes and your place."><a href="/docs/wittyebook/"><span class="dk-ico"><img class="app-ico" src="/images/modules/wittyebook.svg" alt="" width="88" height="88" decoding="async"><span class="dk-shine" aria-hidden="true"></span></span><span class="dk-name">Witty<wbr>Ebook</span><span class="dk-n">3 guides</span><span class="sr-only">: Books, with your notes and your place.</span></a></li>
+      <li class="dk app-wittypdf" data-words="wittypdf pdfs, with search, highlights and a pen."><a href="/docs/wittypdf/"><span class="dk-ico"><img class="app-ico" src="/images/modules/wittypdf.svg" alt="" width="88" height="88" decoding="async"><span class="dk-shine" aria-hidden="true"></span></span><span class="dk-name">Witty<wbr>PDF</span><span class="dk-n">3 guides</span><span class="sr-only">: PDFs, with search, highlights and a pen.</span></a></li>
+      <li class="dk app-wittycomics" data-words="wittycomics comics and manga."><a href="/docs/wittycomics/"><span class="dk-ico"><img class="app-ico" src="/images/modules/wittycomics.svg" alt="" width="88" height="88" decoding="async"><span class="dk-shine" aria-hidden="true"></span></span><span class="dk-name">Witty<wbr>Comics</span><span class="dk-n">3 guides</span><span class="sr-only">: Comics and manga.</span></a></li>
+      <li class="dk app-wittyink" data-words="wittyink highlights, notes and handwriting in every reader."><a href="/docs/wittyink/"><span class="dk-ico"><img class="app-ico" src="/images/modules/wittyink.svg" alt="" width="88" height="88" decoding="async"><span class="dk-shine" aria-hidden="true"></span></span><span class="dk-name">Witty<wbr>Ink</span><span class="dk-n">3 guides</span><span class="sr-only">: Highlights, notes and handwriting in every reader.</span></a></li>
+    </ul>
+  </section>
+  <section class="dk-group" aria-labelledby="g-games">
+    <h2 id="g-games">Games</h2>
+    <ul class="dk-row">
+      <li class="dk app-wittyplay" data-words="wittyplay your own console games, streamed from your server."><a href="/docs/wittyplay/"><span class="dk-ico"><img class="app-ico" src="/images/modules/wittyplay.svg" alt="" width="88" height="88" decoding="async"><span class="dk-shine" aria-hidden="true"></span></span><span class="dk-name">Witty<wbr>Play</span><span class="dk-n">4 guides</span><span class="sr-only">: Your own console games, streamed from your server.</span></a></li>
+      <li class="dk app-wittyrigs" data-words="wittyrigs your gaming pcs as libraries on the server."><a href="/docs/wittyrigs/"><span class="dk-ico"><img class="app-ico" src="/images/modules/wittyrigs.svg" alt="" width="88" height="88" decoding="async"><span class="dk-shine" aria-hidden="true"></span></span><span class="dk-name">Witty<wbr>Rigs</span><span class="dk-n">3 guides</span><span class="sr-only">: Your gaming PCs as libraries on the server.</span></a></li>
+      <li class="dk app-wittycouch" data-words="wittycouch your own gaming pc, played from somewhere else."><a href="/docs/wittycouch/"><span class="dk-ico"><img class="app-ico" src="/images/modules/wittycouch.svg" alt="" width="88" height="88" decoding="async"><span class="dk-shine" aria-hidden="true"></span></span><span class="dk-name">Witty<wbr>Couch</span><span class="dk-n">3 guides</span><span class="sr-only">: Your own gaming PC, played from somewhere else.</span></a></li>
+      <li class="dk app-wittycouchhost" data-words="wittycouch host the program that carries wittycouch’s game streams."><a href="/docs/wittycouchhost/"><span class="dk-ico"><img class="app-ico" src="/images/modules/wittycouchhost.png" alt="" width="88" height="88" decoding="async"><span class="dk-shine" aria-hidden="true"></span></span><span class="dk-name">Witty<wbr>Couch Host</span><span class="dk-n">3 guides</span><span class="sr-only">: The program that carries WittyCouch’s game streams.</span></a></li>
+      <li class="dk app-wittyplayapp undocumented" data-words="wittyplay app your games on your own device, without a server."><button type="button" popovertarget="none-wittyplayapp"><span class="dk-ico"><img class="app-ico" src="/images/docs-apps/wittyplayapp.svg" alt="" width="88" height="88" decoding="async"><span class="dk-shine" aria-hidden="true"></span></span><span class="dk-name">Witty<wbr>Play app</span><span class="dk-n">No docs yet</span></button></li>
+    </ul>
+  </section>
+  <section class="dk-group" aria-labelledby="g-media">
+    <h2 id="g-media">TV, music and photos</h2>
+    <ul class="dk-row">
+      <li class="dk app-wittytv" data-words="wittytv live tv and channels of your own, with a guide."><a href="/docs/wittytv/"><span class="dk-ico"><img class="app-ico" src="/images/docs-apps/wittytv.svg" alt="" width="88" height="88" decoding="async"><span class="dk-shine" aria-hidden="true"></span></span><span class="dk-name">Witty<wbr>TV</span><span class="dk-n">3 guides</span><span class="sr-only">: Live TV and channels of your own, with a guide.</span></a></li>
+      <li class="dk app-wittytuner" data-words="wittytuner tv tuners, iptv, guide data and recording."><a href="/docs/wittytuner/"><span class="dk-ico"><img class="app-ico" src="/images/modules/wittytuner.png" alt="" width="88" height="88" decoding="async"><span class="dk-shine" aria-hidden="true"></span></span><span class="dk-name">Witty<wbr>Tuner</span><span class="dk-n">4 guides</span><span class="sr-only">: TV tuners, IPTV, guide data and recording.</span></a></li>
+      <li class="dk app-wittyvisualizer" data-words="wittyvisualizer light shows that follow your music."><a href="/docs/wittyvisualizer/"><span class="dk-ico"><img class="app-ico" src="/images/modules/wittyvisualizer.svg" alt="" width="88" height="88" decoding="async"><span class="dk-shine" aria-hidden="true"></span></span><span class="dk-name">Witty<wbr>Visualizer</span><span class="dk-n">2 guides</span><span class="sr-only">: Light shows that follow your music.</span></a></li>
+      <li class="dk app-wittyphotos" data-words="wittyphotos your photos: timeline, albums and map."><a href="/docs/wittyphotos/"><span class="dk-ico"><img class="app-ico" src="/images/modules/wittyphotos.svg" alt="" width="88" height="88" decoding="async"><span class="dk-shine" aria-hidden="true"></span></span><span class="dk-name">Witty<wbr>Photos</span><span class="dk-n">3 guides</span><span class="sr-only">: Your photos: timeline, albums and map.</span></a></li>
+      <li class="dk app-wittyradio undocumented" data-words="wittyradio podcasts and internet radio."><button type="button" popovertarget="none-wittyradio"><span class="dk-ico"><img class="app-ico" src="/images/docs-apps/wittyradio.svg" alt="" width="88" height="88" decoding="async"><span class="dk-shine" aria-hidden="true"></span></span><span class="dk-name">Witty<wbr>Radio</span><span class="dk-n">No docs yet</span></button></li>
+      <li class="dk app-wittytube undocumented" data-words="wittytube a video site of your own."><button type="button" popovertarget="none-wittytube"><span class="dk-ico"><img class="app-ico" src="/images/docs-apps/wittytube.svg" alt="" width="88" height="88" decoding="async"><span class="dk-shine" aria-hidden="true"></span></span><span class="dk-name">Witty<wbr>Tube</span><span class="dk-n">No docs yet</span></button></li>
+    </ul>
+  </section>
+  <section class="dk-group" aria-labelledby="g-system">
+    <h2 id="g-system">System and developers</h2>
+    <ul class="dk-row">
+      <li class="dk app-wittystats" data-words="wittystats a statistics page you arrange yourself."><a href="/docs/wittystats/"><span class="dk-ico"><img class="app-ico" src="/images/modules/wittystats.svg" alt="" width="88" height="88" decoding="async"><span class="dk-shine" aria-hidden="true"></span></span><span class="dk-name">Witty<wbr>Stats</span><span class="dk-n">3 guides</span><span class="sr-only">: A statistics page you arrange yourself.</span></a></li>
+      <li class="dk app-wittyintegratedfilebrowser" data-words="wittyintegratedfilebrowser choosing the server’s folders from any device."><a href="/docs/wittyintegratedfilebrowser/"><span class="dk-ico"><img class="app-ico" src="/images/modules/wittyintegratedfilebrowser.svg" alt="" width="88" height="88" decoding="async"><span class="dk-shine" aria-hidden="true"></span></span><span class="dk-name">Witty<wbr>Integrated<wbr>File<wbr>Browser</span><span class="dk-n">2 guides</span><span class="sr-only">: Choosing the server’s folders from any device.</span></a></li>
+      <li class="dk app-wittymodule" data-words="wittymodule what the published modules are built with."><a href="/docs/wittymodule/"><span class="dk-ico"><img class="app-ico" src="/images/modules/wittymodule.png" alt="" width="88" height="88" decoding="async"><span class="dk-shine" aria-hidden="true"></span></span><span class="dk-name">Witty<wbr>Module</span><span class="dk-n">6 guides</span><span class="sr-only">: What the published modules are built with.</span></a></li>
+      <li class="dk app-wittymediasdk" data-words="wittymediasdk for developers: build a module of your own."><a href="/docs/wittymediasdk/"><span class="dk-ico"><img class="app-ico" src="/images/docs-apps/wittymediasdk.svg" alt="" width="88" height="88" decoding="async"><span class="dk-shine" aria-hidden="true"></span></span><span class="dk-name">Witty<wbr>Media<wbr>SDK</span><span class="dk-n">13 guides</span><span class="sr-only">: For developers: build a module of your own.</span></a></li>
+      <li class="dk app-wittymediaremotemedia undocumented" data-words="wittymediaremotemedia a nas’s folders as libraries on your server."><button type="button" popovertarget="none-wittymediaremotemedia"><span class="dk-ico"><img class="app-ico" src="/images/docs-apps/wittymediaremotemedia.svg" alt="" width="88" height="88" decoding="async"><span class="dk-shine" aria-hidden="true"></span></span><span class="dk-name">Witty<wbr>Media<wbr>Remote<wbr>Media</span><span class="dk-n">No docs yet</span></button></li>
+    </ul>
+  </section>
+  <section class="dk-hits" aria-labelledby="dk-hits-t" hidden>
+    <h2 id="dk-hits-t">Guides</h2>
+    <ul>
+      <li class="app-wittymediaserver" data-words="install install the server on the computer that holds your media. wittymediaserver"><a href="/docs/next/install/"><img class="app-ico" src="/images/brand/server.svg" alt="" width="36" height="36" decoding="async"><span><strong>Install</strong><small>WittyMediaServer · Testing version</small></span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+      <li class="app-wittymediaserver" data-words="first setup setup happens in a web browser, in six steps: welcome, your account, modules, your media, look and finish. wittymediaserver"><a href="/docs/next/first-setup/"><img class="app-ico" src="/images/brand/server.svg" alt="" width="36" height="36" decoding="async"><span><strong>First setup</strong><small>WittyMediaServer · Testing version</small></span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+      <li class="app-wittymediaserver" data-words="add your media your files stay where they are. wittymediaserver"><a href="/docs/next/add-media/"><img class="app-ico" src="/images/brand/server.svg" alt="" width="36" height="36" decoding="async"><span><strong>Add your media</strong><small>WittyMediaServer · Testing version</small></span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+      <li class="app-wittymediaserver" data-words="watch on a tv the app can find the server on your home network. wittymediaserver"><a href="/docs/next/tv/"><img class="app-ico" src="/images/brand/server.svg" alt="" width="36" height="36" decoding="async"><span><strong>Watch on a TV</strong><small>WittyMediaServer · Testing version</small></span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+      <li class="app-wittytuner" data-words="live tv live tv comes from the wittytuner module. wittytuner"><a href="/docs/next/live-tv/"><img class="app-ico" src="/images/modules/wittytuner.png" alt="" width="36" height="36" decoding="async"><span><strong>Live TV</strong><small>WittyTuner · Testing version</small></span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+      <li class="app-wittydvd" data-words="discs disc images and disc folders play with the right module: wittydvd for dvds, wittybluray for blu-rays, wittycd for audio cd images. wittydvd"><a href="/docs/next/discs/"><img class="app-ico" src="/images/modules/wittydvd.png" alt="" width="36" height="36" decoding="async"><span><strong>Discs</strong><small>WittyDVD · Testing version</small></span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+      <li class="app-wittyplay" data-words="games play your own console games in a browser or the app. wittyplay"><a href="/docs/next/games/"><img class="app-ico" src="/images/modules/wittyplay.svg" alt="" width="36" height="36" decoding="async"><span><strong>Games</strong><small>WittyPlay · Testing version</small></span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+      <li class="app-wittymediaserver" data-words="away from home use your server from your phone, tv or laptop when you are somewhere else. wittymediaserver"><a href="/docs/next/away-from-home/"><img class="app-ico" src="/images/brand/server.svg" alt="" width="36" height="36" decoding="async"><span><strong>Away from home</strong><small>WittyMediaServer · Testing version</small></span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+      <li class="app-wittymediaserver" data-words="backups a backup is one zip file with your libraries, settings, accounts and watch history. wittymediaserver"><a href="/docs/next/backups/"><img class="app-ico" src="/images/brand/server.svg" alt="" width="36" height="36" decoding="async"><span><strong>Backups</strong><small>WittyMediaServer · Testing version</small></span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+      <li class="app-wittymediaserver" data-words="upgrade from an earlier beta setup can bring your earlier server&#39;s things over. wittymediaserver"><a href="/docs/next/upgrade/"><img class="app-ico" src="/images/brand/server.svg" alt="" width="36" height="36" decoding="async"><span><strong>Upgrade from an earlier beta</strong><small>WittyMediaServer · Testing version</small></span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+      <li class="app-wittymediaserver" data-words="when something goes wrong start with settings → repair. wittymediaserver"><a href="/docs/next/troubleshooting/"><img class="app-ico" src="/images/brand/server.svg" alt="" width="36" height="36" decoding="async"><span><strong>When something goes wrong</strong><small>WittyMediaServer · Testing version</small></span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+      <li class="app-wittymediasdk" data-words="modules reference for people who make modules. wittymediasdk"><a href="/docs/next/modules-reference/"><img class="app-ico" src="/images/docs-apps/wittymediasdk.svg" alt="" width="36" height="36" decoding="async"><span><strong>Modules reference</strong><small>WittyMediaSDK · Testing version</small></span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+      <li class="app-wittymediaserver" data-words="getting started this guide takes you from nothing to a film playing on your screen. wittymediaserver"><a href="/docs/getting-started/"><img class="app-ico" src="/images/brand/server.svg" alt="" width="36" height="36" decoding="async"><span><strong>Getting started</strong><small>WittyMediaServer</small></span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+      <li class="app-wittymediaserver" data-words="what hardware it needs what the server takes from the computer it runs on, from measurements rather than guesses, so you can tell whether an old computer, a small board or a nas is enough. wittymediaserver"><a href="/docs/hardware/"><img class="app-ico" src="/images/brand/server.svg" alt="" width="36" height="36" decoding="async"><span><strong>What hardware it needs</strong><small>WittyMediaServer</small></span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+      <li class="app-wittymediaserver" data-words="installing wittymediaserver install the server on windows, macos, linux, freebsd, a nas or in a container, keep it up to date, and find out what each program does. wittymediaserver"><a href="/docs/install/"><img class="app-ico" src="/images/brand/server.svg" alt="" width="36" height="36" decoding="async"><span><strong>Installing WittyMediaServer</strong><small>WittyMediaServer</small></span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+      <li class="app-wittymediaserver" data-words="first-time setup, step by step first-time setup happens in a web browser only. wittymediaserver"><a href="/docs/first-time-setup/"><img class="app-ico" src="/images/brand/server.svg" alt="" width="36" height="36" decoding="async"><span><strong>First-time setup, step by step</strong><small>WittyMediaServer</small></span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+      <li class="app-wittymediaserver" data-words="accounts and profiles this guide helps you add the people who use your server, decide what each may do, and look after passwords and sign-ins. wittymediaserver"><a href="/docs/accounts/"><img class="app-ico" src="/images/brand/server.svg" alt="" width="36" height="36" decoding="async"><span><strong>Accounts and profiles</strong><small>WittyMediaServer</small></span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+      <li class="app-wittymediaserver" data-words="profiles and parental controls this guide is for a household sharing one server: a tv everyone uses, a tablet that changes hands, children who should see less and for less time. wittymediaserver"><a href="/docs/profiles/"><img class="app-ico" src="/images/brand/server.svg" alt="" width="36" height="36" decoding="async"><span><strong>Profiles and parental controls</strong><small>WittyMediaServer</small></span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+      <li class="app-wittymediaserver" data-words="troubleshooting find what you&#39;re seeing in the lists below, and what to do about it. wittymediaserver"><a href="/docs/troubleshooting/"><img class="app-ico" src="/images/brand/server.svg" alt="" width="36" height="36" decoding="async"><span><strong>Troubleshooting</strong><small>WittyMediaServer</small></span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+      <li class="app-wittymediaserver" data-words="docker wittymediaserver in a container, on a nas, a linux server or docker desktop: the image, its tags, the folders and settings it uses, hardware transcoding, hardening, a reverse proxy, and updating. wittymediaserver"><a href="/docs/docker/"><img class="app-ico" src="/images/brand/server.svg" alt="" width="36" height="36" decoding="async"><span><strong>Docker</strong><small>WittyMediaServer</small></span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+      <li class="app-wittymediaserver" data-words="docker on a linux machine wittymediaserver with docker on any linux computer or server, such as debian, ubuntu, fedora or openmediavault, with intel, amd or nvidia graphics for hardware transcoding. wittymediaserver"><a href="/docs/docker-linux/"><img class="app-ico" src="/images/brand/server.svg" alt="" width="36" height="36" decoding="async"><span><strong>Docker on a Linux machine</strong><small>WittyMediaServer</small></span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+      <li class="app-wittymediaserver" data-words="docker on a synology nas wittymediaserver in container manager on dsm 7.2 or later, with intel graphics for hardware transcoding on the models that have it. wittymediaserver"><a href="/docs/docker-synology/"><img class="app-ico" src="/images/brand/server.svg" alt="" width="36" height="36" decoding="async"><span><strong>Docker on a Synology NAS</strong><small>WittyMediaServer</small></span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+      <li class="app-wittymediaserver" data-words="docker on a qnap nas wittymediaserver in container station 3 on qts 5 or quts hero, with intel or amd graphics for hardware transcoding where the model has them. wittymediaserver"><a href="/docs/docker-qnap/"><img class="app-ico" src="/images/brand/server.svg" alt="" width="36" height="36" decoding="async"><span><strong>Docker on a QNAP NAS</strong><small>WittyMediaServer</small></span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+      <li class="app-wittymediaserver" data-words="docker on unraid wittymediaserver on unraid 6.12 or 7, from the template in this project or as a compose file, with intel, amd or nvidia graphics for hardware transcoding. wittymediaserver"><a href="/docs/docker-unraid/"><img class="app-ico" src="/images/brand/server.svg" alt="" width="36" height="36" decoding="async"><span><strong>Docker on Unraid</strong><small>WittyMediaServer</small></span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+      <li class="app-wittymediaserver" data-words="docker on truenas scale wittymediaserver as a custom app on truenas scale 24.10 (electric eel) or later, which runs apps with docker, with intel, amd or nvidia graphics for hardware transcoding. wittymediaserver"><a href="/docs/docker-truenas/"><img class="app-ico" src="/images/brand/server.svg" alt="" width="36" height="36" decoding="async"><span><strong>Docker on TrueNAS SCALE</strong><small>WittyMediaServer</small></span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+      <li class="app-wittymediaserver" data-words="docker on an asustor nas wittymediaserver on adm 4.2 or later, with portainer to create it from a compose file, and intel graphics for hardware transcoding where the model has them. wittymediaserver"><a href="/docs/docker-asustor/"><img class="app-ico" src="/images/brand/server.svg" alt="" width="36" height="36" decoding="async"><span><strong>Docker on an Asustor NAS</strong><small>WittyMediaServer</small></span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+      <li class="app-wittymediaserver" data-words="docker on a ugreen nas wittymediaserver on a ugreen nasync (ugos pro), with its intel graphics for hardware transcoding. wittymediaserver"><a href="/docs/docker-ugreen/"><img class="app-ico" src="/images/brand/server.svg" alt="" width="36" height="36" decoding="async"><span><strong>Docker on a UGREEN NAS</strong><small>WittyMediaServer</small></span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+      <li class="app-wittymediaserver" data-words="watching and listening use this guide to get the most from the player: its controls and keys, tracks and subtitles, and what happens behind the picture. wittymediaserver"><a href="/docs/playing/"><img class="app-ico" src="/images/brand/server.svg" alt="" width="36" height="36" decoding="async"><span><strong>Watching and listening</strong><small>WittyMediaServer</small></span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+      <li class="app-wittymediaserver" data-words="watch parties watch something with other people at the same moment, each on their own screen, at home or far away. wittymediaserver"><a href="/docs/syncplay/"><img class="app-ico" src="/images/brand/server.svg" alt="" width="36" height="36" decoding="async"><span><strong>Watch parties</strong><small>WittyMediaServer</small></span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+      <li class="app-wittymediaserver" data-words="music, audiobooks and podcasts use this guide to set up your music, audiobooks and podcasts, and to get the most from the player: the queue, stations, the full-screen player, the visualizer, sound settings and audio cds. wittymediaserver"><a href="/docs/music/"><img class="app-ico" src="/images/brand/server.svg" alt="" width="36" height="36" decoding="async"><span><strong>Music, audiobooks and podcasts</strong><small>WittyMediaServer</small></span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+      <li class="app-wittymediaserver" data-words="lyrics and karaoke use this guide to get words that follow your music, sing along in karaoke, add your own lyrics, and fix them when they&#39;re wrong. wittymediaserver"><a href="/docs/lyrics-karaoke/"><img class="app-ico" src="/images/brand/server.svg" alt="" width="36" height="36" decoding="async"><span><strong>Lyrics and karaoke</strong><small>WittyMediaServer</small></span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+      <li class="app-wittymediaserver" data-words="creator videos, music videos and concerts use this guide to lay out your archive of creators&#39; videos the way people know from video sites, with subscriptions, a page per channel, comments and what&#39;s next. wittymediaserver"><a href="/docs/creator-videos/"><img class="app-ico" src="/images/brand/server.svg" alt="" width="36" height="36" decoding="async"><span><strong>Creator videos, music videos and concerts</strong><small>WittyMediaServer</small></span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+      <li class="app-wittymediaserver" data-words="vertical videos use this guide to set up a feed of vertical videos from files you already have, with likes, comments, creators and a for you page worked out on your server alone. wittymediaserver"><a href="/docs/shorts/"><img class="app-ico" src="/images/brand/server.svg" alt="" width="36" height="36" decoding="async"><span><strong>Vertical videos</strong><small>WittyMediaServer</small></span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+      <li class="app-wittymediaserver" data-words="collections, radio and your year gather things from any library into lists, listen to internet radio stations, and see what you watched and listened to this year. wittymediaserver"><a href="/docs/collections/"><img class="app-ico" src="/images/brand/server.svg" alt="" width="36" height="36" decoding="async"><span><strong>Collections, radio and Your year</strong><small>WittyMediaServer</small></span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+      <li class="app-wittymediaserver" data-words="libraries this guide helps you add your media, lay out and name your files so they&#39;re recognised, and decide who sees what. wittymediaserver"><a href="/docs/libraries/"><img class="app-ico" src="/images/brand/server.svg" alt="" width="36" height="36" decoding="async"><span><strong>Libraries</strong><small>WittyMediaServer</small></span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+      <li class="app-wittymediaserver" data-words="what each media type supports use this guide to choose what to add to your server: for each kind of media, it says which library to make, which files it takes, what works, what needs a module, and what&#39;s refused. wittymediaserver"><a href="/docs/media-types/"><img class="app-ico" src="/images/brand/server.svg" alt="" width="36" height="36" decoding="async"><span><strong>What each media type supports</strong><small>WittyMediaServer</small></span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+      <li class="app-wittymediaserver" data-words="supported formats this page is made from the server&#39;s own list of formats (internal/mediatypes), so it always matches what the server does. wittymediaserver"><a href="/docs/supported-formats/"><img class="app-ico" src="/images/brand/server.svg" alt="" width="36" height="36" decoding="async"><span><strong>Supported formats</strong><small>WittyMediaServer</small></span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+      <li class="app-wittymediaserver" data-words="where details come from learn how the server finds titles, plots, posters and ratings for what&#39;s on it, what each source needs and what it&#39;s sent, and what the optional logos and streaming listings mean. wittymediaserver"><a href="/docs/metadata/"><img class="app-ico" src="/images/brand/server.svg" alt="" width="36" height="36" decoding="async"><span><strong>Where details come from</strong><small>WittyMediaServer</small></span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+      <li class="app-wittymediaserver" data-words="fixing wrong details put right a wrong match, title, poster or episode number, on one title or hundreds. wittymediaserver"><a href="/docs/fixing-metadata/"><img class="app-ico" src="/images/brand/server.svg" alt="" width="36" height="36" decoding="async"><span><strong>Fixing wrong details</strong><small>WittyMediaServer</small></span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+      <li class="app-wittymediaserver" data-words="the metadata folder look inside the folder of plain text files the server can write for your titles, fix what&#39;s wrong with any text editor, and know what&#39;s safe to change. wittymediaserver"><a href="/docs/metadata-folder/"><img class="app-ico" src="/images/brand/server.svg" alt="" width="36" height="36" decoding="async"><span><strong>The metadata folder</strong><small>WittyMediaServer</small></span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+      <li class="app-wittymediaserver" data-words="tv shows use this guide to add tv shows, name their files so each episode is recognised, and fix a show that was matched wrongly. wittymediaserver"><a href="/docs/tv/"><img class="app-ico" src="/images/brand/server.svg" alt="" width="36" height="36" decoding="async"><span><strong>TV shows</strong><small>WittyMediaServer</small></span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+      <li class="app-wittymediaserver" data-words="settings tour use this guide to find where a setting lives and what it does. wittymediaserver"><a href="/docs/settings/"><img class="app-ico" src="/images/brand/server.svg" alt="" width="36" height="36" decoding="async"><span><strong>Settings tour</strong><small>WittyMediaServer</small></span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+      <li class="app-wittymediaserver" data-words="modules and the store modules are the parts of wittymediaserver you can add and take away. wittymediaserver"><a href="/docs/module-store/"><img class="app-ico" src="/images/brand/server.svg" alt="" width="36" height="36" decoding="async"><span><strong>Modules and the store</strong><small>WittyMediaServer</small></span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+      <li class="app-wittymediaserver" data-words="themes a theme changes how wittymediaserver looks: its colours, its corners, even its font. wittymediaserver"><a href="/docs/themes/"><img class="app-ico" src="/images/brand/server.svg" alt="" width="36" height="36" decoding="async"><span><strong>Themes</strong><small>WittyMediaServer</small></span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+      <li class="app-wittymediaserver" data-words="remote access use this guide to reach your server safely when you&#39;re away from home. wittymediaserver"><a href="/docs/remote/"><img class="app-ico" src="/images/brand/server.svg" alt="" width="36" height="36" decoding="async"><span><strong>Remote access</strong><small>WittyMediaServer</small></span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+      <li class="app-wittymediaserver" data-words="backup and restore keep a copy of your server&#39;s data and metadata in one zip file, and bring it back after a reset, a failed drive or a move to another machine. wittymediaserver"><a href="/docs/backup/"><img class="app-ico" src="/images/brand/server.svg" alt="" width="36" height="36" decoding="async"><span><strong>Backup and restore</strong><small>WittyMediaServer</small></span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+      <li class="app-wittymediaserver" data-words="repair find and fix problems with the server&#39;s own data and install, from settings → repair or from the command line when the server won&#39;t start. wittymediaserver"><a href="/docs/repair/"><img class="app-ico" src="/images/brand/server.svg" alt="" width="36" height="36" decoding="async"><span><strong>Repair</strong><small>WittyMediaServer</small></span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+      <li class="app-wittymediaserver" data-words="live transcoding use this guide to choose the settings under settings → live transcoding, which decide what happens while someone watches a video their device can&#39;t play as it is. wittymediaserver"><a href="/docs/transcoding/"><img class="app-ico" src="/images/brand/server.svg" alt="" width="36" height="36" decoding="async"><span><strong>Live transcoding</strong><small>WittyMediaServer</small></span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+      <li class="app-wittymediaserver" data-words="library transcoding use this guide to convert the files in a library ahead of time, so they play without the server converting them while someone watches. wittymediaserver"><a href="/docs/library-transcoding/"><img class="app-ico" src="/images/brand/server.svg" alt="" width="36" height="36" decoding="async"><span><strong>Library transcoding</strong><small>WittyMediaServer</small></span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+      <li class="app-wittymediaserver" data-words="using tdarr use this guide to connect a tdarr server you already run, so this server can show what it&#39;s doing and hand it files. wittymediaserver"><a href="/docs/tdarr/"><img class="app-ico" src="/images/brand/server.svg" alt="" width="36" height="36" decoding="async"><span><strong>Using Tdarr</strong><small>WittyMediaServer</small></span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+      <li class="app-wittymediaserver" data-words="background tasks see what your server is busy with, how far along it is and what went wrong, from the activity button in the top bar. wittymediaserver"><a href="/docs/tasks/"><img class="app-ico" src="/images/brand/server.svg" alt="" width="36" height="36" decoding="async"><span><strong>Background tasks</strong><small>WittyMediaServer</small></span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+      <li class="app-wittymediaserver" data-words="logs find out what the server was doing when something went wrong, and make a sanitized zip you can safely pass to someone helping you. wittymediaserver"><a href="/docs/logging/"><img class="app-ico" src="/images/brand/server.svg" alt="" width="36" height="36" decoding="async"><span><strong>Logs</strong><small>WittyMediaServer</small></span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+      <li class="app-wittymediaserver" data-words="config file and folders set what the server has to know before it starts: its port, where it keeps its data, and a few security switches that a web page can&#39;t change. wittymediaserver"><a href="/docs/config/"><img class="app-ico" src="/images/brand/server.svg" alt="" width="36" height="36" decoding="async"><span><strong>Config file and folders</strong><small>WittyMediaServer</small></span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+      <li class="app-wittymediaserver" data-words="command line reference look up every wittymediaserver command, and how to script the server through its api. wittymediaserver"><a href="/docs/reference/"><img class="app-ico" src="/images/brand/server.svg" alt="" width="36" height="36" decoding="async"><span><strong>Command line reference</strong><small>WittyMediaServer</small></span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+      <li class="app-wittymediaserver" data-words="uninstalling wittymediaserver remove wittymediaserver from any system, keeping your library or deleting everything, and clean up by hand if something went wrong. wittymediaserver"><a href="/docs/uninstall/"><img class="app-ico" src="/images/brand/server.svg" alt="" width="36" height="36" decoding="async"><span><strong>Uninstalling WittyMediaServer</strong><small>WittyMediaServer</small></span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+      <li class="app-wittymediaserver" data-words="remote protocol how one wittymedia client plays on, and steers, another: a phone choosing what the tv plays, a tablet pausing the browser in the next room, a film handed from one screen to the next. wittymediaserver"><a href="/docs/remote-protocol/"><img class="app-ico" src="/images/brand/server.svg" alt="" width="36" height="36" decoding="async"><span><strong>Remote Protocol</strong><small>WittyMediaServer</small></span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+      <li class="app-wittymediaserver" data-words="private connections for developers. wittymediaserver"><a href="/docs/p2p/"><img class="app-ico" src="/images/brand/server.svg" alt="" width="36" height="36" decoding="async"><span><strong>Private connections</strong><small>WittyMediaServer</small></span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+      <li class="app-wittymediaserver" data-words="performance how heavy the server is on the machine it runs on, measured the same way for each release so that one can be compared with the next. wittymediaserver"><a href="/docs/performance/"><img class="app-ico" src="/images/brand/server.svg" alt="" width="36" height="36" decoding="async"><span><strong>Performance</strong><small>WittyMediaServer</small></span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+      <li class="app-wittymediaserver" data-words="measuring ffmpeg how to measure what ffmpeg costs the server when something plays, so that a change to how it&#39;s run can be judged by numbers before and after. wittymediaserver"><a href="/docs/ffmpeg-benchmark/"><img class="app-ico" src="/images/brand/server.svg" alt="" width="36" height="36" decoding="async"><span><strong>Measuring FFmpeg</strong><small>WittyMediaServer</small></span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+      <li class="app-wittymediaserver" data-words="working on a mac how to set up a mac from nothing to build, run, test and package wittymediaserver, where it keeps its files on a mac, and what hasn&#39;t worked or hasn&#39;t been tried there yet. wittymediaserver"><a href="/docs/macos/"><img class="app-ico" src="/images/brand/server.svg" alt="" width="36" height="36" decoding="async"><span><strong>Working on a Mac</strong><small>WittyMediaServer</small></span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+      <li class="app-wittymediaserver" data-words="the family&#39;s logo: orbitw every logo, icon and background of wittymediaserver, wittymediaclient, wittymediaplayer, wittyreader, the modules and the website is drawn by one program, scripts/genicon, from the drawings in internal/brandart. wittymediaserver"><a href="/docs/brand/"><img class="app-ico" src="/images/brand/server.svg" alt="" width="36" height="36" decoding="async"><span><strong>The family&#39;s logo: orbitw</strong><small>WittyMediaServer</small></span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+      <li class="app-wittymediaserver" data-words="the data folder wittymediaserver keeps everything it makes in one folder: your library&#39;s details, accounts, settings, artwork, modules and logs. wittymediaserver"><a href="/docs/data-folder/"><img class="app-ico" src="/images/brand/server.svg" alt="" width="36" height="36" decoding="async"><span><strong>The data folder</strong><small>WittyMediaServer</small></span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+      <li class="app-wittymediaserver" data-words="minimum hardware what kind of computer the server needs, in plain words, from figures measured on a deliberately small machine. wittymediaserver"><a href="/docs/minimum-hardware/"><img class="app-ico" src="/images/brand/server.svg" alt="" width="36" height="36" decoding="async"><span><strong>Minimum hardware</strong><small>WittyMediaServer</small></span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+      <li class="app-wittymediaserver" data-words="notifications the bell in the top bar, beside the activity button, tells you what happened on your server while you weren&#39;t looking. wittymediaserver"><a href="/docs/notifications/"><img class="app-ico" src="/images/brand/server.svg" alt="" width="36" height="36" decoding="async"><span><strong>Notifications</strong><small>WittyMediaServer</small></span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+      <li class="app-wittymediaserver" data-words="post-update setup after the server starts on a new minor version for the first time (0.8 → 0.9, 0.9 → 0.10), an administrator finishes a short setup before anyone else can use it. wittymediaserver"><a href="/docs/post-update-setup/"><img class="app-ico" src="/images/brand/server.svg" alt="" width="36" height="36" decoding="async"><span><strong>Post-update setup</strong><small>WittyMediaServer</small></span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+      <li class="app-wittymediaserver" data-words="the settings menu one list of settings, drawn the same way by every client: the server&#39;s web pages (computer and phone widths), the web&#39;s tv mode, the desktop app (which shows the web pages), the android phone and tv app, and the iphone, ipad and apple tv app. wittymediaserver"><a href="/docs/settings-menu/"><img class="app-ico" src="/images/brand/server.svg" alt="" width="36" height="36" decoding="async"><span><strong>The settings menu</strong><small>WittyMediaServer</small></span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+      <li class="app-wittymediaserver" data-words="first-time setup: the flow this page says what first-time setup asks, in what order, and why. wittymediaserver"><a href="/docs/setup-flow/"><img class="app-ico" src="/images/brand/server.svg" alt="" width="36" height="36" decoding="async"><span><strong>First-time setup: the flow</strong><small>WittyMediaServer</small></span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+      <li class="app-wittymediaserver" data-words="translation the web app&#39;s own words follow the language the server is set to: settings or first-time setup&#39;s first screen, &quot;language and time zone&quot;. wittymediaserver"><a href="/docs/translation/"><img class="app-ico" src="/images/brand/server.svg" alt="" width="36" height="36" decoding="async"><span><strong>Translation</strong><small>WittyMediaServer</small></span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+      <li class="app-wittymediaserver" data-words="tv mode: what a television offers a television is for browsing, watching, listening and playing, with a remote or a controller from across the room. wittymediaserver"><a href="/docs/tv-mode/"><img class="app-ico" src="/images/brand/server.svg" alt="" width="36" height="36" decoding="async"><span><strong>TV mode: what a television offers</strong><small>WittyMediaServer</small></span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+      <li class="app-wittymediaclient" data-words="apps and devices every way to reach your server, and how to connect an app. wittymediaclient"><a href="/docs/apps/"><img class="app-ico" src="/images/brand/client.svg" alt="" width="36" height="36" decoding="async"><span><strong>Apps and devices</strong><small>WittyMediaClient</small></span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+      <li class="app-wittymediaclient" data-words="one fix, every screen how an interface fix reaches the web app, the desktop app, android, ios, tvos, tv and plasma bigscreen from one place. wittymediaclient"><a href="/docs/ui-platforms/"><img class="app-ico" src="/images/brand/client.svg" alt="" width="36" height="36" decoding="async"><span><strong>One fix, every screen</strong><small>WittyMediaClient</small></span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+      <li class="app-wittydvd" data-words="dvds use this guide to add dvd images and folders to your server and play them with their real menus, in a browser. wittydvd"><a href="/docs/dvd/"><img class="app-ico" src="/images/modules/wittydvd.png" alt="" width="36" height="36" decoding="async"><span><strong>DVDs</strong><small>WittyDVD</small></span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+      <li class="app-wittybluray" data-words="blu-rays use this guide to add blu-ray images and folders to your server, play them with their real menus in a browser, and decide about discs with java menus. wittybluray"><a href="/docs/bluray/"><img class="app-ico" src="/images/modules/wittybluray.png" alt="" width="36" height="36" decoding="async"><span><strong>Blu-rays</strong><small>WittyBluray</small></span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+      <li class="app-wittydisc" data-words="wittydiagnoser check a disc that won&#39;t play or a drive that misbehaves, and read in plain words what&#39;s wrong. wittydisc"><a href="/docs/diagnoser/"><img class="app-ico" src="/images/modules/wittydisc.png" alt="" width="36" height="36" decoding="async"><span><strong>WittyDiagnoser</strong><small>WittyDisc</small></span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+      <li class="app-wittyebook" data-words="books, pdfs and comics use this guide to set up a library of books, pdfs, comics and manga, and read them with your place, bookmarks, highlights and notes kept on your server. wittyebook"><a href="/docs/books/"><img class="app-ico" src="/images/modules/wittyebook.svg" alt="" width="36" height="36" decoding="async"><span><strong>Books, PDFs and comics</strong><small>WittyEbook</small></span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+      <li class="app-wittyplay" data-words="games play your own console games in a browser or the app, with whatever controller you have. wittyplay"><a href="/docs/games/"><img class="app-ico" src="/images/modules/wittyplay.svg" alt="" width="36" height="36" decoding="async"><span><strong>Games</strong><small>WittyPlay</small></span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+      <li class="app-wittyrigs" data-words="game pcs play the games on any pc running sunshine, in your browser or the app, through this server. wittyrigs"><a href="/docs/game-rigs/"><img class="app-ico" src="/images/modules/wittyrigs.svg" alt="" width="36" height="36" decoding="async"><span><strong>Game PCs</strong><small>WittyRigs</small></span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+      <li class="app-wittycouchhost" data-words="games: one stream for every device how a game&#39;s picture, sound and controls travel between the server and every client: browsers on computers and phones, the apple app on apple tv, iphone, ipad and vision pro, and the android app on phones, tablets and android tv, at home and away. wittycouch host"><a href="/docs/gaming-stream/"><img class="app-ico" src="/images/modules/wittycouchhost.png" alt="" width="36" height="36" decoding="async"><span><strong>Games: one stream for every device</strong><small>WittyCouch Host</small></span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+      <li class="app-wittytv" data-words="channels and live tv use this guide to make always-on tv channels from your own library, add live tv from tuners and iptv, and find your way around the guide. wittytv"><a href="/docs/channels/"><img class="app-ico" src="/images/docs-apps/wittytv.svg" alt="" width="36" height="36" decoding="async"><span><strong>Channels and live TV</strong><small>WittyTV</small></span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+      <li class="app-wittytuner" data-words="live tv: tuners, iptv and the guide live tv comes from the wittytuner module: network tuner boxes, iptv playlists (m3u and m3u8), single streams, sat&gt;ip, tv cards and capture devices. wittytuner"><a href="/docs/live-tv/"><img class="app-ico" src="/images/modules/wittytuner.png" alt="" width="36" height="36" decoding="async"><span><strong>Live TV: tuners, IPTV and the guide</strong><small>WittyTuner</small></span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+      <li class="app-wittyphotos" data-words="photos use this guide to set up a gallery of your own pictures and clips, then browse it by timeline, albums, folders and map, upload to it and share from it. wittyphotos"><a href="/docs/photos/"><img class="app-ico" src="/images/modules/wittyphotos.svg" alt="" width="36" height="36" decoding="async"><span><strong>Photos</strong><small>WittyPhotos</small></span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+      <li class="app-wittystats" data-words="server statistics see what your server&#39;s machine, streams and libraries are doing, on a screen you arrange yourself. wittystats"><a href="/docs/stats/"><img class="app-ico" src="/images/modules/wittystats.svg" alt="" width="36" height="36" decoding="async"><span><strong>Server statistics</strong><small>WittyStats</small></span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+      <li class="app-wittymodule" data-words="module api 6: a module owns its whole feature for developers of modules and of the server: what a module of api 6 carries, what the server does with it, and how a module&#39;s feature reaches the apps unchanged. wittymodule"><a href="/docs/modules-api6/"><img class="app-ico" src="/images/modules/wittymodule.png" alt="" width="36" height="36" decoding="async"><span><strong>Module API 6: a module owns its whole feature</strong><small>WittyModule</small></span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+      <li class="app-wittymodule" data-words="pages and the menu home, each library, a title&#39;s page, search and the main menu are described by the server, and every app draws them from that description. wittymodule"><a href="/docs/pages/"><img class="app-ico" src="/images/modules/wittymodule.png" alt="" width="36" height="36" decoding="async"><span><strong>Pages and the menu</strong><small>WittyModule</small></span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+      <li class="app-wittymodule" data-words="server-driven ui (sdui) wittymediaserver describes the pages of its apps as data. wittymodule"><a href="/docs/sdui/"><img class="app-ico" src="/images/modules/wittymodule.png" alt="" width="36" height="36" decoding="async"><span><strong>Server-Driven UI (SDUI)</strong><small>WittyModule</small></span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+      <li class="app-wittymodule" data-words="modules in server-driven ui a module&#39;s part of every app is data that ships with the module. wittymodule"><a href="/docs/sdui-modules/"><img class="app-ico" src="/images/modules/wittymodule.png" alt="" width="36" height="36" decoding="async"><span><strong>Modules in server-driven UI</strong><small>WittyModule</small></span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+      <li class="app-wittymediaclient" data-words="installing and removing the desktop app wittymediaclient for windows, macos, linux and freebsd comes from the project&#39;s releases page. wittymediaclient"><a href="/docs/wittymediaclient/installing/"><img class="app-ico" src="/images/brand/client.svg" alt="" width="36" height="36" decoding="async"><span><strong>Installing and removing the desktop app</strong><small>WittyMediaClient</small></span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+      <li class="app-wittymediarenamer" data-words="your first folder from the download to the first folder with proper names. wittymediarenamer"><a href="/docs/wittymediarenamer/getting-started/"><img class="app-ico" src="/images/docs-apps/wittymediarenamer.svg" alt="" width="36" height="36" decoding="async"><span><strong>Your first folder</strong><small>WittyMediaRenamer · Testing version</small></span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+      <li class="app-wittymediarenamer" data-words="automatic conversion crates/wmr-flow watches folders, decides what to do with each file, and converts with the ffmpeg or handbrakecli on your computer. wittymediarenamer"><a href="/docs/wittymediarenamer/automatic-conversion/"><img class="app-ico" src="/images/docs-apps/wittymediarenamer.svg" alt="" width="36" height="36" decoding="async"><span><strong>Automatic conversion</strong><small>WittyMediaRenamer · Testing version</small></span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+      <li class="app-wittyrelay" data-words="the admin page wittyrelay has a small web page for whoever runs it: how the relay is doing, its health, its limits, and how to point a wittymediaserver at it. wittyrelay"><a href="/docs/wittyrelay/admin/"><img class="app-ico" src="/images/docs-apps/wittyrelay.svg" alt="" width="36" height="36" decoding="async"><span><strong>The admin page</strong><small>WittyRelay</small></span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+      <li class="app-wittyrelay" data-words="hosting your own relay most homes don&#39;t need one: apps and servers usually find a direct way. wittyrelay"><a href="/docs/wittyrelay/hosting/"><img class="app-ico" src="/images/docs-apps/wittyrelay.svg" alt="" width="36" height="36" decoding="async"><span><strong>Hosting your own relay</strong><small>WittyRelay · Testing version</small></span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+      <li class="app-wittyrelay" data-words="a relay for everybody normally a wittyrelay lets in only servers that have one of its codes. wittyrelay"><a href="/docs/wittyrelay/public/"><img class="app-ico" src="/images/docs-apps/wittyrelay.svg" alt="" width="36" height="36" decoding="async"><span><strong>A relay for everybody</strong><small>WittyRelay · Testing version</small></span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+      <li class="app-wittyrelay" data-words="the .wittyrelay file a file that lets somebody in: a device to a wittymediaserver (invite), or a server to a relay (relay). wittyrelay"><a href="/docs/wittyrelay/file/"><img class="app-ico" src="/images/docs-apps/wittyrelay.svg" alt="" width="36" height="36" decoding="async"><span><strong>The .wittyrelay file</strong><small>WittyRelay · Testing version</small></span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+      <li class="app-wittyrelay" data-words="from a web page to a server at home a web page can reach a wittymediaserver without any other computer than the ones the person has: their own relay, or a relay for everybody, and the server. wittyrelay"><a href="/docs/wittyrelay/browser/"><img class="app-ico" src="/images/docs-apps/wittyrelay.svg" alt="" width="36" height="36" decoding="async"><span><strong>From a web page to a server at home</strong><small>WittyRelay · Testing version</small></span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+      <li class="app-wittymodule" data-words="the wittymediaserver module specification specification 6.0, module api 6. wittymodule"><a href="/docs/wittymodule/spec/"><img class="app-ico" src="/images/modules/wittymodule.png" alt="" width="36" height="36" decoding="async"><span><strong>The WittyMediaServer module specification</strong><small>WittyModule</small></span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+      <li class="app-wittymediasdk" data-words="the wittymediaserver module specification module api 7. wittymediasdk"><a href="/docs/wittymediasdk/spec/"><img class="app-ico" src="/images/docs-apps/wittymediasdk.svg" alt="" width="36" height="36" decoding="async"><span><strong>The WittyMediaServer module specification</strong><small>WittyMediaSDK · Testing version</small></span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+      <li class="app-wittymediasdk" data-words="extension points and shared features (module api 7) module api 7 opens wittymediaserver to every module in the same way. wittymediasdk"><a href="/docs/wittymediasdk/extension-points/"><img class="app-ico" src="/images/docs-apps/wittymediasdk.svg" alt="" width="36" height="36" decoding="async"><span><strong>Extension points and shared features (module API 7)</strong><small>WittyMediaSDK · Testing version</small></span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+      <li class="app-wittymediasdk" data-words="custom views a view is a static web app in views..root, run by the app in a sandboxed frame with an opaque origin and no token. wittymediasdk"><a href="/docs/wittymediasdk/views/"><img class="app-ico" src="/images/docs-apps/wittymediasdk.svg" alt="" width="36" height="36" decoding="async"><span><strong>Custom views</strong><small>WittyMediaSDK · Testing version</small></span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+      <li class="app-wittymediasdk" data-words="a module in an app, without a server every module also works inside an app on a person&#39;s own computer, over their own files and folders. wittymediasdk"><a href="/docs/wittymediasdk/app/"><img class="app-ico" src="/images/docs-apps/wittymediasdk.svg" alt="" width="36" height="36" decoding="async"><span><strong>A module in an app, without a server</strong><small>WittyMediaSDK · Testing version</small></span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+      <li class="app-wittymediasdk" data-words="what a host&#39;s sandbox does for ports and native code this is for the people who write a host&#39;s sandbox (wittymediaserver&#39;s witty-sandbox). wittymediasdk"><a href="/docs/wittymediasdk/sandbox/"><img class="app-ico" src="/images/docs-apps/wittymediasdk.svg" alt="" width="36" height="36" decoding="async"><span><strong>What a host&#39;s sandbox does for ports and native code</strong><small>WittyMediaSDK · Testing version</small></span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+      <li class="app-wittymediasdk" data-words="releasing a module a module made with wittysdk (module api 7) gets two small workflow files from witty new. wittymediasdk"><a href="/docs/wittymediasdk/releasing/"><img class="app-ico" src="/images/docs-apps/wittymediasdk.svg" alt="" width="36" height="36" decoding="async"><span><strong>Releasing a module</strong><small>WittyMediaSDK · Testing version</small></span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+      <li class="app-wittymediasdk" data-words="witty.json the one manifest of a module package. wittymediasdk"><a href="/docs/wittymediasdk/manifest/"><img class="app-ico" src="/images/docs-apps/wittymediasdk.svg" alt="" width="36" height="36" decoding="async"><span><strong>witty.json</strong><small>WittyMediaSDK · Testing version</small></span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+      <li class="app-wittymediasdk" data-words="what a module calls on its host wittymediaserver host api 7.0.0. wittymediasdk"><a href="/docs/wittymediasdk/host-api/"><img class="app-ico" src="/images/docs-apps/wittymediasdk.svg" alt="" width="36" height="36" decoding="async"><span><strong>What a module calls on its host</strong><small>WittyMediaSDK · Testing version</small></span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+      <li class="app-wittymediasdk" data-words="what a host calls on a module wittymediaserver module api 7.0.0. wittymediasdk"><a href="/docs/wittymediasdk/module-api/"><img class="app-ico" src="/images/docs-apps/wittymediasdk.svg" alt="" width="36" height="36" decoding="async"><span><strong>What a host calls on a module</strong><small>WittyMediaSDK · Testing version</small></span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+      <li class="app-wittymediasdk" data-words="capabilities a module asks for these in permissions, each with the reason an administrator reads. wittymediasdk"><a href="/docs/wittymediasdk/capabilities/"><img class="app-ico" src="/images/docs-apps/wittymediasdk.svg" alt="" width="36" height="36" decoding="async"><span><strong>Capabilities</strong><small>WittyMediaSDK · Testing version</small></span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+      <li class="app-wittymediasdk" data-words="error codes every tool of wittysdk reports these. wittymediasdk"><a href="/docs/wittymediasdk/errors/"><img class="app-ico" src="/images/docs-apps/wittymediasdk.svg" alt="" width="36" height="36" decoding="async"><span><strong>Error codes</strong><small>WittyMediaSDK · Testing version</small></span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li>
+    </ul>
+  </section>
+  <p class="empty center" data-none hidden>Nothing matches that. Try another word.</p>
+  <p class="docs-foot muted center">Made from each project’s own repository every time the site is built. Spotted something wrong or unclear? <a href="https://github.com/wittywilla/WittyMediaServer/issues" rel="noopener">Tell us on GitHub</a>.</p>
+</div>
+</div>
+<div class="dk-note app-wittyplayapp" id="none-wittyplayapp" popover role="dialog" aria-labelledby="none-wittyplayapp-t">
+    <img class="app-ico" src="/images/docs-apps/wittyplayapp.svg" alt="" width="64" height="64" decoding="async">
+    <h2 id="none-wittyplayapp-t">WittyPlay app has no documentation yet</h2>
+    <p>Your games on your own device, without a server. It’s planned, and there’s no program yet. Its guides will be here once they’re written.</p>
+    <div class="btn-row"><button type="button" class="btn primary" popovertarget="none-wittyplayapp" popovertargetaction="hide">OK</button></div>
   </div>
-  <section class="docs-group" aria-labelledby="testing-start">
-    <div class="docs-group-head"><span class="tile"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z"/><path d="M19 15l.8 2.2L22 18l-2.2.8L19 21l-.8-2.2L16 18l2.2-.8z"/></svg></span><h3 id="testing-start">Start here</h3></div>
-    <div class="grid four">
-      <a class="card doc-card" href="/docs/next/install/">
-        <h4>Install</h4>
-        <p>Install the server on the computer that holds your media.</p>
-        <span class="go">Read<svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-      </a>
-      <a class="card doc-card" href="/docs/next/first-setup/">
-        <h4>First setup</h4>
-        <p>Setup happens in a web browser, in six steps: welcome, your account, modules, your media, look and finish.</p>
-        <span class="go">Read<svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-      </a>
-      <a class="card doc-card" href="/docs/next/add-media/">
-        <h4>Add your media</h4>
-        <p>Your files stay where they are.</p>
-        <span class="go">Read<svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-      </a>
-      <a class="card doc-card" href="/docs/next/upgrade/">
-        <h4>Upgrade from an earlier beta</h4>
-        <p>Setup can bring your earlier server&#39;s things over.</p>
-        <span class="go">Read<svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-      </a>
-    </div>
-  </section>
-  <section class="docs-group" aria-labelledby="testing-play">
-    <div class="docs-group-head"><span class="tile"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 4v16M17 4v16M3 9h4M3 15h4M17 9h4M17 15h4"/></svg></span><h3 id="testing-play">Watching and playing</h3></div>
-    <div class="grid four">
-      <a class="card doc-card" href="/docs/next/tv/">
-        <h4>Watch on a TV</h4>
-        <p>The app can find the server on your home network.</p>
-        <span class="go">Read<svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-      </a>
-      <a class="card doc-card" href="/docs/next/live-tv/">
-        <h4>Live TV</h4>
-        <p>Live TV comes from the WittyTuner module.</p>
-        <span class="go">Read<svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-      </a>
-      <a class="card doc-card" href="/docs/next/discs/">
-        <h4>Discs</h4>
-        <p>Disc images and disc folders play with the right module: WittyDVD for DVDs, WittyBluray for Blu-rays, WittyCD for audio CD images.</p>
-        <span class="go">Read<svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-      </a>
-      <a class="card doc-card" href="/docs/next/games/">
-        <h4>Games</h4>
-        <p>Play your own console games in a browser or the app.</p>
-        <span class="go">Read<svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-      </a>
-    </div>
-  </section>
-  <section class="docs-group" aria-labelledby="testing-running">
-    <div class="docs-group-head"><span class="tile"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="4" width="18" height="7" rx="2"/><rect x="3" y="13" width="18" height="7" rx="2"/><path d="M7 7.5h.01M7 16.5h.01"/></svg></span><h3 id="testing-running">Running and building</h3></div>
-    <div class="grid four">
-      <a class="card doc-card" href="/docs/next/away-from-home/">
-        <h4>Away from home</h4>
-        <p>Use your server from your phone, TV or laptop when you are somewhere else.</p>
-        <span class="go">Read<svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-      </a>
-      <a class="card doc-card" href="/docs/next/backups/">
-        <h4>Backups</h4>
-        <p>A backup is one ZIP file with your libraries, settings, accounts and watch history.</p>
-        <span class="go">Read<svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-      </a>
-      <a class="card doc-card" href="/docs/next/troubleshooting/">
-        <h4>When something goes wrong</h4>
-        <p>Start with Settings → Repair.</p>
-        <span class="go">Read<svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-      </a>
-      <a class="card doc-card" href="/docs/next/modules-reference/">
-        <h4>Modules reference</h4>
-        <p>For people who make modules.</p>
-        <span class="go">Read<svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-      </a>
-    </div>
-  </section>
-</div>
-</section>
-<section data-docs-panel="release" id="release-guides" aria-labelledby="release-title">
-<div class="wrap docs-panel-head docs-release-head">
-  <h2 id="release-title">Version 0.9.5-alpha</h2>
-  <p>These guides describe 0.9.5-alpha, the published release. The same guides are inside the app, under Help.</p>
-  <div class="btn-row"><a class="btn primary" href="/docs/getting-started/">Getting started<svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="btn" href="/docs/install/"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>Installing</a></div>
-</div>
-<nav class="docs-jump" aria-label="Groups of guides">
-  <div class="wrap">
-    <a class="chip" href="#start"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z"/><path d="M19 15l.8 2.2L22 18l-2.2.8L19 21l-.8-2.2L16 18l2.2-.8z"/></svg>Start here</a>
-    <a class="chip" href="#docker"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="8" width="18" height="11" rx="1.5"/><path d="M7 8v11M11 8v11M15 8v11M6 8l2-3h8l2 3"/></svg>Docker and NAS</a>
-    <a class="chip" href="#watch"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 4v16M17 4v16M3 9h4M3 15h4M17 9h4M17 15h4"/></svg>Watching and listening</a>
-    <a class="chip" href="#libraries"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3l9 5-9 5-9-5z"/><path d="M3 13l9 5 9-5"/></svg>Libraries</a>
-    <a class="chip" href="#discs"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="2.5"/><path d="M7.5 7.5a6.4 6.4 0 0 1 3-1.8"/></svg>Discs</a>
-    <a class="chip" href="#games"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 8h12a4 4 0 0 1 4 4v1.5a3.5 3.5 0 0 1-6.3 2.1L14.5 14h-5l-1.2 1.6A3.5 3.5 0 0 1 2 13.5V12a4 4 0 0 1 4-4z"/><path d="M7 11v3M5.5 12.5h3"/><circle cx="16" cy="11.5" r=".6"/><circle cx="18" cy="13.5" r=".6"/></svg>Games</a>
-    <a class="chip" href="#tv"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="6" width="18" height="13" rx="2"/><path d="M8 2l4 4 4-4"/></svg>TV</a>
-    <a class="chip" href="#settings"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3a9 9 0 1 0 0 18c1.1 0 1.7-.8 1.7-1.7 0-.5-.2-.9-.5-1.2-.3-.3-.5-.7-.5-1.2 0-.9.8-1.7 1.7-1.7H16a5 5 0 0 0 5-5c0-4-4-7.2-9-7.2z"/><circle cx="7.5" cy="11" r="1.2"/><circle cx="10.5" cy="7.3" r="1.2"/><circle cx="15" cy="7.8" r="1.2"/></svg>Settings</a>
-    <a class="chip" href="#server"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="4" width="18" height="7" rx="2"/><rect x="3" y="13" width="18" height="7" rx="2"/><path d="M7 7.5h.01M7 16.5h.01"/></svg>Running a server</a>
-    <a class="chip" href="#dev"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 9l3 3-3 3M12.5 15H17"/></svg>For developers</a>
-    <a class="chip" href="#more"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M9 6h11M9 12h11M9 18h11M4.5 6h.01M4.5 12h.01M4.5 18h.01"/></svg>More guides</a>
+<div class="dk-note app-wittyradio" id="none-wittyradio" popover role="dialog" aria-labelledby="none-wittyradio-t">
+    <img class="app-ico" src="/images/docs-apps/wittyradio.svg" alt="" width="64" height="64" decoding="async">
+    <h2 id="none-wittyradio-t">WittyRadio has no documentation yet</h2>
+    <p>Podcasts and internet radio. It’s still being built and isn’t released yet. Its guides will be here once they’re written.</p>
+    <div class="btn-row"><button type="button" class="btn primary" popovertarget="none-wittyradio" popovertargetaction="hide">OK</button></div>
   </div>
-</nav>
-<div class="wrap docs-hub">
-  <section class="docs-group" aria-labelledby="start">
-    <div class="docs-group-head">
-      <span class="tile"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z"/><path d="M19 15l.8 2.2L22 18l-2.2.8L19 21l-.8-2.2L16 18l2.2-.8z"/></svg></span>
-      <div class="stack tight">
-        <h3 id="start">Start here</h3>
-        <p>What it needs, installing it, your first film, and everyone in your home signed in.</p>
-      </div>
-    </div>
-    <div class="grid four">
-      <a class="card doc-card" href="/docs/getting-started/">
-        <h4>Getting started</h4>
-        <p>This guide takes you from nothing to a film playing on your screen.</p>
-        <span class="go">Read <span class="muted">· changed Nov 29, 2026</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-      </a>
-      <a class="card doc-card" href="/docs/hardware/">
-        <h4>What hardware it needs</h4>
-        <p>What the server takes from the computer it runs on, from measurements rather than guesses, so you can tell whether an old computer, a small board or a NAS is enough.</p>
-        <span class="go">Read <span class="muted">· changed Nov 29, 2026</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-      </a>
-      <a class="card doc-card" href="/docs/install/">
-        <h4>Installing WittyMediaServer</h4>
-        <p>Install the server on Windows, macOS, Linux, FreeBSD, a NAS or in a container, keep it up to date, and find out what each program does.</p>
-        <span class="go">Read <span class="muted">· changed Nov 30, 2026</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-      </a>
-      <a class="card doc-card" href="/docs/first-time-setup/">
-        <h4>First-time setup, step by step</h4>
-        <p>First-time setup happens in a web browser only.</p>
-        <span class="go">Read <span class="muted">· changed Nov 29, 2026</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-      </a>
-      <a class="card doc-card" href="/docs/apps/">
-        <h4>Apps and devices</h4>
-        <p>Every way to reach your server, and how to connect an app.</p>
-        <span class="go">Read <span class="muted">· changed Nov 29, 2026</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-      </a>
-      <a class="card doc-card" href="/docs/accounts/">
-        <h4>Accounts and profiles</h4>
-        <p>This guide helps you add the people who use your server, decide what each may do, and look after passwords and sign-ins.</p>
-        <span class="go">Read <span class="muted">· changed Nov 29, 2026</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-      </a>
-      <a class="card doc-card" href="/docs/profiles/">
-        <h4>Profiles and parental controls</h4>
-        <p>This guide is for a household sharing one server: a TV everyone uses, a tablet that changes hands, children who should see less and for less time.</p>
-        <span class="go">Read <span class="muted">· changed Nov 29, 2026</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-      </a>
-      <a class="card doc-card" href="/docs/troubleshooting/">
-        <h4>Troubleshooting</h4>
-        <p>Find what you&#39;re seeing in the lists below, and what to do about it.</p>
-        <span class="go">Read <span class="muted">· changed Nov 29, 2026</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-      </a>
-    </div>
-  </section>
-  <section class="docs-group" aria-labelledby="docker">
-    <div class="docs-group-head">
-      <span class="tile"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="8" width="18" height="11" rx="1.5"/><path d="M7 8v11M11 8v11M15 8v11M6 8l2-3h8l2 3"/></svg></span>
-      <div class="stack tight">
-        <h3 id="docker">Docker and NAS</h3>
-        <p>The server in Docker, on a Linux machine or on each maker’s NAS.</p>
-      </div>
-    </div>
-    <div class="grid four">
-      <a class="card doc-card" href="/docs/docker/">
-        <h4>Docker</h4>
-        <p>WittyMediaServer in a container, on a NAS, a Linux server or Docker Desktop: the image, its tags, the folders and settings it uses, hardware transcoding, hardening, a reverse proxy, and updating.</p>
-        <span class="go">Read <span class="muted">· changed Dec 2, 2026</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-      </a>
-      <a class="card doc-card" href="/docs/docker-linux/">
-        <h4>Docker on a Linux machine</h4>
-        <p>WittyMediaServer with Docker on any Linux computer or server, such as Debian, Ubuntu, Fedora or OpenMediaVault, with Intel, AMD or NVIDIA graphics for hardware transcoding.</p>
-        <span class="go">Read <span class="muted">· changed Dec 2, 2026</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-      </a>
-      <a class="card doc-card" href="/docs/docker-synology/">
-        <h4>Docker on a Synology NAS</h4>
-        <p>WittyMediaServer in Container Manager on DSM 7.2 or later, with Intel graphics for hardware transcoding on the models that have it.</p>
-        <span class="go">Read <span class="muted">· changed Dec 2, 2026</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-      </a>
-      <a class="card doc-card" href="/docs/docker-qnap/">
-        <h4>Docker on a QNAP NAS</h4>
-        <p>WittyMediaServer in Container Station 3 on QTS 5 or QuTS hero, with Intel or AMD graphics for hardware transcoding where the model has them.</p>
-        <span class="go">Read <span class="muted">· changed Dec 2, 2026</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-      </a>
-      <a class="card doc-card" href="/docs/docker-unraid/">
-        <h4>Docker on Unraid</h4>
-        <p>WittyMediaServer on Unraid 6.12 or 7, from the template in this project or as a compose file, with Intel, AMD or NVIDIA graphics for hardware transcoding.</p>
-        <span class="go">Read <span class="muted">· changed Dec 2, 2026</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-      </a>
-      <a class="card doc-card" href="/docs/docker-truenas/">
-        <h4>Docker on TrueNAS SCALE</h4>
-        <p>WittyMediaServer as a custom app on TrueNAS SCALE 24.10 (Electric Eel) or later, which runs apps with Docker, with Intel, AMD or NVIDIA graphics for hardware transcoding.</p>
-        <span class="go">Read <span class="muted">· changed Dec 2, 2026</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-      </a>
-      <a class="card doc-card" href="/docs/docker-asustor/">
-        <h4>Docker on an Asustor NAS</h4>
-        <p>WittyMediaServer on ADM 4.2 or later, with Portainer to create it from a compose file, and Intel graphics for hardware transcoding where the model has them.</p>
-        <span class="go">Read <span class="muted">· changed Dec 2, 2026</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-      </a>
-      <a class="card doc-card" href="/docs/docker-ugreen/">
-        <h4>Docker on a UGREEN NAS</h4>
-        <p>WittyMediaServer on a UGREEN NASync (UGOS Pro), with its Intel graphics for hardware transcoding.</p>
-        <span class="go">Read <span class="muted">· changed Dec 2, 2026</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-      </a>
-    </div>
-  </section>
-  <section class="docs-group" aria-labelledby="watch">
-    <div class="docs-group-head">
-      <span class="tile"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 4v16M17 4v16M3 9h4M3 15h4M17 9h4M17 15h4"/></svg></span>
-      <div class="stack tight">
-        <h3 id="watch">Watching and listening</h3>
-        <p>The player, watch parties, and everything you can watch, hear and read on your server.</p>
-      </div>
-    </div>
-    <div class="grid three">
-      <a class="card doc-card" href="/docs/playing/">
-        <h4>Watching and listening</h4>
-        <p>Use this guide to get the most from the player: its controls and keys, tracks and subtitles, and what happens behind the picture.</p>
-        <span class="go">Read <span class="muted">· changed Dec 8, 2026</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-      </a>
-      <a class="card doc-card" href="/docs/syncplay/">
-        <h4>Watch parties</h4>
-        <p>Watch something with other people at the same moment, each on their own screen, at home or far away.</p>
-        <span class="go">Read <span class="muted">· changed Nov 29, 2026</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-      </a>
-      <a class="card doc-card" href="/docs/music/">
-        <h4>Music, audiobooks and podcasts</h4>
-        <p>Use this guide to set up your music, audiobooks and podcasts, and to get the most from the player: the queue, stations, the full-screen player, the visualizer, sound settings and audio CDs.</p>
-        <span class="go">Read <span class="muted">· changed Nov 29, 2026</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-      </a>
-      <a class="card doc-card" href="/docs/lyrics-karaoke/">
-        <h4>Lyrics and karaoke</h4>
-        <p>Use this guide to get words that follow your music, sing along in karaoke, add your own lyrics, and fix them when they&#39;re wrong.</p>
-        <span class="go">Read <span class="muted">· changed Nov 29, 2026</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-      </a>
-      <a class="card doc-card" href="/docs/books/">
-        <h4>Books, PDFs and comics</h4>
-        <p>Use this guide to set up a library of books, PDFs, comics and manga, and read them with your place, bookmarks, highlights and notes kept on your server.</p>
-        <span class="go">Read <span class="muted">· changed Nov 29, 2026</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-      </a>
-      <a class="card doc-card" href="/docs/photos/">
-        <h4>Photos</h4>
-        <p>Use this guide to set up a gallery of your own pictures and clips, then browse it by timeline, albums, folders and map, upload to it and share from it.</p>
-        <span class="go">Read <span class="muted">· changed Nov 29, 2026</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-      </a>
-      <a class="card doc-card" href="/docs/creator-videos/">
-        <h4>Creator videos, music videos and concerts</h4>
-        <p>Use this guide to lay out your archive of creators&#39; videos the way people know from video sites, with subscriptions, a page per channel, comments and what&#39;s next.</p>
-        <span class="go">Read <span class="muted">· changed Nov 2, 2026</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-      </a>
-      <a class="card doc-card" href="/docs/shorts/">
-        <h4>Vertical videos</h4>
-        <p>Use this guide to set up a feed of vertical videos from files you already have, with likes, comments, creators and a For You page worked out on your server alone.</p>
-        <span class="go">Read <span class="muted">· changed Nov 2, 2026</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-      </a>
-      <a class="card doc-card" href="/docs/collections/">
-        <h4>Collections, radio and Your year</h4>
-        <p>Gather things from any library into lists, listen to internet radio stations, and see what you watched and listened to this year.</p>
-        <span class="go">Read <span class="muted">· changed Nov 2, 2026</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-      </a>
-    </div>
-  </section>
-  <section class="docs-group" aria-labelledby="libraries">
-    <div class="docs-group-head">
-      <span class="tile"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3l9 5-9 5-9-5z"/><path d="M3 13l9 5 9-5"/></svg></span>
-      <div class="stack tight">
-        <h3 id="libraries">Libraries</h3>
-        <p>Adding your folders, naming your files, and putting wrong details right.</p>
-      </div>
-    </div>
-    <div class="grid three">
-      <a class="card doc-card" href="/docs/libraries/">
-        <h4>Libraries</h4>
-        <p>This guide helps you add your media, lay out and name your files so they&#39;re recognized, and decide who sees what.</p>
-        <span class="go">Read <span class="muted">· changed Nov 29, 2026</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-      </a>
-      <a class="card doc-card" href="/docs/media-types/">
-        <h4>What each media type supports</h4>
-        <p>Use this guide to choose what to add to your server: for each kind of media, it says which library to make, which files it takes, what works, what needs a module, and what&#39;s refused.</p>
-        <span class="go">Read <span class="muted">· changed Nov 23, 2026</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-      </a>
-      <a class="card doc-card" href="/docs/supported-formats/">
-        <h4>Supported formats</h4>
-        <p>This page is made from the server&#39;s own list of formats (internal/mediatypes), so it always matches what the server does.</p>
-        <span class="go">Read <span class="muted">· changed Nov 2, 2026</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-      </a>
-      <a class="card doc-card" href="/docs/metadata/">
-        <h4>Where details come from</h4>
-        <p>Learn how the server finds titles, plots, posters and ratings for what&#39;s on it, what each source needs and what it&#39;s sent, and what the optional logos and streaming listings mean.</p>
-        <span class="go">Read <span class="muted">· changed Dec 16, 2026</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-      </a>
-      <a class="card doc-card" href="/docs/fixing-metadata/">
-        <h4>Fixing wrong details</h4>
-        <p>Put right a wrong match, title, poster or episode number, on one title or hundreds.</p>
-        <span class="go">Read <span class="muted">· changed Nov 24, 2026</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-      </a>
-      <a class="card doc-card" href="/docs/metadata-folder/">
-        <h4>The metadata folder</h4>
-        <p>Look inside the folder of plain text files the server can write for your titles, fix what&#39;s wrong with any text editor, and know what&#39;s safe to change.</p>
-        <span class="go">Read <span class="muted">· changed Nov 11, 2026</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-      </a>
-    </div>
-  </section>
-  <section class="docs-group" aria-labelledby="discs">
-    <div class="docs-group-head">
-      <span class="tile"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="2.5"/><path d="M7.5 7.5a6.4 6.4 0 0 1 3-1.8"/></svg></span>
-      <div class="stack tight">
-        <h3 id="discs">Discs</h3>
-        <p>DVDs and Blu-rays with their real menus, and checking a disc that won’t play.</p>
-      </div>
-    </div>
-    <div class="grid three">
-      <a class="card doc-card" href="/docs/dvd/">
-        <h4>DVDs</h4>
-        <p>Use this guide to add DVD images and folders to your server and play them with their real menus, in a browser.</p>
-        <span class="go">Read <span class="muted">· changed Nov 29, 2026</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-      </a>
-      <a class="card doc-card" href="/docs/bluray/">
-        <h4>Blu-rays</h4>
-        <p>Use this guide to add Blu-ray images and folders to your server, play them with their real menus in a browser, and decide about discs with Java menus.</p>
-        <span class="go">Read <span class="muted">· changed Nov 29, 2026</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-      </a>
-      <a class="card doc-card" href="/docs/diagnoser/">
-        <h4>WittyDiagnoser</h4>
-        <p>Check a disc that won&#39;t play or a drive that misbehaves, and read in plain words what&#39;s wrong.</p>
-        <span class="go">Read <span class="muted">· changed Nov 29, 2026</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-      </a>
-    </div>
-  </section>
-  <section class="docs-group" aria-labelledby="games">
-    <div class="docs-group-head">
-      <span class="tile"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 8h12a4 4 0 0 1 4 4v1.5a3.5 3.5 0 0 1-6.3 2.1L14.5 14h-5l-1.2 1.6A3.5 3.5 0 0 1 2 13.5V12a4 4 0 0 1 4-4z"/><path d="M7 11v3M5.5 12.5h3"/><circle cx="16" cy="11.5" r=".6"/><circle cx="18" cy="13.5" r=".6"/></svg></span>
-      <div class="stack tight">
-        <h3 id="games">Games</h3>
-        <p>Your own games, streamed from the server, and the PCs you play on.</p>
-      </div>
-    </div>
-    <div class="grid three">
-      <a class="card doc-card" href="/docs/games/">
-        <h4>Games</h4>
-        <p>Play your own console games in a browser or the app, with whatever controller you have.</p>
-        <span class="go">Read <span class="muted">· changed Dec 7, 2026</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-      </a>
-      <a class="card doc-card" href="/docs/game-rigs/">
-        <h4>Game PCs</h4>
-        <p>Play the games on any PC running Sunshine, in your browser or the app, through this server.</p>
-        <span class="go">Read <span class="muted">· changed Dec 16, 2026</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-      </a>
-    </div>
-  </section>
-  <section class="docs-group" aria-labelledby="tv">
-    <div class="docs-group-head">
-      <span class="tile"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="6" width="18" height="13" rx="2"/><path d="M8 2l4 4 4-4"/></svg></span>
-      <div class="stack tight">
-        <h3 id="tv">TV</h3>
-        <p>TV shows, your own channels, live TV and the guide.</p>
-      </div>
-    </div>
-    <div class="grid three">
-      <a class="card doc-card" href="/docs/tv/">
-        <h4>TV shows</h4>
-        <p>Use this guide to add TV shows, name their files so each episode is recognized, and fix a show that was matched wrongly.</p>
-        <span class="go">Read <span class="muted">· changed Nov 14, 2026</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-      </a>
-      <a class="card doc-card" href="/docs/channels/">
-        <h4>Channels and live TV</h4>
-        <p>Use this guide to make always-on TV channels from your own library, add live TV from tuners and IPTV, and find your way around the guide.</p>
-        <span class="go">Read <span class="muted">· changed Dec 16, 2026</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-      </a>
-    </div>
-  </section>
-  <section class="docs-group" aria-labelledby="settings">
-    <div class="docs-group-head">
-      <span class="tile"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3a9 9 0 1 0 0 18c1.1 0 1.7-.8 1.7-1.7 0-.5-.2-.9-.5-1.2-.3-.3-.5-.7-.5-1.2 0-.9.8-1.7 1.7-1.7H16a5 5 0 0 0 5-5c0-4-4-7.2-9-7.2z"/><circle cx="7.5" cy="11" r="1.2"/><circle cx="10.5" cy="7.3" r="1.2"/><circle cx="15" cy="7.8" r="1.2"/></svg></span>
-      <div class="stack tight">
-        <h3 id="settings">Settings</h3>
-        <p>Where every setting lives, the modules you add, and how it looks.</p>
-      </div>
-    </div>
-    <div class="grid three">
-      <a class="card doc-card" href="/docs/settings/">
-        <h4>Settings tour</h4>
-        <p>Use this guide to find where a setting lives and what it does.</p>
-        <span class="go">Read <span class="muted">· changed Nov 29, 2026</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-      </a>
-      <a class="card doc-card" href="/docs/module-store/">
-        <h4>Modules and the store</h4>
-        <p>Modules are the parts of WittyMediaServer you can add and take away.</p>
-        <span class="go">Read <span class="muted">· changed Dec 3, 2026</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-      </a>
-      <a class="card doc-card" href="/docs/themes/">
-        <h4>Themes</h4>
-        <p>A theme changes how WittyMediaServer looks: its colors, its corners, even its font.</p>
-        <span class="go">Read <span class="muted">· changed Nov 29, 2026</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-      </a>
-    </div>
-  </section>
-  <section class="docs-group" aria-labelledby="server">
-    <div class="docs-group-head">
-      <span class="tile"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="4" width="18" height="7" rx="2"/><rect x="3" y="13" width="18" height="7" rx="2"/><path d="M7 7.5h.01M7 16.5h.01"/></svg></span>
-      <div class="stack tight">
-        <h3 id="server">Running a server</h3>
-        <p>Reaching it from away, keeping it healthy, converting video and the command line.</p>
-      </div>
-    </div>
-    <div class="grid four">
-      <a class="card doc-card" href="/docs/remote/">
-        <h4>Remote access</h4>
-        <p>Use this guide to reach your server safely when you&#39;re away from home.</p>
-        <span class="go">Read <span class="muted">· changed Nov 30, 2026</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-      </a>
-      <a class="card doc-card" href="/docs/backup/">
-        <h4>Backup and restore</h4>
-        <p>Keep a copy of your server&#39;s data and metadata in one ZIP file, and bring it back after a reset, a failed drive or a move to another machine.</p>
-        <span class="go">Read <span class="muted">· changed Nov 29, 2026</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-      </a>
-      <a class="card doc-card" href="/docs/repair/">
-        <h4>Repair</h4>
-        <p>Find and fix problems with the server&#39;s own data and install, from Settings → Repair or from the command line when the server won&#39;t start.</p>
-        <span class="go">Read <span class="muted">· changed Nov 29, 2026</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-      </a>
-      <a class="card doc-card" href="/docs/transcoding/">
-        <h4>Live transcoding</h4>
-        <p>Use this guide to choose the settings under Settings → Live transcoding, which decide what happens while someone watches a video their device can&#39;t play as it is.</p>
-        <span class="go">Read <span class="muted">· changed Nov 29, 2026</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-      </a>
-      <a class="card doc-card" href="/docs/library-transcoding/">
-        <h4>Library transcoding</h4>
-        <p>Use this guide to convert the files in a library ahead of time, so they play without the server converting them while someone watches.</p>
-        <span class="go">Read <span class="muted">· changed Nov 2, 2026</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-      </a>
-      <a class="card doc-card" href="/docs/tdarr/">
-        <h4>Using Tdarr</h4>
-        <p>Use this guide to connect a Tdarr server you already run, so this server can show what it&#39;s doing and hand it files.</p>
-        <span class="go">Read <span class="muted">· changed Nov 2, 2026</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-      </a>
-      <a class="card doc-card" href="/docs/tasks/">
-        <h4>Background tasks</h4>
-        <p>See what your server is busy with, how far along it is and what went wrong, from the activity button in the top bar.</p>
-        <span class="go">Read <span class="muted">· changed Nov 29, 2026</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-      </a>
-      <a class="card doc-card" href="/docs/stats/">
-        <h4>Server statistics</h4>
-        <p>See what your server&#39;s machine, streams and libraries are doing, on a screen you arrange yourself.</p>
-        <span class="go">Read <span class="muted">· changed Nov 14, 2026</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-      </a>
-      <a class="card doc-card" href="/docs/logging/">
-        <h4>Logs</h4>
-        <p>Find out what the server was doing when something went wrong, and make a sanitized ZIP you can safely pass to someone helping you.</p>
-        <span class="go">Read <span class="muted">· changed Nov 29, 2026</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-      </a>
-      <a class="card doc-card" href="/docs/config/">
-        <h4>Config file and folders</h4>
-        <p>Set what the server has to know before it starts: its port, where it keeps its data, and a few security switches that a web page can&#39;t change.</p>
-        <span class="go">Read <span class="muted">· changed Nov 29, 2026</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-      </a>
-      <a class="card doc-card" href="/docs/reference/">
-        <h4>Command line reference</h4>
-        <p>Look up every wittymediaserver command, and how to script the server through its API.</p>
-        <span class="go">Read <span class="muted">· changed Dec 2, 2026</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-      </a>
-      <a class="card doc-card" href="/docs/uninstall/">
-        <h4>Uninstalling WittyMediaServer</h4>
-        <p>Remove WittyMediaServer from any system, keeping your library or deleting everything, and clean up by hand if something went wrong.</p>
-        <span class="go">Read <span class="muted">· changed Nov 18, 2026</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-      </a>
-    </div>
-  </section>
-  <section class="docs-group" aria-labelledby="dev">
-    <div class="docs-group-head">
-      <span class="tile"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 9l3 3-3 3M12.5 15H17"/></svg></span>
-      <div class="stack tight">
-        <h3 id="dev">For developers</h3>
-        <p>How the server, the apps and modules work inside, how it’s measured, and building it on a Mac.</p>
-      </div>
-    </div>
-    <div class="grid three">
-      <a class="card doc-card" href="/docs/pages/">
-        <h4>Pages and the menu</h4>
-        <p>Home, each library, a title&#39;s page, Search and the main menu are described by the server, and every app draws them from that description.</p>
-        <span class="go">Read <span class="muted">· changed Nov 12, 2026</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-      </a>
-      <a class="card doc-card" href="/docs/sdui/">
-        <h4>Server-Driven UI (SDUI)</h4>
-        <p>WittyMediaServer describes the pages of its apps as data.</p>
-        <span class="go">Read <span class="muted">· changed Dec 8, 2026</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-      </a>
-      <a class="card doc-card" href="/docs/sdui-modules/">
-        <h4>Modules in server-driven UI</h4>
-        <p>A module&#39;s part of every app is data that ships with the module.</p>
-        <span class="go">Read <span class="muted">· changed Dec 16, 2026</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-      </a>
-      <a class="card doc-card" href="/docs/remote-protocol/">
-        <h4>Remote Protocol</h4>
-        <p>How one WittyMedia client plays on, and steers, another: a phone choosing what the TV plays, a tablet pausing the browser in the next room, a film handed from one screen to the next.</p>
-        <span class="go">Read <span class="muted">· changed Nov 11, 2026</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-      </a>
-      <a class="card doc-card" href="/docs/p2p/">
-        <h4>Private connections</h4>
-        <p>For developers.</p>
-        <span class="go">Read <span class="muted">· changed Nov 29, 2026</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-      </a>
-      <a class="card doc-card" href="/docs/gaming-stream/">
-        <h4>Games: one stream for every device</h4>
-        <p>How a game&#39;s picture, sound and controls travel between the server and every client: browsers on computers and phones, the Apple app on Apple TV, iPhone, iPad and Vision Pro, and the Android app on phones, tablets and Android TV, at home and away.</p>
-        <span class="go">Read <span class="muted">· changed Nov 29, 2026</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-      </a>
-      <a class="card doc-card" href="/docs/performance/">
-        <h4>Performance</h4>
-        <p>How heavy the server is on the machine it runs on, measured the same way for each release so that one can be compared with the next.</p>
-        <span class="go">Read <span class="muted">· changed Nov 24, 2026</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-      </a>
-      <a class="card doc-card" href="/docs/ffmpeg-benchmark/">
-        <h4>Measuring FFmpeg</h4>
-        <p>How to measure what FFmpeg costs the server when something plays, so that a change to how it&#39;s run can be judged by numbers before and after.</p>
-        <span class="go">Read <span class="muted">· changed Nov 29, 2026</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-      </a>
-      <a class="card doc-card" href="/docs/macos/">
-        <h4>Working on a Mac</h4>
-        <p>How to set up a Mac from nothing to build, run, test and package WittyMediaServer, where it keeps its files on a Mac, and what hasn&#39;t worked or hasn&#39;t been tried there yet.</p>
-        <span class="go">Read <span class="muted">· changed Nov 29, 2026</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-      </a>
-      <a class="card doc-card" href="/docs/brand/">
-        <h4>The family&#39;s logo: orbitw</h4>
-        <p>Every logo, icon and background of WittyMediaServer, WittyMediaClient, WittyMediaPlayer, WittyReader, the modules and the website is drawn by one program, scripts/genicon, from the drawings in internal/brandart.</p>
-        <span class="go">Read <span class="muted">· changed Nov 16, 2026</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-      </a>
-    </div>
-  </section>
-  <section class="docs-group" aria-labelledby="more">
-    <div class="docs-group-head">
-      <span class="tile"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M9 6h11M9 12h11M9 18h11M4.5 6h.01M4.5 12h.01M4.5 18h.01"/></svg></span>
-      <div class="stack tight">
-        <h3 id="more">More guides</h3>
-        <p>Other guides from the server’s repository.</p>
-      </div>
-    </div>
-    <div class="grid three">
-      <a class="card doc-card" href="/docs/data-folder/">
-        <h4>The data folder</h4>
-        <p>WittyMediaServer keeps everything it makes in one folder: your library&#39;s details, accounts, settings, artwork, modules and logs.</p>
-        <span class="go">Read <span class="muted">· changed Nov 29, 2026</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-      </a>
-      <a class="card doc-card" href="/docs/live-tv/">
-        <h4>Live TV: tuners, IPTV and the guide</h4>
-        <p>Live TV comes from the WittyTuner module: network tuner boxes, IPTV playlists (M3U and M3U8), single streams, SAT&gt;IP, TV cards and capture devices.</p>
-        <span class="go">Read <span class="muted">· changed Nov 29, 2026</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-      </a>
-      <a class="card doc-card" href="/docs/minimum-hardware/">
-        <h4>Minimum hardware</h4>
-        <p>What kind of computer the server needs, in plain words, from figures measured on a deliberately small machine.</p>
-        <span class="go">Read <span class="muted">· changed Nov 29, 2026</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-      </a>
-      <a class="card doc-card" href="/docs/modules-api6/">
-        <h4>Module API 6: a module owns its whole feature</h4>
-        <p>For developers of modules and of the server: what a module of API 6 carries, what the server does with it, and how a module&#39;s feature reaches the apps unchanged.</p>
-        <span class="go">Read <span class="muted">· changed Dec 16, 2026</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-      </a>
-      <a class="card doc-card" href="/docs/notifications/">
-        <h4>Notifications</h4>
-        <p>The bell in the top bar, beside the activity button, tells you what happened on your server while you weren&#39;t looking.</p>
-        <span class="go">Read <span class="muted">· changed Nov 29, 2026</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-      </a>
-      <a class="card doc-card" href="/docs/post-update-setup/">
-        <h4>Post-update setup</h4>
-        <p>After the server starts on a new minor version for the first time (0.8 → 0.9, 0.9 → 0.10), an administrator finishes a short setup before anyone else can use it.</p>
-        <span class="go">Read <span class="muted">· changed Dec 3, 2026</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-      </a>
-      <a class="card doc-card" href="/docs/settings-menu/">
-        <h4>The settings menu</h4>
-        <p>One list of settings, drawn the same way by every client: the server&#39;s web pages (computer and phone widths), the web&#39;s TV mode, the desktop app (which shows the web pages), the Android phone and TV app, and the iPhone, iPad and Apple TV app.</p>
-        <span class="go">Read <span class="muted">· changed Nov 29, 2026</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-      </a>
-      <a class="card doc-card" href="/docs/setup-flow/">
-        <h4>First-time setup: the flow</h4>
-        <p>This page says what first-time setup asks, in what order, and why.</p>
-        <span class="go">Read <span class="muted">· changed Nov 29, 2026</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-      </a>
-      <a class="card doc-card" href="/docs/translation/">
-        <h4>Translation</h4>
-        <p>The web app&#39;s own words follow the language the server is set to: Settings or first-time setup&#39;s first screen, &quot;Language and time zone&quot;.</p>
-        <span class="go">Read <span class="muted">· changed Nov 24, 2026</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-      </a>
-      <a class="card doc-card" href="/docs/tv-mode/">
-        <h4>TV mode: what a television offers</h4>
-        <p>A television is for browsing, watching, listening and playing, with a remote or a controller from across the room.</p>
-        <span class="go">Read <span class="muted">· changed Nov 29, 2026</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-      </a>
-      <a class="card doc-card" href="/docs/ui-platforms/">
-        <h4>One fix, every screen</h4>
-        <p>How an interface fix reaches the web app, the desktop app, Android, iOS, tvOS, TV and Plasma Bigscreen from one place.</p>
-        <span class="go">Read <span class="muted">· changed Nov 29, 2026</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-      </a>
-    </div>
-  </section>
-  <p class="docs-foot muted">These guides are made from the <a href="https://github.com/wittywilla/WittyMediaServer/tree/alpha/docs" rel="noopener">server’s repository</a> each time the site is built. Spotted something wrong or unclear? <a href="https://github.com/wittywilla/WittyMediaServer/issues" rel="noopener">Tell us on GitHub</a>.</p>
-</div>
-</section>
-</div>
+<div class="dk-note app-wittytube" id="none-wittytube" popover role="dialog" aria-labelledby="none-wittytube-t">
+    <img class="app-ico" src="/images/docs-apps/wittytube.svg" alt="" width="64" height="64" decoding="async">
+    <h2 id="none-wittytube-t">WittyTube has no documentation yet</h2>
+    <p>A video site of your own. It’s still being built and isn’t released yet. Its guides will be here once they’re written.</p>
+    <div class="btn-row"><a class="btn" href="/wittytube/">See what it is<svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><button type="button" class="btn primary" popovertarget="none-wittytube" popovertargetaction="hide">OK</button></div>
+  </div>
+<div class="dk-note app-wittymediaremotemedia" id="none-wittymediaremotemedia" popover role="dialog" aria-labelledby="none-wittymediaremotemedia-t">
+    <img class="app-ico" src="/images/docs-apps/wittymediaremotemedia.svg" alt="" width="64" height="64" decoding="async">
+    <h2 id="none-wittymediaremotemedia-t">WittyMediaRemoteMedia has no documentation yet</h2>
+    <p>A NAS’s folders as libraries on your server. It’s designed, but there’s no program yet. Its guides will be here once they’re written.</p>
+    <div class="btn-row"><button type="button" class="btn primary" popovertarget="none-wittymediaremotemedia" popovertargetaction="hide">OK</button></div>
+  </div>
 </main>
 <footer class="footer">
   <div class="wrap">

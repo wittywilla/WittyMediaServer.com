@@ -1,0 +1,658 @@
+<!doctype html>
+<html lang="en-US" data-theme="default" data-recommended="alpha">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-mCLPYdaroqSlRGm1XNLwexQjh1CCT8cTa8EvYfGmjhM='; style-src 'self'; img-src 'self' data:; connect-src 'self' https://api.github.com https://raw.githubusercontent.com; font-src 'self'; base-uri 'self'; form-action 'none'; object-src 'none'; manifest-src 'self'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>What a module calls on its host (WittyMediaSDK) · WittyMediaServer</title>
+<meta name="description" content="WittyMediaServer Host API 7.0.0. The full types are in the Rust crate witty-api.">
+<link rel="canonical" href="https://wittymediaserver.com/docs/wittymediasdk/host-api/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="WittyMediaServer">
+<meta property="og:title" content="What a module calls on its host (WittyMediaSDK)">
+<meta property="og:description" content="WittyMediaServer Host API 7.0.0. The full types are in the Rust crate witty-api.">
+<meta property="og:url" content="https://wittymediaserver.com/docs/wittymediasdk/host-api/">
+<meta property="og:image" content="https://wittymediaserver.com/images/brand/social.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0f1115">
+<meta name="color-scheme" content="dark light">
+<link rel="preload" href="/fonts/InterVariable.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="icon" href="/images/icon.svg?v=9cf5c423a5" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png?v=7208149007">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="alternate" type="application/atom+xml" title="WittyMediaServer news" href="/news/feed.xml">
+<link rel="stylesheet" href="/assets/site.800a641262.css">
+<script>(function(){var t,d=document.documentElement;try{t=localStorage.getItem('wms-site-theme')}catch(e){}if(!t)t=matchMedia('(prefers-color-scheme: light)').matches?'light':'default';d.dataset.theme=t;d.classList.add('js');if(location.pathname==='/download/'&&/^#(server|client|docker|upgrade|checks|channels|get-|app-)/.test(location.hash))location.replace('/download/server-client/'+location.hash);try{var c=localStorage.getItem('wms-site-channel');if(/^(stable|beta|alpha|testing|nightly)$/.test(c)){d.dataset.channel=c;var p=location.pathname,m=p.match(/^\/download\/(server-client|reader|player|renamer|relay)\/$/);if(m)location.replace((m[1]==='server-client'?'/download/':p)+c+'/'+location.search+location.hash)}}catch(e){}var m=document.querySelector('meta[name=theme-color]'),b=getComputedStyle(d).getPropertyValue('--bg').trim();if(m&&b)m.content=b})()</script>
+<script src="/assets/site.81b2d0b806.js" defer></script>
+<link rel="stylesheet" href="/docs/apps.css?v=1485a2ef">
+</head>
+<body>
+<a class="skip" href="#main">Skip to the content</a>
+<aside class="ai-line" aria-label="Made with AI"><a href="/made-with-ai/"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z"/><path d="M19 15l.8 2.2L22 18l-2.2.8L19 21l-.8-2.2L16 18l2.2-.8z"/></svg><strong>Built with heavy use of AI</strong><span class="go">What that means</span></a></aside>
+<header class="topbar">
+  <div class="wrap">
+    <a class="brand" href="/" aria-label="WittyMediaServer, home"><img src="/images/icon.svg?v=9cf5c423a5" alt="" width="34" height="34"><span>Witty<b>Media</b>Server</span></a>
+    <nav class="nav" aria-label="Main"><a href="/server/"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="4" width="18" height="7" rx="2"/><rect x="3" y="13" width="18" height="7" rx="2"/><path d="M7 7.5h.01M7 16.5h.01"/></svg>Server</a><a href="/client/"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="2" y="5" width="14" height="10" rx="1.5"/><path d="M6 19h6"/><rect x="17" y="8" width="5" height="12" rx="1"/></svg>Client apps</a><a href="/remote/"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="9" y="2" width="6" height="5" rx="1"/><rect x="2" y="17" width="6" height="5" rx="1"/><rect x="16" y="17" width="6" height="5" rx="1"/><path d="M12 7v5M5 17v-2.5h14V17"/></svg>Remote</a><a href="/modules/"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M10 3h4v2.5a1.5 1.5 0 1 0 3 0V3h2a2 2 0 0 1 2 2v4h-2.5a1.5 1.5 0 1 0 0 3H21v7a2 2 0 0 1-2 2h-4v-2.5a1.5 1.5 0 1 0-3 0V21H5a2 2 0 0 1-2-2v-5h2.5a1.5 1.5 0 1 0 0-3H3V5a2 2 0 0 1 2-2z"/></svg>Modules</a><a href="/try/"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="4" width="18" height="16" rx="2.5"/><path d="M3 9h18M9 9v11"/></svg>Try it</a><a href="/docs/" aria-current="page"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 5a2 2 0 0 1 2-2h13v15H6a2 2 0 0 0-2 2z"/><path d="M4 20a2 2 0 0 0 2 2h13v-4"/><path d="M9 7h6"/></svg>Docs</a><a href="/news/"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 8h10M7 12h10M7 16h6"/></svg>News</a></nav>
+    <div class="tools">
+      <span class="ver-pick"><label class="sr-only" for="ver">Your version</label><select id="ver" data-version title="Your version"><optgroup label="Next version, no download yet"><option value="nightly">Nightly</option><option value="testing" selected>Testing</option></optgroup><optgroup label="Today, 0.9.5 alpha"><option value="stable">Stable (empty)</option><option value="beta">Beta (empty)</option><option value="alpha">Alpha</option></optgroup></select></span>
+      <button class="icon-btn" type="button" data-theme-btn aria-haspopup="dialog" aria-expanded="false" aria-controls="themes" aria-label="Choose a theme" title="Choose a theme"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3a9 9 0 1 0 0 18c1.1 0 1.7-.8 1.7-1.7 0-.5-.2-.9-.5-1.2-.3-.3-.5-.7-.5-1.2 0-.9.8-1.7 1.7-1.7H16a5 5 0 0 0 5-5c0-4-4-7.2-9-7.2z"/><circle cx="7.5" cy="11" r="1.2"/><circle cx="10.5" cy="7.3" r="1.2"/><circle cx="15" cy="7.8" r="1.2"/></svg></button>
+      <a class="icon-btn gh" href="https://github.com/wittywilla/WittyMediaServer" rel="noopener" aria-label="WittyMediaServer on GitHub" title="WittyMediaServer on GitHub"><svg class="i gh-mark" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" stroke="none" d="M10.226 17.284c-2.965-.36-5.054-2.493-5.054-5.256 0-1.123.404-2.336 1.078-3.144-.292-.741-.247-2.314.09-2.965.898-.112 2.111.36 2.83 1.01.853-.269 1.752-.404 2.853-.404 1.1 0 1.999.135 2.807.382.696-.629 1.932-1.1 2.83-.988.315.606.36 2.179.067 2.942.72.854 1.101 2 1.101 3.167 0 2.763-2.089 4.852-5.098 5.234.763.494 1.28 1.572 1.28 2.807v2.336c0 .674.561 1.056 1.235.786 4.066-1.55 7.255-5.615 7.255-10.646C23.5 6.188 18.334 1 11.978 1 5.62 1 .5 6.188.5 12.545c0 4.986 3.167 9.12 7.435 10.669.606.225 1.19-.18 1.19-.786V20.63a2.9 2.9 0 0 1-1.078.224c-1.483 0-2.359-.808-2.987-2.313-.247-.607-.517-.966-1.034-1.033-.27-.023-.359-.135-.359-.27 0-.27.45-.471.898-.471.652 0 1.213.404 1.797 1.235.45.651.921.943 1.483.943.561 0 .92-.202 1.437-.719.382-.381.674-.718.944-.943"/></svg></a>
+      <a class="btn small primary gh-dl" href="/download/"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg><span>Download</span></a>
+    </div>
+  </div>
+</header>
+<div class="themes-pop" id="themes" role="dialog" aria-labelledby="themes-title">
+  <h2 id="themes-title">Colors</h2>
+  <p>The server’s own 15 themes, for this site. <a href="/try/">Try each one with every layout</a>.</p>
+  <div class="swatches" role="radiogroup" aria-label="Themes">
+    <button type="button" class="swatch" role="radio" aria-checked="false" data-theme="default" data-pv="default"><span class="pv"><i></i><u></u><b></b></span><span class="nm"><span>Witty</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span></button>
+    <button type="button" class="swatch" role="radio" aria-checked="false" data-theme="light" data-pv="light"><span class="pv"><i></i><u></u><b></b></span><span class="nm"><span>Light</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span></button>
+    <button type="button" class="swatch" role="radio" aria-checked="false" data-theme="midnight" data-pv="midnight"><span class="pv"><i></i><u></u><b></b></span><span class="nm"><span>Midnight</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span></button>
+    <button type="button" class="swatch" role="radio" aria-checked="false" data-theme="oled" data-pv="oled"><span class="pv"><i></i><u></u><b></b></span><span class="nm"><span>True black</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span></button>
+    <button type="button" class="swatch" role="radio" aria-checked="false" data-theme="cinema" data-pv="cinema"><span class="pv"><i></i><u></u><b></b></span><span class="nm"><span>Cinema</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span></button>
+    <button type="button" class="swatch" role="radio" aria-checked="false" data-theme="evergreen" data-pv="evergreen"><span class="pv"><i></i><u></u><b></b></span><span class="nm"><span>Evergreen</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span></button>
+    <button type="button" class="swatch" role="radio" aria-checked="false" data-theme="paper" data-pv="paper"><span class="pv"><i></i><u></u><b></b></span><span class="nm"><span>Paper</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span></button>
+    <button type="button" class="swatch" role="radio" aria-checked="false" data-theme="cable" data-pv="cable"><span class="pv"><i></i><u></u><b></b></span><span class="nm"><span>Cable blue</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span></button>
+    <button type="button" class="swatch" role="radio" aria-checked="false" data-theme="satellite" data-pv="satellite"><span class="pv"><i></i><u></u><b></b></span><span class="nm"><span>Satellite</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span></button>
+    <button type="button" class="swatch" role="radio" aria-checked="false" data-theme="teletext" data-pv="teletext"><span class="pv"><i></i><u></u><b></b></span><span class="nm"><span>Teletext</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span></button>
+    <button type="button" class="swatch" role="radio" aria-checked="false" data-theme="contrast" data-pv="contrast"><span class="pv"><i></i><u></u><b></b></span><span class="nm"><span>High contrast</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span></button>
+    <button type="button" class="swatch" role="radio" aria-checked="false" data-theme="aeroaurora" data-pv="aeroaurora"><span class="pv"><i></i><u></u><b></b></span><span class="nm"><span>Aero Aurora</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span></button>
+    <button type="button" class="swatch" role="radio" aria-checked="false" data-theme="aeroday" data-pv="aeroday"><span class="pv"><i></i><u></u><b></b></span><span class="nm"><span>Aero Day</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span></button>
+    <button type="button" class="swatch" role="radio" aria-checked="false" data-theme="aeromeadow" data-pv="aeromeadow"><span class="pv"><i></i><u></u><b></b></span><span class="nm"><span>Aero Meadow</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span></button>
+    <button type="button" class="swatch" role="radio" aria-checked="false" data-theme="aerosunset" data-pv="aerosunset"><span class="pv"><i></i><u></u><b></b></span><span class="nm"><span>Aero Sunset</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span></button>
+  </div>
+  <button type="button" class="btn small ghost auto" aria-pressed="false"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg><span>Match my device<span class="auto-now"></span></span></button>
+</div>
+<main id="main">
+
+<div class="wrap docs-layout app-wittymediasdk has-toc">
+  <nav class="docs-side" aria-label="Guides">
+    <a class="docs-all" href="/docs/"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>All apps</a>
+    <p class="docs-app app-wittymediasdk"><img class="app-ico" src="/images/docs-apps/wittymediasdk.svg" alt="" width="32" height="32" decoding="async"><span>WittyMediaSDK<small>Testing</small></span></p>
+    <div class="docs-nav-group"><ul><li><a href="/docs/wittymediasdk/">Overview</a></li></ul></div>
+    <div class="docs-nav-group"><h2>Guides</h2><ul><li><a href="/docs/next/modules-reference/">Modules reference</a></li><li><a href="/docs/wittymediasdk/spec/">The WittyMediaServer module specification</a></li><li><a href="/docs/wittymediasdk/extension-points/">Extension points and shared features (module API 7)</a></li><li><a href="/docs/wittymediasdk/views/">Custom views</a></li><li><a href="/docs/wittymediasdk/app/">A module in an app, without a server</a></li><li><a href="/docs/wittymediasdk/sandbox/">What a host&#39;s sandbox does for ports and native code</a></li><li><a href="/docs/wittymediasdk/releasing/">Releasing a module</a></li><li><a href="/docs/wittymediasdk/manifest/">witty.json</a></li><li><a href="/docs/wittymediasdk/host-api/" aria-current="page">What a module calls on its host</a></li><li><a href="/docs/wittymediasdk/module-api/">What a host calls on a module</a></li><li><a href="/docs/wittymediasdk/capabilities/">Capabilities</a></li><li><a href="/docs/wittymediasdk/errors/">Error codes</a></li></ul></div>
+  </nav>
+  <article class="doc">
+    <details class="docs-menu">
+      <summary><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 7h16M4 12h16M4 17h16"/></svg><span>Guides</span><span class="here">WittyMediaSDK</span></summary>
+      <nav aria-label="Guides">
+        <a class="docs-all" href="/docs/"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>All apps</a>
+    <p class="docs-app app-wittymediasdk"><img class="app-ico" src="/images/docs-apps/wittymediasdk.svg" alt="" width="32" height="32" decoding="async"><span>WittyMediaSDK<small>Testing</small></span></p>
+    <div class="docs-nav-group"><ul><li><a href="/docs/wittymediasdk/">Overview</a></li></ul></div>
+    <div class="docs-nav-group"><h2>Guides</h2><ul><li><a href="/docs/next/modules-reference/">Modules reference</a></li><li><a href="/docs/wittymediasdk/spec/">The WittyMediaServer module specification</a></li><li><a href="/docs/wittymediasdk/extension-points/">Extension points and shared features (module API 7)</a></li><li><a href="/docs/wittymediasdk/views/">Custom views</a></li><li><a href="/docs/wittymediasdk/app/">A module in an app, without a server</a></li><li><a href="/docs/wittymediasdk/sandbox/">What a host&#39;s sandbox does for ports and native code</a></li><li><a href="/docs/wittymediasdk/releasing/">Releasing a module</a></li><li><a href="/docs/wittymediasdk/manifest/">witty.json</a></li><li><a href="/docs/wittymediasdk/host-api/" aria-current="page">What a module calls on its host</a></li><li><a href="/docs/wittymediasdk/module-api/">What a host calls on a module</a></li><li><a href="/docs/wittymediasdk/capabilities/">Capabilities</a></li><li><a href="/docs/wittymediasdk/errors/">Error codes</a></li></ul></div>
+      </nav>
+    </details>
+    <header class="doc-head">
+      <p class="doc-crumb"><a href="/docs/">Docs</a><span aria-hidden="true">/</span><a href="/docs/wittymediasdk/" class="app-wittymediasdk"><img class="app-ico" src="/images/docs-apps/wittymediasdk.svg" alt="" width="22" height="22" decoding="async">WittyMediaSDK</a><span aria-hidden="true">/</span><span class="last">Testing</span></p>
+      <h1 id="what-a-module-calls-on-its-host">What a module calls on its host</h1>
+      <p class="lead">WittyMediaServer Host API 7.0.0. The full types are in the Rust crate <code>witty-api</code>.</p>
+      <div class="meta">
+        <span>18 min read</span>
+        <span>Changed <time datetime="2026-12-22">December 22, 2026</time></span>
+        <a href="https://github.com/wittywilla/WittyMediaSDK/edit/testing/docs/reference/host-api.md" rel="noopener"><svg class="i gh-mark" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" stroke="none" d="M10.226 17.284c-2.965-.36-5.054-2.493-5.054-5.256 0-1.123.404-2.336 1.078-3.144-.292-.741-.247-2.314.09-2.965.898-.112 2.111.36 2.83 1.01.853-.269 1.752-.404 2.853-.404 1.1 0 1.999.135 2.807.382.696-.629 1.932-1.1 2.83-.988.315.606.36 2.179.067 2.942.72.854 1.101 2 1.101 3.167 0 2.763-2.089 4.852-5.098 5.234.763.494 1.28 1.572 1.28 2.807v2.336c0 .674.561 1.056 1.235.786 4.066-1.55 7.255-5.615 7.255-10.646C23.5 6.188 18.334 1 11.978 1 5.62 1 .5 6.188.5 12.545c0 4.986 3.167 9.12 7.435 10.669.606.225 1.19-.18 1.19-.786V20.63a2.9 2.9 0 0 1-1.078.224c-1.483 0-2.359-.808-2.987-2.313-.247-.607-.517-.966-1.034-1.033-.27-.023-.359-.135-.359-.27 0-.27.45-.471.898-.471.652 0 1.213.404 1.797 1.235.45.651.921.943 1.483.943.561 0 .92-.202 1.437-.719.382-.381.674-.718.944-.943"/></svg>Edit on GitHub</a>
+      </div>
+      <div class="ver-box" role="group" aria-label="Version of these docs">
+    <div class="ver-step"><span class="ver-label"><b aria-hidden="true">1</b>Branch</span>
+      <ul class="ver-branches"><li><a href="/docs/wittymediasdk/host-api/" aria-current="true">Testing</a></li><li><span class="off">Nightly<span class="sr-only">, nothing here yet</span></span></li><li><span class="off">Alpha<span class="sr-only">, nothing here yet</span></span></li><li><span class="off">Beta<span class="sr-only">, nothing here yet</span></span></li><li><span class="off">Stable<span class="sr-only">, nothing here yet</span></span></li></ul></div>
+    <div class="ver-step"><span class="ver-label"><b aria-hidden="true">2</b>Release</span>
+      <span class="ver-one" id="ver-release">The newest work, no release yet</span></div>
+  </div>
+      <p class="ver-mild">Bugs and changes are expected in Testing. <a href="https://github.com/wittywilla/WittyMediaServer/issues" rel="noopener">Report what you find</a>.</p>
+    </header>
+    <details class="doc-toc-small">
+      <summary><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M9 6h11M9 12h11M9 18h11M4.5 6h.01M4.5 12h.01M4.5 18h.01"/></svg>On this page</summary>
+      <nav aria-label="On this page"><ol><li><a href="#hello">hello</a></li><li><a href="#renewtoken">renewToken</a></li><li><a href="#grants">grants</a></li><li><a href="#reportversion">reportVersion</a></li><li><a href="#listlibraries">listLibraries</a></li><li><a href="#createlibrary">createLibrary</a></li><li><a href="#getlibraryscan">getLibraryScan</a></li><li><a href="#rescanlibrary">rescanLibrary</a></li><li><a href="#cancellibraryscan">cancelLibraryScan</a></li><li><a href="#putlibraryfile">putLibraryFile</a></li><li><a href="#deletelibraryfile">deleteLibraryFile</a></li><li><a href="#listitems">listItems</a></li><li><a href="#listfacets">listFacets</a></li><li><a href="#getitem">getItem</a></li><li><a href="#updateitem">updateItem</a></li><li><a href="#deleteitem">deleteItem</a></li><li><a href="#setplayroute">setPlayRoute</a></li><li><a href="#putitemreaction">putItemReaction</a></li><li><a href="#readitemfile">readItemFile</a></li><li><a href="#readscanfile">readScanFile</a></li><li><a href="#getpicture">getPicture</a></li><li><a href="#transcode">transcode</a></li><li><a href="#getsettings">getSettings</a></li><li><a href="#putsettings">putSettings</a></li><li><a href="#putmysettings">putMySettings</a></li><li><a href="#getsecret">getSecret</a></li><li><a href="#liststore">listStore</a></li><li><a href="#getstore">getStore</a></li><li><a href="#putstore">putStore</a></li><li><a href="#deletestore">deleteStore</a></li><li><a href="#notify">notify</a></li><li><a href="#jobprogress">jobProgress</a></li><li><a href="#listusers">listUsers</a></li><li><a href="#getuserlimits">getUserLimits</a></li><li><a href="#getfeature">getFeature</a></li><li><a href="#callfeature">callFeature</a></li><li><a href="#emitevent">emitEvent</a></li><li><a href="#listtools">listTools</a></li><li><a href="#getcontainerengine">getContainerEngine</a></li><li><a href="#listplaces">listPlaces</a></li><li><a href="#listfolder">listFolder</a></li><li><a href="#getstatscatalog">getStatsCatalog</a></li><li><a href="#getstatsnow">getStatsNow</a></li><li><a href="#puthistory">putHistory</a></li><li><a href="#getstatshistory">getStatsHistory</a></li><li><a href="#getstatsdrives">getStatsDrives</a></li><li><a href="#getstatsreport">getStatsReport</a></li><li><a href="#gettranscode">getTranscode</a></li><li><a href="#endtranscode">endTranscode</a></li><li><a href="#changetranscode">changeTranscode</a></li><li><a href="#createticket">createTicket</a></li><li><a href="#itemsallowed">itemsAllowed</a></li><li><a href="#renamelibrary">renameLibrary</a></li><li><a href="#deletelibrary">deleteLibrary</a></li><li><a href="#putlibraryitems">putLibraryItems</a></li><li><a href="#putitempicture">putItemPicture</a></li><li><a href="#deleteitempicture">deleteItemPicture</a></li><li><a href="#startsession">startSession</a></li><li><a href="#changesession">changeSession</a></li><li><a href="#endsession">endSession</a></li><li><a href="#addaudit">addAudit</a></li><li><a href="#listaudit">listAudit</a></li><li><a href="#verifynative">verifyNative</a></li><li><a href="#removenative">removeNative</a></li><li><a href="#getroomsupport">getRoomSupport</a></li><li><a href="#startroom">startRoom</a></li><li><a href="#stoproom">stopRoom</a></li><li><a href="#putwake">putWake</a></li><li><a href="#deletewake">deleteWake</a></li><li><a href="#getactivity">getActivity</a></li><li><a href="#putactivity">putActivity</a></li><li><a href="#deleteactivity">deleteActivity</a></li><li><a href="#getfolderspace">getFolderSpace</a></li><li><a href="#ratingsallowed">ratingsAllowed</a></li><li><a href="#getserver">getServer</a></li><li><a href="#opensocket">openSocket</a></li><li><a href="#createtask">createTask</a></li><li><a href="#patchtask">patchTask</a></li><li><a href="#writebeside">writeBeside</a></li><li><a href="#readbeside">readBeside</a></li><li><a href="#deletebeside">deleteBeside</a></li><li><a href="#getitemlocation">getItemLocation</a></li><li><a href="#getencoders">getEncoders</a></li><li><a href="#readupload">readUpload</a></li><li><a href="#events">Events</a></li></ol></nav>
+    </details>
+    <div class="prose doc-body">
+<h2 id="hello">hello<a class="h-anchor" href="#hello" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><code>GET /v1/hello</code></p>
+<p>Who the host is, and what this process may do.</p>
+<p>Answers 200: <code>HostInfo</code>.</p>
+<h2 id="renewtoken">renewToken<a class="h-anchor" href="#renewtoken" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><code>POST /v1/token</code></p>
+<p>A fresh process token. Call before the current one expires.</p>
+<p>Answers 200: <code>Token</code>.</p>
+<h2 id="grants">grants<a class="h-anchor" href="#grants" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><code>GET /v1/grants</code></p>
+<p>The capabilities an admin granted, and which optional ones were refused.</p>
+<p>Answers 200: <code>Grants</code>.</p>
+<h2 id="reportversion">reportVersion<a class="h-anchor" href="#reportversion" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><code>POST /v1/version</code></p>
+<p>Say whether this version of the module works.</p>
+<p>Takes <code>VersionReport</code>. Answers 204: nothing.</p>
+<h2 id="listlibraries">listLibraries<a class="h-anchor" href="#listlibraries" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><code>GET /v1/libraries</code></p>
+<p>The libraries the token may see.</p>
+<p>Needs the capability <code>library.read</code>.</p>
+<p>Answers 200: <code>Libraries</code>.</p>
+<h2 id="createlibrary">createLibrary<a class="h-anchor" href="#createlibrary" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><code>POST /v1/libraries</code></p>
+<p>Make a library that this module holds.</p>
+<p>Needs the capability <code>library.write</code>.</p>
+<p>Takes <code>LibraryNew</code>. Answers 201: <code>Library</code>.</p>
+<h2 id="getlibraryscan">getLibraryScan<a class="h-anchor" href="#getlibraryscan" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><code>GET /v1/libraries/{id}/scan</code></p>
+<p>Whether a library is being scanned, and how far the scan has got.</p>
+<p>Needs the capability <code>library.read</code>.</p>
+<div class="table-wrap doc-table" tabindex="0" role="group" aria-label="Table"><table role="table"><thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">Parameter</th><th role="columnheader" scope="col">In</th><th role="columnheader" scope="col">Required</th><th role="columnheader" scope="col"></th></tr></thead><tbody role="rowgroup"><tr role="row"><td role="cell"><code>id</code></td><td role="cell" data-label="In">path</td><td role="cell" data-label="Required">yes</td><td role="cell"></td></tr></tbody></table></div>
+<p>Answers 200: <code>LibraryScan</code>.</p>
+<h2 id="rescanlibrary">rescanLibrary<a class="h-anchor" href="#rescanlibrary" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><code>POST /v1/libraries/{id}/scan</code></p>
+<p>Start a scan of a library.</p>
+<p>Needs the capability <code>library.write</code>.</p>
+<div class="table-wrap doc-table" tabindex="0" role="group" aria-label="Table"><table role="table"><thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">Parameter</th><th role="columnheader" scope="col">In</th><th role="columnheader" scope="col">Required</th><th role="columnheader" scope="col"></th></tr></thead><tbody role="rowgroup"><tr role="row"><td role="cell"><code>id</code></td><td role="cell" data-label="In">path</td><td role="cell" data-label="Required">yes</td><td role="cell"></td></tr></tbody></table></div>
+<p>Answers 202: <code>ScanStarted</code>.</p>
+<h2 id="cancellibraryscan">cancelLibraryScan<a class="h-anchor" href="#cancellibraryscan" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><code>DELETE /v1/libraries/{id}/scan</code></p>
+<p>Cancel the scan that is running in a library this module holds or created.</p>
+<p>Needs the capability <code>library.write</code>.</p>
+<div class="table-wrap doc-table" tabindex="0" role="group" aria-label="Table"><table role="table"><thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">Parameter</th><th role="columnheader" scope="col">In</th><th role="columnheader" scope="col">Required</th><th role="columnheader" scope="col"></th></tr></thead><tbody role="rowgroup"><tr role="row"><td role="cell"><code>id</code></td><td role="cell" data-label="In">path</td><td role="cell" data-label="Required">yes</td><td role="cell"></td></tr></tbody></table></div>
+<p>Answers 204: nothing.</p>
+<h2 id="putlibraryfile">putLibraryFile<a class="h-anchor" href="#putlibraryfile" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><code>PUT /v1/libraries/{id}/files/{path}</code></p>
+<p>Write a new file into a library’s folder, and have the host scan it.</p>
+<p>Needs the capability <code>library.files.write</code>.</p>
+<div class="table-wrap doc-table" tabindex="0" role="group" aria-label="Table"><table role="table"><thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">Parameter</th><th role="columnheader" scope="col">In</th><th role="columnheader" scope="col">Required</th><th role="columnheader" scope="col"></th></tr></thead><tbody role="rowgroup"><tr role="row"><td role="cell"><code>id</code></td><td role="cell" data-label="In">path</td><td role="cell" data-label="Required">yes</td><td role="cell">The library.</td></tr><tr role="row"><td role="cell"><code>path</code></td><td role="cell" data-label="In">path</td><td role="cell" data-label="Required">yes</td><td role="cell">The file’s path in the library’s folder, as one segment: 1 to 8 names with %2F between them.</td></tr><tr role="row"><td role="cell"><code>ratingSystem</code></td><td role="cell" data-label="In">query</td><td role="cell" data-label="Required">no</td><td role="cell">The rating system of the file’s content rating: us-tv, mpaa or age. With rating, or not at all (400).</td></tr><tr role="row"><td role="cell"><code>rating</code></td><td role="cell" data-label="In">query</td><td role="cell" data-label="Required">no</td><td role="cell">The file’s content rating in that system, such as TV-MA. The item the file makes has it from its first moment, so nobody whose limit it is over ever sees it; one the host doesn’t know hides it from everyone whose profile is limited. An entry of putLibraryItems that names the file keeps it, unless it has a rating of its own.</td></tr></tbody></table></div>
+<p>Answers 201: <code>LibraryFileWritten</code>.</p>
+<h2 id="deletelibraryfile">deleteLibraryFile<a class="h-anchor" href="#deletelibraryfile" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><code>DELETE /v1/libraries/{id}/files/{path}</code></p>
+<p>Take away a file this module wrote with putLibraryFile, and its item.</p>
+<p>Needs the capability <code>library.files.write</code>.</p>
+<div class="table-wrap doc-table" tabindex="0" role="group" aria-label="Table"><table role="table"><thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">Parameter</th><th role="columnheader" scope="col">In</th><th role="columnheader" scope="col">Required</th><th role="columnheader" scope="col"></th></tr></thead><tbody role="rowgroup"><tr role="row"><td role="cell"><code>id</code></td><td role="cell" data-label="In">path</td><td role="cell" data-label="Required">yes</td><td role="cell">The library.</td></tr><tr role="row"><td role="cell"><code>path</code></td><td role="cell" data-label="In">path</td><td role="cell" data-label="Required">yes</td><td role="cell">The file’s path, as in putLibraryFile.</td></tr></tbody></table></div>
+<p>Answers 204: nothing.</p>
+<h2 id="listitems">listItems<a class="h-anchor" href="#listitems" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><code>GET /v1/items</code></p>
+<p>Items, a page at a time.</p>
+<p>Needs the capability <code>library.read</code>.</p>
+<div class="table-wrap doc-table" tabindex="0" role="group" aria-label="Table"><table role="table"><thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">Parameter</th><th role="columnheader" scope="col">In</th><th role="columnheader" scope="col">Required</th><th role="columnheader" scope="col"></th></tr></thead><tbody role="rowgroup"><tr role="row"><td role="cell"><code>library</code></td><td role="cell" data-label="In">query</td><td role="cell" data-label="Required">no</td><td role="cell"></td></tr><tr role="row"><td role="cell"><code>kind</code></td><td role="cell" data-label="In">query</td><td role="cell" data-label="Required">no</td><td role="cell"></td></tr><tr role="row"><td role="cell"><code>module</code></td><td role="cell" data-label="In">query</td><td role="cell" data-label="Required">no</td><td role="cell">Only the items of this module: those its scan claimed, and those of the libraries it holds.</td></tr><tr role="row"><td role="cell"><code>moduleKind</code></td><td role="cell" data-label="In">query</td><td role="cell" data-label="Required">no</td><td role="cell">Only the items with this moduleKind. It is each module’s own word, so give module with it unless every module’s is meant.</td></tr><tr role="row"><td role="cell"><code>libraryKind</code></td><td role="cell" data-label="In">query</td><td role="cell" data-label="Required">no</td><td role="cell">Only the items of this kind of library.</td></tr><tr role="row"><td role="cell"><code>q</code></td><td role="cell" data-label="In">query</td><td role="cell" data-label="Required">no</td><td role="cell">Words to search for.</td></tr><tr role="row"><td role="cell"><code>ids</code></td><td role="cell" data-label="In">query</td><td role="cell" data-label="Required">no</td><td role="cell">Only these items: their ids separated by commas, at most 500 (an id with a comma in it can’t be asked for this way). The answer holds those the person may see, in the order asked, and leaves out unknown ids and those the person may not see, without saying which. The other parameters narrow it further.</td></tr><tr role="row"><td role="cell"><code>limit</code></td><td role="cell" data-label="In">query</td><td role="cell" data-label="Required">no</td><td role="cell"></td></tr><tr role="row"><td role="cell"><code>cursor</code></td><td role="cell" data-label="In">query</td><td role="cell" data-label="Required">no</td><td role="cell"></td></tr><tr role="row"><td role="cell"><code>detail</code></td><td role="cell" data-label="In">query</td><td role="cell" data-label="Required">no</td><td role="cell">true adds the typed detail object to each item.</td></tr><tr role="row"><td role="cell"><code>watchedBy</code></td><td role="cell" data-label="In">query</td><td role="cell" data-label="Required">no</td><td role="cell">People’s ids (strings) separated by commas, at most 50 (more is refused with 400): adds watched, what each of them has watched of the item, in the order asked. An unknown person is 404. Needs the capability history.read as well as library.read; without it the call is refused with 403 and WM2003.</td></tr><tr role="row"><td role="cell"><code>reaction</code></td><td role="cell" data-label="In">query</td><td role="cell" data-label="Required">no</td><td role="cell">1 or -1: only the items the person the call acts for liked, or disliked (0 is refused with 400 and WM4051). Needs the capability reactions.read and a person: without the capability the call is refused with 403 and WM2003, without a person with 400 and WM4050.</td></tr><tr role="row"><td role="cell"><code>where</code></td><td role="cell" data-label="In">query</td><td role="cell" data-label="Required">no</td><td role="cell">Only the items with these facets: a JSON object of facet names, each with a value or a list of values of which one is enough, such as {“genre”:”Drama”,”wittyplay.console”:[“snes”,”nes”]}. At most 16 names. See listFacets for the names there are; another name is refused with 400 and WM4052.</td></tr><tr role="row"><td role="cell"><code>minScore</code></td><td role="cell" data-label="In">query</td><td role="cell" data-label="Required">no</td><td role="cell">Only the items with at least this score, 0 to 10. An item without a score doesn’t fit.</td></tr><tr role="row"><td role="cell"><code>sort</code></td><td role="cell" data-label="In">query</td><td role="cell" data-label="Required">no</td><td role="cell">What the items are put in order by: title (from A), added (from the oldest), year (from the oldest) or score (from the lowest); another word is refused with 400. The same ones go by title, and an item without the value comes last, also with desc. Left out, the order is the server’s own (with ids, the order asked).</td></tr><tr role="row"><td role="cell"><code>desc</code></td><td role="cell" data-label="In">query</td><td role="cell" data-label="Required">no</td><td role="cell">true puts them the other way round: from Z, the newest or the highest. Needs sort.</td></tr><tr role="row"><td role="cell"><code>offset</code></td><td role="cell" data-label="In">query</td><td role="cell" data-label="Required">no</td><td role="cell">Starts after this many items, to show any part of a long list. Not with cursor.</td></tr></tbody></table></div>
+<p>Answers 200: <code>ItemPage</code>.</p>
+<h2 id="listfacets">listFacets<a class="h-anchor" href="#listfacets" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><code>GET /v1/facets</code></p>
+<p>How many items there are of each genre, year or other facet.</p>
+<p>Needs the capability <code>library.read</code>.</p>
+<div class="table-wrap doc-table" tabindex="0" role="group" aria-label="Table"><table role="table"><thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">Parameter</th><th role="columnheader" scope="col">In</th><th role="columnheader" scope="col">Required</th><th role="columnheader" scope="col"></th></tr></thead><tbody role="rowgroup"><tr role="row"><td role="cell"><code>by</code></td><td role="cell" data-label="In">query</td><td role="cell" data-label="Required">yes</td><td role="cell">The facets to count, separated by commas, at most 16. Another name is refused with 400 and WM4052.</td></tr><tr role="row"><td role="cell"><code>library</code></td><td role="cell" data-label="In">query</td><td role="cell" data-label="Required">no</td><td role="cell"></td></tr><tr role="row"><td role="cell"><code>kind</code></td><td role="cell" data-label="In">query</td><td role="cell" data-label="Required">no</td><td role="cell"></td></tr><tr role="row"><td role="cell"><code>module</code></td><td role="cell" data-label="In">query</td><td role="cell" data-label="Required">no</td><td role="cell">Only the items of this module: those its scan claimed, and those of the libraries it holds.</td></tr><tr role="row"><td role="cell"><code>moduleKind</code></td><td role="cell" data-label="In">query</td><td role="cell" data-label="Required">no</td><td role="cell">Only the items with this moduleKind. It is each module’s own word, so give module with it unless every module’s is meant.</td></tr><tr role="row"><td role="cell"><code>libraryKind</code></td><td role="cell" data-label="In">query</td><td role="cell" data-label="Required">no</td><td role="cell">Only the items of this kind of library.</td></tr><tr role="row"><td role="cell"><code>q</code></td><td role="cell" data-label="In">query</td><td role="cell" data-label="Required">no</td><td role="cell">Words to search for.</td></tr><tr role="row"><td role="cell"><code>where</code></td><td role="cell" data-label="In">query</td><td role="cell" data-label="Required">no</td><td role="cell">Only the items with these facets: a JSON object of facet names, each with a value or a list of values of which one is enough, such as {“genre”:”Drama”,”wittyplay.console”:[“snes”,”nes”]}. At most 16 names. See listFacets for the names there are; another name is refused with 400 and WM4052.</td></tr><tr role="row"><td role="cell"><code>minScore</code></td><td role="cell" data-label="In">query</td><td role="cell" data-label="Required">no</td><td role="cell">Only the items with at least this score, 0 to 10. An item without a score doesn’t fit.</td></tr></tbody></table></div>
+<p>Answers 200: <code>ItemFacets</code>.</p>
+<h2 id="getitem">getItem<a class="h-anchor" href="#getitem" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><code>GET /v1/items/{id}</code></p>
+<p>One item.</p>
+<p>Needs the capability <code>library.read</code>.</p>
+<div class="table-wrap doc-table" tabindex="0" role="group" aria-label="Table"><table role="table"><thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">Parameter</th><th role="columnheader" scope="col">In</th><th role="columnheader" scope="col">Required</th><th role="columnheader" scope="col"></th></tr></thead><tbody role="rowgroup"><tr role="row"><td role="cell"><code>id</code></td><td role="cell" data-label="In">path</td><td role="cell" data-label="Required">yes</td><td role="cell"></td></tr><tr role="row"><td role="cell"><code>detail</code></td><td role="cell" data-label="In">query</td><td role="cell" data-label="Required">no</td><td role="cell">true adds the typed detail object to each item.</td></tr><tr role="row"><td role="cell"><code>watchedBy</code></td><td role="cell" data-label="In">query</td><td role="cell" data-label="Required">no</td><td role="cell">People’s ids (strings) separated by commas, at most 50 (more is refused with 400): adds watched, what each of them has watched of the item, in the order asked. An unknown person is 404. Needs the capability history.read as well as library.read; without it the call is refused with 403 and WM2003.</td></tr></tbody></table></div>
+<p>Answers 200: <code>Item</code>.</p>
+<h2 id="updateitem">updateItem<a class="h-anchor" href="#updateitem" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><code>PATCH /v1/items/{id}</code></p>
+<p>Change an item.</p>
+<p>Needs the capability <code>library.write</code>.</p>
+<div class="table-wrap doc-table" tabindex="0" role="group" aria-label="Table"><table role="table"><thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">Parameter</th><th role="columnheader" scope="col">In</th><th role="columnheader" scope="col">Required</th><th role="columnheader" scope="col"></th></tr></thead><tbody role="rowgroup"><tr role="row"><td role="cell"><code>id</code></td><td role="cell" data-label="In">path</td><td role="cell" data-label="Required">yes</td><td role="cell"></td></tr></tbody></table></div>
+<p>Takes <code>ItemPatch</code>. Answers 200: <code>Item</code>.</p>
+<h2 id="deleteitem">deleteItem<a class="h-anchor" href="#deleteitem" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><code>DELETE /v1/items/{id}</code></p>
+<p>Remove an item of a library this module holds.</p>
+<p>Needs the capability <code>library.write</code>.</p>
+<div class="table-wrap doc-table" tabindex="0" role="group" aria-label="Table"><table role="table"><thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">Parameter</th><th role="columnheader" scope="col">In</th><th role="columnheader" scope="col">Required</th><th role="columnheader" scope="col"></th></tr></thead><tbody role="rowgroup"><tr role="row"><td role="cell"><code>id</code></td><td role="cell" data-label="In">path</td><td role="cell" data-label="Required">yes</td><td role="cell"></td></tr></tbody></table></div>
+<p>Answers 204: nothing.</p>
+<h2 id="setplayroute">setPlayRoute<a class="h-anchor" href="#setplayroute" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><code>PUT /v1/items/{id}/play-route</code></p>
+<p>Set the route an item plays with: the module’s own player, at /play/&amp;lt;kind&gt;/&amp;lt;module id&gt;/…</p>
+<p>Needs the capability <code>library.write</code>.</p>
+<div class="table-wrap doc-table" tabindex="0" role="group" aria-label="Table"><table role="table"><thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">Parameter</th><th role="columnheader" scope="col">In</th><th role="columnheader" scope="col">Required</th><th role="columnheader" scope="col"></th></tr></thead><tbody role="rowgroup"><tr role="row"><td role="cell"><code>id</code></td><td role="cell" data-label="In">path</td><td role="cell" data-label="Required">yes</td><td role="cell"></td></tr></tbody></table></div>
+<p>Takes <code>PlayRoute</code>. Answers 204: nothing.</p>
+<h2 id="putitemreaction">putItemReaction<a class="h-anchor" href="#putitemreaction" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><code>PUT /v1/items/{id}/reaction</code></p>
+<p>Set the reaction of the person this call acts for to an item.</p>
+<p>Needs the capability <code>reactions.write</code>.</p>
+<div class="table-wrap doc-table" tabindex="0" role="group" aria-label="Table"><table role="table"><thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">Parameter</th><th role="columnheader" scope="col">In</th><th role="columnheader" scope="col">Required</th><th role="columnheader" scope="col"></th></tr></thead><tbody role="rowgroup"><tr role="row"><td role="cell"><code>id</code></td><td role="cell" data-label="In">path</td><td role="cell" data-label="Required">yes</td><td role="cell"></td></tr></tbody></table></div>
+<p>Takes <code>ItemReaction</code>. Answers 204: nothing.</p>
+<h2 id="readitemfile">readItemFile<a class="h-anchor" href="#readitemfile" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><code>GET /v1/items/{id}/files/{index}</code></p>
+<p>Read one of an item’s files, by its index or its relative path. Supports Range, at most 4 MiB a call.</p>
+<p>Needs the capability <code>media.read</code>.</p>
+<div class="table-wrap doc-table" tabindex="0" role="group" aria-label="Table"><table role="table"><thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">Parameter</th><th role="columnheader" scope="col">In</th><th role="columnheader" scope="col">Required</th><th role="columnheader" scope="col"></th></tr></thead><tbody role="rowgroup"><tr role="row"><td role="cell"><code>id</code></td><td role="cell" data-label="In">path</td><td role="cell" data-label="Required">yes</td><td role="cell"></td></tr><tr role="row"><td role="cell"><code>index</code></td><td role="cell" data-label="In">path</td><td role="cell" data-label="Required">yes</td><td role="cell"></td></tr><tr role="row"><td role="cell"><code>path</code></td><td role="cell" data-label="In">query</td><td role="cell" data-label="Required">no</td><td role="cell">The file by its relative path (see ItemFile.path), in place of index, which is then ignored (give 0). A path that leaves the item, with .. or a leading / or a drive, is refused with 400 and WM4010.</td></tr><tr role="row"><td role="cell"><code>Range</code></td><td role="cell" data-label="In">header</td><td role="cell" data-label="Required">no</td><td role="cell">The bytes wanted: bytes=a-b, bytes=a- or bytes=-n. Without it the whole file is answered.</td></tr></tbody></table></div>
+<p>Answers 200: a stream of bytes.</p>
+<h2 id="readscanfile">readScanFile<a class="h-anchor" href="#readscanfile" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><code>GET /v1/scan/files</code></p>
+<p>Read part of a file the host sent to this module’s scanIdentify, by Range, at most 1 MiB a call.</p>
+<p>Needs the capability <code>media.read</code>.</p>
+<div class="table-wrap doc-table" tabindex="0" role="group" aria-label="Table"><table role="table"><thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">Parameter</th><th role="columnheader" scope="col">In</th><th role="columnheader" scope="col">Required</th><th role="columnheader" scope="col"></th></tr></thead><tbody role="rowgroup"><tr role="row"><td role="cell"><code>library</code></td><td role="cell" data-label="In">query</td><td role="cell" data-label="Required">yes</td><td role="cell">The library, as scanIdentify gave it (Identify.library).</td></tr><tr role="row"><td role="cell"><code>path</code></td><td role="cell" data-label="In">query</td><td role="cell" data-label="Required">yes</td><td role="cell">The file, as scanIdentify gave it (Identify.path), or one directly beside it, with the same folder in front. A name beside it with no exact match finds the one file whose name differs only in ASCII case.</td></tr><tr role="row"><td role="cell"><code>Range</code></td><td role="cell" data-label="In">header</td><td role="cell" data-label="Required">yes</td><td role="cell">The bytes wanted: bytes=a-b or bytes=a-.</td></tr></tbody></table></div>
+<p>Answers 206: a stream of bytes.</p>
+<h2 id="getpicture">getPicture<a class="h-anchor" href="#getpicture" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><code>GET /v1/pictures/{id}</code></p>
+<p>A picture the host keeps, by its id.</p>
+<p>Needs the capability <code>library.read</code>.</p>
+<div class="table-wrap doc-table" tabindex="0" role="group" aria-label="Table"><table role="table"><thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">Parameter</th><th role="columnheader" scope="col">In</th><th role="columnheader" scope="col">Required</th><th role="columnheader" scope="col"></th></tr></thead><tbody role="rowgroup"><tr role="row"><td role="cell"><code>id</code></td><td role="cell" data-label="In">path</td><td role="cell" data-label="Required">yes</td><td role="cell"></td></tr></tbody></table></div>
+<p>Answers 200: a stream of bytes.</p>
+<h2 id="transcode">transcode<a class="h-anchor" href="#transcode" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><code>POST /v1/transcode</code></p>
+<p>Make a playable stream from an item, a playout list, a network stream or a file of the module’s.</p>
+<p>Needs the capability <code>transcode</code>.</p>
+<p>Takes <code>TranscodeRequest</code>. Answers 201: <code>TranscodeStream</code>.</p>
+<h2 id="getsettings">getSettings<a class="h-anchor" href="#getsettings" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><code>GET /v1/settings</code></p>
+<p>The module’s settings.</p>
+<p>Answers 200: <code>Settings</code>.</p>
+<h2 id="putsettings">putSettings<a class="h-anchor" href="#putsettings" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><code>PUT /v1/settings</code></p>
+<p>Change the server’s settings for the module.</p>
+<p>Takes <code>SettingsPut</code>. Answers 204: nothing.</p>
+<h2 id="putmysettings">putMySettings<a class="h-anchor" href="#putmysettings" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><code>PUT /v1/settings/me</code></p>
+<p>Set the settings the person this call acts for has of their own.</p>
+<p>Takes <code>PersonSettings</code>. Answers 204: nothing.</p>
+<h2 id="getsecret">getSecret<a class="h-anchor" href="#getsecret" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><code>GET /v1/secrets/{name}</code></p>
+<p>A secret an admin entered.</p>
+<p>Needs the capability <code>secrets</code>.</p>
+<div class="table-wrap doc-table" tabindex="0" role="group" aria-label="Table"><table role="table"><thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">Parameter</th><th role="columnheader" scope="col">In</th><th role="columnheader" scope="col">Required</th><th role="columnheader" scope="col"></th></tr></thead><tbody role="rowgroup"><tr role="row"><td role="cell"><code>name</code></td><td role="cell" data-label="In">path</td><td role="cell" data-label="Required">yes</td><td role="cell"></td></tr></tbody></table></div>
+<p>Answers 200: <code>Secret</code>.</p>
+<h2 id="liststore">listStore<a class="h-anchor" href="#liststore" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><code>GET /v1/store</code></p>
+<p>Store entries by key prefix.</p>
+<p>Needs the capability <code>store</code>.</p>
+<div class="table-wrap doc-table" tabindex="0" role="group" aria-label="Table"><table role="table"><thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">Parameter</th><th role="columnheader" scope="col">In</th><th role="columnheader" scope="col">Required</th><th role="columnheader" scope="col"></th></tr></thead><tbody role="rowgroup"><tr role="row"><td role="cell"><code>prefix</code></td><td role="cell" data-label="In">query</td><td role="cell" data-label="Required">no</td><td role="cell"></td></tr><tr role="row"><td role="cell"><code>cursor</code></td><td role="cell" data-label="In">query</td><td role="cell" data-label="Required">no</td><td role="cell"></td></tr></tbody></table></div>
+<p>Answers 200: <code>StoreList</code>.</p>
+<h2 id="getstore">getStore<a class="h-anchor" href="#getstore" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><code>GET /v1/store/{key}</code></p>
+<p>One store entry.</p>
+<p>Needs the capability <code>store</code>.</p>
+<div class="table-wrap doc-table" tabindex="0" role="group" aria-label="Table"><table role="table"><thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">Parameter</th><th role="columnheader" scope="col">In</th><th role="columnheader" scope="col">Required</th><th role="columnheader" scope="col"></th></tr></thead><tbody role="rowgroup"><tr role="row"><td role="cell"><code>key</code></td><td role="cell" data-label="In">path</td><td role="cell" data-label="Required">yes</td><td role="cell"></td></tr></tbody></table></div>
+<p>Answers 200: <code>StoreValue</code>.</p>
+<h2 id="putstore">putStore<a class="h-anchor" href="#putstore" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><code>PUT /v1/store/{key}</code></p>
+<p>Write a store entry; with If-Match, only if unchanged.</p>
+<p>Needs the capability <code>store</code>.</p>
+<div class="table-wrap doc-table" tabindex="0" role="group" aria-label="Table"><table role="table"><thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">Parameter</th><th role="columnheader" scope="col">In</th><th role="columnheader" scope="col">Required</th><th role="columnheader" scope="col"></th></tr></thead><tbody role="rowgroup"><tr role="row"><td role="cell"><code>key</code></td><td role="cell" data-label="In">path</td><td role="cell" data-label="Required">yes</td><td role="cell"></td></tr><tr role="row"><td role="cell"><code>If-Match</code></td><td role="cell" data-label="In">header</td><td role="cell" data-label="Required">no</td><td role="cell">The version expected.</td></tr></tbody></table></div>
+<p>Takes <code>StorePut</code>. Answers 200: <code>StoreValue</code>.</p>
+<h2 id="deletestore">deleteStore<a class="h-anchor" href="#deletestore" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><code>DELETE /v1/store/{key}</code></p>
+<p>Remove a store entry.</p>
+<p>Needs the capability <code>store</code>.</p>
+<div class="table-wrap doc-table" tabindex="0" role="group" aria-label="Table"><table role="table"><thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">Parameter</th><th role="columnheader" scope="col">In</th><th role="columnheader" scope="col">Required</th><th role="columnheader" scope="col"></th></tr></thead><tbody role="rowgroup"><tr role="row"><td role="cell"><code>key</code></td><td role="cell" data-label="In">path</td><td role="cell" data-label="Required">yes</td><td role="cell"></td></tr></tbody></table></div>
+<p>Answers 204: nothing.</p>
+<h2 id="notify">notify<a class="h-anchor" href="#notify" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><code>POST /v1/notify</code></p>
+<p>Send a notification.</p>
+<p>Needs the capability <code>notify</code>.</p>
+<p>Takes <code>Notification</code>. Answers 202: nothing.</p>
+<h2 id="jobprogress">jobProgress<a class="h-anchor" href="#jobprogress" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><code>POST /v1/jobs/progress</code></p>
+<p>Report how far a job run has got.</p>
+<p>Needs the capability <code>jobs</code>.</p>
+<p>Takes <code>Progress</code>. Answers 204: nothing.</p>
+<h2 id="listusers">listUsers<a class="h-anchor" href="#listusers" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><code>GET /v1/users</code></p>
+<p>Accounts, without contact details.</p>
+<p>Needs the capability <code>users.read</code>.</p>
+<p>Answers 200: <code>Users</code>.</p>
+<h2 id="getuserlimits">getUserLimits<a class="h-anchor" href="#getuserlimits" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><code>GET /v1/users/{id}/limits</code></p>
+<p>What a person’s limits are.</p>
+<p>Needs the capability <code>users.read</code>.</p>
+<div class="table-wrap doc-table" tabindex="0" role="group" aria-label="Table"><table role="table"><thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">Parameter</th><th role="columnheader" scope="col">In</th><th role="columnheader" scope="col">Required</th><th role="columnheader" scope="col"></th></tr></thead><tbody role="rowgroup"><tr role="row"><td role="cell"><code>id</code></td><td role="cell" data-label="In">path</td><td role="cell" data-label="Required">yes</td><td role="cell"></td></tr></tbody></table></div>
+<p>Answers 200: <code>PersonLimits</code>.</p>
+<h2 id="getfeature">getFeature<a class="h-anchor" href="#getfeature" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><code>GET /v1/features/{name}</code></p>
+<p>Who provides a shared feature, at which version.</p>
+<p>Needs the capability <code>features.use</code>.</p>
+<div class="table-wrap doc-table" tabindex="0" role="group" aria-label="Table"><table role="table"><thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">Parameter</th><th role="columnheader" scope="col">In</th><th role="columnheader" scope="col">Required</th><th role="columnheader" scope="col"></th></tr></thead><tbody role="rowgroup"><tr role="row"><td role="cell"><code>name</code></td><td role="cell" data-label="In">path</td><td role="cell" data-label="Required">yes</td><td role="cell"></td></tr></tbody></table></div>
+<p>Answers 200: <code>Feature</code>.</p>
+<h2 id="callfeature">callFeature<a class="h-anchor" href="#callfeature" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><code>POST /v1/features/{name}/{call}</code></p>
+<p>Call a shared feature. Body and answer are the feature contract’s.</p>
+<p>Needs the capability <code>features.use</code>.</p>
+<div class="table-wrap doc-table" tabindex="0" role="group" aria-label="Table"><table role="table"><thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">Parameter</th><th role="columnheader" scope="col">In</th><th role="columnheader" scope="col">Required</th><th role="columnheader" scope="col"></th></tr></thead><tbody role="rowgroup"><tr role="row"><td role="cell"><code>name</code></td><td role="cell" data-label="In">path</td><td role="cell" data-label="Required">yes</td><td role="cell"></td></tr><tr role="row"><td role="cell"><code>call</code></td><td role="cell" data-label="In">path</td><td role="cell" data-label="Required">yes</td><td role="cell"></td></tr></tbody></table></div>
+<p>Takes <code>FeatureCall</code>. Answers 200: <code>FeatureAnswer</code>.</p>
+<h2 id="emitevent">emitEvent<a class="h-anchor" href="#emitevent" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><code>POST /v1/events</code></p>
+<p>Publish one of the module’s declared events.</p>
+<p>Needs the capability <code>events.emit</code>.</p>
+<p>Takes <code>EmitEvent</code>. Answers 202: nothing.</p>
+<h2 id="listtools">listTools<a class="h-anchor" href="#listtools" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><code>GET /v1/tools</code></p>
+<p>The host’s tools this process may start (programs).</p>
+<p>Needs the capability <code>programs</code>.</p>
+<p>Answers 200: <code>Tools</code>.</p>
+<h2 id="getcontainerengine">getContainerEngine<a class="h-anchor" href="#getcontainerengine" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><code>GET /v1/containers</code></p>
+<p>The container engine this computer has, if any.</p>
+<p>Needs the capability <code>containers</code>.</p>
+<p>Answers 200: <code>ContainerEngine</code>.</p>
+<h2 id="listplaces">listPlaces<a class="h-anchor" href="#listplaces" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><code>GET /v1/files/places</code></p>
+<p>The drives and usual folders of the server’s computer, to start browsing from. Only for an administrator’s call: anyone else gets 403 (WM4004).</p>
+<p>Needs the capability <code>files.browse</code>.</p>
+<p>Answers 200: <code>Places</code>.</p>
+<h2 id="listfolder">listFolder<a class="h-anchor" href="#listfolder" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><code>GET /v1/files/folder</code></p>
+<p>The entries of a folder of the server’s computer, a page at a time: folders first, then files, each by name. Only for an administrator’s call (403, WM4004). A network path is refused (400, WM4005). A folder that can’t be read has no entries and a note, and in a container the numbers to compare with the folder’s owner. Never gives what is in a file.</p>
+<p>Needs the capability <code>files.browse</code>.</p>
+<div class="table-wrap doc-table" tabindex="0" role="group" aria-label="Table"><table role="table"><thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">Parameter</th><th role="columnheader" scope="col">In</th><th role="columnheader" scope="col">Required</th><th role="columnheader" scope="col"></th></tr></thead><tbody role="rowgroup"><tr role="row"><td role="cell"><code>path</code></td><td role="cell" data-label="In">query</td><td role="cell" data-label="Required">yes</td><td role="cell">The folder’s whole path.</td></tr><tr role="row"><td role="cell"><code>showHidden</code></td><td role="cell" data-label="In">query</td><td role="cell" data-label="Required">no</td><td role="cell">Also give hidden entries.</td></tr><tr role="row"><td role="cell"><code>limit</code></td><td role="cell" data-label="In">query</td><td role="cell" data-label="Required">no</td><td role="cell">Entries in a page; 100 when left out.</td></tr><tr role="row"><td role="cell"><code>offset</code></td><td role="cell" data-label="In">query</td><td role="cell" data-label="Required">no</td><td role="cell">Entries to skip; 0 when left out.</td></tr></tbody></table></div>
+<p>Answers 200: <code>Folder</code>.</p>
+<h2 id="getstatscatalog">getStatsCatalog<a class="h-anchor" href="#getstatscatalog" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><code>GET /v1/stats</code></p>
+<p>What the server can show this person: sections, series, ranges.</p>
+<p>Needs the capability <code>stats.read</code>.</p>
+<p>Answers 200: <code>StatsCatalog</code>.</p>
+<h2 id="getstatsnow">getStatsNow<a class="h-anchor" href="#getstatsnow" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><code>GET /v1/stats/now</code></p>
+<p>One reading of the state of things, as this person may see it.</p>
+<p>Needs the capability <code>stats.read</code>.</p>
+<div class="table-wrap doc-table" tabindex="0" role="group" aria-label="Table"><table role="table"><thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">Parameter</th><th role="columnheader" scope="col">In</th><th role="columnheader" scope="col">Required</th><th role="columnheader" scope="col"></th></tr></thead><tbody role="rowgroup"><tr role="row"><td role="cell"><code>sections</code></td><td role="cell" data-label="In">query</td><td role="cell" data-label="Required">no</td><td role="cell">A comma separated list of section ids to include: server, cpu, temperature, memory, gpu, disks, diskio, network, process, modules, streams, games, libraries, logs. Left out or empty: every section this person may have.</td></tr></tbody></table></div>
+<p>Answers 200: <code>StatsNow</code>.</p>
+<h2 id="puthistory">putHistory<a class="h-anchor" href="#puthistory" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><code>PUT /v1/history/{item}</code></p>
+<p>Record how far a person got in an item, or that they finished it.</p>
+<p>Needs the capability <code>history.write</code>.</p>
+<div class="table-wrap doc-table" tabindex="0" role="group" aria-label="Table"><table role="table"><thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">Parameter</th><th role="columnheader" scope="col">In</th><th role="columnheader" scope="col">Required</th><th role="columnheader" scope="col"></th></tr></thead><tbody role="rowgroup"><tr role="row"><td role="cell"><code>item</code></td><td role="cell" data-label="In">path</td><td role="cell" data-label="Required">yes</td><td role="cell"></td></tr></tbody></table></div>
+<p>Takes <code>HistoryPut</code>. Answers 204: nothing.</p>
+<h2 id="getstatshistory">getStatsHistory<a class="h-anchor" href="#getstatshistory" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><code>GET /v1/stats/history</code></p>
+<p>Charts’ worth of past readings. Only for a person with the whole machine.</p>
+<p>Needs the capability <code>stats.read</code>.</p>
+<div class="table-wrap doc-table" tabindex="0" role="group" aria-label="Table"><table role="table"><thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">Parameter</th><th role="columnheader" scope="col">In</th><th role="columnheader" scope="col">Required</th><th role="columnheader" scope="col"></th></tr></thead><tbody role="rowgroup"><tr role="row"><td role="cell"><code>range</code></td><td role="cell" data-label="In">query</td><td role="cell" data-label="Required">yes</td><td role="cell">15m, 1h, 6h, 24h, 7d, 30d or 90d.</td></tr><tr role="row"><td role="cell"><code>series</code></td><td role="cell" data-label="In">query</td><td role="cell" data-label="Required">no</td><td role="cell">A comma separated list of series names. Left out or empty: every series.</td></tr></tbody></table></div>
+<p>Answers 200: <code>StatsHistory</code>.</p>
+<h2 id="getstatsdrives">getStatsDrives<a class="h-anchor" href="#getstatsdrives" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><code>GET /v1/stats/drives</code></p>
+<p>What each disk says about its own health. Only for a person with the whole machine.</p>
+<p>Needs the capability <code>stats.read</code>.</p>
+<p>Answers 200: <code>StatsDrives</code>.</p>
+<h2 id="getstatsreport">getStatsReport<a class="h-anchor" href="#getstatsreport" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><code>GET /v1/stats/report</code></p>
+<p>The libraries, what is in them and what has gone on.</p>
+<p>Needs the capability <code>stats.read</code>.</p>
+<p>Answers 200: <code>StatsReport</code>.</p>
+<h2 id="gettranscode">getTranscode<a class="h-anchor" href="#gettranscode" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><code>GET /v1/transcode/{session}</code></p>
+<p>Whether a transcode session still exists.</p>
+<p>Needs the capability <code>transcode</code>.</p>
+<div class="table-wrap doc-table" tabindex="0" role="group" aria-label="Table"><table role="table"><thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">Parameter</th><th role="columnheader" scope="col">In</th><th role="columnheader" scope="col">Required</th><th role="columnheader" scope="col"></th></tr></thead><tbody role="rowgroup"><tr role="row"><td role="cell"><code>session</code></td><td role="cell" data-label="In">path</td><td role="cell" data-label="Required">yes</td><td role="cell"></td></tr></tbody></table></div>
+<p>Answers 204: nothing.</p>
+<h2 id="endtranscode">endTranscode<a class="h-anchor" href="#endtranscode" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><code>DELETE /v1/transcode/{session}</code></p>
+<p>End a transcode session.</p>
+<p>Needs the capability <code>transcode</code>.</p>
+<div class="table-wrap doc-table" tabindex="0" role="group" aria-label="Table"><table role="table"><thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">Parameter</th><th role="columnheader" scope="col">In</th><th role="columnheader" scope="col">Required</th><th role="columnheader" scope="col"></th></tr></thead><tbody role="rowgroup"><tr role="row"><td role="cell"><code>session</code></td><td role="cell" data-label="In">path</td><td role="cell" data-label="Required">yes</td><td role="cell"></td></tr></tbody></table></div>
+<p>Answers 204: nothing.</p>
+<h2 id="changetranscode">changeTranscode<a class="h-anchor" href="#changetranscode" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><code>PATCH /v1/transcode/{session}</code></p>
+<p>Lower or raise the limits of a running stream.</p>
+<p>Needs the capability <code>transcode</code>.</p>
+<div class="table-wrap doc-table" tabindex="0" role="group" aria-label="Table"><table role="table"><thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">Parameter</th><th role="columnheader" scope="col">In</th><th role="columnheader" scope="col">Required</th><th role="columnheader" scope="col"></th></tr></thead><tbody role="rowgroup"><tr role="row"><td role="cell"><code>session</code></td><td role="cell" data-label="In">path</td><td role="cell" data-label="Required">yes</td><td role="cell"></td></tr></tbody></table></div>
+<p>Takes <code>TranscodeLimits</code>. Answers 204: nothing.</p>
+<h2 id="createticket">createTicket<a class="h-anchor" href="#createticket" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><code>POST /v1/tickets</code></p>
+<p>Make a ticket for a prefix of the module’s own routes.</p>
+<p>Takes <code>TicketRequest</code>. Answers 201: <code>RouteTicket</code>.</p>
+<h2 id="itemsallowed">itemsAllowed<a class="h-anchor" href="#itemsallowed" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><code>POST /v1/items/allowed</code></p>
+<p>Whether a person’s profile limits allow each item.</p>
+<p>Needs the capability <code>library.read</code>.</p>
+<p>Takes <code>AllowedRequest</code>. Answers 200: <code>Allowed</code>.</p>
+<h2 id="renamelibrary">renameLibrary<a class="h-anchor" href="#renamelibrary" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><code>PATCH /v1/libraries/{id}</code></p>
+<p>Rename a library this module holds.</p>
+<p>Needs the capability <code>library.write</code>.</p>
+<div class="table-wrap doc-table" tabindex="0" role="group" aria-label="Table"><table role="table"><thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">Parameter</th><th role="columnheader" scope="col">In</th><th role="columnheader" scope="col">Required</th><th role="columnheader" scope="col"></th></tr></thead><tbody role="rowgroup"><tr role="row"><td role="cell"><code>id</code></td><td role="cell" data-label="In">path</td><td role="cell" data-label="Required">yes</td><td role="cell"></td></tr></tbody></table></div>
+<p>Takes <code>LibraryRename</code>. Answers 200: <code>Library</code>.</p>
+<h2 id="deletelibrary">deleteLibrary<a class="h-anchor" href="#deletelibrary" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><code>DELETE /v1/libraries/{id}</code></p>
+<p>Remove a library this module holds, with its items.</p>
+<p>Needs the capability <code>library.write</code>.</p>
+<div class="table-wrap doc-table" tabindex="0" role="group" aria-label="Table"><table role="table"><thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">Parameter</th><th role="columnheader" scope="col">In</th><th role="columnheader" scope="col">Required</th><th role="columnheader" scope="col"></th></tr></thead><tbody role="rowgroup"><tr role="row"><td role="cell"><code>id</code></td><td role="cell" data-label="In">path</td><td role="cell" data-label="Required">yes</td><td role="cell"></td></tr></tbody></table></div>
+<p>Answers 204: nothing.</p>
+<h2 id="putlibraryitems">putLibraryItems<a class="h-anchor" href="#putlibraryitems" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><code>PUT /v1/libraries/{id}/items</code></p>
+<p>Set the whole content of a library this module holds.</p>
+<p>Needs the capability <code>library.write</code>.</p>
+<div class="table-wrap doc-table" tabindex="0" role="group" aria-label="Table"><table role="table"><thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">Parameter</th><th role="columnheader" scope="col">In</th><th role="columnheader" scope="col">Required</th><th role="columnheader" scope="col"></th></tr></thead><tbody role="rowgroup"><tr role="row"><td role="cell"><code>id</code></td><td role="cell" data-label="In">path</td><td role="cell" data-label="Required">yes</td><td role="cell"></td></tr></tbody></table></div>
+<p>Takes <code>LibraryEntries</code>. Answers 200: <code>LibraryItemIds</code>.</p>
+<h2 id="putitempicture">putItemPicture<a class="h-anchor" href="#putitempicture" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><code>PUT /v1/items/{id}/pictures/{kind}</code></p>
+<p>Set a picture of an item of a library this module holds.</p>
+<p>Needs the capability <code>library.write</code>.</p>
+<div class="table-wrap doc-table" tabindex="0" role="group" aria-label="Table"><table role="table"><thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">Parameter</th><th role="columnheader" scope="col">In</th><th role="columnheader" scope="col">Required</th><th role="columnheader" scope="col"></th></tr></thead><tbody role="rowgroup"><tr role="row"><td role="cell"><code>id</code></td><td role="cell" data-label="In">path</td><td role="cell" data-label="Required">yes</td><td role="cell"></td></tr><tr role="row"><td role="cell"><code>kind</code></td><td role="cell" data-label="In">path</td><td role="cell" data-label="Required">yes</td><td role="cell">poster, backdrop, logo or thumbnail. Any other is refused with 400.</td></tr></tbody></table></div>
+<p>Answers 200: <code>PictureMade</code>.</p>
+<h2 id="deleteitempicture">deleteItemPicture<a class="h-anchor" href="#deleteitempicture" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><code>DELETE /v1/items/{id}/pictures/{kind}</code></p>
+<p>Remove a picture of an item of a library this module holds.</p>
+<p>Needs the capability <code>library.write</code>.</p>
+<div class="table-wrap doc-table" tabindex="0" role="group" aria-label="Table"><table role="table"><thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">Parameter</th><th role="columnheader" scope="col">In</th><th role="columnheader" scope="col">Required</th><th role="columnheader" scope="col"></th></tr></thead><tbody role="rowgroup"><tr role="row"><td role="cell"><code>id</code></td><td role="cell" data-label="In">path</td><td role="cell" data-label="Required">yes</td><td role="cell"></td></tr><tr role="row"><td role="cell"><code>kind</code></td><td role="cell" data-label="In">path</td><td role="cell" data-label="Required">yes</td><td role="cell">poster, backdrop, logo or thumbnail. Any other is refused with 400.</td></tr></tbody></table></div>
+<p>Answers 204: nothing.</p>
+<h2 id="startsession">startSession<a class="h-anchor" href="#startsession" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><code>POST /v1/sessions</code></p>
+<p>Say that a person starts playing.</p>
+<p>Needs the capability <code>sessions</code>.</p>
+<p>Takes <code>PlayStart</code>. Answers 201: <code>PlaySession</code>.</p>
+<h2 id="changesession">changeSession<a class="h-anchor" href="#changesession" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><code>PATCH /v1/sessions/{id}</code></p>
+<p>Say where a play session is, for now playing.</p>
+<p>Needs the capability <code>sessions</code>.</p>
+<div class="table-wrap doc-table" tabindex="0" role="group" aria-label="Table"><table role="table"><thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">Parameter</th><th role="columnheader" scope="col">In</th><th role="columnheader" scope="col">Required</th><th role="columnheader" scope="col"></th></tr></thead><tbody role="rowgroup"><tr role="row"><td role="cell"><code>id</code></td><td role="cell" data-label="In">path</td><td role="cell" data-label="Required">yes</td><td role="cell"></td></tr></tbody></table></div>
+<p>Takes <code>PlayChange</code>. Answers 200: nothing.</p>
+<h2 id="endsession">endSession<a class="h-anchor" href="#endsession" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><code>DELETE /v1/sessions/{id}</code></p>
+<p>End a play session.</p>
+<p>Needs the capability <code>sessions</code>.</p>
+<div class="table-wrap doc-table" tabindex="0" role="group" aria-label="Table"><table role="table"><thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">Parameter</th><th role="columnheader" scope="col">In</th><th role="columnheader" scope="col">Required</th><th role="columnheader" scope="col"></th></tr></thead><tbody role="rowgroup"><tr role="row"><td role="cell"><code>id</code></td><td role="cell" data-label="In">path</td><td role="cell" data-label="Required">yes</td><td role="cell"></td></tr></tbody></table></div>
+<p>Answers 204: nothing.</p>
+<h2 id="addaudit">addAudit<a class="h-anchor" href="#addaudit" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><code>POST /v1/audit</code></p>
+<p>Write a row in the server’s audit trail.</p>
+<p>Needs the capability <code>audit</code>.</p>
+<p>Takes <code>AuditEntry</code>. Answers 204: nothing.</p>
+<h2 id="listaudit">listAudit<a class="h-anchor" href="#listaudit" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><code>GET /v1/audit</code></p>
+<p>This module’s own audit rows.</p>
+<p>Needs the capability <code>audit</code>.</p>
+<div class="table-wrap doc-table" tabindex="0" role="group" aria-label="Table"><table role="table"><thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">Parameter</th><th role="columnheader" scope="col">In</th><th role="columnheader" scope="col">Required</th><th role="columnheader" scope="col"></th></tr></thead><tbody role="rowgroup"><tr role="row"><td role="cell"><code>limit</code></td><td role="cell" data-label="In">query</td><td role="cell" data-label="Required">no</td><td role="cell"></td></tr><tr role="row"><td role="cell"><code>cursor</code></td><td role="cell" data-label="In">query</td><td role="cell" data-label="Required">no</td><td role="cell"></td></tr></tbody></table></div>
+<p>Answers 200: <code>AuditPage</code>.</p>
+<h2 id="verifynative">verifyNative<a class="h-anchor" href="#verifynative" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><code>POST /v1/native/verify</code></p>
+<p>Check a downloaded file against the module’s native.json, and make it runnable.</p>
+<p>Needs the capability <code>native.run</code>.</p>
+<p>Takes <code>NativeFile</code>. Answers 200: <code>NativePath</code>.</p>
+<h2 id="removenative">removeNative<a class="h-anchor" href="#removenative" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><code>DELETE /v1/native/{name}</code></p>
+<p>Remove a file from the module’s native folder.</p>
+<p>Needs the capability <code>native.run</code>.</p>
+<div class="table-wrap doc-table" tabindex="0" role="group" aria-label="Table"><table role="table"><thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">Parameter</th><th role="columnheader" scope="col">In</th><th role="columnheader" scope="col">Required</th><th role="columnheader" scope="col"></th></tr></thead><tbody role="rowgroup"><tr role="row"><td role="cell"><code>name</code></td><td role="cell" data-label="In">path</td><td role="cell" data-label="Required">yes</td><td role="cell"></td></tr></tbody></table></div>
+<p>Answers 204: nothing.</p>
+<h2 id="getroomsupport">getRoomSupport<a class="h-anchor" href="#getroomsupport" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><code>GET /v1/rooms</code></p>
+<p>Whether this system can close a room, and what is missing.</p>
+<p>Needs the capability <code>rooms.run</code>.</p>
+<p>Answers 200: <code>RoomSupport</code>.</p>
+<h2 id="startroom">startRoom<a class="h-anchor" href="#startroom" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><code>POST /v1/rooms</code></p>
+<p>Start one of the module’s programs in a closed room.</p>
+<p>Needs the capability <code>rooms.run</code>.</p>
+<p>Takes <code>RoomStart</code>. Answers 200: <code>RoomStarted</code>.</p>
+<h2 id="stoproom">stopRoom<a class="h-anchor" href="#stoproom" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><code>DELETE /v1/rooms/{id}</code></p>
+<p>End a room.</p>
+<p>Needs the capability <code>rooms.run</code>.</p>
+<div class="table-wrap doc-table" tabindex="0" role="group" aria-label="Table"><table role="table"><thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">Parameter</th><th role="columnheader" scope="col">In</th><th role="columnheader" scope="col">Required</th><th role="columnheader" scope="col"></th></tr></thead><tbody role="rowgroup"><tr role="row"><td role="cell"><code>id</code></td><td role="cell" data-label="In">path</td><td role="cell" data-label="Required">yes</td><td role="cell"></td></tr></tbody></table></div>
+<p>Answers 204: nothing.</p>
+<h2 id="putwake">putWake<a class="h-anchor" href="#putwake" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><code>PUT /v1/wakes/{key}</code></p>
+<p>Ask the host to start the module at a time, and tell it with the event wake.due.</p>
+<p>Needs the capability <code>jobs</code>.</p>
+<div class="table-wrap doc-table" tabindex="0" role="group" aria-label="Table"><table role="table"><thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">Parameter</th><th role="columnheader" scope="col">In</th><th role="columnheader" scope="col">Required</th><th role="columnheader" scope="col"></th></tr></thead><tbody role="rowgroup"><tr role="row"><td role="cell"><code>key</code></td><td role="cell" data-label="In">path</td><td role="cell" data-label="Required">yes</td><td role="cell">The wake’s name: 1 to 64 characters of a-z, 0-9 and -.</td></tr></tbody></table></div>
+<p>Takes <code>WakePut</code>. Answers 204: nothing.</p>
+<h2 id="deletewake">deleteWake<a class="h-anchor" href="#deletewake" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><code>DELETE /v1/wakes/{key}</code></p>
+<p>Take a wake away.</p>
+<p>Needs the capability <code>jobs</code>.</p>
+<div class="table-wrap doc-table" tabindex="0" role="group" aria-label="Table"><table role="table"><thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">Parameter</th><th role="columnheader" scope="col">In</th><th role="columnheader" scope="col">Required</th><th role="columnheader" scope="col"></th></tr></thead><tbody role="rowgroup"><tr role="row"><td role="cell"><code>key</code></td><td role="cell" data-label="In">path</td><td role="cell" data-label="Required">yes</td><td role="cell">The wake’s name.</td></tr></tbody></table></div>
+<p>Answers 204: nothing.</p>
+<h2 id="getactivity">getActivity<a class="h-anchor" href="#getactivity" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><code>GET /v1/activity</code></p>
+<p>How many play sessions are active on the server now.</p>
+<p>Answers 200: <code>PlayingNow</code>.</p>
+<h2 id="putactivity">putActivity<a class="h-anchor" href="#putactivity" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><code>PUT /v1/activities/{key}</code></p>
+<p>Show something the module is doing on the host’s Tasks page, or change what is shown.</p>
+<p>Needs the capability <code>jobs</code>.</p>
+<div class="table-wrap doc-table" tabindex="0" role="group" aria-label="Table"><table role="table"><thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">Parameter</th><th role="columnheader" scope="col">In</th><th role="columnheader" scope="col">Required</th><th role="columnheader" scope="col"></th></tr></thead><tbody role="rowgroup"><tr role="row"><td role="cell"><code>key</code></td><td role="cell" data-label="In">path</td><td role="cell" data-label="Required">yes</td><td role="cell">The activity’s name: 1 to 64 characters of a-z, 0-9 and -.</td></tr></tbody></table></div>
+<p>Takes <code>ActivityPut</code>. Answers 204: nothing.</p>
+<h2 id="deleteactivity">deleteActivity<a class="h-anchor" href="#deleteactivity" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><code>DELETE /v1/activities/{key}</code></p>
+<p>Take an activity off the Tasks page.</p>
+<p>Needs the capability <code>jobs</code>.</p>
+<div class="table-wrap doc-table" tabindex="0" role="group" aria-label="Table"><table role="table"><thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">Parameter</th><th role="columnheader" scope="col">In</th><th role="columnheader" scope="col">Required</th><th role="columnheader" scope="col"></th></tr></thead><tbody role="rowgroup"><tr role="row"><td role="cell"><code>key</code></td><td role="cell" data-label="In">path</td><td role="cell" data-label="Required">yes</td><td role="cell">The activity’s name.</td></tr></tbody></table></div>
+<p>Answers 204: nothing.</p>
+<h2 id="getfolderspace">getFolderSpace<a class="h-anchor" href="#getfolderspace" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><code>GET /v1/folders/{setting}/space</code></p>
+<p>The free and total space of the volume a folder setting points at.</p>
+<p>Needs the capability <code>files.read</code> or <code>files.write</code>.</p>
+<div class="table-wrap doc-table" tabindex="0" role="group" aria-label="Table"><table role="table"><thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">Parameter</th><th role="columnheader" scope="col">In</th><th role="columnheader" scope="col">Required</th><th role="columnheader" scope="col"></th></tr></thead><tbody role="rowgroup"><tr role="row"><td role="cell"><code>setting</code></td><td role="cell" data-label="In">path</td><td role="cell" data-label="Required">yes</td><td role="cell">The name of a setting with format folder.</td></tr></tbody></table></div>
+<p>Answers 200: <code>FolderSpace</code>.</p>
+<h2 id="ratingsallowed">ratingsAllowed<a class="h-anchor" href="#ratingsallowed" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><code>POST /v1/ratings/allowed</code></p>
+<p>Whether a person’s profile limits allow each rating.</p>
+<p>Needs the capability <code>users.read</code>.</p>
+<p>Takes <code>RatingsAllowedRequest</code>. Answers 200: <code>RatingsAllowed</code>.</p>
+<h2 id="getserver">getServer<a class="h-anchor" href="#getserver" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><code>GET /v1/server</code></p>
+<p>The server’s address, name and version.</p>
+<p>Answers 200: <code>ServerInfo</code>.</p>
+<h2 id="opensocket">openSocket<a class="h-anchor" href="#opensocket" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><code>GET /v1/sockets/{operationId}</code></p>
+<p>Open a two-way WebSocket from this process to another process of the module.</p>
+<div class="table-wrap doc-table" tabindex="0" role="group" aria-label="Table"><table role="table"><thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">Parameter</th><th role="columnheader" scope="col">In</th><th role="columnheader" scope="col">Required</th><th role="columnheader" scope="col"></th></tr></thead><tbody role="rowgroup"><tr role="row"><td role="cell"><code>operationId</code></td><td role="cell" data-label="In">path</td><td role="cell" data-label="Required">yes</td><td role="cell">The route’s operationId.</td></tr><tr role="row"><td role="cell"><code>witty-socket</code></td><td role="cell" data-label="In">header</td><td role="cell" data-label="Required">no</td><td role="cell">What stands in the route’s path and its query, as base64url JSON.</td></tr></tbody></table></div>
+<p>Answers 101: nothing.</p>
+<h2 id="createtask">createTask<a class="h-anchor" href="#createtask" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><code>POST /v1/tasks</code></p>
+<p>Show a task on the server’s Tasks page, with a cancel button if it can be canceled.</p>
+<p>Needs the capability <code>tasks</code>.</p>
+<p>Takes <code>TaskNew</code>. Answers 201: <code>TaskMade</code>.</p>
+<h2 id="patchtask">patchTask<a class="h-anchor" href="#patchtask" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><code>PATCH /v1/tasks/{id}</code></p>
+<p>Change a task: its progress, its line of detail, or end it.</p>
+<p>Needs the capability <code>tasks</code> or <code>diagnose</code>.</p>
+<div class="table-wrap doc-table" tabindex="0" role="group" aria-label="Table"><table role="table"><thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">Parameter</th><th role="columnheader" scope="col">In</th><th role="columnheader" scope="col">Required</th><th role="columnheader" scope="col"></th></tr></thead><tbody role="rowgroup"><tr role="row"><td role="cell"><code>id</code></td><td role="cell" data-label="In">path</td><td role="cell" data-label="Required">yes</td><td role="cell"></td></tr></tbody></table></div>
+<p>Takes <code>TaskPatch</code>. Answers 204: nothing.</p>
+<h2 id="writebeside">writeBeside<a class="h-anchor" href="#writebeside" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><code>PUT /v1/items/{id}/beside/{name}</code></p>
+<p>Write a small file beside an item, under a name the module’s beside list allows.</p>
+<p>Needs the capability <code>files.writeBeside</code>.</p>
+<div class="table-wrap doc-table" tabindex="0" role="group" aria-label="Table"><table role="table"><thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">Parameter</th><th role="columnheader" scope="col">In</th><th role="columnheader" scope="col">Required</th><th role="columnheader" scope="col"></th></tr></thead><tbody role="rowgroup"><tr role="row"><td role="cell"><code>id</code></td><td role="cell" data-label="In">path</td><td role="cell" data-label="Required">yes</td><td role="cell"></td></tr><tr role="row"><td role="cell"><code>name</code></td><td role="cell" data-label="In">path</td><td role="cell" data-label="Required">yes</td><td role="cell">The file’s name: a plain name (not empty, not . or .., no / or \, at most 255 bytes, no : and no control character) that matches one of the patterns in the permission’s beside. Any other name is refused with 400 and WM4034, or 403 and WM2010.</td></tr></tbody></table></div>
+<p>Answers 204: nothing.</p>
+<h2 id="readbeside">readBeside<a class="h-anchor" href="#readbeside" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><code>GET /v1/items/{id}/beside/{name}</code></p>
+<p>Read a file the module wrote beside an item.</p>
+<p>Needs the capability <code>files.writeBeside</code>.</p>
+<div class="table-wrap doc-table" tabindex="0" role="group" aria-label="Table"><table role="table"><thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">Parameter</th><th role="columnheader" scope="col">In</th><th role="columnheader" scope="col">Required</th><th role="columnheader" scope="col"></th></tr></thead><tbody role="rowgroup"><tr role="row"><td role="cell"><code>id</code></td><td role="cell" data-label="In">path</td><td role="cell" data-label="Required">yes</td><td role="cell"></td></tr><tr role="row"><td role="cell"><code>name</code></td><td role="cell" data-label="In">path</td><td role="cell" data-label="Required">yes</td><td role="cell">The file’s name: a plain name (not empty, not . or .., no / or \, at most 255 bytes, no : and no control character) that matches one of the patterns in the permission’s beside. Any other name is refused with 400 and WM4034, or 403 and WM2010.</td></tr></tbody></table></div>
+<p>Answers 200: a stream of bytes.</p>
+<h2 id="deletebeside">deleteBeside<a class="h-anchor" href="#deletebeside" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><code>DELETE /v1/items/{id}/beside/{name}</code></p>
+<p>Delete a file the module wrote beside an item.</p>
+<p>Needs the capability <code>files.writeBeside</code>.</p>
+<div class="table-wrap doc-table" tabindex="0" role="group" aria-label="Table"><table role="table"><thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">Parameter</th><th role="columnheader" scope="col">In</th><th role="columnheader" scope="col">Required</th><th role="columnheader" scope="col"></th></tr></thead><tbody role="rowgroup"><tr role="row"><td role="cell"><code>id</code></td><td role="cell" data-label="In">path</td><td role="cell" data-label="Required">yes</td><td role="cell"></td></tr><tr role="row"><td role="cell"><code>name</code></td><td role="cell" data-label="In">path</td><td role="cell" data-label="Required">yes</td><td role="cell">The file’s name: a plain name (not empty, not . or .., no / or \, at most 255 bytes, no : and no control character) that matches one of the patterns in the permission’s beside. Any other name is refused with 400 and WM4034, or 403 and WM2010.</td></tr></tbody></table></div>
+<p>Answers 204: nothing.</p>
+<h2 id="getitemlocation">getItemLocation<a class="h-anchor" href="#getitemlocation" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><code>GET /v1/items/{id}/location</code></p>
+<p>The absolute path of an item’s file or folder, for a helper process that opens it directly.</p>
+<p>Needs the capability <code>media.read.direct</code>.</p>
+<div class="table-wrap doc-table" tabindex="0" role="group" aria-label="Table"><table role="table"><thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">Parameter</th><th role="columnheader" scope="col">In</th><th role="columnheader" scope="col">Required</th><th role="columnheader" scope="col"></th></tr></thead><tbody role="rowgroup"><tr role="row"><td role="cell"><code>id</code></td><td role="cell" data-label="In">path</td><td role="cell" data-label="Required">yes</td><td role="cell"></td></tr></tbody></table></div>
+<p>Answers 200: <code>ItemLocation</code>.</p>
+<h2 id="getencoders">getEncoders<a class="h-anchor" href="#getencoders" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><code>GET /v1/system/encoders</code></p>
+<p>The video encoders the host’s FFmpeg can really open.</p>
+<p>Needs the capability <code>transcode</code>.</p>
+<p>Answers 200: <code>EncoderList</code>.</p>
+<h2 id="readupload">readUpload<a class="h-anchor" href="#readupload" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><code>GET /v1/uploads/{id}</code></p>
+<p>Read a file a person uploaded for one of this module’s page commands. Supports Range.</p>
+<div class="table-wrap doc-table" tabindex="0" role="group" aria-label="Table"><table role="table"><thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">Parameter</th><th role="columnheader" scope="col">In</th><th role="columnheader" scope="col">Required</th><th role="columnheader" scope="col"></th></tr></thead><tbody role="rowgroup"><tr role="row"><td role="cell"><code>id</code></td><td role="cell" data-label="In">path</td><td role="cell" data-label="Required">yes</td><td role="cell"></td></tr></tbody></table></div>
+<p>Answers 200: a stream of bytes.</p>
+<h2 id="events">Events<a class="h-anchor" href="#events" aria-hidden="true" tabindex="-1">#</a></h2>
+<div class="table-wrap doc-table" tabindex="0" role="group" aria-label="Table"><table role="table"><thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">Event</th><th role="columnheader" scope="col">Data</th><th role="columnheader" scope="col"></th></tr></thead><tbody role="rowgroup"><tr role="row"><td role="cell"><code>library.scan.finished</code></td><td role="cell" data-label="Data"><code>ScanFinished</code></td><td role="cell">A library scan finished.</td></tr><tr role="row"><td role="cell"><code>library.scan.started</code></td><td role="cell" data-label="Data"><code>ScanStartedEvent</code></td><td role="cell">A library scan started. Needs the capability scans.read to subscribe.</td></tr><tr role="row"><td role="cell"><code>library.scan.progress</code></td><td role="cell" data-label="Data"><code>ScanProgress</code></td><td role="cell">A scan has looked at more files: done of them looked at, found taken in as items. Sent at most once a second for each scan. Needs the capability scans.read to subscribe.</td></tr><tr role="row"><td role="cell"><code>library.item.added</code></td><td role="cell" data-label="Data"><code>ItemChange</code></td><td role="cell">An item was added.</td></tr><tr role="row"><td role="cell"><code>library.item.changed</code></td><td role="cell" data-label="Data"><code>ItemChange</code></td><td role="cell">An item changed.</td></tr><tr role="row"><td role="cell"><code>library.item.removed</code></td><td role="cell" data-label="Data"><code>ItemChange</code></td><td role="cell">An item was removed.</td></tr><tr role="row"><td role="cell"><code>library.items.changed</code></td><td role="cell" data-label="Data"><code>ItemsChange</code></td><td role="cell">Items of one kind in a library were added, changed or removed, gathered into one event: at most one each 5 seconds for a library and kind, with at most 500 ids in each list (more come in the next). Subscribe to this one in place of library.item.added, changed and removed unless each item matters at once: a scan of a large library sends those thousands of times.</td></tr><tr role="row"><td role="cell"><code>item.reaction.changed</code></td><td role="cell" data-label="Data"><code>ItemReactionChanged</code></td><td role="cell">A person liked, disliked or cleared an item (putItemReaction, or an app). Needs the capability reactions.read to subscribe.</td></tr><tr role="row"><td role="cell"><code>library.removed</code></td><td role="cell" data-label="Data"><code>LibraryRemoved</code></td><td role="cell">An administrator removed a library.</td></tr><tr role="row"><td role="cell"><code>user.deleted</code></td><td role="cell" data-label="Data"><code>UserDeleted</code></td><td role="cell">An account was deleted: remove everything kept about it.</td></tr><tr role="row"><td role="cell"><code>user.limits.changed</code></td><td role="cell" data-label="Data"><code>UserLimitsChanged</code></td><td role="cell">What a person may see or play changed: their age limit, the kinds of media and of channel turned off for them, or a module’s parental features. A module with streams running for them checks those again at once. Needs the capability users.read to subscribe.</td></tr><tr role="row"><td role="cell"><code>playback.started</code></td><td role="cell" data-label="Data"><code>PlaybackChange</code></td><td role="cell">Someone started playing an item.</td></tr><tr role="row"><td role="cell"><code>playback.stopped</code></td><td role="cell" data-label="Data"><code>PlaybackChange</code></td><td role="cell">Someone stopped playing an item.</td></tr><tr role="row"><td role="cell"><code>settings.changed</code></td><td role="cell" data-label="Data"><code>SettingsChanged</code></td><td role="cell">Settings changed: an admin changed the module’s, or a person their own. The keys are the ones changed.</td></tr><tr role="row"><td role="cell"><code>session.stopped</code></td><td role="cell" data-label="Data"><code>SessionStopped</code></td><td role="cell">The server ended a play session: screen time ran out, the kind was turned off, the person signed out.</td></tr><tr role="row"><td role="cell"><code>transcode.ended</code></td><td role="cell" data-label="Data"><code>TranscodeEnded</code></td><td role="cell">A session ended that takes a stream in, a live one or a recording, or that reads the media from a route of the module: done when the stream ended, stopped when the module ended it, or encrypted, unreachable, disk, refused or source. Words only, never an address or a path.</td></tr><tr role="row"><td role="cell"><code>wake.due</code></td><td role="cell" data-label="Data"><code>WakeDue</code></td><td role="cell">A wake the module set with putWake is due. The host started the process that gets this.</td></tr><tr role="row"><td role="cell"><code>room.ended</code></td><td role="cell" data-label="Data"><code>RoomEnded</code></td><td role="cell">A room the module started has ended, and why.</td></tr><tr role="row"><td role="cell"><code>activity.changed</code></td><td role="cell" data-label="Data"><code>PlayingNow</code></td><td role="cell">The server went from nobody playing to someone playing, or back. Sent only on those two crossings, so a module that rests a long job while people watch costs nothing when idle. Needs no capability: it says how many, never who or what.</td></tr><tr role="row"><td role="cell"><code>task.cancelled</code></td><td role="cell" data-label="Data"><code>TaskCancelled</code></td><td role="cell">An administrator canceled a task of this module from the Tasks page, or a diagnose the host made. The module stops the work, and must still end the task with patchTask: state canceled (or done or failed), within 10 seconds for a diagnose. Needs the capability tasks or diagnose to subscribe.</td></tr></tbody></table></div>
+    </div>
+    <nav class="doc-pager" aria-label="Previous and next guides">
+      <a class="card prev" href="/docs/wittymediasdk/manifest/" rel="prev"><span class="label"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>Previous</span><strong>witty.json</strong></a>
+      <a class="card next" href="/docs/wittymediasdk/module-api/" rel="next"><span class="label">Next<svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span><strong>What a host calls on a module</strong></a>
+    </nav>
+    <p class="doc-foot muted">Made from <a href="https://github.com/wittywilla/WittyMediaSDK/blob/testing/docs/reference/host-api.md" rel="noopener">docs/reference/host-api.md</a> in its repository. <a href="https://github.com/wittywilla/WittyMediaSDK/edit/testing/docs/reference/host-api.md" rel="noopener">Suggest a change</a> or <a href="https://github.com/wittywilla/WittyMediaServer/issues" rel="noopener">tell us what’s unclear</a>.</p>
+  </article>
+  <aside class="doc-toc" aria-labelledby="toc-title">
+    <h2 id="toc-title">On this page</h2>
+    <nav aria-label="On this page" data-toc><ol><li><a href="#hello">hello</a></li><li><a href="#renewtoken">renewToken</a></li><li><a href="#grants">grants</a></li><li><a href="#reportversion">reportVersion</a></li><li><a href="#listlibraries">listLibraries</a></li><li><a href="#createlibrary">createLibrary</a></li><li><a href="#getlibraryscan">getLibraryScan</a></li><li><a href="#rescanlibrary">rescanLibrary</a></li><li><a href="#cancellibraryscan">cancelLibraryScan</a></li><li><a href="#putlibraryfile">putLibraryFile</a></li><li><a href="#deletelibraryfile">deleteLibraryFile</a></li><li><a href="#listitems">listItems</a></li><li><a href="#listfacets">listFacets</a></li><li><a href="#getitem">getItem</a></li><li><a href="#updateitem">updateItem</a></li><li><a href="#deleteitem">deleteItem</a></li><li><a href="#setplayroute">setPlayRoute</a></li><li><a href="#putitemreaction">putItemReaction</a></li><li><a href="#readitemfile">readItemFile</a></li><li><a href="#readscanfile">readScanFile</a></li><li><a href="#getpicture">getPicture</a></li><li><a href="#transcode">transcode</a></li><li><a href="#getsettings">getSettings</a></li><li><a href="#putsettings">putSettings</a></li><li><a href="#putmysettings">putMySettings</a></li><li><a href="#getsecret">getSecret</a></li><li><a href="#liststore">listStore</a></li><li><a href="#getstore">getStore</a></li><li><a href="#putstore">putStore</a></li><li><a href="#deletestore">deleteStore</a></li><li><a href="#notify">notify</a></li><li><a href="#jobprogress">jobProgress</a></li><li><a href="#listusers">listUsers</a></li><li><a href="#getuserlimits">getUserLimits</a></li><li><a href="#getfeature">getFeature</a></li><li><a href="#callfeature">callFeature</a></li><li><a href="#emitevent">emitEvent</a></li><li><a href="#listtools">listTools</a></li><li><a href="#getcontainerengine">getContainerEngine</a></li><li><a href="#listplaces">listPlaces</a></li><li><a href="#listfolder">listFolder</a></li><li><a href="#getstatscatalog">getStatsCatalog</a></li><li><a href="#getstatsnow">getStatsNow</a></li><li><a href="#puthistory">putHistory</a></li><li><a href="#getstatshistory">getStatsHistory</a></li><li><a href="#getstatsdrives">getStatsDrives</a></li><li><a href="#getstatsreport">getStatsReport</a></li><li><a href="#gettranscode">getTranscode</a></li><li><a href="#endtranscode">endTranscode</a></li><li><a href="#changetranscode">changeTranscode</a></li><li><a href="#createticket">createTicket</a></li><li><a href="#itemsallowed">itemsAllowed</a></li><li><a href="#renamelibrary">renameLibrary</a></li><li><a href="#deletelibrary">deleteLibrary</a></li><li><a href="#putlibraryitems">putLibraryItems</a></li><li><a href="#putitempicture">putItemPicture</a></li><li><a href="#deleteitempicture">deleteItemPicture</a></li><li><a href="#startsession">startSession</a></li><li><a href="#changesession">changeSession</a></li><li><a href="#endsession">endSession</a></li><li><a href="#addaudit">addAudit</a></li><li><a href="#listaudit">listAudit</a></li><li><a href="#verifynative">verifyNative</a></li><li><a href="#removenative">removeNative</a></li><li><a href="#getroomsupport">getRoomSupport</a></li><li><a href="#startroom">startRoom</a></li><li><a href="#stoproom">stopRoom</a></li><li><a href="#putwake">putWake</a></li><li><a href="#deletewake">deleteWake</a></li><li><a href="#getactivity">getActivity</a></li><li><a href="#putactivity">putActivity</a></li><li><a href="#deleteactivity">deleteActivity</a></li><li><a href="#getfolderspace">getFolderSpace</a></li><li><a href="#ratingsallowed">ratingsAllowed</a></li><li><a href="#getserver">getServer</a></li><li><a href="#opensocket">openSocket</a></li><li><a href="#createtask">createTask</a></li><li><a href="#patchtask">patchTask</a></li><li><a href="#writebeside">writeBeside</a></li><li><a href="#readbeside">readBeside</a></li><li><a href="#deletebeside">deleteBeside</a></li><li><a href="#getitemlocation">getItemLocation</a></li><li><a href="#getencoders">getEncoders</a></li><li><a href="#readupload">readUpload</a></li><li><a href="#events">Events</a></li></ol></nav>
+  </aside>
+</div>
+</main>
+<footer class="footer">
+  <div class="wrap">
+    <div class="cols">
+      <div class="about">
+        <a class="brand" href="/" aria-label="WittyMediaServer, home"><img src="/images/icon.svg?v=9cf5c423a5" alt="" width="34" height="34"><span>Witty<b>Media</b>Server</span></a>
+        <p>Your media, right at home. Self-hosted, open source and yours.</p>
+        <p class="muted">Latest: <a href="/download/alpha/#v-wittymediaserver-v0-9-5-alpha">WittyMediaServer 0.9.5-alpha</a>, December 16, 2026.</p>
+        <p class="maker">Made by Wilhelmina “Willow” Poortenga (WittyWilla) with <a href="/made-with-ai/">heavy use of AI</a>. More projects and links at <a href="https://wittywilla.online/" rel="noopener">wittywilla.online</a></p>
+      </div>
+      <div>
+        <h2>Products</h2>
+        <ul>
+          <li><a href="/server/">WittyMediaServer</a></li>
+          <li><a href="/client/">WittyMediaClient</a></li>
+          <li><a href="/player/">WittyMediaPlayer</a></li>
+          <li><a href="/reader/">WittyReader</a></li>
+          <li><a href="/download/#apps">Standalone apps</a></li>
+          <li><a href="/modules/">Modules</a></li>
+          <li><a href="/wittytube/">WittyTube</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Learn</h2>
+        <ul>
+          <li><a href="/start/">New to media servers?</a></li>
+          <li><a href="/try/">Try the looks</a></li>
+          <li><a href="/karaoke/">Karaoke</a></li>
+          <li><a href="/docs/">Docs and guides</a></li>
+          <li><a href="/faq/">Questions and answers</a></li>
+          <li><a href="/download/">Download</a></li>
+          <li><a href="/gallery/">Gallery</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Project</h2>
+        <ul>
+          <li><a href="/news/">News and releases</a></li>
+          <li><a href="/roadmap/">Roadmap</a></li>
+          <li><a href="/projects/">Every project</a></li>
+          <li><a href="/support/">Help and taking part</a></li>
+          <li><a href="https://github.com/wittywilla/WittyMediaServer" rel="noopener">Source code<svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></a></li>
+          <li><a href="/news/feed.xml">News feed<svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 11a8 8 0 0 1 8 8M5 5a14 14 0 0 1 14 14"/><circle cx="6" cy="18" r="1.3"/></svg></a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>About</h2>
+        <ul>
+          <li><a href="/made-with-ai/">Made with AI</a></li>
+          <li><a href="/privacy/">Privacy</a></li>
+          <li><a href="/legal/">Legal notes</a></li>
+          <li><a href="/credits/">Picture credits</a></li>
+          <li><a href="/docs/branding/">Logo and branding</a></li>
+          <li><a href="https://github.com/wittywilla/WittyMediaServer/blob/master/SECURITY.md" rel="noopener">Security<svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></a></li>
+          <li><a href="https://wittywilla.online/" rel="noopener">wittywilla.online<svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="base">
+      <p>Alpha software: it changes quickly and can fail or lose data. Keep backups, including your data folder, before you upgrade. No media comes with WittyMediaServer. Copy-protected discs, encrypted broadcasts and encrypted game files are refused with a plain message. Nothing here unlocks them.</p>
+      <p>Android, Android TV and Google TV are trademarks of Google LLC. Fire TV is a trademark of Amazon.com, Inc. or its affiliates. Meta, Meta Quest and Oculus are trademarks of Meta Platforms, Inc. Steam and SteamVR are trademarks and/or registered trademarks of Valve Corporation. WittyMediaServer is not affiliated with, sponsored by or endorsed by any of them.</p>
+      <p>This site has no cookies, trackers or analytics. Your choices, such as colors and release channel, are kept in your own browser. <a href="/privacy/">How this site handles privacy</a>. <span class="js-only"><a href="#themes" data-open-themes>Change the colors</a>.</span></p>
+      <p>WittyMediaServer, its modules and <a href="https://github.com/wittywilla/wittymediaserver.com" rel="noopener">this website</a> are open source under the <a href="https://www.gnu.org/licenses/agpl-3.0.html" rel="noopener">GNU Affero General Public License v3.0 (or later)</a>, and the apps under the <a href="https://www.gnu.org/licenses/gpl-3.0.html" rel="noopener">GNU General Public License v3.0 (or later)</a>. Every picture shows only openly licensed or public-domain media, <a href="/credits/">each credited</a>.</p>
+    </div>
+  </div>
+</footer>
+<nav class="tabbar" aria-label="Main"><a href="/"><span class="ic"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/></svg></span>Home</a><a href="/server/"><span class="ic"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="4" width="18" height="7" rx="2"/><rect x="3" y="13" width="18" height="7" rx="2"/><path d="M7 7.5h.01M7 16.5h.01"/></svg></span>Server</a><a href="/try/"><span class="ic"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="4" width="18" height="16" rx="2.5"/><path d="M3 9h18M9 9v11"/></svg></span>Try it</a><a href="/docs/" aria-current="page"><span class="ic"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 5a2 2 0 0 1 2-2h13v15H6a2 2 0 0 0-2 2z"/><path d="M4 20a2 2 0 0 0 2 2h13v-4"/><path d="M9 7h6"/></svg></span>Docs</a><button class="menu-btn" type="button" aria-expanded="false" aria-controls="drawer"><span class="ic"><svg class="i when-shut" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="5" cy="12" r="1.3"/><circle cx="12" cy="12" r="1.3"/><circle cx="19" cy="12" r="1.3"/></svg><svg class="i when-open" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 6l12 12M18 6L6 18"/></svg></span>More</button></nav>
+<div class="scrim"></div>
+<div class="drawer" id="drawer" role="dialog" aria-label="More pages">
+  <h2>Pages</h2>
+  <nav aria-label="More pages"><a href="/client/"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="2" y="5" width="14" height="10" rx="1.5"/><path d="M6 19h6"/><rect x="17" y="8" width="5" height="12" rx="1"/></svg>Client apps</a><a href="/karaoke/"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M9 18V6l11-2v12"/><circle cx="6.5" cy="18" r="2.5"/><circle cx="17.5" cy="16" r="2.5"/></svg>Karaoke</a><a href="/wittytube/"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3l9 5-9 5-9-5z"/><path d="M3 13l9 5 9-5"/></svg>WittyTube</a><a href="/remote/"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="9" y="2" width="6" height="5" rx="1"/><rect x="2" y="17" width="6" height="5" rx="1"/><rect x="16" y="17" width="6" height="5" rx="1"/><path d="M12 7v5M5 17v-2.5h14V17"/></svg>Remote</a><a href="/modules/"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M10 3h4v2.5a1.5 1.5 0 1 0 3 0V3h2a2 2 0 0 1 2 2v4h-2.5a1.5 1.5 0 1 0 0 3H21v7a2 2 0 0 1-2 2h-4v-2.5a1.5 1.5 0 1 0-3 0V21H5a2 2 0 0 1-2-2v-5h2.5a1.5 1.5 0 1 0 0-3H3V5a2 2 0 0 1 2-2z"/></svg>Modules</a><a href="/news/"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 8h10M7 12h10M7 16h6"/></svg>News</a><a href="/gallery/"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M21 16l-5-5-9 9"/></svg>Gallery</a><a href="/download/"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>Download</a><a href="/download/#apps"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3l8 4.5v9L12 21l-8-4.5v-9z"/><path d="M4 7.5l8 4.5 8-4.5M12 12v9"/></svg>Standalone apps</a></nav>
+  <h2>Learn and take part</h2>
+  <nav aria-label="Learn and take part"><a href="/start/"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z"/><path d="M19 15l.8 2.2L22 18l-2.2.8L19 21l-.8-2.2L16 18l2.2-.8z"/></svg>New to media servers?</a><a href="/made-with-ai/"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z"/><path d="M19 15l.8 2.2L22 18l-2.2.8L19 21l-.8-2.2L16 18l2.2-.8z"/></svg>Made with AI</a><a href="/faq/"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M9 6h11M9 12h11M9 18h11M4.5 6h.01M4.5 12h.01M4.5 18h.01"/></svg>Questions and answers</a><a href="/roadmap/"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3l9 5-9 5-9-5z"/><path d="M3 13l9 5 9-5"/></svg>Roadmap</a><a href="/support/"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0"/><path d="M16 4.5a3.5 3.5 0 0 1 0 7M18.5 14.5a6.5 6.5 0 0 1 3 5.5"/></svg>Help and taking part</a><a href="/projects/"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3l9 5-9 5-9-5z"/><path d="M3 13l9 5 9-5"/></svg>Every project</a><a href="/player/"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="2.5"/><path d="M7.5 7.5a6.4 6.4 0 0 1 3-1.8"/></svg>WittyMediaPlayer</a><a href="/reader/"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 5a2 2 0 0 1 2-2h13v15H6a2 2 0 0 0-2 2z"/><path d="M4 20a2 2 0 0 0 2 2h13v-4"/><path d="M9 7h6"/></svg>WittyReader</a><a class="drawer-themes" href="#themes" data-open-themes><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3a9 9 0 1 0 0 18c1.1 0 1.7-.8 1.7-1.7 0-.5-.2-.9-.5-1.2-.3-.3-.5-.7-.5-1.2 0-.9.8-1.7 1.7-1.7H16a5 5 0 0 0 5-5c0-4-4-7.2-9-7.2z"/><circle cx="7.5" cy="11" r="1.2"/><circle cx="10.5" cy="7.3" r="1.2"/><circle cx="15" cy="7.8" r="1.2"/></svg>Themes</a><a href="https://github.com/wittywilla/WittyMediaServer" rel="noopener"><svg class="i gh-mark" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" stroke="none" d="M10.226 17.284c-2.965-.36-5.054-2.493-5.054-5.256 0-1.123.404-2.336 1.078-3.144-.292-.741-.247-2.314.09-2.965.898-.112 2.111.36 2.83 1.01.853-.269 1.752-.404 2.853-.404 1.1 0 1.999.135 2.807.382.696-.629 1.932-1.1 2.83-.988.315.606.36 2.179.067 2.942.72.854 1.101 2 1.101 3.167 0 2.763-2.089 4.852-5.098 5.234.763.494 1.28 1.572 1.28 2.807v2.336c0 .674.561 1.056 1.235.786 4.066-1.55 7.255-5.615 7.255-10.646C23.5 6.188 18.334 1 11.978 1 5.62 1 .5 6.188.5 12.545c0 4.986 3.167 9.12 7.435 10.669.606.225 1.19-.18 1.19-.786V20.63a2.9 2.9 0 0 1-1.078.224c-1.483 0-2.359-.808-2.987-2.313-.247-.607-.517-.966-1.034-1.033-.27-.023-.359-.135-.359-.27 0-.27.45-.471.898-.471.652 0 1.213.404 1.797 1.235.45.651.921.943 1.483.943.561 0 .92-.202 1.437-.719.382-.381.674-.718.944-.943"/></svg>GitHub</a></nav>
+</div>
+</body>
+</html>

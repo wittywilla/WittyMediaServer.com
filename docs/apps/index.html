@@ -5,12 +5,12 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-mCLPYdaroqSlRGm1XNLwexQjh1CCT8cTa8EvYfGmjhM='; style-src 'self'; img-src 'self' data:; connect-src 'self' https://api.github.com https://raw.githubusercontent.com; font-src 'self'; base-uri 'self'; form-action 'none'; object-src 'none'; manifest-src 'self'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
-<title>Apps and devices · WittyMediaServer</title>
+<title>Apps and devices (WittyMediaClient) · WittyMediaServer</title>
 <meta name="description" content="Every way to reach your server, and how to connect an app. It also says plainly how far each device has been run.">
 <link rel="canonical" href="https://wittymediaserver.com/docs/apps/">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="WittyMediaServer">
-<meta property="og:title" content="Apps and devices">
+<meta property="og:title" content="Apps and devices (WittyMediaClient)">
 <meta property="og:description" content="Every way to reach your server, and how to connect an app. It also says plainly how far each device has been run.">
 <meta property="og:url" content="https://wittymediaserver.com/docs/apps/">
 <meta property="og:image" content="https://wittymediaserver.com/images/brand/social.png">
@@ -23,9 +23,10 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=7208149007">
 <link rel="manifest" href="/site.webmanifest">
 <link rel="alternate" type="application/atom+xml" title="WittyMediaServer news" href="/news/feed.xml">
-<link rel="stylesheet" href="/assets/site.c41f676c84.css">
+<link rel="stylesheet" href="/assets/site.800a641262.css">
 <script>(function(){var t,d=document.documentElement;try{t=localStorage.getItem('wms-site-theme')}catch(e){}if(!t)t=matchMedia('(prefers-color-scheme: light)').matches?'light':'default';d.dataset.theme=t;d.classList.add('js');if(location.pathname==='/download/'&&/^#(server|client|docker|upgrade|checks|channels|get-|app-)/.test(location.hash))location.replace('/download/server-client/'+location.hash);try{var c=localStorage.getItem('wms-site-channel');if(/^(stable|beta|alpha|testing|nightly)$/.test(c)){d.dataset.channel=c;var p=location.pathname,m=p.match(/^\/download\/(server-client|reader|player|renamer|relay)\/$/);if(m)location.replace((m[1]==='server-client'?'/download/':p)+c+'/'+location.search+location.hash)}}catch(e){}var m=document.querySelector('meta[name=theme-color]'),b=getComputedStyle(d).getPropertyValue('--bg').trim();if(m&&b)m.content=b})()</script>
-<script src="/assets/site.7a545f8219.js" defer></script>
+<script src="/assets/site.81b2d0b806.js" defer></script>
+<link rel="stylesheet" href="/docs/apps.css?v=1485a2ef">
 </head>
 <body>
 <a class="skip" href="#main">Skip to the content</a>
@@ -66,115 +67,40 @@
 </div>
 <main id="main">
 
-<div class="wrap docs-layout has-toc">
+<div class="wrap docs-layout app-wittymediaclient has-toc">
   <nav class="docs-side" aria-label="Guides">
-    <a class="docs-all" href="/docs/#release-guides"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>All guides</a>
-    <div class="docs-nav-group">
-      <h2>Start here</h2>
-      <ul><li><a href="/docs/getting-started/">Getting started</a></li><li><a href="/docs/hardware/">What hardware it needs</a></li><li><a href="/docs/install/">Installing WittyMediaServer</a></li><li><a href="/docs/first-time-setup/">First-time setup, step by step</a></li><li><a href="/docs/apps/" aria-current="page">Apps and devices</a></li><li><a href="/docs/accounts/">Accounts and profiles</a></li><li><a href="/docs/profiles/">Profiles and parental controls</a></li><li><a href="/docs/troubleshooting/">Troubleshooting</a></li></ul>
-    </div>
-    <div class="docs-nav-group">
-      <h2>Docker and NAS</h2>
-      <ul><li><a href="/docs/docker/">Docker</a></li><li><a href="/docs/docker-linux/">Docker on a Linux machine</a></li><li><a href="/docs/docker-synology/">Docker on a Synology NAS</a></li><li><a href="/docs/docker-qnap/">Docker on a QNAP NAS</a></li><li><a href="/docs/docker-unraid/">Docker on Unraid</a></li><li><a href="/docs/docker-truenas/">Docker on TrueNAS SCALE</a></li><li><a href="/docs/docker-asustor/">Docker on an Asustor NAS</a></li><li><a href="/docs/docker-ugreen/">Docker on a UGREEN NAS</a></li></ul>
-    </div>
-    <div class="docs-nav-group">
-      <h2>Watching and listening</h2>
-      <ul><li><a href="/docs/playing/">Watching and listening</a></li><li><a href="/docs/syncplay/">Watch parties</a></li><li><a href="/docs/music/">Music, audiobooks and podcasts</a></li><li><a href="/docs/lyrics-karaoke/">Lyrics and karaoke</a></li><li><a href="/docs/books/">Books, PDFs and comics</a></li><li><a href="/docs/photos/">Photos</a></li><li><a href="/docs/creator-videos/">Creator videos, music videos and concerts</a></li><li><a href="/docs/shorts/">Vertical videos</a></li><li><a href="/docs/collections/">Collections, radio and Your year</a></li></ul>
-    </div>
-    <div class="docs-nav-group">
-      <h2>Libraries</h2>
-      <ul><li><a href="/docs/libraries/">Libraries</a></li><li><a href="/docs/media-types/">What each media type supports</a></li><li><a href="/docs/supported-formats/">Supported formats</a></li><li><a href="/docs/metadata/">Where details come from</a></li><li><a href="/docs/fixing-metadata/">Fixing wrong details</a></li><li><a href="/docs/metadata-folder/">The metadata folder</a></li></ul>
-    </div>
-    <div class="docs-nav-group">
-      <h2>Discs</h2>
-      <ul><li><a href="/docs/dvd/">DVDs</a></li><li><a href="/docs/bluray/">Blu-rays</a></li><li><a href="/docs/diagnoser/">WittyDiagnoser</a></li></ul>
-    </div>
-    <div class="docs-nav-group">
-      <h2>Games</h2>
-      <ul><li><a href="/docs/games/">Games</a></li><li><a href="/docs/game-rigs/">Game PCs</a></li></ul>
-    </div>
-    <div class="docs-nav-group">
-      <h2>TV</h2>
-      <ul><li><a href="/docs/tv/">TV shows</a></li><li><a href="/docs/channels/">Channels and live TV</a></li></ul>
-    </div>
-    <div class="docs-nav-group">
-      <h2>Settings</h2>
-      <ul><li><a href="/docs/settings/">Settings tour</a></li><li><a href="/docs/module-store/">Modules and the store</a></li><li><a href="/docs/themes/">Themes</a></li></ul>
-    </div>
-    <div class="docs-nav-group">
-      <h2>Running a server</h2>
-      <ul><li><a href="/docs/remote/">Remote access</a></li><li><a href="/docs/backup/">Backup and restore</a></li><li><a href="/docs/repair/">Repair</a></li><li><a href="/docs/transcoding/">Live transcoding</a></li><li><a href="/docs/library-transcoding/">Library transcoding</a></li><li><a href="/docs/tdarr/">Using Tdarr</a></li><li><a href="/docs/tasks/">Background tasks</a></li><li><a href="/docs/stats/">Server statistics</a></li><li><a href="/docs/logging/">Logs</a></li><li><a href="/docs/config/">Config file and folders</a></li><li><a href="/docs/reference/">Command line reference</a></li><li><a href="/docs/uninstall/">Uninstalling WittyMediaServer</a></li></ul>
-    </div>
-    <div class="docs-nav-group">
-      <h2>For developers</h2>
-      <ul><li><a href="/docs/pages/">Pages and the menu</a></li><li><a href="/docs/sdui/">Server-Driven UI (SDUI)</a></li><li><a href="/docs/sdui-modules/">Modules in server-driven UI</a></li><li><a href="/docs/remote-protocol/">Remote Protocol</a></li><li><a href="/docs/p2p/">Private connections</a></li><li><a href="/docs/gaming-stream/">Games: one stream for every device</a></li><li><a href="/docs/performance/">Performance</a></li><li><a href="/docs/ffmpeg-benchmark/">Measuring FFmpeg</a></li><li><a href="/docs/macos/">Working on a Mac</a></li><li><a href="/docs/brand/">The family&#39;s logo: orbitw</a></li></ul>
-    </div>
-    <div class="docs-nav-group">
-      <h2>More guides</h2>
-      <ul><li><a href="/docs/data-folder/">The data folder</a></li><li><a href="/docs/live-tv/">Live TV: tuners, IPTV and the guide</a></li><li><a href="/docs/minimum-hardware/">Minimum hardware</a></li><li><a href="/docs/modules-api6/">Module API 6: a module owns its whole feature</a></li><li><a href="/docs/notifications/">Notifications</a></li><li><a href="/docs/post-update-setup/">Post-update setup</a></li><li><a href="/docs/settings-menu/">The settings menu</a></li><li><a href="/docs/setup-flow/">First-time setup: the flow</a></li><li><a href="/docs/translation/">Translation</a></li><li><a href="/docs/tv-mode/">TV mode: what a television offers</a></li><li><a href="/docs/ui-platforms/">One fix, every screen</a></li></ul>
-    </div>
+    <a class="docs-all" href="/docs/"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>All apps</a>
+    <p class="docs-app app-wittymediaclient"><img class="app-ico" src="/images/brand/client.svg" alt="" width="32" height="32" decoding="async"><span>WittyMediaClient<small>Alpha</small></span></p>
+    <div class="docs-nav-group"><ul><li><a href="/docs/wittymediaclient/">Overview</a></li></ul></div>
+    <div class="docs-nav-group"><h2>Guides</h2><ul><li><a href="/docs/apps/" aria-current="page">Apps and devices</a></li><li><a href="/docs/ui-platforms/">One fix, every screen</a></li><li><a href="/docs/wittymediaclient/installing/">Installing and removing the desktop app</a></li></ul></div>
   </nav>
   <article class="doc">
     <details class="docs-menu">
-      <summary><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 7h16M4 12h16M4 17h16"/></svg><span>Guides</span><span class="here">Start here</span></summary>
+      <summary><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 7h16M4 12h16M4 17h16"/></svg><span>Guides</span><span class="here">WittyMediaClient</span></summary>
       <nav aria-label="Guides">
-        <a class="docs-all" href="/docs/#release-guides"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>All guides</a>
-        <div class="docs-nav-group">
-      <h2>Start here</h2>
-      <ul><li><a href="/docs/getting-started/">Getting started</a></li><li><a href="/docs/hardware/">What hardware it needs</a></li><li><a href="/docs/install/">Installing WittyMediaServer</a></li><li><a href="/docs/first-time-setup/">First-time setup, step by step</a></li><li><a href="/docs/apps/" aria-current="page">Apps and devices</a></li><li><a href="/docs/accounts/">Accounts and profiles</a></li><li><a href="/docs/profiles/">Profiles and parental controls</a></li><li><a href="/docs/troubleshooting/">Troubleshooting</a></li></ul>
-    </div>
-    <div class="docs-nav-group">
-      <h2>Docker and NAS</h2>
-      <ul><li><a href="/docs/docker/">Docker</a></li><li><a href="/docs/docker-linux/">Docker on a Linux machine</a></li><li><a href="/docs/docker-synology/">Docker on a Synology NAS</a></li><li><a href="/docs/docker-qnap/">Docker on a QNAP NAS</a></li><li><a href="/docs/docker-unraid/">Docker on Unraid</a></li><li><a href="/docs/docker-truenas/">Docker on TrueNAS SCALE</a></li><li><a href="/docs/docker-asustor/">Docker on an Asustor NAS</a></li><li><a href="/docs/docker-ugreen/">Docker on a UGREEN NAS</a></li></ul>
-    </div>
-    <div class="docs-nav-group">
-      <h2>Watching and listening</h2>
-      <ul><li><a href="/docs/playing/">Watching and listening</a></li><li><a href="/docs/syncplay/">Watch parties</a></li><li><a href="/docs/music/">Music, audiobooks and podcasts</a></li><li><a href="/docs/lyrics-karaoke/">Lyrics and karaoke</a></li><li><a href="/docs/books/">Books, PDFs and comics</a></li><li><a href="/docs/photos/">Photos</a></li><li><a href="/docs/creator-videos/">Creator videos, music videos and concerts</a></li><li><a href="/docs/shorts/">Vertical videos</a></li><li><a href="/docs/collections/">Collections, radio and Your year</a></li></ul>
-    </div>
-    <div class="docs-nav-group">
-      <h2>Libraries</h2>
-      <ul><li><a href="/docs/libraries/">Libraries</a></li><li><a href="/docs/media-types/">What each media type supports</a></li><li><a href="/docs/supported-formats/">Supported formats</a></li><li><a href="/docs/metadata/">Where details come from</a></li><li><a href="/docs/fixing-metadata/">Fixing wrong details</a></li><li><a href="/docs/metadata-folder/">The metadata folder</a></li></ul>
-    </div>
-    <div class="docs-nav-group">
-      <h2>Discs</h2>
-      <ul><li><a href="/docs/dvd/">DVDs</a></li><li><a href="/docs/bluray/">Blu-rays</a></li><li><a href="/docs/diagnoser/">WittyDiagnoser</a></li></ul>
-    </div>
-    <div class="docs-nav-group">
-      <h2>Games</h2>
-      <ul><li><a href="/docs/games/">Games</a></li><li><a href="/docs/game-rigs/">Game PCs</a></li></ul>
-    </div>
-    <div class="docs-nav-group">
-      <h2>TV</h2>
-      <ul><li><a href="/docs/tv/">TV shows</a></li><li><a href="/docs/channels/">Channels and live TV</a></li></ul>
-    </div>
-    <div class="docs-nav-group">
-      <h2>Settings</h2>
-      <ul><li><a href="/docs/settings/">Settings tour</a></li><li><a href="/docs/module-store/">Modules and the store</a></li><li><a href="/docs/themes/">Themes</a></li></ul>
-    </div>
-    <div class="docs-nav-group">
-      <h2>Running a server</h2>
-      <ul><li><a href="/docs/remote/">Remote access</a></li><li><a href="/docs/backup/">Backup and restore</a></li><li><a href="/docs/repair/">Repair</a></li><li><a href="/docs/transcoding/">Live transcoding</a></li><li><a href="/docs/library-transcoding/">Library transcoding</a></li><li><a href="/docs/tdarr/">Using Tdarr</a></li><li><a href="/docs/tasks/">Background tasks</a></li><li><a href="/docs/stats/">Server statistics</a></li><li><a href="/docs/logging/">Logs</a></li><li><a href="/docs/config/">Config file and folders</a></li><li><a href="/docs/reference/">Command line reference</a></li><li><a href="/docs/uninstall/">Uninstalling WittyMediaServer</a></li></ul>
-    </div>
-    <div class="docs-nav-group">
-      <h2>For developers</h2>
-      <ul><li><a href="/docs/pages/">Pages and the menu</a></li><li><a href="/docs/sdui/">Server-Driven UI (SDUI)</a></li><li><a href="/docs/sdui-modules/">Modules in server-driven UI</a></li><li><a href="/docs/remote-protocol/">Remote Protocol</a></li><li><a href="/docs/p2p/">Private connections</a></li><li><a href="/docs/gaming-stream/">Games: one stream for every device</a></li><li><a href="/docs/performance/">Performance</a></li><li><a href="/docs/ffmpeg-benchmark/">Measuring FFmpeg</a></li><li><a href="/docs/macos/">Working on a Mac</a></li><li><a href="/docs/brand/">The family&#39;s logo: orbitw</a></li></ul>
-    </div>
-    <div class="docs-nav-group">
-      <h2>More guides</h2>
-      <ul><li><a href="/docs/data-folder/">The data folder</a></li><li><a href="/docs/live-tv/">Live TV: tuners, IPTV and the guide</a></li><li><a href="/docs/minimum-hardware/">Minimum hardware</a></li><li><a href="/docs/modules-api6/">Module API 6: a module owns its whole feature</a></li><li><a href="/docs/notifications/">Notifications</a></li><li><a href="/docs/post-update-setup/">Post-update setup</a></li><li><a href="/docs/settings-menu/">The settings menu</a></li><li><a href="/docs/setup-flow/">First-time setup: the flow</a></li><li><a href="/docs/translation/">Translation</a></li><li><a href="/docs/tv-mode/">TV mode: what a television offers</a></li><li><a href="/docs/ui-platforms/">One fix, every screen</a></li></ul>
-    </div>
+        <a class="docs-all" href="/docs/"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>All apps</a>
+    <p class="docs-app app-wittymediaclient"><img class="app-ico" src="/images/brand/client.svg" alt="" width="32" height="32" decoding="async"><span>WittyMediaClient<small>Alpha</small></span></p>
+    <div class="docs-nav-group"><ul><li><a href="/docs/wittymediaclient/">Overview</a></li></ul></div>
+    <div class="docs-nav-group"><h2>Guides</h2><ul><li><a href="/docs/apps/" aria-current="page">Apps and devices</a></li><li><a href="/docs/ui-platforms/">One fix, every screen</a></li><li><a href="/docs/wittymediaclient/installing/">Installing and removing the desktop app</a></li></ul></div>
       </nav>
     </details>
     <header class="doc-head">
-      <p class="eyebrow"><a href="/docs/">Docs</a><span aria-hidden="true">/</span><a href="/docs/#start">Start here</a></p>
+      <p class="doc-crumb"><a href="/docs/">Docs</a><span aria-hidden="true">/</span><a href="/docs/wittymediaclient/" class="app-wittymediaclient"><img class="app-ico" src="/images/brand/client.svg" alt="" width="22" height="22" decoding="async">WittyMediaClient</a><span aria-hidden="true">/</span><span class="last">Alpha</span></p>
       <h1 id="apps-and-devices">Apps and devices</h1>
       <p class="lead">Every way to reach your server, and how to connect an app. It also says plainly how far each device has been run.</p>
       <div class="meta">
+        <span>11 min read</span>
         <span>Changed <time datetime="2026-11-29">November 29, 2026</time></span>
         <a href="https://github.com/wittywilla/WittyMediaServer/edit/alpha/docs/APPS.md" rel="noopener"><svg class="i gh-mark" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" stroke="none" d="M10.226 17.284c-2.965-.36-5.054-2.493-5.054-5.256 0-1.123.404-2.336 1.078-3.144-.292-.741-.247-2.314.09-2.965.898-.112 2.111.36 2.83 1.01.853-.269 1.752-.404 2.853-.404 1.1 0 1.999.135 2.807.382.696-.629 1.932-1.1 2.83-.988.315.606.36 2.179.067 2.942.72.854 1.101 2 1.101 3.167 0 2.763-2.089 4.852-5.098 5.234.763.494 1.28 1.572 1.28 2.807v2.336c0 .674.561 1.056 1.235.786 4.066-1.55 7.255-5.615 7.255-10.646C23.5 6.188 18.334 1 11.978 1 5.62 1 .5 6.188.5 12.545c0 4.986 3.167 9.12 7.435 10.669.606.225 1.19-.18 1.19-.786V20.63a2.9 2.9 0 0 1-1.078.224c-1.483 0-2.359-.808-2.987-2.313-.247-.607-.517-.966-1.034-1.033-.27-.023-.359-.135-.359-.27 0-.27.45-.471.898-.471.652 0 1.213.404 1.797 1.235.45.651.921.943 1.483.943.561 0 .92-.202 1.437-.719.382-.381.674-.718.944-.943"/></svg>Edit on GitHub</a>
       </div>
-      <div class="docs-ver"><span class="ver-pick"><label class="sr-only" for="docs-ver">Docs version</label><select id="docs-ver" data-docs-pick title="Docs version"><option value="/docs/next/" data-id="testing">Testing guides</option><option value="/docs/apps/" data-id="release" selected>0.9.5-alpha guides</option></select></span><noscript><a href="/docs/next/">Testing guides</a> <a href="/docs/apps/" aria-current="true">0.9.5-alpha guides</a></noscript></div>
-      <p class="docs-describes">This guide describes 0.9.5-alpha, the published release. It has no testing version: <a href="/docs/next/" data-docs-version="testing">see all testing guides</a>.</p>
+      <div class="ver-box" role="group" aria-label="Version of these docs">
+    <div class="ver-step"><span class="ver-label"><b aria-hidden="true">1</b>Branch</span>
+      <ul class="ver-branches"><li><a href="/docs/wittymediaclient/testing/">Testing</a></li><li><span class="off">Nightly<span class="sr-only">, nothing here yet</span></span></li><li><a href="/docs/apps/" aria-current="true">Alpha</a></li><li><span class="off">Beta<span class="sr-only">, nothing here yet</span></span></li><li><span class="off">Stable<span class="sr-only">, nothing here yet</span></span></li></ul></div>
+    <div class="ver-step"><label class="ver-label" for="ver-release"><b aria-hidden="true">2</b>Release</label>
+      <select id="ver-release" data-ver-release><option value="/docs/apps/" selected>0.7.0, November 30, 2026 (current)</option><option value="/docs/wittymediaclient/0.6.4/">0.6.4, November 25, 2026</option><option value="/docs/wittymediaclient/0.6.3/">0.6.3, November 25, 2026</option><option value="/docs/wittymediaclient/0.6.2/">0.6.2, November 24, 2026</option><option value="/docs/wittymediaclient/0.6.1/">0.6.1, November 24, 2026</option><option value="/docs/wittymediaclient/0.6.0/">0.6.0, November 23, 2026</option><option value="/docs/wittymediaclient/0.5.2/">0.5.2, November 17, 2026</option><option value="/docs/wittymediaclient/0.5.1/">0.5.1, November 16, 2026</option></select>
+      <noscript><ul class="ver-all"><li><a href="/docs/apps/" aria-current="true">0.7.0, November 30, 2026 (current)</a></li><li><a href="/docs/wittymediaclient/0.6.4/">0.6.4, November 25, 2026</a></li><li><a href="/docs/wittymediaclient/0.6.3/">0.6.3, November 25, 2026</a></li><li><a href="/docs/wittymediaclient/0.6.2/">0.6.2, November 24, 2026</a></li><li><a href="/docs/wittymediaclient/0.6.1/">0.6.1, November 24, 2026</a></li><li><a href="/docs/wittymediaclient/0.6.0/">0.6.0, November 23, 2026</a></li><li><a href="/docs/wittymediaclient/0.5.2/">0.5.2, November 17, 2026</a></li><li><a href="/docs/wittymediaclient/0.5.1/">0.5.1, November 16, 2026</a></li></ul></noscript></div>
+  </div>
+      <p class="ver-mild">Bugs and changes are expected in Alpha. <a href="https://github.com/wittywilla/WittyMediaServer/issues" rel="noopener">Report what you find</a>.</p>
     </header>
     <details class="doc-toc-small">
       <summary><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M9 6h11M9 12h11M9 18h11M4.5 6h.01M4.5 12h.01M4.5 18h.01"/></svg>On this page</summary>
@@ -188,7 +114,7 @@
 <figure class="doc-fig"><img src="/docs/images/phone-movies.webp" alt="A wall of posters at phone width" width="780" height="1688" loading="lazy" decoding="async"><figcaption><span><em>At phone width. Openly licensed and public-domain media, credited in <a href="https://github.com/wittywilla/WittyMediaServer/blob/alpha/docs/images/CREDITS.md" rel="noopener">the list</a>.</em></span></figcaption></figure>
 <figure class="doc-fig"><img src="/docs/images/phone-guide.webp" alt="The TV guide at phone width, with a film playing" width="780" height="1688" loading="lazy" decoding="async"><figcaption><span><em>WittyTV at phone width. Openly licensed and public-domain media, credited in <a href="https://github.com/wittywilla/WittyMediaServer/blob/alpha/docs/images/CREDITS.md" rel="noopener">the list</a>.</em></span></figcaption></figure>
 <figure class="doc-fig"><img src="/docs/images/phone-home.webp" alt="The home page at phone width" width="780" height="1688" loading="lazy" decoding="async"><figcaption><span><em>At phone width. Openly licensed and public-domain media, credited in <a href="https://github.com/wittywilla/WittyMediaServer/blob/alpha/docs/images/CREDITS.md" rel="noopener">the list</a>.</em></span></figcaption></figure>
-<ol><li>Find the server’s address. An administrator sees it in <strong>Settings → About</strong>, under <strong>Open it on other devices at home</strong>. It looks like <code>http://192.168.1.20:9797</code>.</li><li>Type it into a browser on any device at home, and bookmark it.</li></ol>
+<ol class="doc-steps"><li>Find the server’s address. An administrator sees it in <strong>Settings → About</strong>, under <strong>Open it on other devices at home</strong>. It looks like <code>http://192.168.1.20:9797</code>.</li><li>Type it into a browser on any device at home, and bookmark it.</li></ol>
 <p>A browser can’t search your network for servers, so you need the address. A browser also can’t make a private connection <a href="#away-from-home">away from home</a>: that needs the app.</p>
 <h2 id="wittymediaclient">WittyMediaClient<a class="h-anchor" href="#wittymediaclient" aria-hidden="true" tabindex="-1">#</a></h2>
 <p>The app for your server, on every platform: Windows, macOS, Linux, FreeBSD, Plasma Bigscreen, Android phones, tablets and TVs, iPhone, iPad and Apple TV. It finds your server at home by itself, connects by scanning a QR code or typing a code, and connects away from home with nothing set up on your router.</p>
@@ -196,7 +122,7 @@
 <figure class="doc-fig"><img src="/docs/images/app-phone-home.webp" alt="WittyMediaClient on an Android phone: Home, with a film at the top, the libraries, and the menu along the bottom" width="1080" height="2400" loading="lazy" decoding="async"><figcaption><span><em>The same app on an Android phone.</em></span><span class="credit">WittyMediaClient 0.6.2 on an Android phone, in an emulator. <a href="https://commons.wikimedia.org/wiki/File:WING_IT!_-_Blender_Open_Movie-full_movie.webm" rel="noopener">Wing It!</a>, Blender Studio, 2023, <a href="https://creativecommons.org/licenses/by/4.0/" rel="noopener">CC BY 4.0</a>.</span></figcaption></figure>
 <p>Every app draws the same pages, which the server describes. New pages and modules arrive with the server, with no app update. The desktop app is a window around the server’s own web app, so it has everything a browser has. If the Android or Apple app can’t play something yet, it says so: use a browser on that device for it.</p>
 <p>Get it from the <a href="https://github.com/wittywilla/WittyMediaClient/releases" rel="noopener">WittyMediaClient releases page</a>. Nothing is in an app store yet. This server needs WittyMediaClient 0.7.0 or newer: an older app says it needs a newer version.</p>
-<div class="table-wrap" tabindex="0" role="group" aria-label="Table"><table><thead><tr><th>You have</th><th>Download</th></tr></thead><tbody><tr><td>Windows 10 or later</td><td><code>wittymediaclient-&lt;version&gt;-windows-amd64-setup.exe</code></td></tr><tr><td>A Mac with Apple silicon</td><td><code>wittymediaclient-&lt;version&gt;-macos-arm64.dmg</code></td></tr><tr><td>A Mac with an Intel chip</td><td><code>wittymediaclient-&lt;version&gt;-macos-x64.dmg</code></td></tr><tr><td>Debian, Ubuntu and relatives</td><td><code>wittymediaclient-&lt;version&gt;-linux-amd64.deb</code></td></tr><tr><td>Fedora and relatives</td><td><code>wittymediaclient-&lt;version&gt;-linux-amd64.rpm</code></td></tr><tr><td>Arch and relatives</td><td><code>wittymediaclient-&lt;version&gt;-linux-amd64.pacman</code></td></tr><tr><td>Linux with Flatpak or snap</td><td><code>wittymediaclient-&lt;version&gt;-linux-amd64.flatpak</code>, <code>wittymediaclient-&lt;version&gt;-linux-amd64.snap</code></td></tr><tr><td>Any other Linux</td><td><code>wittymediaclient-&lt;version&gt;-linux-amd64.AppImage</code></td></tr><tr><td>FreeBSD, amd64</td><td><code>wittymediaclient-&lt;version&gt;-freebsd-amd64.pkg</code>. It uses FreeBSD’s own Electron, which <code>pkg</code> installs with it</td></tr><tr><td>Plasma Bigscreen</td><td>The <code>.deb</code>, <code>.rpm</code>, <code>.pacman</code> or <code>.flatpak</code> for its distribution</td></tr><tr><td>Android phone, tablet or TV</td><td><code>wittymediaclient-&lt;version&gt;-android-universal.apk</code>, or the smaller one for its processor (ARM or x86)</td></tr><tr><td>iPhone or iPad</td><td><code>wittymediaclient-&lt;version&gt;-ios.ipa</code>, installed with AltStore, SideStore or Sideloadly</td></tr><tr><td>Apple TV</td><td><code>wittymediaclient-&lt;version&gt;-tvos.ipa</code>, installed with Sideloadly, or Xcode on a Mac</td></tr></tbody></table></div>
+<div class="table-wrap doc-table" tabindex="0" role="group" aria-label="Table"><table role="table"><thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">You have</th><th role="columnheader" scope="col">Download</th></tr></thead><tbody role="rowgroup"><tr role="row"><td role="cell">Windows 10 or later</td><td role="cell" data-label="Download"><code>wittymediaclient-&lt;version&gt;-windows-amd64-setup.exe</code></td></tr><tr role="row"><td role="cell">A Mac with Apple silicon</td><td role="cell" data-label="Download"><code>wittymediaclient-&lt;version&gt;-macos-arm64.dmg</code></td></tr><tr role="row"><td role="cell">A Mac with an Intel chip</td><td role="cell" data-label="Download"><code>wittymediaclient-&lt;version&gt;-macos-x64.dmg</code></td></tr><tr role="row"><td role="cell">Debian, Ubuntu and relatives</td><td role="cell" data-label="Download"><code>wittymediaclient-&lt;version&gt;-linux-amd64.deb</code></td></tr><tr role="row"><td role="cell">Fedora and relatives</td><td role="cell" data-label="Download"><code>wittymediaclient-&lt;version&gt;-linux-amd64.rpm</code></td></tr><tr role="row"><td role="cell">Arch and relatives</td><td role="cell" data-label="Download"><code>wittymediaclient-&lt;version&gt;-linux-amd64.pacman</code></td></tr><tr role="row"><td role="cell">Linux with Flatpak or snap</td><td role="cell" data-label="Download"><code>wittymediaclient-&lt;version&gt;-linux-amd64.flatpak</code>, <code>wittymediaclient-&lt;version&gt;-linux-amd64.snap</code></td></tr><tr role="row"><td role="cell">Any other Linux</td><td role="cell" data-label="Download"><code>wittymediaclient-&lt;version&gt;-linux-amd64.AppImage</code></td></tr><tr role="row"><td role="cell">FreeBSD, amd64</td><td role="cell" data-label="Download"><code>wittymediaclient-&lt;version&gt;-freebsd-amd64.pkg</code>. It uses FreeBSD’s own Electron, which <code>pkg</code> installs with it</td></tr><tr role="row"><td role="cell">Plasma Bigscreen</td><td role="cell" data-label="Download">The <code>.deb</code>, <code>.rpm</code>, <code>.pacman</code> or <code>.flatpak</code> for its distribution</td></tr><tr role="row"><td role="cell">Android phone, tablet or TV</td><td role="cell" data-label="Download"><code>wittymediaclient-&lt;version&gt;-android-universal.apk</code>, or the smaller one for its processor (ARM or x86)</td></tr><tr role="row"><td role="cell">iPhone or iPad</td><td role="cell" data-label="Download"><code>wittymediaclient-&lt;version&gt;-ios.ipa</code>, installed with AltStore, SideStore or Sideloadly</td></tr><tr role="row"><td role="cell">Apple TV</td><td role="cell" data-label="Download"><code>wittymediaclient-&lt;version&gt;-tvos.ipa</code>, installed with Sideloadly, or Xcode on a Mac</td></tr></tbody></table></div>
 <p><strong>Not code-signed yet.</strong> Windows and macOS warn about the desktop app. On Windows, choose <strong>More info</strong>, then <strong>Run anyway</strong>. On a Mac, use <strong>Open Anyway</strong> in <strong>System Settings → Privacy &amp; Security</strong>.</p>
 <p><strong>Android.</strong> Copy the <code>.apk</code> to a phone or tablet and open it. Android asks you to allow installing from that app. On a TV, turn on Developer options and network debugging, then, from a computer with Android’s <code>adb</code> tool:</p>
 <div class="codebox"><pre id="code-1" class="code" tabindex="0" data-lang="bash"><code>adb connect 192.168.1.50</code></pre><button class="icon-btn copy" type="button" data-copy="#code-1" data-done='<svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>' aria-label="Copy" hidden><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></svg></button></div>
@@ -207,7 +133,7 @@
 <ul><li>Tab moves around the page. F6 moves between the page and the title bar.</li><li><strong>Help</strong> in the title bar has <strong>Open logs folder</strong> and <strong>Copy diagnostic info</strong>.</li><li>On Plasma Bigscreen it opens as a TV app, across the whole screen, with arrows, Enter and Back. Elsewhere, <code>wittymediaclient --tv</code> does the same.</li></ul>
 <h2 id="what-has-been-run-where">What has been run where<a class="h-anchor" href="#what-has-been-run-where" aria-hidden="true" tabindex="-1">#</a></h2>
 <p>This is an alpha. “Run” means someone used it on that device, against a real server.</p>
-<div class="table-wrap" tabindex="0" role="group" aria-label="Table"><table><thead><tr><th>Device</th><th>How far it has been run</th></tr></thead><tbody><tr><td>Any browser</td><td>Works today. Every test of the server uses desktop browsers. Safari, phone browsers and HDR screens haven’t been checked closely</td></tr><tr><td>Mac</td><td>The desktop app, on Apple silicon, by the owner. Not on an Intel Mac</td></tr><tr><td>Windows</td><td>The desktop app from source and as a package. Its installer has run under Wine</td></tr><tr><td>Linux</td><td>Installed, opened, upgraded and removed in containers and a Fedora virtual machine. Not on a real desktop</td></tr><tr><td>FreeBSD 14 and 15, amd64</td><td>In virtual machines, with picture and sound on 15</td></tr><tr><td>Plasma Bigscreen</td><td>The real shell in a virtual machine. Never on a TV with a real remote</td></tr><tr><td>Android phone, tablet and TV</td><td>On real devices, with real media, for 0.8.0-alpha</td></tr><tr><td>Google TV, Fire TV</td><td>Built, not run. Fire TV needs Fire OS 6 or later</td></tr><tr><td>Apple TV</td><td>On a real Apple TV, for 0.8.0-alpha</td></tr><tr><td>iPhone</td><td>In Apple’s simulator. Not yet on a real iPhone</td></tr><tr><td>iPad, Apple Vision Pro</td><td>Built, not run</td></tr></tbody></table></div>
+<div class="table-wrap doc-table" tabindex="0" role="group" aria-label="Table"><table role="table"><thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">Device</th><th role="columnheader" scope="col">How far it has been run</th></tr></thead><tbody role="rowgroup"><tr role="row"><td role="cell">Any browser</td><td role="cell" data-label="How far it has been run">Works today. Every test of the server uses desktop browsers. Safari, phone browsers and HDR screens haven’t been checked closely</td></tr><tr role="row"><td role="cell">Mac</td><td role="cell" data-label="How far it has been run">The desktop app, on Apple silicon, by the owner. Not on an Intel Mac</td></tr><tr role="row"><td role="cell">Windows</td><td role="cell" data-label="How far it has been run">The desktop app from source and as a package. Its installer has run under Wine</td></tr><tr role="row"><td role="cell">Linux</td><td role="cell" data-label="How far it has been run">Installed, opened, upgraded and removed in containers and a Fedora virtual machine. Not on a real desktop</td></tr><tr role="row"><td role="cell">FreeBSD 14 and 15, amd64</td><td role="cell" data-label="How far it has been run">In virtual machines, with picture and sound on 15</td></tr><tr role="row"><td role="cell">Plasma Bigscreen</td><td role="cell" data-label="How far it has been run">The real shell in a virtual machine. Never on a TV with a real remote</td></tr><tr role="row"><td role="cell">Android phone, tablet and TV</td><td role="cell" data-label="How far it has been run">On real devices, with real media, for 0.8.0-alpha</td></tr><tr role="row"><td role="cell">Google TV, Fire TV</td><td role="cell" data-label="How far it has been run">Built, not run. Fire TV needs Fire OS 6 or later</td></tr><tr role="row"><td role="cell">Apple TV</td><td role="cell" data-label="How far it has been run">On a real Apple TV, for 0.8.0-alpha</td></tr><tr role="row"><td role="cell">iPhone</td><td role="cell" data-label="How far it has been run">In Apple’s simulator. Not yet on a real iPhone</td></tr><tr role="row"><td role="cell">iPad, Apple Vision Pro</td><td role="cell" data-label="How far it has been run">Built, not run</td></tr></tbody></table></div>
 <p><strong>Not started:</strong> LG and Samsung TV apps, Roku, Windows 7 and games consoles.</p>
 <p><strong>Games on someone’s own PC:</strong> the apps open the Game PCs pages, and start the separately installed Moonlight app where it’s the way in. No app has reached a real PC yet. See <a href="/docs/game-rigs/">Game PCs</a>.</p>
 <h2 id="how-apps-find-your-server">How apps find your server<a class="h-anchor" href="#how-apps-find-your-server" aria-hidden="true" tabindex="-1">#</a></h2>
@@ -218,13 +144,13 @@
 <p>In any of these cases, <a href="#typing-the-address">type the address</a>. A server that has stopped stays on the list for up to 45 seconds.</p>
 <h2 id="typing-the-address">Typing the address<a class="h-anchor" href="#typing-the-address" aria-hidden="true" tabindex="-1">#</a></h2>
 <p>Choose <strong>Enter an address</strong> and type it. <code>192.168.1.20</code> is enough: the app adds <code>http://</code> and port 9797. If the port was changed in <strong>Settings → Network</strong>, add it: <code>192.168.1.20:8096</code>.</p>
-<div class="table-wrap" tabindex="0" role="group" aria-label="Table"><table><thead><tr><th>You’re connecting</th><th>Type</th></tr></thead><tbody><tr><td>At home</td><td><code>192.168.1.20</code></td></tr><tr><td>On a different port</td><td><code>192.168.1.20:8080</code></td></tr><tr><td>Through a private network</td><td><code>100.101.102.103</code></td></tr><tr><td>Through HTTPS</td><td><code>https://media.example.com</code></td></tr></tbody></table></div>
+<div class="table-wrap doc-table" tabindex="0" role="group" aria-label="Table"><table role="table"><thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">You’re connecting</th><th role="columnheader" scope="col">Type</th></tr></thead><tbody role="rowgroup"><tr role="row"><td role="cell">At home</td><td role="cell" data-label="Type"><code>192.168.1.20</code></td></tr><tr role="row"><td role="cell">On a different port</td><td role="cell" data-label="Type"><code>192.168.1.20:8080</code></td></tr><tr role="row"><td role="cell">Through a private network</td><td role="cell" data-label="Type"><code>100.101.102.103</code></td></tr><tr role="row"><td role="cell">Through HTTPS</td><td role="cell" data-label="Type"><code>https://media.example.com</code></td></tr></tbody></table></div>
 <p>For an address on the internet, the app insists on <code>https://</code>, because your password would otherwise travel unencrypted.</p>
 <h2 id="away-from-home">Away from home<a class="h-anchor" href="#away-from-home" aria-hidden="true" tabindex="-1">#</a></h2>
 <p>Away from home, the app makes a <strong>private connection</strong> to your server, with nothing set up on your router and no account with anyone. An administrator turns it on first, in <strong>Settings → Remote access</strong>, with <strong>Use this server away from home</strong>. <a href="/docs/remote/#private-connections">Remote access</a> says what that exposes, and how to test it.</p>
 <h3 id="connect-a-device">Connect a device<a class="h-anchor" href="#connect-a-device" aria-hidden="true" tabindex="-1">#</a></h3>
 <p>One way, the same everywhere. On the server, open <strong>Settings → Remote access</strong> (or <strong>Connect a device</strong> under <strong>You</strong>) and press <strong>Show a code</strong>. It shows a QR code, and a short code like <code>K7QM-2XHD</code>.</p>
-<ol><li>On the other device, open WittyMediaClient.</li><li>Scan the QR code with it. That works at home and away from home.</li><li>No camera? <strong>At home,</strong> choose <strong>Add a server</strong>, then <strong>Enter a code</strong>, and type the code. The app asks the servers it finds on the network, and the one that made the code proves it before the app says anything more. <strong>Away from home,</strong> send the device the link under <strong>More options</strong>, and choose <strong>Add a server → Paste a link</strong> there.</li></ol>
+<ol class="doc-steps"><li>On the other device, open WittyMediaClient.</li><li>Scan the QR code with it. That works at home and away from home.</li><li>No camera? <strong>At home,</strong> choose <strong>Add a server</strong>, then <strong>Enter a code</strong>, and type the code. The app asks the servers it finds on the network, and the one that made the code proves it before the app says anything more. <strong>Away from home,</strong> send the device the link under <strong>More options</strong>, and choose <strong>Add a server → Paste a link</strong> there.</li></ol>
 <p>The QR code and the link need <strong>Use this server away from home</strong> on; the page offers to turn it on. Until it’s on, the page shows the code alone, which works on your home network.</p>
 <p>The code and the link are one way in: they work once, for fifteen minutes, and whichever is used first ends the other. Signing a device in as an administrator asks for the administrator’s password again.</p>
 <p>A device that was signed in at home also adds itself to the server’s list within a minute, and from then on connects away from home by itself. The app’s <strong>Away from home</strong> row, under <strong>You</strong>, says how it’s doing.</p>
@@ -233,10 +159,10 @@
 <h3 id="sign-in-with-a-code">Sign in with a code<a class="h-anchor" href="#sign-in-with-a-code" aria-hidden="true" tabindex="-1">#</a></h3>
 <p>The easy way on a TV, with no password to type. There are two ways round.</p>
 <p><strong>The device asks for a code:</strong></p>
-<ol><li>On a phone or computer already signed in, open your account menu and choose <strong>Sign in a TV</strong>.</li><li>Under <strong>Your TV asks for a code</strong>, choose who to sign in as, and press <strong>Get a code</strong>. An adult has to do this.</li><li>Type the 6 digits on the device. On a TV, arrows and OK work the number pad.</li></ol>
+<ol class="doc-steps"><li>On a phone or computer already signed in, open your account menu and choose <strong>Sign in a TV</strong>.</li><li>Under <strong>Your TV asks for a code</strong>, choose who to sign in as, and press <strong>Get a code</strong>. An adult has to do this.</li><li>Type the 6 digits on the device. On a TV, arrows and OK work the number pad.</li></ol>
 <p>The code works once, for 5 minutes. Anyone who sees it could use it, so get it when you’re ready.</p>
 <p><strong>The device shows a code:</strong></p>
-<ol><li>On the device, choose <strong>Show a code on this screen instead</strong>. It shows a code and a QR code.</li><li>On a phone or computer already signed in, scan the QR code, or open <strong>Sign in a TV</strong> and type the code under <strong>Your TV shows a code</strong>.</li><li>Check the device it names, and press <strong>Sign it in</strong> or <strong>Refuse</strong>.</li></ol>
+<ol class="doc-steps"><li>On the device, choose <strong>Show a code on this screen instead</strong>. It shows a code and a QR code.</li><li>On a phone or computer already signed in, scan the QR code, or open <strong>Sign in a TV</strong> and type the code under <strong>Your TV shows a code</strong>.</li><li>Check the device it names, and press <strong>Sign it in</strong> or <strong>Refuse</strong>.</li></ol>
 <p><strong>Only approve a code you’re looking at on your own device, right now.</strong> Someone can send you their code and ask you to approve it. Approving signs their device in as you. See <a href="/docs/remote/#letting-other-people-in">Remote access</a>.</p>
 <h3 id="with-a-password">With a password<a class="h-anchor" href="#with-a-password" aria-hidden="true" tabindex="-1">#</a></h3>
 <p>Choose <strong>Use a password instead</strong>, pick your profile or type your name, and enter your password. If your account uses two-factor sign-in, the app then asks for the six digits from your authenticator app.</p>
@@ -267,14 +193,14 @@
 <p>&lt;sub&gt;WittyMediaServer documentation&lt;/sub&gt;</p>
     </div>
     <nav class="doc-pager" aria-label="Previous and next guides">
-      <a class="card prev" href="/docs/first-time-setup/" rel="prev"><span class="label"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>Previous</span><strong>First-time setup, step by step</strong></a>
-      <a class="card next" href="/docs/accounts/" rel="next"><span class="label">Next<svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span><strong>Accounts and profiles</strong></a>
+      <span></span>
+      <a class="card next" href="/docs/ui-platforms/" rel="next"><span class="label">Next<svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span><strong>One fix, every screen</strong></a>
     </nav>
     <p class="doc-foot muted">Made from <a href="https://github.com/wittywilla/WittyMediaServer/blob/alpha/docs/APPS.md" rel="noopener">docs/APPS.md</a> in the server’s repository. <a href="https://github.com/wittywilla/WittyMediaServer/edit/alpha/docs/APPS.md" rel="noopener">Suggest a change</a> or <a href="https://github.com/wittywilla/WittyMediaServer/issues" rel="noopener">tell us what’s unclear</a>.</p>
   </article>
   <aside class="doc-toc" aria-labelledby="toc-title">
     <h2 id="toc-title">On this page</h2>
-    <nav aria-label="On this page"><ol><li><a href="#a-web-browser">A web browser</a></li><li><a href="#wittymediaclient">WittyMediaClient</a></li><li><a href="#what-has-been-run-where">What has been run where</a></li><li><a href="#how-apps-find-your-server">How apps find your server</a></li><li><a href="#typing-the-address">Typing the address</a></li><li><a href="#away-from-home">Away from home</a></li><li><a href="#signing-in">Signing in</a></li><li><a href="#big-screens">Big screens</a></li><li><a href="#moving-to-another-server">Moving to another server</a></li><li><a href="#other-apps-from-this-project">Other apps from this project</a></li><li><a href="#removing-an-app">Removing an app</a></li></ol></nav>
+    <nav aria-label="On this page" data-toc><ol><li><a href="#a-web-browser">A web browser</a></li><li><a href="#wittymediaclient">WittyMediaClient</a></li><li><a href="#what-has-been-run-where">What has been run where</a></li><li><a href="#how-apps-find-your-server">How apps find your server</a></li><li><a href="#typing-the-address">Typing the address</a></li><li><a href="#away-from-home">Away from home</a></li><li><a href="#signing-in">Signing in</a></li><li><a href="#big-screens">Big screens</a></li><li><a href="#moving-to-another-server">Moving to another server</a></li><li><a href="#other-apps-from-this-project">Other apps from this project</a></li><li><a href="#removing-an-app">Removing an app</a></li></ol></nav>
   </aside>
 </div>
 </main>

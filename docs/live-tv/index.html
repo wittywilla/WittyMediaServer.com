@@ -5,12 +5,12 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-mCLPYdaroqSlRGm1XNLwexQjh1CCT8cTa8EvYfGmjhM='; style-src 'self'; img-src 'self' data:; connect-src 'self' https://api.github.com https://raw.githubusercontent.com; font-src 'self'; base-uri 'self'; form-action 'none'; object-src 'none'; manifest-src 'self'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
-<title>Live TV: tuners, IPTV and the guide · WittyMediaServer</title>
+<title>Live TV: tuners, IPTV and the guide (WittyTuner) · WittyMediaServer</title>
 <meta name="description" content="Live TV comes from the WittyTuner module: network tuner boxes, IPTV playlists (M3U and M3U8), single streams, SAT&gt;IP, TV cards and capture devices. This page…">
 <link rel="canonical" href="https://wittymediaserver.com/docs/live-tv/">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="WittyMediaServer">
-<meta property="og:title" content="Live TV: tuners, IPTV and the guide">
+<meta property="og:title" content="Live TV: tuners, IPTV and the guide (WittyTuner)">
 <meta property="og:description" content="Live TV comes from the WittyTuner module: network tuner boxes, IPTV playlists (M3U and M3U8), single streams, SAT&gt;IP, TV cards and capture devices. This page…">
 <meta property="og:url" content="https://wittymediaserver.com/docs/live-tv/">
 <meta property="og:image" content="https://wittymediaserver.com/images/brand/social.png">
@@ -23,9 +23,10 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=7208149007">
 <link rel="manifest" href="/site.webmanifest">
 <link rel="alternate" type="application/atom+xml" title="WittyMediaServer news" href="/news/feed.xml">
-<link rel="stylesheet" href="/assets/site.c41f676c84.css">
+<link rel="stylesheet" href="/assets/site.800a641262.css">
 <script>(function(){var t,d=document.documentElement;try{t=localStorage.getItem('wms-site-theme')}catch(e){}if(!t)t=matchMedia('(prefers-color-scheme: light)').matches?'light':'default';d.dataset.theme=t;d.classList.add('js');if(location.pathname==='/download/'&&/^#(server|client|docker|upgrade|checks|channels|get-|app-)/.test(location.hash))location.replace('/download/server-client/'+location.hash);try{var c=localStorage.getItem('wms-site-channel');if(/^(stable|beta|alpha|testing|nightly)$/.test(c)){d.dataset.channel=c;var p=location.pathname,m=p.match(/^\/download\/(server-client|reader|player|renamer|relay)\/$/);if(m)location.replace((m[1]==='server-client'?'/download/':p)+c+'/'+location.search+location.hash)}}catch(e){}var m=document.querySelector('meta[name=theme-color]'),b=getComputedStyle(d).getPropertyValue('--bg').trim();if(m&&b)m.content=b})()</script>
-<script src="/assets/site.7a545f8219.js" defer></script>
+<script src="/assets/site.81b2d0b806.js" defer></script>
+<link rel="stylesheet" href="/docs/apps.css?v=1485a2ef">
 </head>
 <body>
 <a class="skip" href="#main">Skip to the content</a>
@@ -66,115 +67,43 @@
 </div>
 <main id="main">
 
-<div class="wrap docs-layout has-toc">
+<div class="wrap docs-layout app-wittytuner has-toc">
   <nav class="docs-side" aria-label="Guides">
-    <a class="docs-all" href="/docs/#release-guides"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>All guides</a>
-    <div class="docs-nav-group">
-      <h2>Start here</h2>
-      <ul><li><a href="/docs/getting-started/">Getting started</a></li><li><a href="/docs/hardware/">What hardware it needs</a></li><li><a href="/docs/install/">Installing WittyMediaServer</a></li><li><a href="/docs/first-time-setup/">First-time setup, step by step</a></li><li><a href="/docs/apps/">Apps and devices</a></li><li><a href="/docs/accounts/">Accounts and profiles</a></li><li><a href="/docs/profiles/">Profiles and parental controls</a></li><li><a href="/docs/troubleshooting/">Troubleshooting</a></li></ul>
-    </div>
-    <div class="docs-nav-group">
-      <h2>Docker and NAS</h2>
-      <ul><li><a href="/docs/docker/">Docker</a></li><li><a href="/docs/docker-linux/">Docker on a Linux machine</a></li><li><a href="/docs/docker-synology/">Docker on a Synology NAS</a></li><li><a href="/docs/docker-qnap/">Docker on a QNAP NAS</a></li><li><a href="/docs/docker-unraid/">Docker on Unraid</a></li><li><a href="/docs/docker-truenas/">Docker on TrueNAS SCALE</a></li><li><a href="/docs/docker-asustor/">Docker on an Asustor NAS</a></li><li><a href="/docs/docker-ugreen/">Docker on a UGREEN NAS</a></li></ul>
-    </div>
-    <div class="docs-nav-group">
-      <h2>Watching and listening</h2>
-      <ul><li><a href="/docs/playing/">Watching and listening</a></li><li><a href="/docs/syncplay/">Watch parties</a></li><li><a href="/docs/music/">Music, audiobooks and podcasts</a></li><li><a href="/docs/lyrics-karaoke/">Lyrics and karaoke</a></li><li><a href="/docs/books/">Books, PDFs and comics</a></li><li><a href="/docs/photos/">Photos</a></li><li><a href="/docs/creator-videos/">Creator videos, music videos and concerts</a></li><li><a href="/docs/shorts/">Vertical videos</a></li><li><a href="/docs/collections/">Collections, radio and Your year</a></li></ul>
-    </div>
-    <div class="docs-nav-group">
-      <h2>Libraries</h2>
-      <ul><li><a href="/docs/libraries/">Libraries</a></li><li><a href="/docs/media-types/">What each media type supports</a></li><li><a href="/docs/supported-formats/">Supported formats</a></li><li><a href="/docs/metadata/">Where details come from</a></li><li><a href="/docs/fixing-metadata/">Fixing wrong details</a></li><li><a href="/docs/metadata-folder/">The metadata folder</a></li></ul>
-    </div>
-    <div class="docs-nav-group">
-      <h2>Discs</h2>
-      <ul><li><a href="/docs/dvd/">DVDs</a></li><li><a href="/docs/bluray/">Blu-rays</a></li><li><a href="/docs/diagnoser/">WittyDiagnoser</a></li></ul>
-    </div>
-    <div class="docs-nav-group">
-      <h2>Games</h2>
-      <ul><li><a href="/docs/games/">Games</a></li><li><a href="/docs/game-rigs/">Game PCs</a></li></ul>
-    </div>
-    <div class="docs-nav-group">
-      <h2>TV</h2>
-      <ul><li><a href="/docs/tv/">TV shows</a></li><li><a href="/docs/channels/">Channels and live TV</a></li></ul>
-    </div>
-    <div class="docs-nav-group">
-      <h2>Settings</h2>
-      <ul><li><a href="/docs/settings/">Settings tour</a></li><li><a href="/docs/module-store/">Modules and the store</a></li><li><a href="/docs/themes/">Themes</a></li></ul>
-    </div>
-    <div class="docs-nav-group">
-      <h2>Running a server</h2>
-      <ul><li><a href="/docs/remote/">Remote access</a></li><li><a href="/docs/backup/">Backup and restore</a></li><li><a href="/docs/repair/">Repair</a></li><li><a href="/docs/transcoding/">Live transcoding</a></li><li><a href="/docs/library-transcoding/">Library transcoding</a></li><li><a href="/docs/tdarr/">Using Tdarr</a></li><li><a href="/docs/tasks/">Background tasks</a></li><li><a href="/docs/stats/">Server statistics</a></li><li><a href="/docs/logging/">Logs</a></li><li><a href="/docs/config/">Config file and folders</a></li><li><a href="/docs/reference/">Command line reference</a></li><li><a href="/docs/uninstall/">Uninstalling WittyMediaServer</a></li></ul>
-    </div>
-    <div class="docs-nav-group">
-      <h2>For developers</h2>
-      <ul><li><a href="/docs/pages/">Pages and the menu</a></li><li><a href="/docs/sdui/">Server-Driven UI (SDUI)</a></li><li><a href="/docs/sdui-modules/">Modules in server-driven UI</a></li><li><a href="/docs/remote-protocol/">Remote Protocol</a></li><li><a href="/docs/p2p/">Private connections</a></li><li><a href="/docs/gaming-stream/">Games: one stream for every device</a></li><li><a href="/docs/performance/">Performance</a></li><li><a href="/docs/ffmpeg-benchmark/">Measuring FFmpeg</a></li><li><a href="/docs/macos/">Working on a Mac</a></li><li><a href="/docs/brand/">The family&#39;s logo: orbitw</a></li></ul>
-    </div>
-    <div class="docs-nav-group">
-      <h2>More guides</h2>
-      <ul><li><a href="/docs/data-folder/">The data folder</a></li><li><a href="/docs/live-tv/" aria-current="page">Live TV: tuners, IPTV and the guide</a></li><li><a href="/docs/minimum-hardware/">Minimum hardware</a></li><li><a href="/docs/modules-api6/">Module API 6: a module owns its whole feature</a></li><li><a href="/docs/notifications/">Notifications</a></li><li><a href="/docs/post-update-setup/">Post-update setup</a></li><li><a href="/docs/settings-menu/">The settings menu</a></li><li><a href="/docs/setup-flow/">First-time setup: the flow</a></li><li><a href="/docs/translation/">Translation</a></li><li><a href="/docs/tv-mode/">TV mode: what a television offers</a></li><li><a href="/docs/ui-platforms/">One fix, every screen</a></li></ul>
-    </div>
+    <a class="docs-all" href="/docs/"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>All apps</a>
+    <p class="docs-app app-wittytuner"><img class="app-ico" src="/images/modules/wittytuner.png" alt="" width="32" height="32" decoding="async"><span>WittyTuner<small>Alpha</small></span></p>
+    <div class="docs-nav-group"><ul><li><a href="/docs/wittytuner/">Overview</a></li></ul></div>
+    <div class="docs-nav-group"><h2>Guides</h2><ul><li><a href="/docs/live-tv/" aria-current="page">Live TV: tuners, IPTV and the guide</a></li></ul></div>
   </nav>
   <article class="doc">
     <details class="docs-menu">
-      <summary><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 7h16M4 12h16M4 17h16"/></svg><span>Guides</span><span class="here">More guides</span></summary>
+      <summary><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 7h16M4 12h16M4 17h16"/></svg><span>Guides</span><span class="here">WittyTuner</span></summary>
       <nav aria-label="Guides">
-        <a class="docs-all" href="/docs/#release-guides"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>All guides</a>
-        <div class="docs-nav-group">
-      <h2>Start here</h2>
-      <ul><li><a href="/docs/getting-started/">Getting started</a></li><li><a href="/docs/hardware/">What hardware it needs</a></li><li><a href="/docs/install/">Installing WittyMediaServer</a></li><li><a href="/docs/first-time-setup/">First-time setup, step by step</a></li><li><a href="/docs/apps/">Apps and devices</a></li><li><a href="/docs/accounts/">Accounts and profiles</a></li><li><a href="/docs/profiles/">Profiles and parental controls</a></li><li><a href="/docs/troubleshooting/">Troubleshooting</a></li></ul>
-    </div>
-    <div class="docs-nav-group">
-      <h2>Docker and NAS</h2>
-      <ul><li><a href="/docs/docker/">Docker</a></li><li><a href="/docs/docker-linux/">Docker on a Linux machine</a></li><li><a href="/docs/docker-synology/">Docker on a Synology NAS</a></li><li><a href="/docs/docker-qnap/">Docker on a QNAP NAS</a></li><li><a href="/docs/docker-unraid/">Docker on Unraid</a></li><li><a href="/docs/docker-truenas/">Docker on TrueNAS SCALE</a></li><li><a href="/docs/docker-asustor/">Docker on an Asustor NAS</a></li><li><a href="/docs/docker-ugreen/">Docker on a UGREEN NAS</a></li></ul>
-    </div>
-    <div class="docs-nav-group">
-      <h2>Watching and listening</h2>
-      <ul><li><a href="/docs/playing/">Watching and listening</a></li><li><a href="/docs/syncplay/">Watch parties</a></li><li><a href="/docs/music/">Music, audiobooks and podcasts</a></li><li><a href="/docs/lyrics-karaoke/">Lyrics and karaoke</a></li><li><a href="/docs/books/">Books, PDFs and comics</a></li><li><a href="/docs/photos/">Photos</a></li><li><a href="/docs/creator-videos/">Creator videos, music videos and concerts</a></li><li><a href="/docs/shorts/">Vertical videos</a></li><li><a href="/docs/collections/">Collections, radio and Your year</a></li></ul>
-    </div>
-    <div class="docs-nav-group">
-      <h2>Libraries</h2>
-      <ul><li><a href="/docs/libraries/">Libraries</a></li><li><a href="/docs/media-types/">What each media type supports</a></li><li><a href="/docs/supported-formats/">Supported formats</a></li><li><a href="/docs/metadata/">Where details come from</a></li><li><a href="/docs/fixing-metadata/">Fixing wrong details</a></li><li><a href="/docs/metadata-folder/">The metadata folder</a></li></ul>
-    </div>
-    <div class="docs-nav-group">
-      <h2>Discs</h2>
-      <ul><li><a href="/docs/dvd/">DVDs</a></li><li><a href="/docs/bluray/">Blu-rays</a></li><li><a href="/docs/diagnoser/">WittyDiagnoser</a></li></ul>
-    </div>
-    <div class="docs-nav-group">
-      <h2>Games</h2>
-      <ul><li><a href="/docs/games/">Games</a></li><li><a href="/docs/game-rigs/">Game PCs</a></li></ul>
-    </div>
-    <div class="docs-nav-group">
-      <h2>TV</h2>
-      <ul><li><a href="/docs/tv/">TV shows</a></li><li><a href="/docs/channels/">Channels and live TV</a></li></ul>
-    </div>
-    <div class="docs-nav-group">
-      <h2>Settings</h2>
-      <ul><li><a href="/docs/settings/">Settings tour</a></li><li><a href="/docs/module-store/">Modules and the store</a></li><li><a href="/docs/themes/">Themes</a></li></ul>
-    </div>
-    <div class="docs-nav-group">
-      <h2>Running a server</h2>
-      <ul><li><a href="/docs/remote/">Remote access</a></li><li><a href="/docs/backup/">Backup and restore</a></li><li><a href="/docs/repair/">Repair</a></li><li><a href="/docs/transcoding/">Live transcoding</a></li><li><a href="/docs/library-transcoding/">Library transcoding</a></li><li><a href="/docs/tdarr/">Using Tdarr</a></li><li><a href="/docs/tasks/">Background tasks</a></li><li><a href="/docs/stats/">Server statistics</a></li><li><a href="/docs/logging/">Logs</a></li><li><a href="/docs/config/">Config file and folders</a></li><li><a href="/docs/reference/">Command line reference</a></li><li><a href="/docs/uninstall/">Uninstalling WittyMediaServer</a></li></ul>
-    </div>
-    <div class="docs-nav-group">
-      <h2>For developers</h2>
-      <ul><li><a href="/docs/pages/">Pages and the menu</a></li><li><a href="/docs/sdui/">Server-Driven UI (SDUI)</a></li><li><a href="/docs/sdui-modules/">Modules in server-driven UI</a></li><li><a href="/docs/remote-protocol/">Remote Protocol</a></li><li><a href="/docs/p2p/">Private connections</a></li><li><a href="/docs/gaming-stream/">Games: one stream for every device</a></li><li><a href="/docs/performance/">Performance</a></li><li><a href="/docs/ffmpeg-benchmark/">Measuring FFmpeg</a></li><li><a href="/docs/macos/">Working on a Mac</a></li><li><a href="/docs/brand/">The family&#39;s logo: orbitw</a></li></ul>
-    </div>
-    <div class="docs-nav-group">
-      <h2>More guides</h2>
-      <ul><li><a href="/docs/data-folder/">The data folder</a></li><li><a href="/docs/live-tv/" aria-current="page">Live TV: tuners, IPTV and the guide</a></li><li><a href="/docs/minimum-hardware/">Minimum hardware</a></li><li><a href="/docs/modules-api6/">Module API 6: a module owns its whole feature</a></li><li><a href="/docs/notifications/">Notifications</a></li><li><a href="/docs/post-update-setup/">Post-update setup</a></li><li><a href="/docs/settings-menu/">The settings menu</a></li><li><a href="/docs/setup-flow/">First-time setup: the flow</a></li><li><a href="/docs/translation/">Translation</a></li><li><a href="/docs/tv-mode/">TV mode: what a television offers</a></li><li><a href="/docs/ui-platforms/">One fix, every screen</a></li></ul>
-    </div>
+        <a class="docs-all" href="/docs/"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>All apps</a>
+    <p class="docs-app app-wittytuner"><img class="app-ico" src="/images/modules/wittytuner.png" alt="" width="32" height="32" decoding="async"><span>WittyTuner<small>Alpha</small></span></p>
+    <div class="docs-nav-group"><ul><li><a href="/docs/wittytuner/">Overview</a></li></ul></div>
+    <div class="docs-nav-group"><h2>Guides</h2><ul><li><a href="/docs/live-tv/" aria-current="page">Live TV: tuners, IPTV and the guide</a></li></ul></div>
       </nav>
     </details>
     <header class="doc-head">
-      <p class="eyebrow"><a href="/docs/">Docs</a><span aria-hidden="true">/</span><a href="/docs/#more">More guides</a></p>
+      <p class="doc-crumb"><a href="/docs/">Docs</a><span aria-hidden="true">/</span><a href="/docs/wittytuner/" class="app-wittytuner"><img class="app-ico" src="/images/modules/wittytuner.png" alt="" width="22" height="22" decoding="async">WittyTuner</a><span aria-hidden="true">/</span><span class="last">Alpha</span></p>
       <h1 id="live-tv-tuners-iptv-and-the-guide">Live TV: tuners, IPTV and the guide</h1>
       <p class="lead">Live TV comes from the <strong>WittyTuner</strong> module: network tuner boxes, IPTV playlists (M3U and M3U8), single streams, SAT&gt;IP, TV cards and capture devices. This page is how it works in practice: getting channels in, keeping a big playlist tidy, getting the guide right, and what happens when a stream misbehaves. Channels made from your own library (WittyTV), the guide’s look and the player are in <a href="/docs/channels/">Channels and live TV</a>.</p>
       <div class="meta">
+        <span>11 min read</span>
         <span>Changed <time datetime="2026-11-29">November 29, 2026</time></span>
         <a href="https://github.com/wittywilla/WittyMediaServer/edit/alpha/docs/LIVE-TV.md" rel="noopener"><svg class="i gh-mark" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" stroke="none" d="M10.226 17.284c-2.965-.36-5.054-2.493-5.054-5.256 0-1.123.404-2.336 1.078-3.144-.292-.741-.247-2.314.09-2.965.898-.112 2.111.36 2.83 1.01.853-.269 1.752-.404 2.853-.404 1.1 0 1.999.135 2.807.382.696-.629 1.932-1.1 2.83-.988.315.606.36 2.179.067 2.942.72.854 1.101 2 1.101 3.167 0 2.763-2.089 4.852-5.098 5.234.763.494 1.28 1.572 1.28 2.807v2.336c0 .674.561 1.056 1.235.786 4.066-1.55 7.255-5.615 7.255-10.646C23.5 6.188 18.334 1 11.978 1 5.62 1 .5 6.188.5 12.545c0 4.986 3.167 9.12 7.435 10.669.606.225 1.19-.18 1.19-.786V20.63a2.9 2.9 0 0 1-1.078.224c-1.483 0-2.359-.808-2.987-2.313-.247-.607-.517-.966-1.034-1.033-.27-.023-.359-.135-.359-.27 0-.27.45-.471.898-.471.652 0 1.213.404 1.797 1.235.45.651.921.943 1.483.943.561 0 .92-.202 1.437-.719.382-.381.674-.718.944-.943"/></svg>Edit on GitHub</a>
       </div>
-      <div class="docs-ver"><span class="ver-pick"><label class="sr-only" for="docs-ver">Docs version</label><select id="docs-ver" data-docs-pick title="Docs version"><option value="/docs/next/" data-id="testing">Testing guides</option><option value="/docs/live-tv/" data-id="release" selected>0.9.5-alpha guides</option></select></span><noscript><a href="/docs/next/">Testing guides</a> <a href="/docs/live-tv/" aria-current="true">0.9.5-alpha guides</a></noscript></div>
-      <p class="docs-describes">This guide describes 0.9.5-alpha, the published release. It has no testing version: <a href="/docs/next/" data-docs-version="testing">see all testing guides</a>.</p>
+      <div class="ver-box" role="group" aria-label="Version of these docs">
+    <div class="ver-step"><span class="ver-label"><b aria-hidden="true">1</b>Branch</span>
+      <ul class="ver-branches"><li><a href="/docs/wittytuner/testing/">Testing</a></li><li><span class="off">Nightly<span class="sr-only">, nothing here yet</span></span></li><li><a href="/docs/live-tv/" aria-current="true">Alpha</a></li><li><span class="off">Beta<span class="sr-only">, nothing here yet</span></span></li><li><span class="off">Stable<span class="sr-only">, nothing here yet</span></span></li></ul></div>
+    <div class="ver-step"><label class="ver-label" for="ver-release"><b aria-hidden="true">2</b>Release</label>
+      <select id="ver-release" data-ver-release><option value="/docs/live-tv/" selected>0.6.0, November 30, 2026 (current)</option><option value="/docs/wittytuner/0.5.1/">0.5.1, November 23, 2026</option><option value="/docs/wittytuner/0.5.0/">0.5.0, November 23, 2026</option><option value="/docs/wittytuner/0.4.0/">0.4.0, November 14, 2026</option><option value="/docs/wittytuner/0.3.0/">0.3.0, November 13, 2026</option></select>
+      <noscript><ul class="ver-all"><li><a href="/docs/live-tv/" aria-current="true">0.6.0, November 30, 2026 (current)</a></li><li><a href="/docs/wittytuner/0.5.1/">0.5.1, November 23, 2026</a></li><li><a href="/docs/wittytuner/0.5.0/">0.5.0, November 23, 2026</a></li><li><a href="/docs/wittytuner/0.4.0/">0.4.0, November 14, 2026</a></li><li><a href="/docs/wittytuner/0.3.0/">0.3.0, November 13, 2026</a></li></ul></noscript></div>
+  </div>
+      <aside class="ab ab-note warning ver-note"><p class="ab-title">This version won’t get fixes</p>
+    <p><strong>WittyTuner 0.6.0</strong> is the newest Alpha release, but it’s written in Go, and the project is being rewritten in Rust. Bugs are expected in it.</p>
+    <p>Problems in this version, and mistakes in its documentation, won’t be fixed. If the same problem is in a current release written in Rust, please report it.</p>
+    <div class="btn-row"><a class="btn" href="/docs/wittytuner/testing/">See the testing version<svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="btn" href="https://github.com/wittywilla/WittyMediaServer/issues" rel="noopener"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg>Report a bug</a></div></aside>
     </header>
     <details class="doc-toc-small">
       <summary><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M9 6h11M9 12h11M9 18h11M4.5 6h.01M4.5 12h.01M4.5 18h.01"/></svg>On this page</summary>
@@ -198,7 +127,7 @@
 <p>WittyTuner reads a playlist again when you press <strong>Read the list</strong>, and keeps what you chose for each channel: its number, name, logo, guide match, whether it’s shown, and so the favorites, recordings and sets that name it.</p>
 <ul><li><strong>A changed address keeps the channel.</strong> Many providers put a login token in each address that changes from day to day. A channel without a <code>tvg-id</code> is known by its address, so a new token looks like a new channel. When exactly one channel of the same name and group disappeared and one appeared, it’s the same channel: it keeps its place and everything chosen for it.</li><li><strong>A channel that disappears is kept for a week</strong>, hidden from the guide and marked <strong>Missing from the playlist</strong> on the Channels page, so a playlist that drops it for a day loses nothing. Back within the week, it’s as it was. After a week it goes.</li></ul>
 <h2 id="what-a-playlist-can-say-about-a-channel">What a playlist can say about a channel<a class="h-anchor" href="#what-a-playlist-can-say-about-a-channel" aria-hidden="true" tabindex="-1">#</a></h2>
-<div class="table-wrap" tabindex="0" role="group" aria-label="Table"><table><thead><tr><th>In the playlist</th><th>What it does</th></tr></thead><tbody><tr><td><code>tvg-id</code></td><td>The channel’s id in the guide</td></tr><tr><td><code>tvg-name</code></td><td>Its name, when the line has none after the comma</td></tr><tr><td><code>tvg-logo</code></td><td>Its logo (web addresses only), fetched and kept by the server</td></tr><tr><td><code>tvg-chno</code></td><td>Its number</td></tr><tr><td><code>group-title</code>, <code>#EXTGRP</code></td><td>Its group</td></tr><tr><td><code>tvg-language</code>, <code>tvg-country</code></td><td>Shown under its name, and filters on the Channels page</td></tr><tr><td><code>tvg-shift</code></td><td>Hours its guide is moved by (<code>1</code> for a “+1” channel, <code>-2.5</code> too); on <code>#EXTM3U</code> it applies to every channel</td></tr><tr><td><code>catchup</code>, <code>catchup-days</code>, <code>catchup-source</code>, <code>timeshift</code></td><td>How far back its source keeps what it showed: see catch-up in <a href="/docs/channels/#watching-a-channel">Channels and live TV</a></td></tr><tr><td><code>url-tvg</code>, <code>x-tvg-url</code> on <code>#EXTM3U</code></td><td>The guide’s address, added under <strong>Guide data</strong> for you</td></tr><tr><td><code>#EXTVLCOPT:http-user-agent=…</code>, <code>#EXTVLCOPT:http-referrer=…</code></td><td>The user agent and referrer the channel’s stream wants</td></tr><tr><td>`address\</td><td>User-Agent=…&amp;Referer=…`</td><td>The same, after the address</td></tr><tr><td><code>#EXTHTTP:{&quot;User-Agent&quot;: …}</code>, <code>#KODIPROP:…stream_headers=…</code></td><td>The same</td></tr><tr><td>The same channel listed twice (the same <code>tvg-id</code> and name, another address)</td><td>One channel, with the second address as its fallback</td></tr><tr><td><code>#KODIPROP</code> license lines, DRM, Widevine, PlayReady, FairPlay or ClearKey</td><td>The channel is marked encrypted and never opened</td></tr></tbody></table></div>
+<div class="table-wrap doc-table" tabindex="0" role="group" aria-label="Table"><table role="table"><thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">In the playlist</th><th role="columnheader" scope="col">What it does</th></tr></thead><tbody role="rowgroup"><tr role="row"><td role="cell"><code>tvg-id</code></td><td role="cell" data-label="What it does">The channel’s id in the guide</td></tr><tr role="row"><td role="cell"><code>tvg-name</code></td><td role="cell" data-label="What it does">Its name, when the line has none after the comma</td></tr><tr role="row"><td role="cell"><code>tvg-logo</code></td><td role="cell" data-label="What it does">Its logo (web addresses only), fetched and kept by the server</td></tr><tr role="row"><td role="cell"><code>tvg-chno</code></td><td role="cell" data-label="What it does">Its number</td></tr><tr role="row"><td role="cell"><code>group-title</code>, <code>#EXTGRP</code></td><td role="cell" data-label="What it does">Its group</td></tr><tr role="row"><td role="cell"><code>tvg-language</code>, <code>tvg-country</code></td><td role="cell" data-label="What it does">Shown under its name, and filters on the Channels page</td></tr><tr role="row"><td role="cell"><code>tvg-shift</code></td><td role="cell" data-label="What it does">Hours its guide is moved by (<code>1</code> for a “+1” channel, <code>-2.5</code> too); on <code>#EXTM3U</code> it applies to every channel</td></tr><tr role="row"><td role="cell"><code>catchup</code>, <code>catchup-days</code>, <code>catchup-source</code>, <code>timeshift</code></td><td role="cell" data-label="What it does">How far back its source keeps what it showed: see catch-up in <a href="/docs/channels/#watching-a-channel">Channels and live TV</a></td></tr><tr role="row"><td role="cell"><code>url-tvg</code>, <code>x-tvg-url</code> on <code>#EXTM3U</code></td><td role="cell" data-label="What it does">The guide’s address, added under <strong>Guide data</strong> for you</td></tr><tr role="row"><td role="cell"><code>#EXTVLCOPT:http-user-agent=…</code>, <code>#EXTVLCOPT:http-referrer=…</code></td><td role="cell" data-label="What it does">The user agent and referrer the channel’s stream wants</td></tr><tr role="row"><td role="cell">`address\</td><td role="cell" data-label="What it does">User-Agent=…&amp;Referer=…`</td><td role="cell">The same, after the address</td></tr><tr role="row"><td role="cell"><code>#EXTHTTP:{&quot;User-Agent&quot;: …}</code>, <code>#KODIPROP:…stream_headers=…</code></td><td role="cell" data-label="What it does">The same</td></tr><tr role="row"><td role="cell">The same channel listed twice (the same <code>tvg-id</code> and name, another address)</td><td role="cell" data-label="What it does">One channel, with the second address as its fallback</td></tr><tr role="row"><td role="cell"><code>#KODIPROP</code> license lines, DRM, Widevine, PlayReady, FairPlay or ClearKey</td><td role="cell" data-label="What it does">The channel is marked encrypted and never opened</td></tr></tbody></table></div>
 <p>A user agent set on the tuner itself is for fetching the playlist; one the playlist names for a channel wins for that channel.</p>
 <h2 id="guide-data">Guide data<a class="h-anchor" href="#guide-data" aria-hidden="true" tabindex="-1">#</a></h2>
 <p>Guides come from:</p>
@@ -207,7 +136,7 @@
 <p><strong>Logos</strong> come from the playlist (<code>tvg-logo</code>), the provider, or the logo you choose for a channel. The server fetches each once and keeps it, so viewers’ devices never contact the logo’s site.</p>
 <h2 id="matching-channels-to-the-guide">Matching channels to the guide<a class="h-anchor" href="#matching-channels-to-the-guide" aria-hidden="true" tabindex="-1">#</a></h2>
 <p>Each channel’s listings come from one guide entry. WittyTuner matches them by itself, forgivingly:</p>
-<ol><li><strong>By guide id</strong>, also when the guide writes it in another case or with a suffix (<code>BBCOne.uk@HD</code> finds <code>bbcone.uk</code>).</li><li><strong>By name</strong>, without a playlist’s country tags and quality words: <code>UK: BBC One HD</code>, <code>[UK] BBC One FHD</code> and <code>BBC One</code> are the same name. Names in any alphabet work.</li><li><strong>By call sign</strong>, and by <strong>number</strong> among a guide channel’s names.</li><li><strong>By a similar name</strong>, scored by how alike the words are. Numbers must agree, so Channel 4 is never taken for Channel 5.</li></ol>
+<ol class="doc-steps"><li><strong>By guide id</strong>, also when the guide writes it in another case or with a suffix (<code>BBCOne.uk@HD</code> finds <code>bbcone.uk</code>).</li><li><strong>By name</strong>, without a playlist’s country tags and quality words: <code>UK: BBC One HD</code>, <code>[UK] BBC One FHD</code> and <code>BBC One</code> are the same name. Names in any alphabet work.</li><li><strong>By call sign</strong>, and by <strong>number</strong> among a guide channel’s names.</li><li><strong>By a similar name</strong>, scored by how alike the words are. Numbers must agree, so Channel 4 is never taken for Channel 5.</li></ol>
 <p>Each match has a <strong>confidence score</strong>. A match is made by itself when it’s at least 80% sure and nothing else comes close. The rest wait for you on <strong>Settings → Live TV &amp; tuners → Match channels to the guide</strong>:</p>
 <ul><li>Channels with <strong>no guide</strong> and <strong>unsure</strong> matches, each with its likeliest guide entries and their scores: <strong>one press</strong> takes one.</li><li><strong>Search the guide</strong> beside each, for when the right one isn’t suggested. <strong>No guide</strong> clears a match.</li><li><strong>Match what is sure</strong> runs the automatic matching again, and <strong>Show every channel</strong> lists the matched ones too.</li></ul>
 <p><strong>A match you choose is remembered</strong> by the channel’s name, so if the playlist is removed and added again, or a channel comes back, it gets the same guide. A guide id you type on a tuner’s Channels page counts as chosen too. Matching runs after every guide read and every playlist read.</p>
@@ -222,7 +151,7 @@
 <ul><li><strong>A stream that drops mid-recording is opened again</strong> and added to the same file, trying every few seconds (up to every 30 seconds) until the program’s end. The finished recording says how many times the stream dropped, so you know a moment may be missing.</li><li>HLS channels are recorded with their picture and sound; their subtitles and data tracks are left out, as they can’t go in the recording’s file.</li><li>When no tuner is free, a live viewer on that tuner is stopped so the recording can start.</li></ul>
 <h2 id="when-something-goes-wrong">When something goes wrong<a class="h-anchor" href="#when-something-goes-wrong" aria-hidden="true" tabindex="-1">#</a></h2>
 <p>Errors are said in words, with what to try:</p>
-<div class="table-wrap" tabindex="0" role="group" aria-label="Table"><table><thead><tr><th>You see</th><th>What it means</th></tr></thead><tbody><tr><td><strong>The stream refused this server (403)</strong></td><td>The link may have expired (read the playlist again), or the provider wants a particular user agent or referrer (set it on the tuner, or in the playlist)</td></tr><tr><td><strong>The stream isn’t there any more (404)</strong></td><td>The playlist is out of date, or the channel is off the air</td></tr><tr><td><strong>The channel’s playlist names video that isn’t there</strong></td><td>Its HLS variants are all missing: off the air, or an old address</td></tr><tr><td><strong>The provider’s server had a problem</strong></td><td>Their side; try again shortly</td></tr><tr><td><strong>The stream could not be reached</strong></td><td>No connection to that address</td></tr><tr><td><strong>All of this device’s tuners are in use</strong></td><td>Every tuner, or the provider’s stream limit, is taken</td></tr><tr><td><strong>Encrypted: can’t be played here</strong></td><td>The broadcaster protects it. It’s never decrypted, and nothing is wrong with your setup</td></tr><tr><td><strong>The guide’s address could not be reached</strong></td><td>On a guide source: check its address</td></tr><tr><td><strong>This channel couldn’t be played just now</strong></td><td>The server couldn’t make the stream. Try again in a moment, or try another channel. An administrator sees the detail</td></tr></tbody></table></div>
+<div class="table-wrap doc-table" tabindex="0" role="group" aria-label="Table"><table role="table"><thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">You see</th><th role="columnheader" scope="col">What it means</th></tr></thead><tbody role="rowgroup"><tr role="row"><td role="cell"><strong>The stream refused this server (403)</strong></td><td role="cell" data-label="What it means">The link may have expired (read the playlist again), or the provider wants a particular user agent or referrer (set it on the tuner, or in the playlist)</td></tr><tr role="row"><td role="cell"><strong>The stream isn’t there any more (404)</strong></td><td role="cell" data-label="What it means">The playlist is out of date, or the channel is off the air</td></tr><tr role="row"><td role="cell"><strong>The channel’s playlist names video that isn’t there</strong></td><td role="cell" data-label="What it means">Its HLS variants are all missing: off the air, or an old address</td></tr><tr role="row"><td role="cell"><strong>The provider’s server had a problem</strong></td><td role="cell" data-label="What it means">Their side; try again shortly</td></tr><tr role="row"><td role="cell"><strong>The stream could not be reached</strong></td><td role="cell" data-label="What it means">No connection to that address</td></tr><tr role="row"><td role="cell"><strong>All of this device’s tuners are in use</strong></td><td role="cell" data-label="What it means">Every tuner, or the provider’s stream limit, is taken</td></tr><tr role="row"><td role="cell"><strong>Encrypted: can’t be played here</strong></td><td role="cell" data-label="What it means">The broadcaster protects it. It’s never decrypted, and nothing is wrong with your setup</td></tr><tr role="row"><td role="cell"><strong>The guide’s address could not be reached</strong></td><td role="cell" data-label="What it means">On a guide source: check its address</td></tr><tr role="row"><td role="cell"><strong>This channel couldn’t be played just now</strong></td><td role="cell" data-label="What it means">The server couldn’t make the stream. Try again in a moment, or try another channel. An administrator sees the detail</td></tr></tbody></table></div>
 <p>In the player, a channel that fails offers <strong>Try again</strong>, <strong>Back to the guide</strong> and <strong>Next channel</strong>.</p>
 <p>The full detail of every failure is in the server’s log, never shown on a page, as an address can hold a login.</p>
 <h2 id="what-it-costs">What it costs<a class="h-anchor" href="#what-it-costs" aria-hidden="true" tabindex="-1">#</a></h2>
@@ -232,15 +161,12 @@
 <hr>
 <p>&lt;sub&gt;WittyMediaServer documentation&lt;/sub&gt;</p>
     </div>
-    <nav class="doc-pager" aria-label="Previous and next guides">
-      <a class="card prev" href="/docs/data-folder/" rel="prev"><span class="label"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>Previous</span><strong>The data folder</strong></a>
-      <a class="card next" href="/docs/minimum-hardware/" rel="next"><span class="label">Next<svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span><strong>Minimum hardware</strong></a>
-    </nav>
+    
     <p class="doc-foot muted">Made from <a href="https://github.com/wittywilla/WittyMediaServer/blob/alpha/docs/LIVE-TV.md" rel="noopener">docs/LIVE-TV.md</a> in the server’s repository. <a href="https://github.com/wittywilla/WittyMediaServer/edit/alpha/docs/LIVE-TV.md" rel="noopener">Suggest a change</a> or <a href="https://github.com/wittywilla/WittyMediaServer/issues" rel="noopener">tell us what’s unclear</a>.</p>
   </article>
   <aside class="doc-toc" aria-labelledby="toc-title">
     <h2 id="toc-title">On this page</h2>
-    <nav aria-label="On this page"><ol><li><a href="#try-it-with-no-tuner-the-demo-tuner">Try it with no tuner: the demo tuner</a></li><li><a href="#adding-a-playlist">Adding a playlist</a></li><li><a href="#big-playlists">Big playlists</a></li><li><a href="#when-a-playlist-changes">When a playlist changes</a></li><li><a href="#what-a-playlist-can-say-about-a-channel">What a playlist can say about a channel</a></li><li><a href="#guide-data">Guide data</a></li><li><a href="#matching-channels-to-the-guide">Matching channels to the guide</a></li><li><a href="#network-tuner-boxes">Network tuner boxes</a></li><li><a href="#how-a-channel-plays">How a channel plays</a></li><li><a href="#recording">Recording</a></li><li><a href="#when-something-goes-wrong">When something goes wrong</a></li><li><a href="#what-it-costs">What it costs</a></li><li><a href="#for-developers-and-testers">For developers and testers</a></li></ol></nav>
+    <nav aria-label="On this page" data-toc><ol><li><a href="#try-it-with-no-tuner-the-demo-tuner">Try it with no tuner: the demo tuner</a></li><li><a href="#adding-a-playlist">Adding a playlist</a></li><li><a href="#big-playlists">Big playlists</a></li><li><a href="#when-a-playlist-changes">When a playlist changes</a></li><li><a href="#what-a-playlist-can-say-about-a-channel">What a playlist can say about a channel</a></li><li><a href="#guide-data">Guide data</a></li><li><a href="#matching-channels-to-the-guide">Matching channels to the guide</a></li><li><a href="#network-tuner-boxes">Network tuner boxes</a></li><li><a href="#how-a-channel-plays">How a channel plays</a></li><li><a href="#recording">Recording</a></li><li><a href="#when-something-goes-wrong">When something goes wrong</a></li><li><a href="#what-it-costs">What it costs</a></li><li><a href="#for-developers-and-testers">For developers and testers</a></li></ol></nav>
   </aside>
 </div>
 </main>

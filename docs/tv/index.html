@@ -23,9 +23,10 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=7208149007">
 <link rel="manifest" href="/site.webmanifest">
 <link rel="alternate" type="application/atom+xml" title="WittyMediaServer news" href="/news/feed.xml">
-<link rel="stylesheet" href="/assets/site.c41f676c84.css">
+<link rel="stylesheet" href="/assets/site.800a641262.css">
 <script>(function(){var t,d=document.documentElement;try{t=localStorage.getItem('wms-site-theme')}catch(e){}if(!t)t=matchMedia('(prefers-color-scheme: light)').matches?'light':'default';d.dataset.theme=t;d.classList.add('js');if(location.pathname==='/download/'&&/^#(server|client|docker|upgrade|checks|channels|get-|app-)/.test(location.hash))location.replace('/download/server-client/'+location.hash);try{var c=localStorage.getItem('wms-site-channel');if(/^(stable|beta|alpha|testing|nightly)$/.test(c)){d.dataset.channel=c;var p=location.pathname,m=p.match(/^\/download\/(server-client|reader|player|renamer|relay)\/$/);if(m)location.replace((m[1]==='server-client'?'/download/':p)+c+'/'+location.search+location.hash)}}catch(e){}var m=document.querySelector('meta[name=theme-color]'),b=getComputedStyle(d).getPropertyValue('--bg').trim();if(m&&b)m.content=b})()</script>
-<script src="/assets/site.7a545f8219.js" defer></script>
+<script src="/assets/site.81b2d0b806.js" defer></script>
+<link rel="stylesheet" href="/docs/apps.css?v=1485a2ef">
 </head>
 <body>
 <a class="skip" href="#main">Skip to the content</a>
@@ -66,115 +67,59 @@
 </div>
 <main id="main">
 
-<div class="wrap docs-layout has-toc">
+<div class="wrap docs-layout app-wittymediaserver has-toc">
   <nav class="docs-side" aria-label="Guides">
-    <a class="docs-all" href="/docs/#release-guides"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>All guides</a>
-    <div class="docs-nav-group">
-      <h2>Start here</h2>
-      <ul><li><a href="/docs/getting-started/">Getting started</a></li><li><a href="/docs/hardware/">What hardware it needs</a></li><li><a href="/docs/install/">Installing WittyMediaServer</a></li><li><a href="/docs/first-time-setup/">First-time setup, step by step</a></li><li><a href="/docs/apps/">Apps and devices</a></li><li><a href="/docs/accounts/">Accounts and profiles</a></li><li><a href="/docs/profiles/">Profiles and parental controls</a></li><li><a href="/docs/troubleshooting/">Troubleshooting</a></li></ul>
-    </div>
-    <div class="docs-nav-group">
-      <h2>Docker and NAS</h2>
-      <ul><li><a href="/docs/docker/">Docker</a></li><li><a href="/docs/docker-linux/">Docker on a Linux machine</a></li><li><a href="/docs/docker-synology/">Docker on a Synology NAS</a></li><li><a href="/docs/docker-qnap/">Docker on a QNAP NAS</a></li><li><a href="/docs/docker-unraid/">Docker on Unraid</a></li><li><a href="/docs/docker-truenas/">Docker on TrueNAS SCALE</a></li><li><a href="/docs/docker-asustor/">Docker on an Asustor NAS</a></li><li><a href="/docs/docker-ugreen/">Docker on a UGREEN NAS</a></li></ul>
-    </div>
-    <div class="docs-nav-group">
-      <h2>Watching and listening</h2>
-      <ul><li><a href="/docs/playing/">Watching and listening</a></li><li><a href="/docs/syncplay/">Watch parties</a></li><li><a href="/docs/music/">Music, audiobooks and podcasts</a></li><li><a href="/docs/lyrics-karaoke/">Lyrics and karaoke</a></li><li><a href="/docs/books/">Books, PDFs and comics</a></li><li><a href="/docs/photos/">Photos</a></li><li><a href="/docs/creator-videos/">Creator videos, music videos and concerts</a></li><li><a href="/docs/shorts/">Vertical videos</a></li><li><a href="/docs/collections/">Collections, radio and Your year</a></li></ul>
-    </div>
-    <div class="docs-nav-group">
-      <h2>Libraries</h2>
-      <ul><li><a href="/docs/libraries/">Libraries</a></li><li><a href="/docs/media-types/">What each media type supports</a></li><li><a href="/docs/supported-formats/">Supported formats</a></li><li><a href="/docs/metadata/">Where details come from</a></li><li><a href="/docs/fixing-metadata/">Fixing wrong details</a></li><li><a href="/docs/metadata-folder/">The metadata folder</a></li></ul>
-    </div>
-    <div class="docs-nav-group">
-      <h2>Discs</h2>
-      <ul><li><a href="/docs/dvd/">DVDs</a></li><li><a href="/docs/bluray/">Blu-rays</a></li><li><a href="/docs/diagnoser/">WittyDiagnoser</a></li></ul>
-    </div>
-    <div class="docs-nav-group">
-      <h2>Games</h2>
-      <ul><li><a href="/docs/games/">Games</a></li><li><a href="/docs/game-rigs/">Game PCs</a></li></ul>
-    </div>
-    <div class="docs-nav-group">
-      <h2>TV</h2>
-      <ul><li><a href="/docs/tv/" aria-current="page">TV shows</a></li><li><a href="/docs/channels/">Channels and live TV</a></li></ul>
-    </div>
-    <div class="docs-nav-group">
-      <h2>Settings</h2>
-      <ul><li><a href="/docs/settings/">Settings tour</a></li><li><a href="/docs/module-store/">Modules and the store</a></li><li><a href="/docs/themes/">Themes</a></li></ul>
-    </div>
-    <div class="docs-nav-group">
-      <h2>Running a server</h2>
-      <ul><li><a href="/docs/remote/">Remote access</a></li><li><a href="/docs/backup/">Backup and restore</a></li><li><a href="/docs/repair/">Repair</a></li><li><a href="/docs/transcoding/">Live transcoding</a></li><li><a href="/docs/library-transcoding/">Library transcoding</a></li><li><a href="/docs/tdarr/">Using Tdarr</a></li><li><a href="/docs/tasks/">Background tasks</a></li><li><a href="/docs/stats/">Server statistics</a></li><li><a href="/docs/logging/">Logs</a></li><li><a href="/docs/config/">Config file and folders</a></li><li><a href="/docs/reference/">Command line reference</a></li><li><a href="/docs/uninstall/">Uninstalling WittyMediaServer</a></li></ul>
-    </div>
-    <div class="docs-nav-group">
-      <h2>For developers</h2>
-      <ul><li><a href="/docs/pages/">Pages and the menu</a></li><li><a href="/docs/sdui/">Server-Driven UI (SDUI)</a></li><li><a href="/docs/sdui-modules/">Modules in server-driven UI</a></li><li><a href="/docs/remote-protocol/">Remote Protocol</a></li><li><a href="/docs/p2p/">Private connections</a></li><li><a href="/docs/gaming-stream/">Games: one stream for every device</a></li><li><a href="/docs/performance/">Performance</a></li><li><a href="/docs/ffmpeg-benchmark/">Measuring FFmpeg</a></li><li><a href="/docs/macos/">Working on a Mac</a></li><li><a href="/docs/brand/">The family&#39;s logo: orbitw</a></li></ul>
-    </div>
-    <div class="docs-nav-group">
-      <h2>More guides</h2>
-      <ul><li><a href="/docs/data-folder/">The data folder</a></li><li><a href="/docs/live-tv/">Live TV: tuners, IPTV and the guide</a></li><li><a href="/docs/minimum-hardware/">Minimum hardware</a></li><li><a href="/docs/modules-api6/">Module API 6: a module owns its whole feature</a></li><li><a href="/docs/notifications/">Notifications</a></li><li><a href="/docs/post-update-setup/">Post-update setup</a></li><li><a href="/docs/settings-menu/">The settings menu</a></li><li><a href="/docs/setup-flow/">First-time setup: the flow</a></li><li><a href="/docs/translation/">Translation</a></li><li><a href="/docs/tv-mode/">TV mode: what a television offers</a></li><li><a href="/docs/ui-platforms/">One fix, every screen</a></li></ul>
-    </div>
+    <a class="docs-all" href="/docs/"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>All apps</a>
+    <p class="docs-app app-wittymediaserver"><img class="app-ico" src="/images/brand/server.svg" alt="" width="32" height="32" decoding="async"><span>WittyMediaServer<small>Alpha</small></span></p>
+    <div class="docs-nav-group"><ul><li><a href="/docs/wittymediaserver/">Overview</a></li></ul></div>
+    <div class="docs-nav-group"><h2>Start here</h2><ul><li><a href="/docs/getting-started/">Getting started</a></li><li><a href="/docs/hardware/">What hardware it needs</a></li><li><a href="/docs/install/">Installing WittyMediaServer</a></li><li><a href="/docs/first-time-setup/">First-time setup, step by step</a></li><li><a href="/docs/accounts/">Accounts and profiles</a></li><li><a href="/docs/profiles/">Profiles and parental controls</a></li><li><a href="/docs/troubleshooting/">Troubleshooting</a></li></ul></div>
+    <div class="docs-nav-group"><h2>Docker and NAS</h2><ul><li><a href="/docs/docker/">Docker</a></li><li><a href="/docs/docker-linux/">Docker on a Linux machine</a></li><li><a href="/docs/docker-synology/">Docker on a Synology NAS</a></li><li><a href="/docs/docker-qnap/">Docker on a QNAP NAS</a></li><li><a href="/docs/docker-unraid/">Docker on Unraid</a></li><li><a href="/docs/docker-truenas/">Docker on TrueNAS SCALE</a></li><li><a href="/docs/docker-asustor/">Docker on an Asustor NAS</a></li><li><a href="/docs/docker-ugreen/">Docker on a UGREEN NAS</a></li></ul></div>
+    <div class="docs-nav-group"><h2>Watching and listening</h2><ul><li><a href="/docs/playing/">Watching and listening</a></li><li><a href="/docs/syncplay/">Watch parties</a></li><li><a href="/docs/music/">Music, audiobooks and podcasts</a></li><li><a href="/docs/lyrics-karaoke/">Lyrics and karaoke</a></li><li><a href="/docs/creator-videos/">Creator videos, music videos and concerts</a></li><li><a href="/docs/shorts/">Vertical videos</a></li><li><a href="/docs/collections/">Collections, radio and Your year</a></li></ul></div>
+    <div class="docs-nav-group"><h2>Libraries</h2><ul><li><a href="/docs/libraries/">Libraries</a></li><li><a href="/docs/media-types/">What each media type supports</a></li><li><a href="/docs/supported-formats/">Supported formats</a></li><li><a href="/docs/metadata/">Where details come from</a></li><li><a href="/docs/fixing-metadata/">Fixing wrong details</a></li><li><a href="/docs/metadata-folder/">The metadata folder</a></li></ul></div>
+    <div class="docs-nav-group"><h2>TV</h2><ul><li><a href="/docs/tv/" aria-current="page">TV shows</a></li></ul></div>
+    <div class="docs-nav-group"><h2>Settings</h2><ul><li><a href="/docs/settings/">Settings tour</a></li><li><a href="/docs/module-store/">Modules and the store</a></li><li><a href="/docs/themes/">Themes</a></li></ul></div>
+    <div class="docs-nav-group"><h2>Running a server</h2><ul><li><a href="/docs/remote/">Remote access</a></li><li><a href="/docs/backup/">Backup and restore</a></li><li><a href="/docs/repair/">Repair</a></li><li><a href="/docs/transcoding/">Live transcoding</a></li><li><a href="/docs/library-transcoding/">Library transcoding</a></li><li><a href="/docs/tdarr/">Using Tdarr</a></li><li><a href="/docs/tasks/">Background tasks</a></li><li><a href="/docs/logging/">Logs</a></li><li><a href="/docs/config/">Config file and folders</a></li><li><a href="/docs/reference/">Command line reference</a></li><li><a href="/docs/uninstall/">Uninstalling WittyMediaServer</a></li></ul></div>
+    <div class="docs-nav-group"><h2>For developers</h2><ul><li><a href="/docs/remote-protocol/">Remote Protocol</a></li><li><a href="/docs/p2p/">Private connections</a></li><li><a href="/docs/performance/">Performance</a></li><li><a href="/docs/ffmpeg-benchmark/">Measuring FFmpeg</a></li><li><a href="/docs/macos/">Working on a Mac</a></li><li><a href="/docs/brand/">The family&#39;s logo: orbitw</a></li></ul></div>
+    <div class="docs-nav-group"><h2>More guides</h2><ul><li><a href="/docs/data-folder/">The data folder</a></li><li><a href="/docs/minimum-hardware/">Minimum hardware</a></li><li><a href="/docs/notifications/">Notifications</a></li><li><a href="/docs/post-update-setup/">Post-update setup</a></li><li><a href="/docs/settings-menu/">The settings menu</a></li><li><a href="/docs/setup-flow/">First-time setup: the flow</a></li><li><a href="/docs/translation/">Translation</a></li><li><a href="/docs/tv-mode/">TV mode: what a television offers</a></li></ul></div>
   </nav>
   <article class="doc">
     <details class="docs-menu">
-      <summary><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 7h16M4 12h16M4 17h16"/></svg><span>Guides</span><span class="here">TV</span></summary>
+      <summary><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 7h16M4 12h16M4 17h16"/></svg><span>Guides</span><span class="here">WittyMediaServer</span></summary>
       <nav aria-label="Guides">
-        <a class="docs-all" href="/docs/#release-guides"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>All guides</a>
-        <div class="docs-nav-group">
-      <h2>Start here</h2>
-      <ul><li><a href="/docs/getting-started/">Getting started</a></li><li><a href="/docs/hardware/">What hardware it needs</a></li><li><a href="/docs/install/">Installing WittyMediaServer</a></li><li><a href="/docs/first-time-setup/">First-time setup, step by step</a></li><li><a href="/docs/apps/">Apps and devices</a></li><li><a href="/docs/accounts/">Accounts and profiles</a></li><li><a href="/docs/profiles/">Profiles and parental controls</a></li><li><a href="/docs/troubleshooting/">Troubleshooting</a></li></ul>
-    </div>
-    <div class="docs-nav-group">
-      <h2>Docker and NAS</h2>
-      <ul><li><a href="/docs/docker/">Docker</a></li><li><a href="/docs/docker-linux/">Docker on a Linux machine</a></li><li><a href="/docs/docker-synology/">Docker on a Synology NAS</a></li><li><a href="/docs/docker-qnap/">Docker on a QNAP NAS</a></li><li><a href="/docs/docker-unraid/">Docker on Unraid</a></li><li><a href="/docs/docker-truenas/">Docker on TrueNAS SCALE</a></li><li><a href="/docs/docker-asustor/">Docker on an Asustor NAS</a></li><li><a href="/docs/docker-ugreen/">Docker on a UGREEN NAS</a></li></ul>
-    </div>
-    <div class="docs-nav-group">
-      <h2>Watching and listening</h2>
-      <ul><li><a href="/docs/playing/">Watching and listening</a></li><li><a href="/docs/syncplay/">Watch parties</a></li><li><a href="/docs/music/">Music, audiobooks and podcasts</a></li><li><a href="/docs/lyrics-karaoke/">Lyrics and karaoke</a></li><li><a href="/docs/books/">Books, PDFs and comics</a></li><li><a href="/docs/photos/">Photos</a></li><li><a href="/docs/creator-videos/">Creator videos, music videos and concerts</a></li><li><a href="/docs/shorts/">Vertical videos</a></li><li><a href="/docs/collections/">Collections, radio and Your year</a></li></ul>
-    </div>
-    <div class="docs-nav-group">
-      <h2>Libraries</h2>
-      <ul><li><a href="/docs/libraries/">Libraries</a></li><li><a href="/docs/media-types/">What each media type supports</a></li><li><a href="/docs/supported-formats/">Supported formats</a></li><li><a href="/docs/metadata/">Where details come from</a></li><li><a href="/docs/fixing-metadata/">Fixing wrong details</a></li><li><a href="/docs/metadata-folder/">The metadata folder</a></li></ul>
-    </div>
-    <div class="docs-nav-group">
-      <h2>Discs</h2>
-      <ul><li><a href="/docs/dvd/">DVDs</a></li><li><a href="/docs/bluray/">Blu-rays</a></li><li><a href="/docs/diagnoser/">WittyDiagnoser</a></li></ul>
-    </div>
-    <div class="docs-nav-group">
-      <h2>Games</h2>
-      <ul><li><a href="/docs/games/">Games</a></li><li><a href="/docs/game-rigs/">Game PCs</a></li></ul>
-    </div>
-    <div class="docs-nav-group">
-      <h2>TV</h2>
-      <ul><li><a href="/docs/tv/" aria-current="page">TV shows</a></li><li><a href="/docs/channels/">Channels and live TV</a></li></ul>
-    </div>
-    <div class="docs-nav-group">
-      <h2>Settings</h2>
-      <ul><li><a href="/docs/settings/">Settings tour</a></li><li><a href="/docs/module-store/">Modules and the store</a></li><li><a href="/docs/themes/">Themes</a></li></ul>
-    </div>
-    <div class="docs-nav-group">
-      <h2>Running a server</h2>
-      <ul><li><a href="/docs/remote/">Remote access</a></li><li><a href="/docs/backup/">Backup and restore</a></li><li><a href="/docs/repair/">Repair</a></li><li><a href="/docs/transcoding/">Live transcoding</a></li><li><a href="/docs/library-transcoding/">Library transcoding</a></li><li><a href="/docs/tdarr/">Using Tdarr</a></li><li><a href="/docs/tasks/">Background tasks</a></li><li><a href="/docs/stats/">Server statistics</a></li><li><a href="/docs/logging/">Logs</a></li><li><a href="/docs/config/">Config file and folders</a></li><li><a href="/docs/reference/">Command line reference</a></li><li><a href="/docs/uninstall/">Uninstalling WittyMediaServer</a></li></ul>
-    </div>
-    <div class="docs-nav-group">
-      <h2>For developers</h2>
-      <ul><li><a href="/docs/pages/">Pages and the menu</a></li><li><a href="/docs/sdui/">Server-Driven UI (SDUI)</a></li><li><a href="/docs/sdui-modules/">Modules in server-driven UI</a></li><li><a href="/docs/remote-protocol/">Remote Protocol</a></li><li><a href="/docs/p2p/">Private connections</a></li><li><a href="/docs/gaming-stream/">Games: one stream for every device</a></li><li><a href="/docs/performance/">Performance</a></li><li><a href="/docs/ffmpeg-benchmark/">Measuring FFmpeg</a></li><li><a href="/docs/macos/">Working on a Mac</a></li><li><a href="/docs/brand/">The family&#39;s logo: orbitw</a></li></ul>
-    </div>
-    <div class="docs-nav-group">
-      <h2>More guides</h2>
-      <ul><li><a href="/docs/data-folder/">The data folder</a></li><li><a href="/docs/live-tv/">Live TV: tuners, IPTV and the guide</a></li><li><a href="/docs/minimum-hardware/">Minimum hardware</a></li><li><a href="/docs/modules-api6/">Module API 6: a module owns its whole feature</a></li><li><a href="/docs/notifications/">Notifications</a></li><li><a href="/docs/post-update-setup/">Post-update setup</a></li><li><a href="/docs/settings-menu/">The settings menu</a></li><li><a href="/docs/setup-flow/">First-time setup: the flow</a></li><li><a href="/docs/translation/">Translation</a></li><li><a href="/docs/tv-mode/">TV mode: what a television offers</a></li><li><a href="/docs/ui-platforms/">One fix, every screen</a></li></ul>
-    </div>
+        <a class="docs-all" href="/docs/"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>All apps</a>
+    <p class="docs-app app-wittymediaserver"><img class="app-ico" src="/images/brand/server.svg" alt="" width="32" height="32" decoding="async"><span>WittyMediaServer<small>Alpha</small></span></p>
+    <div class="docs-nav-group"><ul><li><a href="/docs/wittymediaserver/">Overview</a></li></ul></div>
+    <div class="docs-nav-group"><h2>Start here</h2><ul><li><a href="/docs/getting-started/">Getting started</a></li><li><a href="/docs/hardware/">What hardware it needs</a></li><li><a href="/docs/install/">Installing WittyMediaServer</a></li><li><a href="/docs/first-time-setup/">First-time setup, step by step</a></li><li><a href="/docs/accounts/">Accounts and profiles</a></li><li><a href="/docs/profiles/">Profiles and parental controls</a></li><li><a href="/docs/troubleshooting/">Troubleshooting</a></li></ul></div>
+    <div class="docs-nav-group"><h2>Docker and NAS</h2><ul><li><a href="/docs/docker/">Docker</a></li><li><a href="/docs/docker-linux/">Docker on a Linux machine</a></li><li><a href="/docs/docker-synology/">Docker on a Synology NAS</a></li><li><a href="/docs/docker-qnap/">Docker on a QNAP NAS</a></li><li><a href="/docs/docker-unraid/">Docker on Unraid</a></li><li><a href="/docs/docker-truenas/">Docker on TrueNAS SCALE</a></li><li><a href="/docs/docker-asustor/">Docker on an Asustor NAS</a></li><li><a href="/docs/docker-ugreen/">Docker on a UGREEN NAS</a></li></ul></div>
+    <div class="docs-nav-group"><h2>Watching and listening</h2><ul><li><a href="/docs/playing/">Watching and listening</a></li><li><a href="/docs/syncplay/">Watch parties</a></li><li><a href="/docs/music/">Music, audiobooks and podcasts</a></li><li><a href="/docs/lyrics-karaoke/">Lyrics and karaoke</a></li><li><a href="/docs/creator-videos/">Creator videos, music videos and concerts</a></li><li><a href="/docs/shorts/">Vertical videos</a></li><li><a href="/docs/collections/">Collections, radio and Your year</a></li></ul></div>
+    <div class="docs-nav-group"><h2>Libraries</h2><ul><li><a href="/docs/libraries/">Libraries</a></li><li><a href="/docs/media-types/">What each media type supports</a></li><li><a href="/docs/supported-formats/">Supported formats</a></li><li><a href="/docs/metadata/">Where details come from</a></li><li><a href="/docs/fixing-metadata/">Fixing wrong details</a></li><li><a href="/docs/metadata-folder/">The metadata folder</a></li></ul></div>
+    <div class="docs-nav-group"><h2>TV</h2><ul><li><a href="/docs/tv/" aria-current="page">TV shows</a></li></ul></div>
+    <div class="docs-nav-group"><h2>Settings</h2><ul><li><a href="/docs/settings/">Settings tour</a></li><li><a href="/docs/module-store/">Modules and the store</a></li><li><a href="/docs/themes/">Themes</a></li></ul></div>
+    <div class="docs-nav-group"><h2>Running a server</h2><ul><li><a href="/docs/remote/">Remote access</a></li><li><a href="/docs/backup/">Backup and restore</a></li><li><a href="/docs/repair/">Repair</a></li><li><a href="/docs/transcoding/">Live transcoding</a></li><li><a href="/docs/library-transcoding/">Library transcoding</a></li><li><a href="/docs/tdarr/">Using Tdarr</a></li><li><a href="/docs/tasks/">Background tasks</a></li><li><a href="/docs/logging/">Logs</a></li><li><a href="/docs/config/">Config file and folders</a></li><li><a href="/docs/reference/">Command line reference</a></li><li><a href="/docs/uninstall/">Uninstalling WittyMediaServer</a></li></ul></div>
+    <div class="docs-nav-group"><h2>For developers</h2><ul><li><a href="/docs/remote-protocol/">Remote Protocol</a></li><li><a href="/docs/p2p/">Private connections</a></li><li><a href="/docs/performance/">Performance</a></li><li><a href="/docs/ffmpeg-benchmark/">Measuring FFmpeg</a></li><li><a href="/docs/macos/">Working on a Mac</a></li><li><a href="/docs/brand/">The family&#39;s logo: orbitw</a></li></ul></div>
+    <div class="docs-nav-group"><h2>More guides</h2><ul><li><a href="/docs/data-folder/">The data folder</a></li><li><a href="/docs/minimum-hardware/">Minimum hardware</a></li><li><a href="/docs/notifications/">Notifications</a></li><li><a href="/docs/post-update-setup/">Post-update setup</a></li><li><a href="/docs/settings-menu/">The settings menu</a></li><li><a href="/docs/setup-flow/">First-time setup: the flow</a></li><li><a href="/docs/translation/">Translation</a></li><li><a href="/docs/tv-mode/">TV mode: what a television offers</a></li></ul></div>
       </nav>
     </details>
     <header class="doc-head">
-      <p class="eyebrow"><a href="/docs/">Docs</a><span aria-hidden="true">/</span><a href="/docs/#tv">TV</a></p>
+      <p class="doc-crumb"><a href="/docs/">Docs</a><span aria-hidden="true">/</span><a href="/docs/wittymediaserver/" class="app-wittymediaserver"><img class="app-ico" src="/images/brand/server.svg" alt="" width="22" height="22" decoding="async">WittyMediaServer</a><span aria-hidden="true">/</span><span class="last">TV</span></p>
       <h1 id="tv-shows">TV shows</h1>
       <p class="lead">Use this guide to add TV shows, name their files so each episode is recognized, and fix a show that was matched wrongly. Episodes are organized by show, season and episode, and you get Skip intro and the next episode offered near the credits.</p>
       <div class="meta">
+        <span>5 min read</span>
         <span>Changed <time datetime="2026-11-14">November 14, 2026</time></span>
         <a href="https://github.com/wittywilla/WittyMediaServer/edit/alpha/docs/TV.md" rel="noopener"><svg class="i gh-mark" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" stroke="none" d="M10.226 17.284c-2.965-.36-5.054-2.493-5.054-5.256 0-1.123.404-2.336 1.078-3.144-.292-.741-.247-2.314.09-2.965.898-.112 2.111.36 2.83 1.01.853-.269 1.752-.404 2.853-.404 1.1 0 1.999.135 2.807.382.696-.629 1.932-1.1 2.83-.988.315.606.36 2.179.067 2.942.72.854 1.101 2 1.101 3.167 0 2.763-2.089 4.852-5.098 5.234.763.494 1.28 1.572 1.28 2.807v2.336c0 .674.561 1.056 1.235.786 4.066-1.55 7.255-5.615 7.255-10.646C23.5 6.188 18.334 1 11.978 1 5.62 1 .5 6.188.5 12.545c0 4.986 3.167 9.12 7.435 10.669.606.225 1.19-.18 1.19-.786V20.63a2.9 2.9 0 0 1-1.078.224c-1.483 0-2.359-.808-2.987-2.313-.247-.607-.517-.966-1.034-1.033-.27-.023-.359-.135-.359-.27 0-.27.45-.471.898-.471.652 0 1.213.404 1.797 1.235.45.651.921.943 1.483.943.561 0 .92-.202 1.437-.719.382-.381.674-.718.944-.943"/></svg>Edit on GitHub</a>
       </div>
-      <div class="docs-ver"><span class="ver-pick"><label class="sr-only" for="docs-ver">Docs version</label><select id="docs-ver" data-docs-pick title="Docs version"><option value="/docs/next/" data-id="testing">Testing guides</option><option value="/docs/tv/" data-id="release" selected>0.9.5-alpha guides</option></select></span><noscript><a href="/docs/next/">Testing guides</a> <a href="/docs/tv/" aria-current="true">0.9.5-alpha guides</a></noscript></div>
-      <p class="docs-describes">This guide describes 0.9.5-alpha, the published release. It has no testing version: <a href="/docs/next/" data-docs-version="testing">see all testing guides</a>.</p>
+      <div class="ver-box" role="group" aria-label="Version of these docs">
+    <div class="ver-step"><span class="ver-label"><b aria-hidden="true">1</b>Branch</span>
+      <ul class="ver-branches"><li><a href="/docs/wittymediaserver/testing/">Testing</a></li><li><span class="off">Nightly<span class="sr-only">, nothing here yet</span></span></li><li><a href="/docs/tv/" aria-current="true">Alpha</a></li><li><span class="off">Beta<span class="sr-only">, nothing here yet</span></span></li><li><span class="off">Stable<span class="sr-only">, nothing here yet</span></span></li></ul></div>
+    <div class="ver-step"><label class="ver-label" for="ver-release"><b aria-hidden="true">2</b>Release</label>
+      <select id="ver-release" data-ver-release><option value="/docs/tv/" selected>0.9.5-alpha, December 16, 2026 (current)</option><option value="/docs/wittymediaserver/0.9.4-alpha/">0.9.4-alpha, December 8, 2026</option><option value="/docs/wittymediaserver/0.9.3-alpha/">0.9.3-alpha, December 7, 2026</option><option value="/docs/wittymediaserver/0.9.2-alpha/">0.9.2-alpha, December 4, 2026</option><option value="/docs/wittymediaserver/0.9.1-alpha/">0.9.1-alpha, November 30, 2026</option><option value="/docs/wittymediaserver/0.9.0-alpha/">0.9.0-alpha, November 30, 2026</option><option value="/docs/wittymediaserver/0.8.7-alpha/">0.8.7-alpha, November 30, 2026</option><option value="/docs/wittymediaserver/0.8.6-alpha/">0.8.6-alpha, November 25, 2026</option><option value="/docs/wittymediaserver/0.8.5-alpha/">0.8.5-alpha, November 25, 2026</option><option value="/docs/wittymediaserver/0.8.4-alpha/">0.8.4-alpha, November 24, 2026</option><option value="/docs/wittymediaserver/0.8.3-alpha/">0.8.3-alpha, November 24, 2026</option><option value="/docs/wittymediaserver/0.8.2-alpha/">0.8.2-alpha, November 23, 2026</option><option value="/docs/wittymediaserver/0.8.1-alpha/">0.8.1-alpha, November 23, 2026</option><option value="/docs/wittymediaserver/0.8.0-alpha/">0.8.0-alpha, November 16, 2026</option></select>
+      <noscript><ul class="ver-all"><li><a href="/docs/tv/" aria-current="true">0.9.5-alpha, December 16, 2026 (current)</a></li><li><a href="/docs/wittymediaserver/0.9.4-alpha/">0.9.4-alpha, December 8, 2026</a></li><li><a href="/docs/wittymediaserver/0.9.3-alpha/">0.9.3-alpha, December 7, 2026</a></li><li><a href="/docs/wittymediaserver/0.9.2-alpha/">0.9.2-alpha, December 4, 2026</a></li><li><a href="/docs/wittymediaserver/0.9.1-alpha/">0.9.1-alpha, November 30, 2026</a></li><li><a href="/docs/wittymediaserver/0.9.0-alpha/">0.9.0-alpha, November 30, 2026</a></li><li><a href="/docs/wittymediaserver/0.8.7-alpha/">0.8.7-alpha, November 30, 2026</a></li><li><a href="/docs/wittymediaserver/0.8.6-alpha/">0.8.6-alpha, November 25, 2026</a></li><li><a href="/docs/wittymediaserver/0.8.5-alpha/">0.8.5-alpha, November 25, 2026</a></li><li><a href="/docs/wittymediaserver/0.8.4-alpha/">0.8.4-alpha, November 24, 2026</a></li><li><a href="/docs/wittymediaserver/0.8.3-alpha/">0.8.3-alpha, November 24, 2026</a></li><li><a href="/docs/wittymediaserver/0.8.2-alpha/">0.8.2-alpha, November 23, 2026</a></li><li><a href="/docs/wittymediaserver/0.8.1-alpha/">0.8.1-alpha, November 23, 2026</a></li><li><a href="/docs/wittymediaserver/0.8.0-alpha/">0.8.0-alpha, November 16, 2026</a></li></ul></noscript></div>
+  </div>
+      <aside class="ab ab-note warning ver-note"><p class="ab-title">This version won’t get fixes</p>
+    <p><strong>WittyMediaServer 0.9.5-alpha</strong> is the newest Alpha release, but it’s written in Go, and the project is being rewritten in Rust. Bugs are expected in it.</p>
+    <p>Problems in this version, and mistakes in its documentation, won’t be fixed. If the same problem is in a current release written in Rust, please report it.</p>
+    <div class="btn-row"><a class="btn" href="/docs/wittymediaserver/testing/">See the testing version<svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="btn" href="https://github.com/wittywilla/WittyMediaServer/issues" rel="noopener"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg>Report a bug</a></div></aside>
     </header>
     <details class="doc-toc-small">
       <summary><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M9 6h11M9 12h11M9 18h11M4.5 6h.01M4.5 12h.01M4.5 18h.01"/></svg>On this page</summary>
@@ -184,7 +129,7 @@
 <p>For always-on TV channels and the guide, and WittyTV’s own themes, see <a href="/docs/channels/#the-look">Channels and live TV</a>.</p>
 <h2 id="setting-up">Setting up<a class="h-anchor" href="#setting-up" aria-hidden="true" tabindex="-1">#</a></h2>
 <figure class="doc-fig"><img src="/docs/images/tv-shows.webp" alt="A TV shows library: a wall of posters" width="1920" height="1080" loading="lazy" decoding="async"><figcaption><span><em>A TV shows library. Openly licensed and public-domain media, credited in <a href="https://github.com/wittywilla/WittyMediaServer/blob/alpha/docs/images/CREDITS.md" rel="noopener">the list</a>.</em></span></figcaption></figure>
-<ol><li>Go to <strong>Settings → Libraries → Add library</strong>, choose <strong>TV shows</strong>, and pick your TV folder.</li><li>Press <strong>Add library</strong>. It scans straight away.</li></ol>
+<ol class="doc-steps"><li>Go to <strong>Settings → Libraries → Add library</strong>, choose <strong>TV shows</strong>, and pick your TV folder.</li><li>Press <strong>Add library</strong>. It scans straight away.</li></ol>
 <p>That’s all it needs. Show details come from TVmaze, with no key. For more detail, get a key from <a href="https://thetvdb.com/api-information" rel="noopener">TheTVDB</a>, and paste it under <strong>Settings → Metadata agents</strong>. Subscriber keys also need the PIN. Titles then improve the next time they’re scanned or refreshed.</p>
 <p>With neither, shows still work, with names from folders and episode titles from file names. Disc images of a series can go in a TV shows library too, and need the <a href="/docs/dvd/">disc modules</a>.</p>
 <h2 id="naming-your-files">Naming your files<a class="h-anchor" href="#naming-your-files" aria-hidden="true" tabindex="-1">#</a></h2>
@@ -199,7 +144,7 @@
     Lantern.Street.S03E10.Lost.and.Found.mkv
   Pine Hollow/
     2x05 - Found Out.avi</code></pre><button class="icon-btn copy" type="button" data-copy="#code-1" data-done='<svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>' aria-label="Copy" hidden><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></svg></button></div>
-<div class="table-wrap" tabindex="0" role="group" aria-label="Table"><table><thead><tr><th>The name says</th><th>Example</th><th>Needs a season folder</th></tr></thead><tbody><tr><td>Season and episode</td><td><code>S01E01</code>, <code>s1.e1</code></td><td>No</td></tr><tr><td>Season and episode, the short way</td><td><code>1x01</code></td><td>No</td></tr><tr><td>Several episodes in one file</td><td><code>S01E01E02</code>, <code>S01E01-E02</code>, <code>S01E01-02</code>, <code>1x01-02</code></td><td>No</td></tr><tr><td>Episode only</td><td><code>Episode 5</code>, <code>Ep 05</code>, <code>E05</code></td><td>Yes</td></tr><tr><td>A number first</td><td><code>05 - Title.mkv</code></td><td>Yes</td></tr><tr><td>A number counted across the whole show, as anime does</td><td><code>Show - 012.mkv</code></td><td>No. It goes in season 1</td></tr></tbody></table></div>
+<div class="table-wrap doc-table" tabindex="0" role="group" aria-label="Table"><table role="table"><thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">The name says</th><th role="columnheader" scope="col">Example</th><th role="columnheader" scope="col">Needs a season folder</th></tr></thead><tbody role="rowgroup"><tr role="row"><td role="cell">Season and episode</td><td role="cell" data-label="Example"><code>S01E01</code>, <code>s1.e1</code></td><td role="cell" data-label="Needs a season folder">No</td></tr><tr role="row"><td role="cell">Season and episode, the short way</td><td role="cell" data-label="Example"><code>1x01</code></td><td role="cell" data-label="Needs a season folder">No</td></tr><tr role="row"><td role="cell">Several episodes in one file</td><td role="cell" data-label="Example"><code>S01E01E02</code>, <code>S01E01-E02</code>, <code>S01E01-02</code>, <code>1x01-02</code></td><td role="cell" data-label="Needs a season folder">No</td></tr><tr role="row"><td role="cell">Episode only</td><td role="cell" data-label="Example"><code>Episode 5</code>, <code>Ep 05</code>, <code>E05</code></td><td role="cell" data-label="Needs a season folder">Yes</td></tr><tr role="row"><td role="cell">A number first</td><td role="cell" data-label="Example"><code>05 - Title.mkv</code></td><td role="cell" data-label="Needs a season folder">Yes</td></tr><tr role="row"><td role="cell">A number counted across the whole show, as anime does</td><td role="cell" data-label="Example"><code>Show - 012.mkv</code></td><td role="cell" data-label="Needs a season folder">No. It goes in season 1</td></tr></tbody></table></div>
 <p>Words after the numbers become the episode’s title. A year is never mistaken for an episode number.</p>
 <p><strong>Season folders</strong> can be called <code>Season 2</code>, <code>Series 2</code>, <code>Staffel 2</code>, <code>Saison 2</code>, <code>Temporada 2</code> or <code>S02</code>.</p>
 <p><strong>A file that can’t be numbered</strong> still appears, on its show’s page, under <strong>Other videos</strong>.</p>
@@ -211,7 +156,7 @@
 <figure class="doc-fig"><img src="/docs/images/tv-show-page.webp" alt="A show&#39;s page, with its seasons and episodes" width="1920" height="1080" loading="lazy" decoding="async"><figcaption><span><em>A show’s page. Openly licensed and public-domain media, credited in <a href="https://github.com/wittywilla/WittyMediaServer/blob/alpha/docs/images/CREDITS.md" rel="noopener">the list</a>.</em></span></figcaption></figure>
 <ul><li><strong>Play</strong> carries on from the next episode, and says which, with <strong>Resume</strong> if you’re part-way through.</li><li><strong>Layout</strong> switches between <strong>Cards</strong>, with pictures and overviews, and <strong>Playlist</strong>, a compact list. Each show remembers its own choice. <strong>Settings → Playback → TV episode layout</strong> sets the default.</li><li><strong>Skip intro</strong> appears during an episode’s intro when the file has a chapter called <code>Intro</code> or <code>Opening</code>, or when you set where it ends: press <strong>Edit</strong> on the show or episode, and go to <strong>Skipping</strong>. You can type the times, or use <strong>Pick in player</strong>. On a show, it covers every episode with no intro of its own.</li><li><strong>Next episode</strong> is offered near the credits, with a short countdown. At the end of a show it offers something else to watch.</li><li><strong>Subtitles and sound</strong> work as for any video: see <a href="/docs/playing/">Watching and listening</a>.</li></ul>
 <h2 id="fixing-a-wrong-match">Fixing a wrong match<a class="h-anchor" href="#fixing-a-wrong-match" aria-hidden="true" tabindex="-1">#</a></h2>
-<ol><li>Open the show, and press <strong>Edit</strong>.</li><li>Type its name, or paste an id or address from TheTVDB, TVmaze, TMDB, IMDb, AniList or Wikidata.</li><li>Choose a result. It shows what would change, field by field, and how many of your episodes the source knows.</li><li>Untick anything you want to keep, and save.</li></ol>
+<ol class="doc-steps"><li>Open the show, and press <strong>Edit</strong>.</li><li>Type its name, or paste an id or address from TheTVDB, TVmaze, TMDB, IMDb, AniList or Wikidata.</li><li>Choose a result. It shows what would change, field by field, and how many of your episodes the source knows.</li><li>Untick anything you want to keep, and save.</li></ol>
 <p>A match you choose stays, through every scan and refresh. <strong>Refresh</strong> on the show’s page shows what looking it up again would change, and lets you choose what to take.</p>
 <p>You can also put an id in the folder’s name, such as <code>Copper Harbour (2005) [tvdb-456]</code>, or in <code>tvshow.nfo</code>:</p>
 <div class="codebox"><pre id="code-2" class="code" tabindex="0" data-lang="xml"><code>&lt;uniqueid type=&quot;tvdb&quot;&gt;76163&lt;/uniqueid&gt;</code></pre><button class="icon-btn copy" type="button" data-copy="#code-2" data-done='<svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>' aria-label="Copy" hidden><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></svg></button></div>
@@ -236,19 +181,19 @@ Star Harbor/Star Harbor - 1071 - The Long Road.mkv  episode 1071, &quot;The Long
 <p>Episodes get <strong>Skip intro</strong> from their chapters or the show’s intro, and also a recap and the credits, from chapter names, an <code>.edl</code> or a <code>.skip.json</code> beside the file, or found by comparing the season’s episodes by ear. See <a href="/docs/playing/#recaps-credits-and-adverts">Recaps, credits and adverts</a>.</p>
 <h2 id="for-developers">For developers<a class="h-anchor" href="#for-developers" aria-hidden="true" tabindex="-1">#</a></h2>
 <p>These all need a token.</p>
-<div class="table-wrap" tabindex="0" role="group" aria-label="Table"><table><thead><tr><th>Request</th><th>Returns</th></tr></thead><tbody><tr><td><code>GET /api/shows/networks?library=N</code></td><td>Every network, with its shows and the genres found on them</td></tr><tr><td><code>GET /api/shows?library=N&amp;network=Northshore%20Television</code></td><td>The shows of one network</td></tr><tr><td><code>GET /api/shows?library=N&amp;genre=Comedy</code></td><td>The shows of one genre. Combine both to narrow it</td></tr><tr><td><code>GET /api/shows/{id}</code></td><td>The show, its seasons and its episodes in order</td></tr></tbody></table></div>
+<div class="table-wrap doc-table" tabindex="0" role="group" aria-label="Table"><table role="table"><thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">Request</th><th role="columnheader" scope="col">Returns</th></tr></thead><tbody role="rowgroup"><tr role="row"><td role="cell"><code>GET /api/shows/networks?library=N</code></td><td role="cell" data-label="Returns">Every network, with its shows and the genres found on them</td></tr><tr role="row"><td role="cell"><code>GET /api/shows?library=N&amp;network=Northshore%20Television</code></td><td role="cell" data-label="Returns">The shows of one network</td></tr><tr role="row"><td role="cell"><code>GET /api/shows?library=N&amp;genre=Comedy</code></td><td role="cell" data-label="Returns">The shows of one genre. Combine both to narrow it</td></tr><tr role="row"><td role="cell"><code>GET /api/shows/{id}</code></td><td role="cell" data-label="Returns">The show, its seasons and its episodes in order</td></tr></tbody></table></div>
 <hr>
 <p>&lt;sub&gt;WittyMediaServer documentation&lt;/sub&gt;</p>
     </div>
     <nav class="doc-pager" aria-label="Previous and next guides">
-      <a class="card prev" href="/docs/game-rigs/" rel="prev"><span class="label"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>Previous</span><strong>Game PCs</strong></a>
-      <a class="card next" href="/docs/channels/" rel="next"><span class="label">Next<svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span><strong>Channels and live TV</strong></a>
+      <a class="card prev" href="/docs/metadata-folder/" rel="prev"><span class="label"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>Previous</span><strong>The metadata folder</strong></a>
+      <a class="card next" href="/docs/settings/" rel="next"><span class="label">Next<svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span><strong>Settings tour</strong></a>
     </nav>
     <p class="doc-foot muted">Made from <a href="https://github.com/wittywilla/WittyMediaServer/blob/alpha/docs/TV.md" rel="noopener">docs/TV.md</a> in the server’s repository. <a href="https://github.com/wittywilla/WittyMediaServer/edit/alpha/docs/TV.md" rel="noopener">Suggest a change</a> or <a href="https://github.com/wittywilla/WittyMediaServer/issues" rel="noopener">tell us what’s unclear</a>.</p>
   </article>
   <aside class="doc-toc" aria-labelledby="toc-title">
     <h2 id="toc-title">On this page</h2>
-    <nav aria-label="On this page"><ol><li><a href="#setting-up">Setting up</a></li><li><a href="#naming-your-files">Naming your files</a></li><li><a href="#seasons-and-specials">Seasons and specials</a></li><li><a href="#show-pages">Show pages</a></li><li><a href="#fixing-a-wrong-match">Fixing a wrong match</a></li><li><a href="#networks-and-genres">Networks and genres</a></li><li><a href="#anime">Anime</a></li><li><a href="#skipping-recaps-intros-and-credits">Skipping recaps, intros and credits</a></li><li><a href="#for-developers">For developers</a></li></ol></nav>
+    <nav aria-label="On this page" data-toc><ol><li><a href="#setting-up">Setting up</a></li><li><a href="#naming-your-files">Naming your files</a></li><li><a href="#seasons-and-specials">Seasons and specials</a></li><li><a href="#show-pages">Show pages</a></li><li><a href="#fixing-a-wrong-match">Fixing a wrong match</a></li><li><a href="#networks-and-genres">Networks and genres</a></li><li><a href="#anime">Anime</a></li><li><a href="#skipping-recaps-intros-and-credits">Skipping recaps, intros and credits</a></li><li><a href="#for-developers">For developers</a></li></ol></nav>
   </aside>
 </div>
 </main>

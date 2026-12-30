@@ -5,12 +5,12 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-mCLPYdaroqSlRGm1XNLwexQjh1CCT8cTa8EvYfGmjhM='; style-src 'self'; img-src 'self' data:; connect-src 'self' https://api.github.com https://raw.githubusercontent.com; font-src 'self'; base-uri 'self'; form-action 'none'; object-src 'none'; manifest-src 'self'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
-<title>Server statistics · WittyMediaServer</title>
+<title>Server statistics (WittyStats) · WittyMediaServer</title>
 <meta name="description" content="See what your server&#39;s machine, streams and libraries are doing, on a screen you arrange yourself. The screen comes from a module called WittyStats, and works…">
 <link rel="canonical" href="https://wittymediaserver.com/docs/stats/">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="WittyMediaServer">
-<meta property="og:title" content="Server statistics">
+<meta property="og:title" content="Server statistics (WittyStats)">
 <meta property="og:description" content="See what your server&#39;s machine, streams and libraries are doing, on a screen you arrange yourself. The screen comes from a module called WittyStats, and works…">
 <meta property="og:url" content="https://wittymediaserver.com/docs/stats/">
 <meta property="og:image" content="https://wittymediaserver.com/images/brand/social.png">
@@ -23,9 +23,10 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=7208149007">
 <link rel="manifest" href="/site.webmanifest">
 <link rel="alternate" type="application/atom+xml" title="WittyMediaServer news" href="/news/feed.xml">
-<link rel="stylesheet" href="/assets/site.c41f676c84.css">
+<link rel="stylesheet" href="/assets/site.800a641262.css">
 <script>(function(){var t,d=document.documentElement;try{t=localStorage.getItem('wms-site-theme')}catch(e){}if(!t)t=matchMedia('(prefers-color-scheme: light)').matches?'light':'default';d.dataset.theme=t;d.classList.add('js');if(location.pathname==='/download/'&&/^#(server|client|docker|upgrade|checks|channels|get-|app-)/.test(location.hash))location.replace('/download/server-client/'+location.hash);try{var c=localStorage.getItem('wms-site-channel');if(/^(stable|beta|alpha|testing|nightly)$/.test(c)){d.dataset.channel=c;var p=location.pathname,m=p.match(/^\/download\/(server-client|reader|player|renamer|relay)\/$/);if(m)location.replace((m[1]==='server-client'?'/download/':p)+c+'/'+location.search+location.hash)}}catch(e){}var m=document.querySelector('meta[name=theme-color]'),b=getComputedStyle(d).getPropertyValue('--bg').trim();if(m&&b)m.content=b})()</script>
-<script src="/assets/site.7a545f8219.js" defer></script>
+<script src="/assets/site.81b2d0b806.js" defer></script>
+<link rel="stylesheet" href="/docs/apps.css?v=1485a2ef">
 </head>
 <body>
 <a class="skip" href="#main">Skip to the content</a>
@@ -66,115 +67,40 @@
 </div>
 <main id="main">
 
-<div class="wrap docs-layout has-toc">
+<div class="wrap docs-layout app-wittystats has-toc">
   <nav class="docs-side" aria-label="Guides">
-    <a class="docs-all" href="/docs/#release-guides"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>All guides</a>
-    <div class="docs-nav-group">
-      <h2>Start here</h2>
-      <ul><li><a href="/docs/getting-started/">Getting started</a></li><li><a href="/docs/hardware/">What hardware it needs</a></li><li><a href="/docs/install/">Installing WittyMediaServer</a></li><li><a href="/docs/first-time-setup/">First-time setup, step by step</a></li><li><a href="/docs/apps/">Apps and devices</a></li><li><a href="/docs/accounts/">Accounts and profiles</a></li><li><a href="/docs/profiles/">Profiles and parental controls</a></li><li><a href="/docs/troubleshooting/">Troubleshooting</a></li></ul>
-    </div>
-    <div class="docs-nav-group">
-      <h2>Docker and NAS</h2>
-      <ul><li><a href="/docs/docker/">Docker</a></li><li><a href="/docs/docker-linux/">Docker on a Linux machine</a></li><li><a href="/docs/docker-synology/">Docker on a Synology NAS</a></li><li><a href="/docs/docker-qnap/">Docker on a QNAP NAS</a></li><li><a href="/docs/docker-unraid/">Docker on Unraid</a></li><li><a href="/docs/docker-truenas/">Docker on TrueNAS SCALE</a></li><li><a href="/docs/docker-asustor/">Docker on an Asustor NAS</a></li><li><a href="/docs/docker-ugreen/">Docker on a UGREEN NAS</a></li></ul>
-    </div>
-    <div class="docs-nav-group">
-      <h2>Watching and listening</h2>
-      <ul><li><a href="/docs/playing/">Watching and listening</a></li><li><a href="/docs/syncplay/">Watch parties</a></li><li><a href="/docs/music/">Music, audiobooks and podcasts</a></li><li><a href="/docs/lyrics-karaoke/">Lyrics and karaoke</a></li><li><a href="/docs/books/">Books, PDFs and comics</a></li><li><a href="/docs/photos/">Photos</a></li><li><a href="/docs/creator-videos/">Creator videos, music videos and concerts</a></li><li><a href="/docs/shorts/">Vertical videos</a></li><li><a href="/docs/collections/">Collections, radio and Your year</a></li></ul>
-    </div>
-    <div class="docs-nav-group">
-      <h2>Libraries</h2>
-      <ul><li><a href="/docs/libraries/">Libraries</a></li><li><a href="/docs/media-types/">What each media type supports</a></li><li><a href="/docs/supported-formats/">Supported formats</a></li><li><a href="/docs/metadata/">Where details come from</a></li><li><a href="/docs/fixing-metadata/">Fixing wrong details</a></li><li><a href="/docs/metadata-folder/">The metadata folder</a></li></ul>
-    </div>
-    <div class="docs-nav-group">
-      <h2>Discs</h2>
-      <ul><li><a href="/docs/dvd/">DVDs</a></li><li><a href="/docs/bluray/">Blu-rays</a></li><li><a href="/docs/diagnoser/">WittyDiagnoser</a></li></ul>
-    </div>
-    <div class="docs-nav-group">
-      <h2>Games</h2>
-      <ul><li><a href="/docs/games/">Games</a></li><li><a href="/docs/game-rigs/">Game PCs</a></li></ul>
-    </div>
-    <div class="docs-nav-group">
-      <h2>TV</h2>
-      <ul><li><a href="/docs/tv/">TV shows</a></li><li><a href="/docs/channels/">Channels and live TV</a></li></ul>
-    </div>
-    <div class="docs-nav-group">
-      <h2>Settings</h2>
-      <ul><li><a href="/docs/settings/">Settings tour</a></li><li><a href="/docs/module-store/">Modules and the store</a></li><li><a href="/docs/themes/">Themes</a></li></ul>
-    </div>
-    <div class="docs-nav-group">
-      <h2>Running a server</h2>
-      <ul><li><a href="/docs/remote/">Remote access</a></li><li><a href="/docs/backup/">Backup and restore</a></li><li><a href="/docs/repair/">Repair</a></li><li><a href="/docs/transcoding/">Live transcoding</a></li><li><a href="/docs/library-transcoding/">Library transcoding</a></li><li><a href="/docs/tdarr/">Using Tdarr</a></li><li><a href="/docs/tasks/">Background tasks</a></li><li><a href="/docs/stats/" aria-current="page">Server statistics</a></li><li><a href="/docs/logging/">Logs</a></li><li><a href="/docs/config/">Config file and folders</a></li><li><a href="/docs/reference/">Command line reference</a></li><li><a href="/docs/uninstall/">Uninstalling WittyMediaServer</a></li></ul>
-    </div>
-    <div class="docs-nav-group">
-      <h2>For developers</h2>
-      <ul><li><a href="/docs/pages/">Pages and the menu</a></li><li><a href="/docs/sdui/">Server-Driven UI (SDUI)</a></li><li><a href="/docs/sdui-modules/">Modules in server-driven UI</a></li><li><a href="/docs/remote-protocol/">Remote Protocol</a></li><li><a href="/docs/p2p/">Private connections</a></li><li><a href="/docs/gaming-stream/">Games: one stream for every device</a></li><li><a href="/docs/performance/">Performance</a></li><li><a href="/docs/ffmpeg-benchmark/">Measuring FFmpeg</a></li><li><a href="/docs/macos/">Working on a Mac</a></li><li><a href="/docs/brand/">The family&#39;s logo: orbitw</a></li></ul>
-    </div>
-    <div class="docs-nav-group">
-      <h2>More guides</h2>
-      <ul><li><a href="/docs/data-folder/">The data folder</a></li><li><a href="/docs/live-tv/">Live TV: tuners, IPTV and the guide</a></li><li><a href="/docs/minimum-hardware/">Minimum hardware</a></li><li><a href="/docs/modules-api6/">Module API 6: a module owns its whole feature</a></li><li><a href="/docs/notifications/">Notifications</a></li><li><a href="/docs/post-update-setup/">Post-update setup</a></li><li><a href="/docs/settings-menu/">The settings menu</a></li><li><a href="/docs/setup-flow/">First-time setup: the flow</a></li><li><a href="/docs/translation/">Translation</a></li><li><a href="/docs/tv-mode/">TV mode: what a television offers</a></li><li><a href="/docs/ui-platforms/">One fix, every screen</a></li></ul>
-    </div>
+    <a class="docs-all" href="/docs/"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>All apps</a>
+    <p class="docs-app app-wittystats"><img class="app-ico" src="/images/modules/wittystats.svg" alt="" width="32" height="32" decoding="async"><span>WittyStats<small>Alpha</small></span></p>
+    <div class="docs-nav-group"><ul><li><a href="/docs/wittystats/">Overview</a></li></ul></div>
+    <div class="docs-nav-group"><h2>Guides</h2><ul><li><a href="/docs/stats/" aria-current="page">Server statistics</a></li></ul></div>
   </nav>
   <article class="doc">
     <details class="docs-menu">
-      <summary><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 7h16M4 12h16M4 17h16"/></svg><span>Guides</span><span class="here">Running a server</span></summary>
+      <summary><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 7h16M4 12h16M4 17h16"/></svg><span>Guides</span><span class="here">WittyStats</span></summary>
       <nav aria-label="Guides">
-        <a class="docs-all" href="/docs/#release-guides"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>All guides</a>
-        <div class="docs-nav-group">
-      <h2>Start here</h2>
-      <ul><li><a href="/docs/getting-started/">Getting started</a></li><li><a href="/docs/hardware/">What hardware it needs</a></li><li><a href="/docs/install/">Installing WittyMediaServer</a></li><li><a href="/docs/first-time-setup/">First-time setup, step by step</a></li><li><a href="/docs/apps/">Apps and devices</a></li><li><a href="/docs/accounts/">Accounts and profiles</a></li><li><a href="/docs/profiles/">Profiles and parental controls</a></li><li><a href="/docs/troubleshooting/">Troubleshooting</a></li></ul>
-    </div>
-    <div class="docs-nav-group">
-      <h2>Docker and NAS</h2>
-      <ul><li><a href="/docs/docker/">Docker</a></li><li><a href="/docs/docker-linux/">Docker on a Linux machine</a></li><li><a href="/docs/docker-synology/">Docker on a Synology NAS</a></li><li><a href="/docs/docker-qnap/">Docker on a QNAP NAS</a></li><li><a href="/docs/docker-unraid/">Docker on Unraid</a></li><li><a href="/docs/docker-truenas/">Docker on TrueNAS SCALE</a></li><li><a href="/docs/docker-asustor/">Docker on an Asustor NAS</a></li><li><a href="/docs/docker-ugreen/">Docker on a UGREEN NAS</a></li></ul>
-    </div>
-    <div class="docs-nav-group">
-      <h2>Watching and listening</h2>
-      <ul><li><a href="/docs/playing/">Watching and listening</a></li><li><a href="/docs/syncplay/">Watch parties</a></li><li><a href="/docs/music/">Music, audiobooks and podcasts</a></li><li><a href="/docs/lyrics-karaoke/">Lyrics and karaoke</a></li><li><a href="/docs/books/">Books, PDFs and comics</a></li><li><a href="/docs/photos/">Photos</a></li><li><a href="/docs/creator-videos/">Creator videos, music videos and concerts</a></li><li><a href="/docs/shorts/">Vertical videos</a></li><li><a href="/docs/collections/">Collections, radio and Your year</a></li></ul>
-    </div>
-    <div class="docs-nav-group">
-      <h2>Libraries</h2>
-      <ul><li><a href="/docs/libraries/">Libraries</a></li><li><a href="/docs/media-types/">What each media type supports</a></li><li><a href="/docs/supported-formats/">Supported formats</a></li><li><a href="/docs/metadata/">Where details come from</a></li><li><a href="/docs/fixing-metadata/">Fixing wrong details</a></li><li><a href="/docs/metadata-folder/">The metadata folder</a></li></ul>
-    </div>
-    <div class="docs-nav-group">
-      <h2>Discs</h2>
-      <ul><li><a href="/docs/dvd/">DVDs</a></li><li><a href="/docs/bluray/">Blu-rays</a></li><li><a href="/docs/diagnoser/">WittyDiagnoser</a></li></ul>
-    </div>
-    <div class="docs-nav-group">
-      <h2>Games</h2>
-      <ul><li><a href="/docs/games/">Games</a></li><li><a href="/docs/game-rigs/">Game PCs</a></li></ul>
-    </div>
-    <div class="docs-nav-group">
-      <h2>TV</h2>
-      <ul><li><a href="/docs/tv/">TV shows</a></li><li><a href="/docs/channels/">Channels and live TV</a></li></ul>
-    </div>
-    <div class="docs-nav-group">
-      <h2>Settings</h2>
-      <ul><li><a href="/docs/settings/">Settings tour</a></li><li><a href="/docs/module-store/">Modules and the store</a></li><li><a href="/docs/themes/">Themes</a></li></ul>
-    </div>
-    <div class="docs-nav-group">
-      <h2>Running a server</h2>
-      <ul><li><a href="/docs/remote/">Remote access</a></li><li><a href="/docs/backup/">Backup and restore</a></li><li><a href="/docs/repair/">Repair</a></li><li><a href="/docs/transcoding/">Live transcoding</a></li><li><a href="/docs/library-transcoding/">Library transcoding</a></li><li><a href="/docs/tdarr/">Using Tdarr</a></li><li><a href="/docs/tasks/">Background tasks</a></li><li><a href="/docs/stats/" aria-current="page">Server statistics</a></li><li><a href="/docs/logging/">Logs</a></li><li><a href="/docs/config/">Config file and folders</a></li><li><a href="/docs/reference/">Command line reference</a></li><li><a href="/docs/uninstall/">Uninstalling WittyMediaServer</a></li></ul>
-    </div>
-    <div class="docs-nav-group">
-      <h2>For developers</h2>
-      <ul><li><a href="/docs/pages/">Pages and the menu</a></li><li><a href="/docs/sdui/">Server-Driven UI (SDUI)</a></li><li><a href="/docs/sdui-modules/">Modules in server-driven UI</a></li><li><a href="/docs/remote-protocol/">Remote Protocol</a></li><li><a href="/docs/p2p/">Private connections</a></li><li><a href="/docs/gaming-stream/">Games: one stream for every device</a></li><li><a href="/docs/performance/">Performance</a></li><li><a href="/docs/ffmpeg-benchmark/">Measuring FFmpeg</a></li><li><a href="/docs/macos/">Working on a Mac</a></li><li><a href="/docs/brand/">The family&#39;s logo: orbitw</a></li></ul>
-    </div>
-    <div class="docs-nav-group">
-      <h2>More guides</h2>
-      <ul><li><a href="/docs/data-folder/">The data folder</a></li><li><a href="/docs/live-tv/">Live TV: tuners, IPTV and the guide</a></li><li><a href="/docs/minimum-hardware/">Minimum hardware</a></li><li><a href="/docs/modules-api6/">Module API 6: a module owns its whole feature</a></li><li><a href="/docs/notifications/">Notifications</a></li><li><a href="/docs/post-update-setup/">Post-update setup</a></li><li><a href="/docs/settings-menu/">The settings menu</a></li><li><a href="/docs/setup-flow/">First-time setup: the flow</a></li><li><a href="/docs/translation/">Translation</a></li><li><a href="/docs/tv-mode/">TV mode: what a television offers</a></li><li><a href="/docs/ui-platforms/">One fix, every screen</a></li></ul>
-    </div>
+        <a class="docs-all" href="/docs/"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>All apps</a>
+    <p class="docs-app app-wittystats"><img class="app-ico" src="/images/modules/wittystats.svg" alt="" width="32" height="32" decoding="async"><span>WittyStats<small>Alpha</small></span></p>
+    <div class="docs-nav-group"><ul><li><a href="/docs/wittystats/">Overview</a></li></ul></div>
+    <div class="docs-nav-group"><h2>Guides</h2><ul><li><a href="/docs/stats/" aria-current="page">Server statistics</a></li></ul></div>
       </nav>
     </details>
     <header class="doc-head">
-      <p class="eyebrow"><a href="/docs/">Docs</a><span aria-hidden="true">/</span><a href="/docs/#server">Running a server</a></p>
+      <p class="doc-crumb"><a href="/docs/">Docs</a><span aria-hidden="true">/</span><a href="/docs/wittystats/" class="app-wittystats"><img class="app-ico" src="/images/modules/wittystats.svg" alt="" width="22" height="22" decoding="async">WittyStats</a><span aria-hidden="true">/</span><span class="last">Alpha</span></p>
       <h1 id="server-statistics">Server statistics</h1>
       <p class="lead">See what your server’s machine, streams and libraries are doing, on a screen you arrange yourself. The screen comes from a module called WittyStats, and works on phones, TVs and computers.</p>
       <div class="meta">
+        <span>7 min read</span>
         <span>Changed <time datetime="2026-11-14">November 14, 2026</time></span>
         <a href="https://github.com/wittywilla/WittyMediaServer/edit/alpha/docs/STATS.md" rel="noopener"><svg class="i gh-mark" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" stroke="none" d="M10.226 17.284c-2.965-.36-5.054-2.493-5.054-5.256 0-1.123.404-2.336 1.078-3.144-.292-.741-.247-2.314.09-2.965.898-.112 2.111.36 2.83 1.01.853-.269 1.752-.404 2.853-.404 1.1 0 1.999.135 2.807.382.696-.629 1.932-1.1 2.83-.988.315.606.36 2.179.067 2.942.72.854 1.101 2 1.101 3.167 0 2.763-2.089 4.852-5.098 5.234.763.494 1.28 1.572 1.28 2.807v2.336c0 .674.561 1.056 1.235.786 4.066-1.55 7.255-5.615 7.255-10.646C23.5 6.188 18.334 1 11.978 1 5.62 1 .5 6.188.5 12.545c0 4.986 3.167 9.12 7.435 10.669.606.225 1.19-.18 1.19-.786V20.63a2.9 2.9 0 0 1-1.078.224c-1.483 0-2.359-.808-2.987-2.313-.247-.607-.517-.966-1.034-1.033-.27-.023-.359-.135-.359-.27 0-.27.45-.471.898-.471.652 0 1.213.404 1.797 1.235.45.651.921.943 1.483.943.561 0 .92-.202 1.437-.719.382-.381.674-.718.944-.943"/></svg>Edit on GitHub</a>
       </div>
-      <div class="docs-ver"><span class="ver-pick"><label class="sr-only" for="docs-ver">Docs version</label><select id="docs-ver" data-docs-pick title="Docs version"><option value="/docs/next/" data-id="testing">Testing guides</option><option value="/docs/stats/" data-id="release" selected>0.9.5-alpha guides</option></select></span><noscript><a href="/docs/next/">Testing guides</a> <a href="/docs/stats/" aria-current="true">0.9.5-alpha guides</a></noscript></div>
-      <p class="docs-describes">This guide describes 0.9.5-alpha, the published release. It has no testing version: <a href="/docs/next/" data-docs-version="testing">see all testing guides</a>.</p>
+      <div class="ver-box" role="group" aria-label="Version of these docs">
+    <div class="ver-step"><span class="ver-label"><b aria-hidden="true">1</b>Branch</span>
+      <ul class="ver-branches"><li><a href="/docs/wittystats/testing/">Testing</a></li><li><span class="off">Nightly<span class="sr-only">, nothing here yet</span></span></li><li><a href="/docs/stats/" aria-current="true">Alpha</a></li><li><span class="off">Beta<span class="sr-only">, nothing here yet</span></span></li><li><span class="off">Stable<span class="sr-only">, nothing here yet</span></span></li></ul></div>
+    <div class="ver-step"><label class="ver-label" for="ver-release"><b aria-hidden="true">2</b>Release</label>
+      <select id="ver-release" data-ver-release><option value="/docs/stats/" selected>0.4.0, November 30, 2026 (current)</option><option value="/docs/wittystats/0.3.1/">0.3.1, November 23, 2026</option><option value="/docs/wittystats/0.3.0/">0.3.0, November 14, 2026</option><option value="/docs/wittystats/0.2.0/">0.2.0, November 13, 2026</option></select>
+      <noscript><ul class="ver-all"><li><a href="/docs/stats/" aria-current="true">0.4.0, November 30, 2026 (current)</a></li><li><a href="/docs/wittystats/0.3.1/">0.3.1, November 23, 2026</a></li><li><a href="/docs/wittystats/0.3.0/">0.3.0, November 14, 2026</a></li><li><a href="/docs/wittystats/0.2.0/">0.2.0, November 13, 2026</a></li></ul></noscript></div>
+  </div>
+      <p class="ver-mild">Bugs and changes are expected in Alpha. <a href="https://github.com/wittywilla/WittyMediaServer/issues" rel="noopener">Report what you find</a>.</p>
     </header>
     <details class="doc-toc-small">
       <summary><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M9 6h11M9 12h11M9 18h11M4.5 6h.01M4.5 12h.01M4.5 18h.01"/></svg>On this page</summary>
@@ -183,12 +109,12 @@
     <div class="prose doc-body">
 <h2 id="what-it-needs">What it needs<a class="h-anchor" href="#what-it-needs" aria-hidden="true" tabindex="-1">#</a></h2>
 <p>WittyStats is a module, and it isn’t part of the server until you add it.</p>
-<ol><li>Open <strong>Settings → Modules</strong>, and find <strong>WittyStats</strong> in the store. See <a href="/docs/module-store/">Modules and the store</a>.</li><li>Install it.</li><li><strong>Statistics</strong> appears in the main menu, once the app has reloaded.</li></ol>
+<ol class="doc-steps"><li>Open <strong>Settings → Modules</strong>, and find <strong>WittyStats</strong> in the store. See <a href="/docs/module-store/">Modules and the store</a>.</li><li>Install it.</li><li><strong>Statistics</strong> appears in the main menu, once the app has reloaded.</li></ol>
 <p>The numbers belong to the server. It collects them and decides who sees what, with or without this module. Removing WittyStats takes the screen away, and saved layouts stay with each person’s account.</p>
 <p>On televisions and phones, Statistics is WittyStats’ own page in the menu: the server’s figures, time in each library and the most watched titles and shows. The web and desktop apps draw the dashboard you arrange.</p>
 <h2 id="what-it-shows">What it shows<a class="h-anchor" href="#what-it-shows" aria-hidden="true" tabindex="-1">#</a></h2>
 <figure class="doc-fig"><img src="/docs/images/stats.webp" alt="A page of charts about the server" width="1920" height="1080" loading="lazy" decoding="async"><figcaption><span><em>WittyStats.</em></span></figcaption></figure>
-<div class="table-wrap" tabindex="0" role="group" aria-label="Table"><table><thead><tr><th>Group</th><th>What’s there</th></tr></thead><tbody><tr><td><strong>Machine</strong></td><td>Processor and its cores, temperature, memory, swap, graphics and encoder sessions, disk space, disk speed and how busy, network per connection</td></tr><tr><td><strong>This server</strong></td><td>The program itself, uptime, modules and updates, background work, the database, caches, warnings and errors</td></tr><tr><td><strong>Playing now</strong></td><td>Who is playing what on which device, whether it’s direct, remuxed or transcoded and why, its rate and picture size, how much converting is going on, and game sessions with frame rate and encoding time</td></tr><tr><td><strong>Libraries</strong></td><td>Items and sizes by library and type, video formats, picture sizes, duplicates and possible savings, scan times</td></tr><tr><td><strong>History</strong></td><td>Most watched, data by person, the busiest moment, playing over time</td></tr></tbody></table></div>
+<div class="table-wrap doc-table" tabindex="0" role="group" aria-label="Table"><table role="table"><thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">Group</th><th role="columnheader" scope="col">What’s there</th></tr></thead><tbody role="rowgroup"><tr role="row"><td role="cell"><strong>Machine</strong></td><td role="cell" data-label="What’s there">Processor and its cores, temperature, memory, swap, graphics and encoder sessions, disk space, disk speed and how busy, network per connection</td></tr><tr role="row"><td role="cell"><strong>This server</strong></td><td role="cell" data-label="What’s there">The program itself, uptime, modules and updates, background work, the database, caches, warnings and errors</td></tr><tr role="row"><td role="cell"><strong>Playing now</strong></td><td role="cell" data-label="What’s there">Who is playing what on which device, whether it’s direct, remuxed or transcoded and why, its rate and picture size, how much converting is going on, and game sessions with frame rate and encoding time</td></tr><tr role="row"><td role="cell"><strong>Libraries</strong></td><td role="cell" data-label="What’s there">Items and sizes by library and type, video formats, picture sizes, duplicates and possible savings, scan times</td></tr><tr role="row"><td role="cell"><strong>History</strong></td><td role="cell" data-label="What’s there">Most watched, data by person, the busiest moment, playing over time</td></tr></tbody></table></div>
 <p>A few things to read carefully:</p>
 <ul><li><strong>Not available here</strong> means this server can’t provide that number, and it says why. It’s never drawn as a zero.</li><li><strong>Duplicates and possible savings are estimates</strong>, and are marked so. Duplicates means the same title and year held more than once. Savings means older video in a newer format, at about 40% smaller, and isn’t a promise for any one file. Nothing here changes or removes anything.</li><li><strong>Encoding time</strong> is the server’s part of a game’s delay. The network’s part is known only to the player.</li></ul>
 <p>At the top of the page:</p>
@@ -196,7 +122,7 @@
 <p>Each widget’s details button opens more of it with every row, and <strong>Save as CSV</strong> and <strong>Save as JSON</strong>. Those files are made in your browser from what it already holds.</p>
 <h2 id="customising-the-layout">Customizing the layout<a class="h-anchor" href="#customising-the-layout" aria-hidden="true" tabindex="-1">#</a></h2>
 <p>Each person has their own layouts.</p>
-<ol><li>Press <strong>Customize</strong>.</li><li>Each widget gets buttons to move it earlier or later, make it wider, narrower, taller or shorter, and remove it. With a mouse or finger you can also drag its handle and its corner.</li><li><strong>Add widgets</strong> adds more.</li><li>Press <strong>Done</strong>.</li></ol>
+<ol class="doc-steps"><li>Press <strong>Customize</strong>.</li><li>Each widget gets buttons to move it earlier or later, make it wider, narrower, taller or shorter, and remove it. With a mouse or finger you can also drag its handle and its corner.</li><li><strong>Add widgets</strong> adds more.</li><li>Press <strong>Done</strong>.</li></ol>
 <p><strong>Undo</strong> takes back the last change, and works until you leave the page.</p>
 <p><strong>Start from</strong> offers three presets, <strong>Simple</strong>, <strong>Standard</strong> and <strong>Advanced</strong>. A preset replaces what’s on the layout on screen with no question asked, and <strong>Undo</strong> brings it back.</p>
 <p><strong>This layout</strong> manages your layouts. You can have up to eight:</p>
@@ -208,7 +134,7 @@
 <h2 id="who-may-see-it">Who may see it<a class="h-anchor" href="#who-may-see-it" aria-hidden="true" tabindex="-1">#</a></h2>
 <p>Administrators always see everything. An administrator chooses who else may, with <strong>Who else can see statistics</strong> under <strong>Settings → Activity</strong>: only administrators, which is the default, adult profiles too, or everyone. It’s the <code>statsViewers</code> setting in the API, with <code>admins</code>, <code>adults</code> or <code>everyone</code>.</p>
 <p>Anyone it lets in sees only part of it:</p>
-<div class="table-wrap" tabindex="0" role="group" aria-label="Table"><table><thead><tr><th></th><th>Administrator</th><th>Anyone else allowed</th></tr></thead><tbody><tr><td><strong>The machine</strong>, its history, this server, modules</td><td>Yes</td><td>No</td></tr><tr><td><strong>Streams and game sessions</strong></td><td>Everyone’s</td><td>Only their own</td></tr><tr><td><strong>Libraries, codecs and resolutions</strong></td><td>All</td><td>Only libraries they can see</td></tr><tr><td><strong>Most watched</strong></td><td>Across everyone</td><td>Only what they watched</td></tr><tr><td><strong>Duplicates, savings, scan times, database and cache sizes, log counts, bandwidth by person, peak streams</strong></td><td>Yes</td><td>No</td></tr></tbody></table></div>
+<div class="table-wrap doc-table" tabindex="0" role="group" aria-label="Table"><table role="table"><thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col"></th><th role="columnheader" scope="col">Administrator</th><th role="columnheader" scope="col">Anyone else allowed</th></tr></thead><tbody role="rowgroup"><tr role="row"><td role="cell"><strong>The machine</strong>, its history, this server, modules</td><td role="cell" data-label="Administrator">Yes</td><td role="cell" data-label="Anyone else allowed">No</td></tr><tr role="row"><td role="cell"><strong>Streams and game sessions</strong></td><td role="cell" data-label="Administrator">Everyone’s</td><td role="cell" data-label="Anyone else allowed">Only their own</td></tr><tr role="row"><td role="cell"><strong>Libraries, codecs and resolutions</strong></td><td role="cell" data-label="Administrator">All</td><td role="cell" data-label="Anyone else allowed">Only libraries they can see</td></tr><tr role="row"><td role="cell"><strong>Most watched</strong></td><td role="cell" data-label="Administrator">Across everyone</td><td role="cell" data-label="Anyone else allowed">Only what they watched</td></tr><tr role="row"><td role="cell"><strong>Duplicates, savings, scan times, database and cache sizes, log counts, bandwidth by person, peak streams</strong></td><td role="cell" data-label="Administrator">Yes</td><td role="cell" data-label="Anyone else allowed">No</td></tr></tbody></table></div>
 <p>There’s no empty frame for what isn’t theirs, and every preset still works. Someone who isn’t allowed at all gets a message saying so.</p>
 <h2 id="what-each-system-can-show">What each system can show<a class="h-anchor" href="#what-each-system-can-show" aria-hidden="true" tabindex="-1">#</a></h2>
 <p>What a system can’t provide says why on the screen.</p>
@@ -219,7 +145,7 @@
 <h2 id="for-developers">For developers<a class="h-anchor" href="#for-developers" aria-hidden="true" tabindex="-1">#</a></h2>
 <p>The numbers are the server’s, so any app can use them. WittyStats is the screen, in its own repository, and asks only for the sections of widgets on the layout, only while the page is showing. Paths below are relative to <code>/api/v1</code>.</p>
 <h3 id="the-api">The API<a class="h-anchor" href="#the-api" aria-hidden="true" tabindex="-1">#</a></h3>
-<div class="table-wrap" tabindex="0" role="group" aria-label="Table"><table><thead><tr><th>Route</th><th>What it gives</th></tr></thead><tbody><tr><td><code>GET /system/metrics</code></td><td><code>access</code>; <code>sections</code>: what can be shown here, each with <code>available</code> and, if not, <code>why</code>; <code>series</code> and <code>ranges</code> for the history; <code>everySec</code>. Always answered</td></tr><tr><td><code>GET /system/metrics/stream?sections=cpu,memory</code></td><td>Server-sent events: <code>event: sample</code> every two seconds with <code>MetricsNow</code>, for as long as it’s open. Read it as in <a href="/docs/tasks/#the-api">Background tasks</a>. <strong>This is what starts the sampler, so close it when it isn’t on screen.</strong> At most 16 per account</td></tr><tr><td><code>GET /system/metrics/now?sections=</code></td><td>One <code>MetricsNow</code>, for an app that wants a number now and then. Takes about a quarter of a second if nobody is watching, as a speed needs two readings</td></tr><tr><td><code>GET /system/metrics/history?range=1h&amp;series=cpu,memory</code></td><td><code>History</code>: <code>times</code>, and <code>series</code> by name. <code>peak</code> too when each point stands for several readings. Admins only</td></tr><tr><td><code>GET /system/metrics/report</code></td><td><code>MetricsReport</code>: everything that takes a look through the database. Made only when asked and kept for a minute. <code>?fresh=1</code> skips the wait</td></tr><tr><td><code>GET /system/metrics/drives</code></td><td>Each disk’s health, where the system will say, or <code>note</code> saying why not. Admins only, and kept for ten minutes: on Windows, asking starts PowerShell, and the first answer can take seconds</td></tr></tbody></table></div>
+<div class="table-wrap doc-table" tabindex="0" role="group" aria-label="Table"><table role="table"><thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">Route</th><th role="columnheader" scope="col">What it gives</th></tr></thead><tbody role="rowgroup"><tr role="row"><td role="cell"><code>GET /system/metrics</code></td><td role="cell" data-label="What it gives"><code>access</code>; <code>sections</code>: what can be shown here, each with <code>available</code> and, if not, <code>why</code>; <code>series</code> and <code>ranges</code> for the history; <code>everySec</code>. Always answered</td></tr><tr role="row"><td role="cell"><code>GET /system/metrics/stream?sections=cpu,memory</code></td><td role="cell" data-label="What it gives">Server-sent events: <code>event: sample</code> every two seconds with <code>MetricsNow</code>, for as long as it’s open. Read it as in <a href="/docs/tasks/#the-api">Background tasks</a>. <strong>This is what starts the sampler, so close it when it isn’t on screen.</strong> At most 16 per account</td></tr><tr role="row"><td role="cell"><code>GET /system/metrics/now?sections=</code></td><td role="cell" data-label="What it gives">One <code>MetricsNow</code>, for an app that wants a number now and then. Takes about a quarter of a second if nobody is watching, as a speed needs two readings</td></tr><tr role="row"><td role="cell"><code>GET /system/metrics/history?range=1h&amp;series=cpu,memory</code></td><td role="cell" data-label="What it gives"><code>History</code>: <code>times</code>, and <code>series</code> by name. <code>peak</code> too when each point stands for several readings. Admins only</td></tr><tr role="row"><td role="cell"><code>GET /system/metrics/report</code></td><td role="cell" data-label="What it gives"><code>MetricsReport</code>: everything that takes a look through the database. Made only when asked and kept for a minute. <code>?fresh=1</code> skips the wait</td></tr><tr role="row"><td role="cell"><code>GET /system/metrics/drives</code></td><td role="cell" data-label="What it gives">Each disk’s health, where the system will say, or <code>note</code> saying why not. Admins only, and kept for ten minutes: on Windows, asking starts PowerShell, and the first answer can take seconds</td></tr></tbody></table></div>
 <p><code>statsViewers</code> is enforced by the server, and a client follows <code>access</code> in <code>GET /system/metrics</code>. No answer holds a file path, except <code>volumes[].mount</code> for administrators, which is where a disk is mounted.</p>
 <p><strong>Sections:</strong> <code>server</code>, <code>cpu</code>, <code>temperature</code>, <code>memory</code>, <code>gpu</code>, <code>disks</code>, <code>diskio</code>, <code>network</code>, <code>process</code>, <code>modules</code>, <code>streams</code>, <code>games</code>, <code>libraries</code>, <code>logs</code>. Leaving out <code>sections</code> gives all this account may have. A section a system can’t provide is left out of the answer rather than sent as zero, so check before showing it. Lists with nothing in them, such as <code>streams</code> with nobody watching, are left out too. The fields are in <code>docs/openapi.json</code>.</p>
 <p><strong>Ranges:</strong> <code>15m</code>, <code>1h</code>, <code>6h</code>, <code>24h</code>, <code>7d</code>, <code>30d</code>, <code>90d</code>. At most 240 points come back. Up to ten minutes uses the two-second samples if someone has been watching, up to a day the minute samples, and longer the hourly rows.</p>
@@ -229,15 +155,12 @@
 <hr>
 <p>&lt;sub&gt;WittyMediaServer documentation&lt;/sub&gt;</p>
     </div>
-    <nav class="doc-pager" aria-label="Previous and next guides">
-      <a class="card prev" href="/docs/tasks/" rel="prev"><span class="label"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>Previous</span><strong>Background tasks</strong></a>
-      <a class="card next" href="/docs/logging/" rel="next"><span class="label">Next<svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span><strong>Logs</strong></a>
-    </nav>
+    
     <p class="doc-foot muted">Made from <a href="https://github.com/wittywilla/WittyMediaServer/blob/alpha/docs/STATS.md" rel="noopener">docs/STATS.md</a> in the server’s repository. <a href="https://github.com/wittywilla/WittyMediaServer/edit/alpha/docs/STATS.md" rel="noopener">Suggest a change</a> or <a href="https://github.com/wittywilla/WittyMediaServer/issues" rel="noopener">tell us what’s unclear</a>.</p>
   </article>
   <aside class="doc-toc" aria-labelledby="toc-title">
     <h2 id="toc-title">On this page</h2>
-    <nav aria-label="On this page"><ol><li><a href="#what-it-needs">What it needs</a></li><li><a href="#what-it-shows">What it shows</a></li><li><a href="#customising-the-layout">Customizing the layout</a></li><li><a href="#resetting-the-layout">Resetting the layout</a></li><li><a href="#who-may-see-it">Who may see it</a></li><li><a href="#what-each-system-can-show">What each system can show</a></li><li><a href="#what-it-costs-your-server">What it costs your server</a></li><li><a href="#for-developers">For developers</a></li></ol></nav>
+    <nav aria-label="On this page" data-toc><ol><li><a href="#what-it-needs">What it needs</a></li><li><a href="#what-it-shows">What it shows</a></li><li><a href="#customising-the-layout">Customizing the layout</a></li><li><a href="#resetting-the-layout">Resetting the layout</a></li><li><a href="#who-may-see-it">Who may see it</a></li><li><a href="#what-each-system-can-show">What each system can show</a></li><li><a href="#what-it-costs-your-server">What it costs your server</a></li><li><a href="#for-developers">For developers</a></li></ol></nav>
   </aside>
 </div>
 </main>
