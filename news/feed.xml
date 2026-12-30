@@ -5,8 +5,15 @@
   <link href="https://wittymediaserver.com/news/feed.xml" rel="self"/>
   <link href="https://wittymediaserver.com/news/"/>
   <id>https://wittymediaserver.com/news/</id>
-  <updated>2026-12-30T18:06:56.000Z</updated>
+  <updated>2026-12-30T20:22:25.000Z</updated>
   <author><name>WittyWilla</name></author>
+  <entry>
+    <title>WittyMediaRenamer 2026.12.30-testing.10</title>
+    <link href="https://wittymediaserver.com/download/renamer/testing/#v-wittymediarenamer-build-2026-12-30-testing-10"/>
+    <id>https://wittymediaserver.com/news/release/WittyMediaRenamer/build-2026.12.30-testing.10/</id>
+    <updated>2026-12-30T20:22:25.000Z</updated>
+    <summary>An early testing build. Try it on copies of your files first.</summary>
+  </entry>
   <entry>
     <title>WittyMediaRenamer 2026.12.30-testing.9</title>
     <link href="https://wittymediaserver.com/download/renamer/testing/#v-wittymediarenamer-build-2026-12-30-testing-9"/>
@@ -279,12 +286,5 @@
     <id>https://wittymediaserver.com/news/your-server-from-anywhere/</id>
     <updated>2026-11-11T00:00:00.000Z</updated>
     <summary>WittyMediaServer 0.8.0-alpha brings peer-to-peer connections. The apps reach your server from anywhere, with no port forwarding, no rented server and no account, encrypted to your server&#39;s key and open only to devices you approved.</summary>
-  </entry>
-  <entry>
-    <title>WittyReader, for books on your own device</title>
-    <link href="https://wittymediaserver.com/news/wittyreader-first-release/"/>
-    <id>https://wittymediaserver.com/news/wittyreader-first-release/</id>
-    <updated>2026-11-02T00:00:00.000Z</updated>
-    <summary>Read and annotate books, PDFs and comics with no server and nothing uploaded. Its first release has installers for Windows, macOS and Linux.</summary>
   </entry>
 </feed>
