@@ -96,7 +96,7 @@ That is fair use under US copyright law, which names news reporting and criticis
 Ampchor's old home page, with Pro and Patreon at the top.
 :::
 
-:::more Who owns what: the home page
+:::more Copyrighted content and IP Ampchor took to sell its app: the home page
 - *The Lion King* (1994), the poster in the middle, Disney logo and all: **Walt Disney Pictures**.
 - *The Handmaid's Tale*, its key art: **Hulu**, made by **MGM Television**.
 - *Beetlejuice*, the animated series: **Nelvana** and **The Geffen Film Company**, for **Warner Bros.**
@@ -111,7 +111,7 @@ Ampchor's old home page, with Pro and Patreon at the top.
 Ampchor's old "What media does Ampchor support?" section.
 :::
 
-:::more Who owns what: kinds of media
+:::more Copyrighted content and IP Ampchor took to sell its app: kinds of media
 - *Super Mario All-Stars*, its box art: **Nintendo**.
 - Rihanna's *Anti*, the album cover: **Westbury Road** and **Roc Nation**.
 - Fleetwood Mac's *Fleetwood Mac* (1975), the deluxe edition's cover: **Reprise Records**.
@@ -125,7 +125,7 @@ Ampchor's old "What media does Ampchor support?" section.
 Ampchor's old "Where can I use Ampchor?" section: the app on a computer, a phone and a TV.
 :::
 
-:::more Who owns what: devices
+:::more Copyrighted content and IP Ampchor took to sell its app: devices
 - On the computer, the poster of *Dune: Part Two*: **Legendary Pictures** and **Warner Bros.**
 - In the row of films beneath it: *Halloweentown II* (**Disney Channel**), two *Harry Potter* films (**Warner Bros.**), *Casino* (**Universal Pictures**), *102 Dalmatians* (**Walt Disney Pictures**), *The Hunger Games: Mockingjay* (**Lionsgate**), *A Kid in King Arthur's Court* (**Walt Disney Pictures**), *The Notebook* (**New Line Cinema**) and *Gremlins 2: The New Batch* (**Warner Bros.**).
 - On the phone, Fleetwood Mac again (**Reprise Records**) and The Rolling Stones' *England's Newest Hit Makers* (**London Records**, now **ABKCO**).
@@ -137,7 +137,7 @@ Ampchor's old "Where can I use Ampchor?" section: the app on a computer, a phone
 Ampchor's old AmpTV page: its live-TV guide, with series named and real episode titles.
 :::
 
-:::more Who owns what: the AmpTV page
+:::more Copyrighted content and IP Ampchor took to sell its app: the AmpTV page
 - *The Boys*, a frame from the series with its subtitles on: **Amazon Prime Video**, made by **Sony Pictures Television**.
 - *Game of Thrones*, on the guide and playing on the phone: **HBO**.
 - *The Handmaid's Tale*: **Hulu**.
@@ -188,7 +188,7 @@ The same website showed AmpTV, Ampchor's live-TV feature, on a television. Three
 Ampchor's old "On your TV" section.
 :::
 
-:::more Who owns what: the TV guide
+:::more Copyrighted content and IP Ampchor took to sell its app: the TV guide
 - The **Fox**, **AMC** and **FX** logos, with *Beetlejuice*, *The Walking Dead* and *Pose* on now.
 - *House*: **Universal Television**, for **Fox**.
 - *Stan & Ollie*: **Entertainment One** and **BBC Films**.
