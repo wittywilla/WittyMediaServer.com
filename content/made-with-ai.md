@@ -18,11 +18,11 @@ That counts only the changes that carry an AI's name. Don't take the rest as wri
 - Pictures | Some news pictures are made with AI. Each one says so, and names the model.
 :::
 
-Most of this was done with **Claude**, made by Anthropic. The project is [moving to ChatGPT](/news/moving-from-claude-to-chatgpt/), made by OpenAI.
+Most of this was done with **Claude**, made by Anthropic. We're [moving to ChatGPT](/news/moving-from-claude-to-chatgpt/), made by OpenAI.
 
 ## What a person does
 
-**Wilhelmina “Willow” Poortenga**, known online as **WittyWilla**, runs the project. They decide what gets built, how it should look and work, and what gets released. When something is wrong, it's Willow's to answer for, not the AI's.
+I'm **Wilhelmina “Willow” Poortenga**, or **WittyWilla** online, and I run this project. I decide what gets built, how it should look and work, and what gets released. When something is wrong, that's mine to answer for, not the AI's.
 
 ## What that means for you
 
@@ -39,25 +39,63 @@ AI can write code that looks right and isn't. Don't assume that a person has rea
 
 ## Why use it at all?
 
-This project is an experiment. Willow is a college student, and is learning these tools for classes and for future work. They also have serious problems with the AI industry, and wrote about both:
+This project is an experiment. I'm a college student, and I'm learning these tools for my classes and for future work. I also have serious problems with the AI industry, and I wrote about both:
 
 [Why I hate AI, yet I still use it](/news/why-i-hate-ai-yet-i-still-use-it/)
 
-## Rather not use it?
+## Rather not use AI?
 
-That's a fair choice, and we'd rather you made it knowing the facts. You don't have to give up on hosting your own media, either. These projects are free, open source and well worth your time:
+That's a fair choice, and we'd rather you made it knowing the facts. You don't have to give up on hosting your own media, either. These projects are well worth your time.
+
+:::note Do your own research on their AI use
+Any of these projects may use AI in ways we don't know about, and we can't verify how much they've used lately. If you want to avoid AI, please do your due diligence before you pick one: read its contribution rules, look at its recent changes, or ask the people who make it.
+:::
+
+- **Free** means free and open source.
+- **Free, with paid extras** means that you can start for nothing, and some features cost money.
+- **Paid** means that you need to buy it or subscribe.
+
+### Movies, shows and live TV
 
 :::cards two
-- [Jellyfin](https://jellyfin.org/) | Movies, shows, music and live TV. The closest to what WittyMediaServer does.
-- [Kodi](https://kodi.tv/) | A media center for the computer or box at your TV.
-- [Navidrome](https://www.navidrome.org/) | Your music collection, streamed anywhere.
-- [Audiobookshelf](https://audiobookshelf.org/) | Audiobooks and podcasts.
-- [Kavita](https://www.kavitareader.com/) | Books, comics and manga.
-- [Immich](https://immich.app/) | Photos and home videos.
+- [Jellyfin](https://jellyfin.org/) | **Free.** Movies, shows, music and live TV. The closest to what WittyMediaServer does.
+- [Plex](https://www.plex.tv/) | **Free, with paid extras.** The best-known media server, with apps for almost everything. Plex Pass adds more, such as watching away from home.
+- [Emby](https://emby.media/) | **Free, with paid extras.** Movies, shows, music and live TV. Emby Premiere unlocks the rest.
+- [Kodi](https://kodi.tv/) | **Free.** A media center for the computer or box at your TV. It doesn't need a server.
+- [Infuse](https://firecore.com/infuse) | **Free, with paid extras.** A polished player for Apple devices.
+- [Tvheadend](https://tvheadend.org/) | **Free.** Live TV and recording from an antenna, cable or satellite, on Linux.
 :::
 
-:::note We can't vouch for their use of AI
-Willow can't verify how much AI these projects use lately. If that matters to you, ask them or check their contribution rules.
+### Music
+
+:::cards two
+- [Navidrome](https://www.navidrome.org/) | **Free.** Your own music collection, streamed to your devices.
+- [Music Assistant](https://music-assistant.io/) | **Free.** Brings your music and streaming services to the speakers around your home.
+- [Roon](https://roon.app/) | **Paid.** A music player and library for people who care about sound, with a free trial.
 :::
 
-**We strongly encourage you to use them anyway.** Try them, tell your friends, and support the people who make them. More people running their own media is good for everyone, whichever server they pick.
+### Books, comics and audiobooks
+
+:::cards two
+- [Audiobookshelf](https://audiobookshelf.org/) | **Free.** Audiobooks and podcasts.
+- [Kavita](https://www.kavitareader.com/) | **Free.** Books, comics and manga.
+- [Komga](https://komga.org/) | **Free.** Comics, manga, magazines and ebooks.
+- [calibre](https://calibre-ebook.com/) | **Free.** Organizes and converts your ebooks on your computer.
+:::
+
+### Games
+
+:::cards two
+- [RetroArch](https://www.retroarch.com/) | **Free.** Plays classic games from many consoles in one app.
+- [RomM](https://romm.app/) | **Free.** Organizes your game collection on your own server, and plays it in a browser.
+:::
+
+### Photos
+
+:::cards two
+- [Immich](https://immich.app/) | **Free.** Backs up and organizes your photos and videos. Its smart search uses machine learning on your own server, and you can turn it off.
+:::
+
+**We strongly encourage you to use these projects.** Try them, tell your friends, and support the people who make them. More people running their own media is good for everyone, whichever server they pick.
+
+None of these projects is connected to WittyMediaServer, and nobody paid to be on this list. Prices and features change, so check their websites.

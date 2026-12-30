@@ -15,9 +15,9 @@ Anthropic put hidden code in its apps that collected information about people's 
 
 ChatGPT isn't a clean choice either. This article covers both.
 
-## A word from Willow {#a-word-from-wittywilla}
+## Why this is personal {#a-word-from-wittywilla}
 
-*Wilhelmina “Willow” Poortenga makes WittyMediaServer, and goes by WittyWilla online.*
+I'm Wilhelmina “Willow” Poortenga, or WittyWilla online, and I make WittyMediaServer.
 
 I didn't consent to this. My security and my privacy were violated in more than one way: by code hidden in an app I trusted, by a scanner that could look through my computer, and by not being told about any of it.
 
@@ -65,7 +65,7 @@ Whatever word you choose, an app examined people's computers in secret and witho
 
 ## Neither company is clean
 
-*This part is Willow's own view, with sources.*
+*This part is my own opinion, with sources.*
 
 Leaving Anthropic doesn't mean I trust OpenAI. I have moral problems with both, and so do a lot of people.
 
@@ -100,7 +100,7 @@ A few very rich people are deciding how this technology changes everyone else's 
 
 ## Why I hate AI, yet I still use it
 
-*Also Willow's own view. It's [an article of its own](/news/why-i-hate-ai-yet-i-still-use-it/) too, if you'd like to share only this part.*
+*Also my own opinion. It's [an article of its own](/news/why-i-hate-ai-yet-i-still-use-it/) too, if you'd like to share only this part.*
 
 {{article: why-i-hate-ai-yet-i-still-use-it}}
 
