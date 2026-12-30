@@ -531,6 +531,23 @@ ul.ticks .i { color: var(--ok); margin-top: 4px; }
 .news-cards .card .art img { position: absolute; left: 74%; top: 56%; width: clamp(56px, 16%, 104px); height: auto; aspect-ratio: 1; transform: translate(-50%, -50%); border: 0; background: none; filter: drop-shadow(0 10px 30px rgb(var(--accent-rgb) / .45)); }
 .news-cards .card .body { display: grid; gap: var(--sp-2); padding: var(--sp-5) var(--sp-6) var(--sp-6); }
 .news-cards .card .when { display: flex; gap: 8px; align-items: center; font-size: var(--text-sm); color: var(--fg-3); }
+.entry[hidden] { display: none; }
+.rel-bar { display: flex; align-items: center; justify-content: space-between; gap: var(--sp-3); margin-bottom: var(--sp-3); }
+.rel-bar h3 { margin: 0; font-size: var(--text-lg); }
+.rel-choose { position: relative; }
+.rel-choose summary { display: inline-flex; align-items: center; gap: 8px; min-height: 40px; padding: 0 14px; border: 1px solid var(--border-strong); border-radius: 999px; background: var(--bg-2); color: var(--fg); font-size: var(--text-sm); font-weight: 600; cursor: pointer; list-style: none; }
+.rel-choose summary::-webkit-details-marker { display: none; }
+.rel-choose summary:hover, .rel-choose[open] summary { background: var(--bg-3); }
+.rel-choose summary .i { width: 16px; height: 16px; }
+.rel-choose.chosen summary::after { content: ""; width: 7px; height: 7px; border-radius: 50%; background: var(--accent); }
+.rel-menu { position: absolute; right: 0; top: calc(100% + 8px); z-index: 20; display: grid; grid-template-columns: 1fr auto; gap: var(--sp-3) var(--sp-6, 1.5rem); width: min(400px, calc(100vw - 40px)); padding: 18px; border: 1px solid var(--border-strong); border-radius: var(--r-lg); background: var(--bg-2); box-shadow: 0 18px 50px rgb(0 0 0 / .28); text-align: left; }
+.rel-menu fieldset { margin: 0; padding: 0; border: 0; min-width: 0; }
+.rel-menu legend { padding: 0 0 4px; color: var(--fg-3); font-size: var(--text-sm); font-weight: 600; }
+.rel-menu label { display: flex; align-items: center; gap: 9px; min-height: 34px; color: var(--fg); font-size: var(--text-sm); cursor: pointer; }
+.rel-menu input { width: 17px; height: 17px; margin: 0; accent-color: var(--accent); }
+.rel-foot { grid-column: 1 / -1; display: flex; align-items: center; justify-content: space-between; gap: 12px; padding-top: 10px; border-top: 1px solid var(--border); }
+.rel-foot button { min-height: 34px; padding: 0 6px; border: 0; background: none; color: var(--accent-text); font: inherit; font-size: var(--text-sm); font-weight: 600; cursor: pointer; }
+.rel-none { padding: var(--sp-4); border: 1px dashed var(--border-strong); border-radius: var(--r-lg); color: var(--fg-2); text-align: center; }
 .live-note { margin-top: var(--sp-4); font-size: var(--text-sm); color: var(--fg-3); min-height: 1.6em; }
 /* ---------- News: a masthead and section strip, a front page, and two full lists ---------- */
 .news-mast { padding: var(--sp-16) 0 0; }

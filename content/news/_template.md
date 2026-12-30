@@ -17,8 +17,10 @@ Then change the lines at the top:
 - **updated**: the day of a big rewrite, if there is one. It counts as the article's newest day.
 - **release**: the repository and tag it's about, or delete the line if it isn't about a release.
 - **image**: a picture from content/shots.json, such as home, dvd-menu or wittytv-guide, or delete the line.
-- **art**: a drawn picture of the article's own, instead of a screenshot: `images/news/art/<name>.webp` at 1600 by 900, with a `.jpg` beside it for link previews. Add **artAlt** (what it shows) and **artCredit** (whose logos or work it uses). `tools/news-art/art.html` draws ours.
+- **art**: a drawn picture of the article's own, instead of a screenshot: `images/news/art/<name>.webp` at 1600 by 900, with a `.jpg` beside it for link previews. Add **artAlt** (what it shows) **artCredit** (whose logos or work it uses), and **artAI** (the model that made it, such as `Claude Opus 5.6`) whenever AI did. `tools/news-art/art.html` draws ours.
 - **draft**: delete this line when it's ready. A draft isn't published.
 
 Write the article here, below the second line of dashes. **Bold**, *italic*, [links](https://example.com),
 lists and `code` all work. Plain and short, as in the server's own pages.
+
+To show another article inside this one, write `{{article: its-address}}` on a line of its own, under a heading.

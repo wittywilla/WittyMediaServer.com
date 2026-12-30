@@ -2,7 +2,7 @@
 <!-- SPDX-License-Identifier: AGPL-3.0-or-later
   Copyright (C) 2026 WittyWilla and contributors
   Draws the news pictures at 1600 x 900. Serve the site's folder and open
-  /tools/news-art/art.html#claude or #rust in a browser with no window.
+  /tools/news-art/art.html#claude, #rust, #ampchor or #hate-ai in a browser with no window.
   Every logo is drawn whole, in its own shape; everything else happens around it. -->
 <style>html,body{margin:0;background:#0f1116}canvas{display:block}</style><canvas id="c" width="1600" height="900"></canvas>
 <script type="module">
@@ -81,6 +81,101 @@ if (what === 'claude') {
   for (let i = 0; i < 2; i++) { const x = X + 52 + i * 34; g.strokeStyle = `rgb(255 255 255 / ${.3 + i * .32})`; g.beginPath(); g.moveTo(x, 428); g.lineTo(x + 21, 450); g.lineTo(x, 472); g.stroke() }
   g.save(); g.shadowColor = 'rgb(80 255 205 / .9)'; g.shadowBlur = 46; g.fillStyle = '#fff'; g.beginPath(); g.arc(X + Wd - r, 450, r - 11, 0, 7); g.fill(); g.restore()
   g.strokeStyle = '#0f9f7b'; g.lineWidth = 12; g.beginPath(); g.moveTo(X + Wd - r - 23, 451); g.lineTo(X + Wd - r - 6, 469); g.lineTo(X + Wd - r + 25, 432); g.stroke()
+} else if (what === 'ampchor') {
+  // An evidence board: 42 works by other people, one app in the middle, and a price tag.
+  const logo = await svg('ampchor.svg', 900)
+  g.fillStyle = '#17120f'; g.fillRect(0, 0, 1600, 900)
+  for (let i = 0; i < 9000; i++) { g.fillStyle = `rgb(${120 + R() * 60} ${80 + R() * 40} ${50 + R() * 30} / ${R() * .13})`; g.fillRect(R() * 1600, R() * 900, 1 + R() * 3, 1 + R() * 3) }
+  const spots = []
+  for (let r = 0; r < 4; r++) for (let c = 0; c < 11; c++) if (!(c === 5 && (r === 1 || r === 2))) spots.push([72 + c * 145.6 + N() * 9, 116 + r * 223 + N() * 9, N() * .13])
+  const inks = [[96, 60, 62], [52, 76, 98], [92, 78, 46], [58, 84, 70], [84, 58, 94], [100, 72, 54], [62, 66, 92]]
+  const W = 122, H = 184
+  spots.forEach(([x, y, a], n) => {
+    const c = inks[Math.floor(R() * inks.length)], kind = n % 6
+    g.save(); g.translate(x, y); g.rotate(a); g.shadowColor = 'rgb(0 0 0 / .7)'; g.shadowBlur = 16; g.shadowOffsetY = 7
+    g.fillStyle = '#d9d2c4'; g.fillRect(-W / 2, -H / 2, W, H); g.shadowColor = 'transparent'
+    g.beginPath(); g.rect(-W / 2 + 6, -H / 2 + 6, W - 12, H - 12); g.clip()
+    const f = g.createLinearGradient(0, -H / 2, 0, H / 2); f.addColorStop(0, `rgb(${c.map((v) => v * 1.35).join(' ')})`); f.addColorStop(1, `rgb(${c.map((v) => v * .42).join(' ')})`); g.fillStyle = f; g.fillRect(-W, -H, W * 2, H * 2)
+    g.fillStyle = 'rgb(255 255 255 / .2)'; g.strokeStyle = 'rgb(255 255 255 / .24)'; g.lineWidth = 4
+    if (kind === 0) { g.beginPath(); g.arc(14, -34, 24, 0, 7); g.fill(); g.fillStyle = 'rgb(0 0 0 / .4)'; g.beginPath(); g.moveTo(-61, 62); g.lineTo(-22, -6); g.lineTo(8, 36); g.lineTo(28, 10); g.lineTo(61, 62); g.lineTo(61, 92); g.lineTo(-61, 92); g.fill() }
+    if (kind === 1) { g.fillStyle = 'rgb(0 0 0 / .42)'; g.beginPath(); g.arc(0, -20, 25, 0, 7); g.fill(); g.beginPath(); g.ellipse(0, 70, 48, 58, 0, 0, 7); g.fill() }
+    if (kind === 2) for (const r of [44, 31, 18, 5]) { g.beginPath(); g.arc(0, -14, r, 0, 7); g.stroke() }
+    if (kind === 3) for (let k = -4; k <= 4; k++) { const h = 12 + R() * 62; g.fillRect(k * 11 - 3, -14 - h / 2, 6, h) }
+    if (kind === 4) { g.beginPath(); g.roundRect(-42, -34, 84, 50, 24); g.fill(); g.fillStyle = 'rgb(0 0 0 / .4)'; g.fillRect(-29, -13, 20, 6); g.fillRect(-22, -20, 6, 20); g.beginPath(); g.arc(18, -5, 5, 0, 7); g.arc(28, -15, 5, 0, 7); g.fill() }
+    if (kind === 5) { g.fillStyle = 'rgb(0 0 0 / .42)'; for (const [q, h] of [[-46, 60], [-28, 92], [-8, 72], [12, 108], [32, 66]]) g.fillRect(q, 92 - h, 17, h) }
+    g.fillStyle = 'rgb(255 255 255 / .3)'; g.fillRect(-38, 58, 76, 7); g.fillRect(-24, 70, 48, 5)
+    g.restore()
+    g.save(); g.translate(x, y); g.rotate(a - .2 + N() * .16); g.globalAlpha = .92; g.strokeStyle = g.fillStyle = '#e5443b'; g.lineWidth = 5; g.beginPath(); g.arc(0, 4, 33, 0, 7); g.stroke(); g.font = '800 44px Helvetica, Arial, sans-serif'; g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillText('C', 0, 6); g.restore()
+  })
+  g.fillStyle = 'rgb(12 8 12 / .74)'; g.fillRect(0, 0, 1600, 900)
+  const v = g.createRadialGradient(800, 420, 260, 800, 450, 960); v.addColorStop(0, 'rgb(5 3 6 / 0)'); v.addColorStop(1, 'rgb(5 3 6 / .7)'); g.fillStyle = v; g.fillRect(0, 0, 1600, 900)
+  glow(800, 400, 400, '225 40 40', .42)
+  const pen = '"Marker Felt", "Comic Sans MS", cursive', block = 'Impact, "Arial Narrow", sans-serif'
+  const say = (t, x, y, size, color = '#1b1512', face = pen, align = 'center') => { g.font = `${size}px ${face}`; g.fillStyle = color; g.textAlign = align; g.textBaseline = 'middle'; g.fillText(t, x, y); return g.measureText(t).width }
+  const string = (x, y) => { const t = Math.atan2(y - 370, x - 800), ex = 800 + Math.cos(t) * 170, ey = 370 + Math.sin(t) * 170; g.save(); g.shadowColor = 'rgb(0 0 0 / .8)'; g.shadowBlur = 6; g.shadowOffsetY = 5; g.strokeStyle = '#d62828'; g.lineWidth = 4; g.beginPath(); g.moveTo(x, y); g.quadraticCurveTo((x + ex) / 2, (y + ey) / 2 + 18, ex, ey); g.stroke(); g.restore() }
+  const note = (x, y, w, h, turn, color, draw) => {
+    g.save(); g.translate(x, y); g.rotate(turn); g.shadowColor = 'rgb(0 0 0 / .75)'; g.shadowBlur = 24; g.shadowOffsetY = 11; g.fillStyle = color; g.fillRect(-w / 2, -h / 2, w, h); g.shadowColor = 'transparent'
+    draw(); g.fillStyle = '#ff4b3f'; g.beginPath(); g.arc(0, -h / 2 + 13, 9, 0, 7); g.fill(); g.fillStyle = 'rgb(255 255 255 / .6)'; g.beginPath(); g.arc(-3, -h / 2 + 10, 3, 0, 7); g.fill(); g.restore()
+  }
+  string(262, 236); string(1338, 236)
+  // A lock with the key left in it: their private key, in a readable file.
+  note(262, 366, 280, 286, -.05, '#f6e27a', () => {
+    g.strokeStyle = '#59606e'; g.lineWidth = 21; g.lineCap = 'butt'; g.beginPath(); g.moveTo(-45, 4); g.lineTo(-45, -46); g.arc(0, -46, 45, Math.PI, 0); g.lineTo(45, 4); g.stroke()
+    g.fillStyle = '#23262f'; g.beginPath(); g.roundRect(-80, -8, 160, 128, 18); g.fill()
+    g.fillStyle = '#0b0d12'; g.beginPath(); g.arc(0, 40, 17, 0, 7); g.fill(); g.beginPath(); g.moveTo(-8, 48); g.lineTo(8, 48); g.lineTo(13, 84); g.lineTo(-13, 84); g.fill()
+    g.save(); g.translate(0, 40); g.rotate(.42); g.shadowColor = 'rgb(0 0 0 / .55)'; g.shadowBlur = 9; g.shadowOffsetY = 6
+    g.fillStyle = '#e0261c'; g.beginPath(); g.roundRect(-7, -9, 56, 18, 5); g.fill()
+    g.strokeStyle = '#e0261c'; g.lineWidth = 19; g.beginPath(); g.arc(72, 0, 27, 0, 7); g.stroke(); g.restore()
+  })
+  // The fingerprint it takes of your computer.
+  note(1338, 366, 280, 286, .05, '#f3efe6', () => {
+    // The fingerprint is Lucide's (ISC licence, lucide.dev).
+    const print = ["M12 10a2 2 0 0 0-2 2c0 1.02-.1 2.51-.26 4", "M14 13.12c0 2.38 0 6.38-1 8.88", "M17.29 21.02c.12-.6.43-2.3.5-3.02", "M2 12a10 10 0 0 1 18-6", "M2 16h.01", "M21.8 16c.2-2 .131-5.354 0-6", "M5 19.5C5.5 18 6 15 6 12a6 6 0 0 1 .34-2", "M8.65 22c.21-.66.45-1.32.57-2", "M9 6.8a6 6 0 0 1 9 5.2v2"]
+    g.fillStyle = '#2a2e39'; g.beginPath(); g.roundRect(-118, -104, 236, 176, 16); g.fill()
+    g.beginPath(); g.moveTo(-22, 72); g.lineTo(22, 72); g.lineTo(30, 108); g.lineTo(-30, 108); g.fill(); g.beginPath(); g.roundRect(-66, 104, 132, 14, 7); g.fill()
+    const lit = g.createRadialGradient(0, -20, 10, 0, -20, 130); lit.addColorStop(0, '#4a1519'); lit.addColorStop(1, '#0d0f15'); g.fillStyle = lit; g.beginPath(); g.roundRect(-106, -92, 212, 144, 7); g.fill()
+    g.save(); g.translate(-62, -82); g.scale(5.17, 5.17); g.strokeStyle = '#ff6a5e'; g.lineWidth = 1.7; g.lineCap = g.lineJoin = 'round'; for (const d of print) g.stroke(new Path2D(d)); g.restore()
+  })
+  // The cord, pulled out of the wall.
+  g.save(); g.lineCap = 'round'; g.shadowColor = 'rgb(0 0 0 / .8)'; g.shadowBlur = 12; g.shadowOffsetY = 8
+  g.strokeStyle = '#ece8ff'; g.lineWidth = 15; g.beginPath(); g.moveTo(735, 550); g.bezierCurveTo(735, 690, 520, 660, 520, 770); g.bezierCurveTo(520, 850, 610, 836, 668, 812); g.stroke()
+  g.translate(668, 812); g.rotate(-.24); g.fillStyle = '#ece8ff'; g.beginPath(); g.roundRect(-8, -30, 76, 60, 14); g.fill(); g.fillStyle = '#c9a24b'; g.fillRect(68, -19, 36, 9); g.fillRect(68, 10, 36, 9); g.restore()
+  g.save(); g.shadowColor = 'rgb(0 0 0 / .8)'; g.shadowBlur = 18; g.shadowOffsetY = 8; g.fillStyle = '#efeae0'; g.beginPath(); g.roundRect(858, 722, 112, 140, 14); g.fill(); g.shadowColor = 'transparent'; g.fillStyle = '#26201c'; g.fillRect(892, 762, 11, 34); g.fillRect(925, 762, 11, 34); g.beginPath(); g.arc(914, 824, 10, 0, 7); g.fill(); g.restore()
+  g.strokeStyle = '#ffd04a'; g.lineWidth = 6; g.lineCap = 'round'; for (const [x0, y0, x1, y1] of [[800, 748, 812, 722], [824, 764, 846, 748], [806, 812, 834, 822]]) { g.beginPath(); g.moveTo(x0, y0); g.lineTo(x1, y1); g.stroke() }
+  g.save(); g.shadowColor = 'rgb(0 0 0 / .95)'; g.shadowBlur = 56; g.shadowOffsetY = 18; put(logo, 800, 370, 390); g.restore()
+  // The price tag.
+  g.save(); g.translate(910, 572); g.rotate(-.09); g.scale(1.14, 1.14); g.shadowColor = 'rgb(0 0 0 / .85)'; g.shadowBlur = 28; g.shadowOffsetY = 12
+  g.fillStyle = '#ffd04a'; g.beginPath(); g.moveTo(-222, 0); g.lineTo(-170, -78); g.lineTo(196, -78); g.quadraticCurveTo(212, -78, 212, -62); g.lineTo(212, 62); g.quadraticCurveTo(212, 78, 196, 78); g.lineTo(-170, 78); g.closePath(); g.fill(); g.shadowColor = 'transparent'
+  g.fillStyle = '#17120f'; g.beginPath(); g.arc(-178, 0, 11, 0, 7); g.fill(); say('“FREE”*', 26, -20, 92, '#17120f', block); say('*until we don’t like you', 26, 50, 35, '#c4160d'); g.restore()
+} else if (what === 'hate-ai') {
+  const bg = g.createLinearGradient(0, 0, 0, 900); bg.addColorStop(0, '#0b0b10'); bg.addColorStop(1, '#17121a'); g.fillStyle = bg; g.fillRect(0, 0, 1600, 900)
+  glow(1090, 440, 620, '224 48 40', .4); glow(420, 420, 430, '120 100 255', .22)
+  const floor = g.createLinearGradient(0, 700, 0, 900); floor.addColorStop(0, '#221a22'); floor.addColorStop(1, '#0c0a0e'); g.fillStyle = floor; g.fillRect(0, 712, 1600, 188)
+  const shade = (x, y, w, h) => { g.save(); g.translate(x, y); g.scale(w, h); const f = g.createRadialGradient(0, 0, 0, 0, 0, 1); f.addColorStop(0, 'rgb(0 0 0 / .85)'); f.addColorStop(1, 'rgb(0 0 0 / 0)'); g.fillStyle = f; g.fillRect(-1, -1, 2, 2); g.restore() }
+  shade(1090, 742, 400, 52); shade(420, 744, 300, 30)
+  // The iron ball.
+  const X = 1090, Y = 430, S = 306, ball = g.createRadialGradient(X - 110, Y - 130, 20, X, Y, S); ball.addColorStop(0, '#6a6d7a'); ball.addColorStop(.35, '#363843'); ball.addColorStop(.8, '#17181f'); ball.addColorStop(1, '#0b0c10')
+  g.fillStyle = ball; g.beginPath(); g.arc(X, Y, S, 0, 7); g.fill()
+  g.save(); g.beginPath(); g.arc(X, Y, S, 0, 7); g.clip(); g.lineCap = g.lineJoin = 'round'
+  for (const [w, c, blur] of [[15, 'rgb(255 70 40 / .5)', 34], [6, '#ff5a3c', 16], [2.2, '#ffd9a8', 0]]) {
+    g.strokeStyle = c; g.lineWidth = w; g.shadowColor = '#ff4a2c'; g.shadowBlur = blur
+    for (const line of [[[250, -190], [196, -150], [208, -104], [150, -78]], [[196, -150], [140, -176], [112, -222]], [[-296, 70], [-236, 96], [-214, 150], [-150, 168], [-128, 226]], [[-214, 150], [-250, 196]], [[210, 236], [178, 186], [196, 146]]]) { g.beginPath(); line.forEach(([x, y], k) => k ? g.lineTo(X + x, Y + y) : g.moveTo(X + x, Y + y)); g.stroke() }
+  }
+  g.restore()
+  g.save(); g.font = '900 250px "Helvetica Neue", Arial, sans-serif'; g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillStyle = 'rgb(0 0 0 / .7)'; g.fillText('AI', X + 5, Y + 17); g.fillStyle = '#e9e6ee'; g.fillText('AI', X, Y + 10); g.restore()
+  // The chain, from the cap to the ball.
+  const at = (t) => { const a = [430, 560], b = [560, 790], c = [720, 760], d = [838, 612], u = 1 - t; return [0, 1].map((k) => u ** 3 * a[k] + 3 * u * u * t * b[k] + 3 * u * t * t * c[k] + t ** 3 * d[k]) }
+  const pts = [at(0)]; for (let t = 0; t <= 1; t += .001) { const p = at(t), l = pts[pts.length - 1]; if (Math.hypot(p[0] - l[0], p[1] - l[1]) >= 34) pts.push(p) }
+  for (let pass = 0; pass < 2; pass++) for (let k = pass; k < pts.length - 1; k += 2) {
+    const [p, q] = [pts[k], pts[k + 1]]; g.save(); g.translate((p[0] + q[0]) / 2, (p[1] + q[1]) / 2); g.rotate(Math.atan2(q[1] - p[1], q[0] - p[0])); g.shadowColor = 'rgb(0 0 0 / .8)'; g.shadowBlur = 8; g.shadowOffsetY = 5
+    const f = g.createLinearGradient(0, -16, 0, 16); f.addColorStop(0, '#c9ccd8'); f.addColorStop(1, '#646877'); g.strokeStyle = f; g.lineWidth = 9; g.beginPath(); pass ? g.roundRect(-25, -5, 50, 10, 5) : g.roundRect(-26, -14, 52, 28, 14); g.stroke(); g.restore()
+  }
+  // The graduation cap.
+  g.save(); g.shadowColor = 'rgb(0 0 0 / .8)'; g.shadowBlur = 34; g.shadowOffsetY = 18
+  g.fillStyle = '#332a78'; g.beginPath(); g.moveTo(278, 420); g.lineTo(278, 536); g.quadraticCurveTo(420, 622, 562, 536); g.lineTo(562, 420); g.fill()
+  const top = g.createLinearGradient(140, 280, 700, 520); top.addColorStop(0, '#8d7bff'); top.addColorStop(1, '#4f3fc4'); g.fillStyle = top; g.beginPath(); g.moveTo(420, 278); g.lineTo(716, 392); g.lineTo(420, 506); g.lineTo(124, 392); g.closePath(); g.fill(); g.restore()
+  g.strokeStyle = '#ffd04a'; g.lineWidth = 9; g.lineCap = 'round'; g.beginPath(); g.moveTo(420, 390); g.quadraticCurveTo(250, 404, 206, 442); g.lineTo(206, 548); g.stroke()
+  g.fillStyle = '#ffd04a'; g.beginPath(); g.ellipse(420, 390, 17, 9, 0, 0, 7); g.fill(); g.beginPath(); g.moveTo(195, 544); g.lineTo(217, 544); g.lineTo(230, 622); g.lineTo(182, 622); g.fill()
 } else {
   const B = '/images/brand/'
   const [a, m, ...k] = await Promise.all([svg('rust.svg', 800, '#f4f1ee'), svg(B + 'icon.svg', 800), ...['client', 'player', 'reader'].map((n) => svg(B + n + '.svg', 400))])

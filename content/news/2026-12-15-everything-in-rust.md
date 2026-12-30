@@ -5,6 +5,7 @@ date: 2026-12-15
 updated: 2026-12-26
 art: rust-and-witty
 artAlt: The Rust logo on the left, joined by a stream of light to the WittyMediaServer logo on the right, above the logos of WittyMediaClient, WittyMediaPlayer and WittyReader.
+artAI: Claude Opus 5.6
 artCredit: The Rust logo belongs to the [Rust Foundation](https://rustfoundation.org/policy/rust-trademark-policy) and is used under CC BY, shown here in a light color. The Rust Foundation is not affiliated with WittyMediaServer and doesn't endorse it.
 ---
 
