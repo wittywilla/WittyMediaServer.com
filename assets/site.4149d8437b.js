@@ -338,7 +338,7 @@ window.WMS_QUIPS = {"headline":{"first":"Right at home.","lines":["Right away, a
   const rootEl = document.documentElement
   // "Your version": the same setting as the download page's channels.
   for (const pick of $$('[data-version]')) {
-    const [, app = '', page] = /^\/download\/((?:reader|player|relay)\/)?(?:(stable|beta|alpha|nightly|testing)\/)?/.exec(location.pathname) || []
+    const [, app = '', page] = /^\/download\/((?:reader|player|renamer|relay)\/)?(?:(stable|beta|alpha|nightly|testing)\/)?/.exec(location.pathname) || []
     pick.value = page || rootEl.dataset.channel || 'testing'
     pick.addEventListener('change', () => {
       store.set('wms-site-channel', pick.value)
@@ -378,7 +378,7 @@ window.WMS_QUIPS = {"headline":{"first":"Right at home.","lines":["Right away, a
   if (orbits.length) {
     // Off the download pages, and on the chooser page, a pick stays put; on a download page it goes to that channel's page.
     const stays = !/^\/download\/./.test(location.pathname)
-    const page = /^\/download\/(?:(?:reader|player|relay)\/)?(stable|beta|alpha|nightly|testing)\//.exec(location.pathname)?.[1]
+    const page = /^\/download\/(?:(?:reader|player|renamer|relay)\/)?(stable|beta|alpha|nightly|testing)\//.exec(location.pathname)?.[1]
     const mark = (id) => {
       for (const o of orbits) {
         for (const d of $$('[data-orbit]', o)) {

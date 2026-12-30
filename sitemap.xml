@@ -59,6 +59,12 @@
   <url><loc>https://wittymediaserver.com/download/player/alpha/</loc></url>
   <url><loc>https://wittymediaserver.com/download/player/nightly/</loc></url>
   <url><loc>https://wittymediaserver.com/download/player/testing/</loc></url>
+  <url><loc>https://wittymediaserver.com/download/renamer/</loc></url>
+  <url><loc>https://wittymediaserver.com/download/renamer/stable/</loc></url>
+  <url><loc>https://wittymediaserver.com/download/renamer/beta/</loc></url>
+  <url><loc>https://wittymediaserver.com/download/renamer/alpha/</loc></url>
+  <url><loc>https://wittymediaserver.com/download/renamer/nightly/</loc></url>
+  <url><loc>https://wittymediaserver.com/download/renamer/testing/</loc></url>
   <url><loc>https://wittymediaserver.com/download/relay/</loc></url>
   <url><loc>https://wittymediaserver.com/download/relay/stable/</loc></url>
   <url><loc>https://wittymediaserver.com/download/relay/beta/</loc></url>
