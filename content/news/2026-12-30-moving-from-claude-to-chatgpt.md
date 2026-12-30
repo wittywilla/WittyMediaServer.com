@@ -15,7 +15,9 @@ Anthropic put hidden code in its apps that collected information about people's 
 
 ChatGPT isn't a clean choice either. This article covers both.
 
-## A word from WittyWilla
+## A word from Willow {#a-word-from-wittywilla}
+
+*Wilhelmina “Willow” Poortenga makes WittyMediaServer, and goes by WittyWilla online.*
 
 I didn't consent to this. My security and my privacy were violated in more than one way: by code hidden in an app I trusted, by a scanner that could look through my computer, and by not being told about any of it.
 
@@ -63,20 +65,13 @@ Whatever word you choose, an app examined people's computers in secret and witho
 
 ## Neither company is clean
 
-*This part is WittyWilla's own view, with sources.*
+*This part is Willow's own view, with sources.*
 
 Leaving Anthropic doesn't mean I trust OpenAI. I have moral problems with both, and so do a lot of people.
 
-### AI is destroying the environment
+### They're both wrecking the environment
 
-This is damage being done now, and it's growing fast.
-
-- **Power:** the world's data centers used about [448 terawatt-hours of electricity in 2025](https://www.eurekalert.org/news-releases/1130097), according to United Nations University scientists. Only ten countries used more. They expect 945 by 2030.
-- **Carbon and water:** that same year's use came with about [208 million tons of carbon dioxide and 1.2 trillion gallons of water](https://phys.org/news/2026-06-nation-sized-environmental-footprints-ai.html). AI's share of data center energy is expected to double, from 20% to 40%, by 2030.
-- **OpenAI:** the gas turbines at its [main data center in Abilene, Texas](https://www.kbtx.com/2026/07/09/planned-texas-data-centers-could-emit-more-greenhouse-gases-than-many-countries/) stand beside people's homes. Their permits allow more than 1.6 million tons of greenhouse gases a year, and were granted with no public input.
-- **Anthropic:** it agreed to use [all of the computing power at Colossus 1](https://www.cnbc.com/2026/05/06/anthropic-spacex-data-center-capacity.html) in Memphis. That site's owner ran dozens of gas turbines there without federal permits, saying it didn't need them, and people nearby have protested about the pollution.
-
-People who never asked for any of this breathe the air and share the water. **My project adds to that.** Learning from it doesn't cancel it out.
+Both companies run on data centers that burn gas beside people's homes. The damage is so big that it has [its own section below](#ai-is-destroying-the-environment), with the numbers.
 
 ### The people in charge
 
@@ -105,7 +100,7 @@ A few very rich people are deciding how this technology changes everyone else's 
 
 ## Why I hate AI, yet I still use it
 
-*Also WittyWilla's own view. It's [an article of its own](/news/why-i-hate-ai-yet-i-still-use-it/) too, if you'd like to share only this part.*
+*Also Willow's own view. It's [an article of its own](/news/why-i-hate-ai-yet-i-still-use-it/) too, if you'd like to share only this part.*
 
 {{article: why-i-hate-ai-yet-i-still-use-it}}
 

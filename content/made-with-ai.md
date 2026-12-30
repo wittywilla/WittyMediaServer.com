@@ -18,11 +18,11 @@ That counts only the changes that carry an AI's name. Don't take the rest as wri
 - Pictures | Some news pictures are made with AI. Each one says so, and names the model.
 :::
 
-Most of this was done with **Claude**, made by Anthropic. WittyWilla is [moving to ChatGPT](/news/moving-from-claude-to-chatgpt/), made by OpenAI.
+Most of this was done with **Claude**, made by Anthropic. The project is [moving to ChatGPT](/news/moving-from-claude-to-chatgpt/), made by OpenAI.
 
 ## What a person does
 
-**WittyWilla** runs the project. They decide what gets built, how it should look and work, and what gets released. When something is wrong, it's WittyWilla's to answer for, not the AI's.
+**Wilhelmina “Willow” Poortenga**, known online as **WittyWilla**, runs the project. They decide what gets built, how it should look and work, and what gets released. When something is wrong, it's Willow's to answer for, not the AI's.
 
 ## What that means for you
 
@@ -39,7 +39,7 @@ AI can write code that looks right and isn't. Don't assume that a person has rea
 
 ## Why use it at all?
 
-This project is an experiment. WittyWilla is a college student, and is learning these tools for classes and for future work. They also have serious problems with the AI industry, and wrote about both:
+This project is an experiment. Willow is a college student, and is learning these tools for classes and for future work. They also have serious problems with the AI industry, and wrote about both:
 
 [Why I hate AI, yet I still use it](/news/why-i-hate-ai-yet-i-still-use-it/)
 
