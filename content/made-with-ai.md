@@ -43,4 +43,21 @@ This project is an experiment. Willow is a college student, and is learning thes
 
 [Why I hate AI, yet I still use it](/news/why-i-hate-ai-yet-i-still-use-it/)
 
-If you'd rather not use software made this way, that's a fair choice. We'd rather you made it knowing the facts.
+## Rather not use it?
+
+That's a fair choice, and we'd rather you made it knowing the facts. You don't have to give up on hosting your own media, either. These projects are free, open source and well worth your time:
+
+:::cards two
+- [Jellyfin](https://jellyfin.org/) | Movies, shows, music and live TV. The closest to what WittyMediaServer does.
+- [Kodi](https://kodi.tv/) | A media center for the computer or box at your TV.
+- [Navidrome](https://www.navidrome.org/) | Your music collection, streamed anywhere.
+- [Audiobookshelf](https://audiobookshelf.org/) | Audiobooks and podcasts.
+- [Kavita](https://www.kavitareader.com/) | Books, comics and manga.
+- [Immich](https://immich.app/) | Photos and home videos.
+:::
+
+:::note We can't vouch for their use of AI
+Willow can't verify how much AI these projects use lately. If that matters to you, ask them or check their contribution rules.
+:::
+
+**We strongly encourage you to use them anyway.** Try them, tell your friends, and support the people who make them. More people running their own media is good for everyone, whichever server they pick.

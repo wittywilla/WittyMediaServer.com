@@ -35,8 +35,10 @@ const NEVER = ['UGxleA==', 'SmVsbHlmaW4=', 'QW1wQ2hvcg==', 'RW1ieQ=='].map((b) =
 // The Ampchor article may name all of them: it sets out what came before Ampchor.
 const NAMED_IN = Object.fromEntries(NEVER.map((name) => [name, 'content/news/2026-12-10-about-ampchor.md']))
 // Two more articles say why we wrote that one, so they may name Ampchor, and only Ampchor.
-const ALSO = { [NEVER[2]]: ['content/news/2026-12-30-hate-ai.md', 'content/news/2026-12-30-moving-from-claude-to-chatgpt.md'] }
-const ALSO_PAGES = { [NEVER[2]]: ['news/why-i-hate-ai-yet-i-still-use-it/index.html', 'news/moving-from-claude-to-chatgpt/index.html'] }
+const ALSO = { [NEVER[2]]: ['content/news/2026-12-30-hate-ai.md', 'content/news/2026-12-30-moving-from-claude-to-chatgpt.md'],
+  // Recommended to people who would rather not use software made with AI.
+  [NEVER[1]]: ['content/made-with-ai.md'] }
+const ALSO_PAGES = { [NEVER[2]]: ['news/why-i-hate-ai-yet-i-still-use-it/index.html', 'news/moving-from-claude-to-chatgpt/index.html'], [NEVER[1]]: ['made-with-ai/index.html'] }
 const plain = (t) => t.replace(/&#39;|&apos;|[‘’]/g, "'").replace(/&quot;|[“”]/g, '"').replace(/&amp;/g, '&').replace(/\s+/g, ' ')
 
 // How we spell things. Checked in what we write (content/ and lib/), not in
