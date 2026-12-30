@@ -24,13 +24,14 @@
     },
     {
       "icon": "check",
-      "short": "Our own work. The commit history has receipts",
-      "title": "Our own work, with receipts",
-      "line": "When you can build it better, you don’t borrow anyone’s homework.",
-      "text": "Every line of WittyMediaServer’s own code was written for WittyMediaServer, and its whole history is public: every change, with its date, its author and what came before it. When you know how to build something better, you don’t need to borrow anyone’s homework. And when anyone wonders, the answer is a link, not a social media post.",
+      "short": "Built with heavy use of AI, and we tell you",
+      "title": "Built with AI, and we say so",
+      "anchor": "a-word-about-ai",
+      "line": "AI wrote most of the code. You should hear that from us, not work it out yourself.",
+      "text": "WittyMediaServer is built with heavy use of AI, and AI wrote most of the code. Its whole history is public: every change, with its date and who or what signed it. When anyone wonders, the answer is a link, not a social media post.",
       "link": {
-        "href": "https://github.com/wittywilla/WittyMediaServer/commits/master",
-        "label": "Every change, from the first commit"
+        "href": "/made-with-ai/",
+        "label": "How much, and what it means"
       }
     },
     {
@@ -86,7 +87,7 @@
       "short": "No borrowed logos, no imaginary friends in Hollywood",
       "title": "No borrowed fame",
       "line": "No studio logos, and no imaginary friends in Hollywood.",
-      "text": "No studio logos, no streaming-service artwork, and no winking hints at partnerships with media giants who’ve never heard of us. We aren’t “trusted by” anyone we haven’t met. We spend our evenings writing code, not threads. Just a media server, made by people who use one."
+      "text": "No studio logos, no streaming-service artwork, and no winking hints at partnerships with media giants who’ve never heard of us. We aren’t “trusted by” anyone we haven’t met. Just a media server, made by people who use one."
     },
     {
       "icon": "network",

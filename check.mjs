@@ -108,6 +108,8 @@ export function check({ root, out, d }) {
       const p = m[1]
       if (!exists(p)) err(`${where} links to ${p}, which isn't in the site`)
     }
+    // Every page says that AI was heavily used (AI_LINE in lib/layout.mjs). Pages that only send people on have no <main>.
+    if (html.includes('<main') && !html.includes('class="ai-line"')) err(`${where} doesn't say that the project is built with heavy use of AI`)
     for (const m of html.matchAll(/<img\b[^>]*>/g)) if (!/\salt="/.test(m[0])) err(`${where} has a picture with no description (alt)`)
     if (!/<title>[^<]+<\/title>/.test(html)) err(`${where} has no title`)
     if (!/<meta name="description" content="[^"]+"/.test(html)) warn(`${where} has no description`)

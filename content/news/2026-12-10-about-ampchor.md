@@ -532,7 +532,7 @@ Those teams have spent years building the things Ampchor now sells as new, and t
 
 Any one of them is a far better place for your money than Ampchor.
 
-#### A word about AI, because it matters here
+#### A word about AI, because it matters here {#a-word-about-ai}
 
 Look back at what's laid out above. A company less than five months old shipped a media server, a live-TV guide, game emulation, disc playback and apps for Mac, Windows, Linux and phones. In it:
 

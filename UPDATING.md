@@ -203,3 +203,7 @@ From then on, Hostinger deploys each new `live` by itself. The web app's dashboa
 From then on, each build that changes the site uploads it. To stop, delete the three secrets. If the **ftp** job fails with `Couldn't upload`, check the secrets for typos, and the folder in step 4.
 
 Only if SFTP isn't available at all, write the server as `ftp://address`. Plain FTP sends the password unencrypted, so avoid it if you can.
+
+## Made with AI
+
+Every page says at its top that the project is built with heavy use of AI, and the build refuses a page that doesn't. The line is `AI_LINE` in `lib/layout.mjs`; it leads to `/made-with-ai/`, whose words are in `content/made-with-ai.md`. When you change its figures, count again and change their date. A news picture made with AI names the model in its article's `artAI`.
