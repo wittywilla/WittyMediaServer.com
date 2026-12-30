@@ -38,6 +38,8 @@ const NAMED_IN = Object.fromEntries(NEVER.map((name) => [name, 'content/news/202
 const ALSO = { [NEVER[2]]: ['content/news/2026-12-30-hate-ai.md', 'content/news/2026-12-30-moving-from-claude-to-chatgpt.md'],
   // Recommended to people who would rather not use software made with AI.
   ...Object.fromEntries([0, 1, 3].map((i) => [NEVER[i], ['content/made-with-ai.md']])) }
+// The renamer's documentation says which players and servers its files are for.
+const COMPATIBLE = /(^|\/)docs\/wittymediarenamer\//
 const ALSO_PAGES = { [NEVER[2]]: ['news/why-i-hate-ai-yet-i-still-use-it/index.html', 'news/moving-from-claude-to-chatgpt/index.html'], ...Object.fromEntries([0, 1, 3].map((i) => [NEVER[i], ['made-with-ai/index.html']])) }
 const plain = (t) => t.replace(/&#39;|&apos;|[‘’]/g, "'").replace(/&quot;|[“”]/g, '"').replace(/&amp;/g, '&').replace(/\s+/g, ' ')
 
@@ -98,6 +100,7 @@ export function check({ root, out, d }) {
     const where = rel(f)
     const text = html.replace(/<script[\s\S]*?<\/script>/g, '').replace(/<[^>]+>/g, ' ')
     for (const name of NEVER) {
+      if (name !== NEVER[2] && COMPATIBLE.test(where)) continue
       if (ALSO_PAGES[name]?.some((p) => where.endsWith(`/${p}`) || where === p)) continue
       let seen = plain(text)
       for (const n of named.filter((n) => n.name === name)) {

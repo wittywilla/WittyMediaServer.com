@@ -202,7 +202,7 @@ async function build() {
 
   // ---- feed, sitemap and the files hosts look for ----
   write(path.join(OUT, 'news', 'feed.xml'), feed(d))
-  const listed = pages.filter((p) => !p.file)
+  const listed = pages.filter((p) => !p.file && !p.noindex)
   write(path.join(OUT, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${listed.map((p) => `  <url><loc>${esc(d.site.url + p.path)}</loc></url>`).join('\n')}\n</urlset>\n`)
   write(path.join(OUT, 'robots.txt'), `User-agent: *\nAllow: /\nSitemap: ${d.site.url}/sitemap.xml\n`)
   write(path.join(OUT, 'site.webmanifest'), JSON.stringify({ name: d.site.name, short_name: 'WittyMediaServer', start_url: '/', display: 'browser', background_color: '#0f1115', theme_color: '#0f1115', icons: [{ src: '/images/icon-192.png', sizes: '192x192', type: 'image/png' }, { src: '/images/icon-512.png', sizes: '512x512', type: 'image/png' }, { src: '/images/brand/icon-maskable-512.png', sizes: '512x512', type: 'image/png', purpose: 'maskable' }] }, null, 1))

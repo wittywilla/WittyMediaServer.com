@@ -204,6 +204,27 @@ From then on, each build that changes the site uploads it. To stop, delete the t
 
 Only if SFTP isn't available at all, write the server as `ftp://address`. Plain FTP sends the password unencrypted, so avoid it if you can.
 
+## The docs
+
+`/docs/` shows every app and module as an icon, and each has its own page below it. `content/docs-apps.json` is the list. One line is one app:
+
+| Field | What it is |
+|---|---|
+| `id`, `name`, `group`, `about`, `color` | Its address (`/docs/<id>/`), name, row, one sentence, and the color of its glow |
+| `repo` | Its repository. Its releases, for the version picker, come from there |
+| `manual` | The branches whose `README.md` is its overview, such as `["alpha", "testing"]`. Parts for builders (building, releasing, licence) are left out |
+| `docs` | More pages from its repository: `{"branch": "testing", "path": "docs/HOSTING.md"}` |
+| `guides` | The server's guides that are really about this app, by file name without `.md` |
+| `also` | Guides of another app that help here too. `next/discs` means the testing guide `discs` |
+| `next` | The testing guides (`content/docs-next`) that are its own |
+| `none` | There is nothing to read yet: the icon is grey, and this sentence is in the note that opens. Take it away once there is |
+
+Its icon is `images/docs-apps/<id>.svg` or, for a module in the catalog, the module's own.
+
+**Versions.** People pick a branch, then a release. Each branch's newest release has the full docs. An older one gets a page made from its own README, with links to its guides on GitHub. The build looks for Go code in each release. Go releases, and old ones in Testing, Nightly and Alpha, say by themselves that they won't be fixed and where to report a bug that is still there.
+
+The same documentation should come with each app. That is designed, not built: `DOCS-IN-APPS.md`.
+
 ## Made with AI
 
 Every page says at its top that the project is built with heavy use of AI, and the build refuses a page that doesn't. The line is `AI_LINE` in `lib/layout.mjs`; it leads to `/made-with-ai/`, whose words are in `content/made-with-ai.md`. When you change its figures, count again and change their date. A news picture made with AI names the model in its article's `artAI`.

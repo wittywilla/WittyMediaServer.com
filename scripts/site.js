@@ -345,30 +345,11 @@
       dispatchEvent(new Event('wms-version'))
     })
   }
-  // The docs version (lib/sections/docs-version.mjs): testing unless another was chosen. At /docs/ an
-  // address that points into one version's list shows that list, without changing what was chosen.
-  const docsPick = document.querySelector('[data-docs-pick]')
-  for (const a of $$('[data-docs-version]')) a.addEventListener('click', () => store.set('wms-docs-version', a.dataset.docsVersion))
-  const panels = document.querySelector('.docs-panels')
-  if (panels) {
-    const show = () => {
-      const target = location.hash.length > 1 ? document.getElementById(location.hash.slice(1)) : null
-      const id = target?.closest('[data-docs-panel]')?.dataset.docsPanel || (store.get('wms-docs-version') === 'release' ? 'release' : 'testing')
-      for (const p of $$('[data-docs-panel]', panels)) p.hidden = p.dataset.docsPanel !== id
-      if (docsPick) docsPick.value = docsPick.querySelector(`[data-id="${id}"]`).value
-      panels.dataset.shown = id
-      target?.scrollIntoView()
-    }
-    addEventListener('hashchange', show)
-    show()
-  }
-  if (docsPick) {
-    docsPick.addEventListener('change', () => {
-      store.set('wms-docs-version', docsPick.selectedOptions[0].dataset.id)
-      location.assign(docsPick.value)
-    })
-    // Coming back with the Back button shows the page's own version again.
-    if (!panels) addEventListener('pageshow', () => { docsPick.value = [...docsPick.options].find((o) => o.defaultSelected).value })
+  // The release of an app's docs (lib/docs-apps.mjs). Coming back with the Back button shows the page's own again.
+  const release = document.querySelector('[data-ver-release]')
+  if (release) {
+    release.addEventListener('change', () => location.assign(release.value))
+    addEventListener('pageshow', () => { release.value = [...release.options].find((o) => o.defaultSelected).value })
   }
   for (const a of $$('[data-channel-pick]')) a.addEventListener('click', () => store.set('wms-site-channel', a.dataset.channelPick || rootEl.dataset.recommended || null))
   // The release channel chooser: each dot sets the same setting as the header's.
