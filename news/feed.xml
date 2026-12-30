@@ -5,8 +5,15 @@
   <link href="https://wittymediaserver.com/news/feed.xml" rel="self"/>
   <link href="https://wittymediaserver.com/news/"/>
   <id>https://wittymediaserver.com/news/</id>
-  <updated>2026-12-30T05:27:37.000Z</updated>
+  <updated>2026-12-30T16:42:13.000Z</updated>
   <author><name>WittyWilla</name></author>
+  <entry>
+    <title>WittyMediaRenamer build-2026.12.30-testing.8</title>
+    <link href="https://wittymediaserver.com/download/renamer/testing/#v-wittymediarenamer-build-2026-12-30-testing-8"/>
+    <id>https://wittymediaserver.com/news/release/WittyMediaRenamer/build-2026.12.30-testing.8/</id>
+    <updated>2026-12-30T16:42:13.000Z</updated>
+    <summary>An early testing build. Try it on copies of your files first.</summary>
+  </entry>
   <entry>
     <title>WittyMediaRenamer build-2026.12.30-testing.7</title>
     <link href="https://wittymediaserver.com/download/renamer/testing/#v-wittymediarenamer-build-2026-12-30-testing-7"/>
@@ -279,12 +286,5 @@
     <id>https://wittymediaserver.com/news/windows-installer-update/</id>
     <updated>2026-11-02T00:00:00.000Z</updated>
     <summary>A fix for error 2613 when installing over an earlier version, and every Windows installer now tested that way before it&#39;s published.</summary>
-  </entry>
-  <entry>
-    <title>Modules of their own, with a signed store</title>
-    <link href="https://wittymediaserver.com/news/modules-and-the-store/"/>
-    <id>https://wittymediaserver.com/news/modules-and-the-store/</id>
-    <updated>2026-11-02T00:00:00.000Z</updated>
-    <summary>Every module moves out of the server into a project of its own, with a store to find them in. Real installers, help inside the app, and what to know before you update.</summary>
   </entry>
 </feed>
