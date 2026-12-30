@@ -195,7 +195,7 @@ async function build() {
     P.home(), P.server(), P.client(), P.player(), P.reader(), P.projects(),
     P.modulesPage(), ...d.modules.map(P.modulePage),
     P.newsPage(), P.newsArticlesPage(), ...d.news.map(P.articlePage), P.releasesMoved(), ...d.releases.map(P.releaseMoved),
-    P.downloadHub(), P.download(), ...CHANNELS.map((c) => P.download(c.id)), ...['reader', 'player', 'relay'].flatMap((k) => [P.appDownload(k), ...CHANNELS.map((c) => P.appDownload(k, c.id))]), P.gallery(), P.tryPage(), P.karaokePage(), P.notFound(),
+    P.downloadHub(), P.download(), ...CHANNELS.map((c) => P.download(c.id)), ...['reader', 'player', 'renamer', 'relay'].flatMap((k) => [P.appDownload(k), ...CHANNELS.map((c) => P.appDownload(k, c.id))]), P.gallery(), P.tryPage(), P.karaokePage(), P.notFound(),
     ...sections.flatMap((mod) => mod.pages ? mod.pages(d) : []),
   ]
   for (const p of pages) write(path.join(OUT, p.file || path.join(p.path, 'index.html')), p.html)

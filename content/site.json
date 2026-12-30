@@ -21,6 +21,7 @@
     "playerShort": "A desktop player for discs and files, with real DVD and Blu-ray menus. Windows only for now.",
     "reader": "Read and annotate books, PDFs and comics on your own device, with no server and nothing uploaded.",
     "readerShort": "A reader for books, PDFs and comics, with notes and a pen, on your own device.",
+    "renamer": "Names films, shows, anime, music, games, discs and videos properly, writes their metadata, finds subtitles, and puts every rename back if you want.",
     "relay": "A relay you run yourself in Docker, for when an app away from home can’t connect straight to your server. It passes on end-to-end encrypted traffic it can’t read.",
     "relayNext": "In progress: a relay for when an app away from home can’t connect straight to your server. It passes on end-to-end encrypted traffic it can’t read, and you add it to your server with one code.",
     "standalone": "Neither needs a server, and neither connects to one: they’re for files on the computer in front of you.",
@@ -42,6 +43,7 @@
     "client": "wittywilla/WittyMediaClient",
     "player": "wittywilla/WittyMediaPlayer",
     "reader": "wittywilla/WittyReader",
+    "renamer": "wittywilla/WittyMediaRenamer",
     "relay": "wittywilla/WittyRelay",
     "catalog": "wittywilla/WittyModuleCatalog",
     "website": "wittywilla/wittymediaserver.com"
