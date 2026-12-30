@@ -321,6 +321,7 @@ a.hub-part:focus-visible { outline: 3px solid var(--focus, var(--fg)); outline-o
 .product { display: flex; justify-content: center; align-items: center; gap: 8px; margin: 0; white-space: nowrap; }
 .role-head .product { font-size: clamp(1.1rem, 5.4vw, 1.5rem); }
 .app-logo { width: 28px; height: 28px; flex: none; }
+.app-card > .app-logo { width: 56px; height: 56px; }
 .page-head h1 .app-logo { width: 1em; height: 1em; display: inline-block; vertical-align: -.12em; margin-right: .3em; }
 .product-kind { margin: 0; font-weight: 700; color: var(--fg-2); }
 /* Small print and notes span the page's width. */
