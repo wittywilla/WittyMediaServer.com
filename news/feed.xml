@@ -43,6 +43,13 @@
     <summary>An early testing build. Try it on copies of your files first.</summary>
   </entry>
   <entry>
+    <title>Why we&#39;re moving from Claude to ChatGPT</title>
+    <link href="https://wittymediaserver.com/news/moving-from-claude-to-chatgpt/"/>
+    <id>https://wittymediaserver.com/news/moving-from-claude-to-chatgpt/</id>
+    <updated>2026-12-30T00:00:00.000Z</updated>
+    <summary>Anthropic hid a device scanner in its Claude apps, and nobody was asked for consent. It&#39;s a personal security and privacy violation, and the third such case this year. WittyMediaServer plans to move its AI work to ChatGPT.</summary>
+  </entry>
+  <entry>
     <title>WittyMediaServer 0.9.5-alpha</title>
     <link href="https://wittymediaserver.com/download/alpha/#v-wittymediaserver-v0-9-5-alpha"/>
     <id>https://wittymediaserver.com/news/release/WittyMediaServer/v0.9.5-alpha/</id>
@@ -279,12 +286,5 @@
     <id>https://wittymediaserver.com/news/modules-and-the-store/</id>
     <updated>2026-11-02T00:00:00.000Z</updated>
     <summary>Every module moves out of the server into a project of its own, with a store to find them in. Real installers, help inside the app, and what to know before you update.</summary>
-  </entry>
-  <entry>
-    <title>Better disc playback in Firefox</title>
-    <link href="https://wittymediaserver.com/news/firefox-disc-playback/"/>
-    <id>https://wittymediaserver.com/news/firefox-disc-playback/</id>
-    <updated>2026-11-02T00:00:00.000Z</updated>
-    <summary>DVD and Blu-ray pictures and menu buttons line up again in Firefox, including in the mini player.</summary>
   </entry>
 </feed>
