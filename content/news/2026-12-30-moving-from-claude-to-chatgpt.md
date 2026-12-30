@@ -2,6 +2,7 @@
 title: Why we're moving from Claude to ChatGPT
 summary: Anthropic hid a device scanner in its Claude apps and asked nobody for consent. WittyMediaServer plans to move its AI work to ChatGPT, and that isn't a clean choice either.
 date: 2026-12-30
+contents: true
 art: claude-to-chatgpt
 artAlt: On the left, the Claude logo sits in a dark red, cracked scene inside a surveillance target. On the right, the ChatGPT logo shines in bright green light. Between them, a switch has been flipped from red to green.
 artAI: Claude Opus 5.6

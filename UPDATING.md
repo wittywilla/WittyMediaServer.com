@@ -40,6 +40,7 @@ Either way, the **Actions** tab on GitHub shows the build running. When it has a
 
 1. In `content/news/`, copy `_template.md` to a new file named with the date and a few words, such as `2026-11-10-new-tv-guide.md`. The words after the date become its address: `/news/new-tv-guide/`.
 2. Change the lines at the top, delete `draft: true`, and write the article below the second line of dashes. The template explains each line.
+   For a longer article, `content/news/_guide.md` shows every block you can use, such as timelines and comparisons, and how to shape the text. To see them as they'll look, run `node build.mjs --offline --guide` and open `/news/article-guide/`.
 3. Commit it to `main`, as in [Make a change](#make-a-change).
 
 An article about a release links to it both ways: the release's page shows the article, and the article links to the release's notes and downloads.

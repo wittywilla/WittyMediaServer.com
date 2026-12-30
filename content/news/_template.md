@@ -24,3 +24,5 @@ Write the article here, below the second line of dashes. **Bold**, *italic*, [li
 lists and `code` all work. Plain and short, as in the server's own pages.
 
 To show another article inside this one, write `{{article: its-address}}` on a line of its own, under a heading.
+
+For a longer article, **`_guide.md`** shows every block you can use: a short version, figures, timelines, cards, comparisons, quotes and more. Add `contents: true` at the top for a list of its parts.

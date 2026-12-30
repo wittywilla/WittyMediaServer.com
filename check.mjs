@@ -34,6 +34,9 @@ const NEVER = ['UGxleA==', 'SmVsbHlmaW4=', 'QW1wQ2hvcg==', 'RW1ieQ=='].map((b) =
 // Every other page, and every other name, is still checked.
 // The Ampchor article may name all of them: it sets out what came before Ampchor.
 const NAMED_IN = Object.fromEntries(NEVER.map((name) => [name, 'content/news/2026-12-10-about-ampchor.md']))
+// Two more articles say why we wrote that one, so they may name Ampchor, and only Ampchor.
+const ALSO = { [NEVER[2]]: ['content/news/2026-12-30-hate-ai.md', 'content/news/2026-12-30-moving-from-claude-to-chatgpt.md'] }
+const ALSO_PAGES = { [NEVER[2]]: ['news/why-i-hate-ai-yet-i-still-use-it/index.html', 'news/moving-from-claude-to-chatgpt/index.html'] }
 const plain = (t) => t.replace(/&#39;|&apos;|[‘’]/g, "'").replace(/&quot;|[“”]/g, '"').replace(/&amp;/g, '&').replace(/\s+/g, ' ')
 
 // How we spell things. Checked in what we write (content/ and lib/), not in
@@ -63,7 +66,7 @@ export function check({ root, out, d }) {
       // A link to the named article's page is fine anywhere: its address isn't the name said aloud.
       const md = NAMED_IN[name]
       const seen = md ? text.split(`/news/${path.basename(md, '.md').replace(/^\d{4}-\d{2}-\d{2}-/, '')}/`).join(' ') : text
-      if (md !== rel(f) && new RegExp(`\\b${name}\\b`, 'i').test(seen)) err(`${rel(f)} names another media server`)
+      if (md !== rel(f) && !ALSO[name]?.includes(rel(f)) && new RegExp(`\\b${name}\\b`, 'i').test(seen)) err(`${rel(f)} names another media server`)
     }
     for (const [re, want] of WORDS) {
       re.lastIndex = 0
@@ -93,6 +96,7 @@ export function check({ root, out, d }) {
     const where = rel(f)
     const text = html.replace(/<script[\s\S]*?<\/script>/g, '').replace(/<[^>]+>/g, ' ')
     for (const name of NEVER) {
+      if (ALSO_PAGES[name]?.some((p) => where.endsWith(`/${p}`) || where === p)) continue
       let seen = plain(text)
       for (const n of named.filter((n) => n.name === name)) {
         if (n.page === f) seen = ''
