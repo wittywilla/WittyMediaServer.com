@@ -711,6 +711,45 @@ window.WMS_QUIPS = {"headline":{"first":"Right at home.","lines":["Right away, a
     session.set(url, { at: Date.now(), data })
     return data
   }
+  // Which releases the home page lists. What's turned off is kept, so a new app shows by itself.
+  const REL = 'wms-site-releases'
+  const channelOf = (tag) => /nightly/i.test(tag) ? 'nightly' : /testing|-test\b/i.test(tag) ? 'testing' : /alpha/i.test(tag) ? 'alpha' : /beta|-rc\b/i.test(tag) ? 'beta' : /^v?0\./.test(tag) ? 'alpha' : 'stable'
+  let pickReleases = () => {}
+  const relMenu = $('.rel-menu')
+  if (relMenu) {
+    const list = $('[data-choosable]'), fold = relMenu.closest('details'), none = document.createElement('p')
+    none.className = 'rel-none'; none.textContent = 'No release matches. Choose more apps or channels.'; none.hidden = true
+    list.after(none)
+    const boxes = $$('input', relMenu), off = (n) => boxes.filter((b) => b.name === n && !b.checked).map((b) => b.value)
+    pickReleases = () => {
+      const apps = off('app'), channels = off('channel'), newest = !off('newest').length, seen = new Set()
+      // Whoever picks their apps sees each of them; otherwise the list stays at three.
+      const most = newest && apps.length ? Infinity : 3
+      let n = 0
+      for (const el of $$('.entry', list)) {
+        const { app, channel } = el.dataset
+        const ok = !apps.includes(app) && !channels.includes(channel) && !(newest && seen.has(app)) && n < most
+        if (ok) { seen.add(app); n++ }
+        el.hidden = !ok
+      }
+      none.hidden = n > 0
+      fold.classList.toggle('chosen', !!(apps.length || channels.length || !newest))
+    }
+    try {
+      const saved = JSON.parse(store.get(REL)) || {}
+      for (const b of boxes) if (saved[b.name]?.includes(b.value)) b.checked = false
+    } catch {}
+    relMenu.addEventListener('change', () => {
+      const now = { app: off('app'), channel: off('channel'), newest: off('newest') }
+      store.set(REL, Object.values(now).some((x) => x.length) ? JSON.stringify(now) : null)
+      pickReleases()
+    })
+    relMenu.addEventListener('reset', () => setTimeout(() => { store.set(REL, null); pickReleases() }))
+    relMenu.addEventListener('submit', (e) => e.preventDefault())
+    document.addEventListener('click', (e) => { if (fold.open && !fold.contains(e.target)) fold.open = false })
+    fold.addEventListener('keydown', (e) => { if (e.key === 'Escape' && fold.open) { fold.open = false; $('summary', fold).focus() } })
+    pickReleases()
+  }
   for (const box of $$('[data-live-releases]')) {
     const repos = box.dataset.liveReleases.split(' ')
     const known = new Set((box.dataset.known || '').split(' '))
@@ -723,15 +762,18 @@ window.WMS_QUIPS = {"headline":{"first":"Right at home.","lines":["Right away, a
           .sort((a, b) => b.published_at.localeCompare(a.published_at))
         for (const r of fresh.reverse()) {
           const name = r.repo.split('/')[1]
-          const v = r.tag_name.replace(/^v(?=\d)/, '')
+          const v = r.tag_name.replace(/^(?:v|build-)(?=\d)/, '')
           const el = document.createElement('article')
           el.className = 'entry new'
+          el.dataset.app = name.toLowerCase().replace('wittymedia', '').replace('witty', '')
+          el.dataset.channel = channelOf(r.tag_name)
           el.dataset.tags = 'release ' + name.toLowerCase()
           el.innerHTML = `<div class="when"><span class="pill">New</span><time datetime="${esc(r.published_at)}">${esc(day(r.published_at))}</time></div>` +
             `<div><h3><a href="${esc(r.html_url)}">${esc(name)} ${esc(v)}</a></h3><p>Just published on GitHub. Its page on this site comes with the next update.</p></div>` +
             `<svg class="i arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>`
           list?.prepend(el)
         }
+        pickReleases()
         // The home page leaves its release list out until there's something in it.
         if (fresh.length) box.hidden = false
         if (note) note.textContent = fresh.length ? `${fresh.length === 1 ? 'One release' : fresh.length + ' releases'} came out on GitHub since this page was made.` : 'Checked GitHub just now. Nothing newer.'

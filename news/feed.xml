@@ -8,42 +8,42 @@
   <updated>2026-12-30T16:42:13.000Z</updated>
   <author><name>WittyWilla</name></author>
   <entry>
-    <title>WittyMediaRenamer build-2026.12.30-testing.8</title>
+    <title>WittyMediaRenamer 2026.12.30-testing.8</title>
     <link href="https://wittymediaserver.com/download/renamer/testing/#v-wittymediarenamer-build-2026-12-30-testing-8"/>
     <id>https://wittymediaserver.com/news/release/WittyMediaRenamer/build-2026.12.30-testing.8/</id>
     <updated>2026-12-30T16:42:13.000Z</updated>
     <summary>An early testing build. Try it on copies of your files first.</summary>
   </entry>
   <entry>
-    <title>WittyMediaRenamer build-2026.12.30-testing.7</title>
+    <title>WittyMediaRenamer 2026.12.30-testing.7</title>
     <link href="https://wittymediaserver.com/download/renamer/testing/#v-wittymediarenamer-build-2026-12-30-testing-7"/>
     <id>https://wittymediaserver.com/news/release/WittyMediaRenamer/build-2026.12.30-testing.7/</id>
     <updated>2026-12-30T05:27:37.000Z</updated>
     <summary>An early testing build. Try it on copies of your files first.</summary>
   </entry>
   <entry>
-    <title>WittyMediaRenamer build-2026.12.29-testing.6</title>
+    <title>WittyMediaRenamer 2026.12.29-testing.6</title>
     <link href="https://wittymediaserver.com/download/renamer/testing/#v-wittymediarenamer-build-2026-12-29-testing-6"/>
     <id>https://wittymediaserver.com/news/release/WittyMediaRenamer/build-2026.12.29-testing.6/</id>
     <updated>2026-12-30T04:28:22.000Z</updated>
     <summary>An early testing build. Try it on copies of your files first.</summary>
   </entry>
   <entry>
-    <title>WittyMediaRenamer build-2026.12.29-testing.5</title>
+    <title>WittyMediaRenamer 2026.12.29-testing.5</title>
     <link href="https://wittymediaserver.com/download/renamer/testing/#v-wittymediarenamer-build-2026-12-29-testing-5"/>
     <id>https://wittymediaserver.com/news/release/WittyMediaRenamer/build-2026.12.29-testing.5/</id>
     <updated>2026-12-30T03:55:04.000Z</updated>
     <summary>An early testing build. Try it on copies of your files first.</summary>
   </entry>
   <entry>
-    <title>WittyMediaRenamer build-2026.12.29-testing.4</title>
+    <title>WittyMediaRenamer 2026.12.29-testing.4</title>
     <link href="https://wittymediaserver.com/download/renamer/testing/#v-wittymediarenamer-build-2026-12-29-testing-4"/>
     <id>https://wittymediaserver.com/news/release/WittyMediaRenamer/build-2026.12.29-testing.4/</id>
     <updated>2026-12-30T03:46:35.000Z</updated>
     <summary>An early testing build. Try it on copies of your files first.</summary>
   </entry>
   <entry>
-    <title>WittyMediaRenamer build-2026.12.29-testing.3</title>
+    <title>WittyMediaRenamer 2026.12.29-testing.3</title>
     <link href="https://wittymediaserver.com/download/renamer/testing/#v-wittymediarenamer-build-2026-12-29-testing-3"/>
     <id>https://wittymediaserver.com/news/release/WittyMediaRenamer/build-2026.12.29-testing.3/</id>
     <updated>2026-12-30T03:26:11.000Z</updated>
@@ -54,7 +54,14 @@
     <link href="https://wittymediaserver.com/news/moving-from-claude-to-chatgpt/"/>
     <id>https://wittymediaserver.com/news/moving-from-claude-to-chatgpt/</id>
     <updated>2026-12-30T00:00:00.000Z</updated>
-    <summary>Anthropic hid a device scanner in its Claude apps, and nobody was asked for consent. It&#39;s a personal security and privacy violation, and the third such case this year. WittyMediaServer plans to move its AI work to ChatGPT.</summary>
+    <summary>Anthropic hid a device scanner in its Claude apps and asked nobody for consent. WittyMediaServer plans to move its AI work to ChatGPT, and that isn&#39;t a clean choice either.</summary>
+  </entry>
+  <entry>
+    <title>Why I hate AI, yet I still use it</title>
+    <link href="https://wittymediaserver.com/news/why-i-hate-ai-yet-i-still-use-it/"/>
+    <id>https://wittymediaserver.com/news/why-i-hate-ai-yet-i-still-use-it/</id>
+    <updated>2026-12-30T00:00:00.000Z</updated>
+    <summary>The politics, Elon Musk&#39;s Grok, and the companies we can&#39;t live without. A college student&#39;s answer to everyone who asks how you can despise AI and build with it anyway.</summary>
   </entry>
   <entry>
     <title>WittyMediaServer 0.9.5-alpha</title>
@@ -279,12 +286,5 @@
     <id>https://wittymediaserver.com/news/wittymediaclient-first-release/</id>
     <updated>2026-11-02T00:00:00.000Z</updated>
     <summary>The apps for TVs, phones and computers now have their own project, starting with desktop installers for every system and an Android app for testing.</summary>
-  </entry>
-  <entry>
-    <title>Windows installer upgrades work again</title>
-    <link href="https://wittymediaserver.com/news/windows-installer-update/"/>
-    <id>https://wittymediaserver.com/news/windows-installer-update/</id>
-    <updated>2026-11-02T00:00:00.000Z</updated>
-    <summary>A fix for error 2613 when installing over an earlier version, and every Windows installer now tested that way before it&#39;s published.</summary>
   </entry>
 </feed>
